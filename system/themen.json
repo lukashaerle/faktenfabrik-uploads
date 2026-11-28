@@ -432,8 +432,8 @@
     "bitte": "teilen: „Schick das jemandem mit einer Gutschein-Schublade“",
     "loop": "Also schau in deine Schublade …",
     "anlass": "1. Advent, Geschenkezeit; Gutscheine von 2023 verfallen am 31.12.2026",
-    "zentrale": false,
-    "status": "geplant (Serienplan 26.11.) · baut der Lauf normal im FINN-Look (Umbau auf STUDIO verschoben, Lukas 28.11.)"
+    "zentrale": true,
+    "status": "Zentrale hat das Video gebaut (FINN) und Lukas hat es am 29.11. um 00:06 freigegeben – Upload/Planung macht die Zentrale ab 09:00, der Lauf beendet sich sofort"
    },
    "17:30": {
     "serie": "mythos",
@@ -444,8 +444,8 @@
     "hook": "Goldfische vergessen alles nach 3 Sekunden. Mythos oder Fakt?",
     "bitte": "kommentieren: „Wer hat ein Goldfischgedächtnis – du oder dein Fisch?“",
     "loop": "Also: Mythos oder …",
-    "zentrale": false,
-    "status": "geplant (Serienplan 26.11.) · baut der Lauf normal im FINN-Look (Umbau auf STUDIO verschoben, Lukas 28.11.)"
+    "zentrale": true,
+    "status": "Zentrale hat das Video gebaut (FINN) und Lukas hat es am 29.11. um 00:06 freigegeben – Upload/Planung macht die Zentrale ab 09:00, der Lauf beendet sich sofort"
    },
    "20:00": {
     "serie": "test",
@@ -456,8 +456,8 @@
     "hook": "Sag die Farbe, nicht das Wort. Klingt leicht – ist es nicht.",
     "bitte": "kommentieren: „Bis zu welcher Runde hast du es geschafft?“",
     "loop": "Runde eins nochmal: Sag die Farbe …",
-    "zentrale": false,
-    "status": "geplant (Serienplan 26.11.) · Folge um 1 vorgezogen, weil #2 (blinder Fleck) verworfen wurde (Lukas, 28.11.) · baut der Lauf normal im FINN-Look (Umbau auf STUDIO verschoben, Lukas 28.11.)"
+    "zentrale": true,
+    "status": "Zentrale hat das Video gebaut (FINN) und Lukas hat es am 29.11. um 00:06 freigegeben – Upload/Planung macht die Zentrale ab 09:00, der Lauf beendet sich sofort"
    },
    "17:30_alt": {
     "thema": "Der erste Adventskranz hatte 23 Kerzen",
