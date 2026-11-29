@@ -1,502 +1,449 @@
 {
- "woche": "2026-11-23 bis 2026-11-29",
- "hinweis": "Erstellt am 22.11.2026 vom Wochenauftrag. Jedes Thema mit aktuellem Anlass (Feld 'anlass'), BÄNGER-/ALLTAGS-REGEL berücksichtigt, Originalitäts-Check gegen themen_log.json und themen.json (16.–22.11.) gemacht. Zahlen mit 'vor Skript prüfen' im Lauf gegenchecken. Wetteranlässe (Do/Fr) vor dem Skript mit DWD prüfen; die täglichen Läufe dürfen per Bänger-/Aktualitäts-Check tauschen.",
+ "woche": "2026-11-30 bis 2026-12-06",
+ "hinweis": "Erstellt am 29.11.2026 vom Wochenauftrag (Sicherheitsnetz hatte keine Tage dieser Woche belegt). Drei Reihen laut WORKFLOW.md „SERIEN“: 11:30 Kleingedruckt (Säule A), 17:30 Mythos oder Fakt? (Säule C), 20:00 Mach den Test (Säule B). Dezember-Reihe „Das ändert sich 2027“: Porto (1.12.), Mindestlohn (2.12.), Tankrabatt + Bargeld (3.12.), Handwerkerbonus (4.12.), Handy-Akku (5.12.), Frist Steuererklärung 2022 (6.12.). Hooks per hookcheck.py (Gewinner ≥ 70), ohne gesprochenen Vorspann (Lukas 28.11.). Angaben mit „vor Skript prüfen“ im Lauf gegenchecken. Originalitäts-Check gegen themen_log.json und themen.json gemacht; Coca-Cola-Weihnachtsmann ist bei anderen Creatorn verbreitet → eigener Zahlen-Blickwinkel (1902). Keine Reserve-Themen verwendet (Dune-Kängururatte/Geminiden passen in die Woche danach).",
  "tage": [
   {
-   "datum": "2026-11-23",
-   "11:30": {
-    "thema": "Heizlüfter: Was kostet eine Stunde wirklich?",
-    "anlass": "Wintereinbruch ab Mo 23.11.2026: Frost bis −5 °C, Schnee im Süden (DWD via zdfheute 22.11.)",
-    "titelidee": "Heizlüfter an – was kostet dich eine Stunde?",
-    "kernfakt": "Strom kostet 2026 im Schnitt rund 37 ct/kWh (BDEW/ADAC), Gas rund 12 ct/kWh – gut dreimal so viel pro kWh. Ein 2.000-W-Heizlüfter verbraucht 2 kWh pro Stunde ≈ 74 ct (eigene Rechnung 2 × 0,37 €; ADAC nennt für 1.500 W 0,56 €/h). ADAC-Beispiel 100-m²-Altbau: Gas ca. 1.800 €/Jahr, nur Strom-Direktheizung ca. 5.550 €. Verbraucherzentrale: Mini-Steckdosen-Heizlüfter sparen kein Geld, Heizlüfter nur kurz und punktuell. Neukundentarife können günstiger sein – im Skript 'bei durchschnittlichem Strompreis' sagen.",
-    "quellen": "ADAC Elektroheizung-Vergleich https://www.adac.de/rund-ums-haus/energie/versorgung/elektroheizung-typen-vergleich-kosten/ ; Verbraucherzentrale https://www.verbraucherzentrale.de/aktuelle-meldungen/energie/stromsparboxen-und-heizluefter-fuer-steckdosen-ohne-spareffekt-78391",
-    "hook": "74 Cent – pro Stunde. So viel frisst ein Heizlüfter, den diese Woche halb Deutschland wieder aus dem Keller holt.",
-    "teilmoment": "Für jeden, der im Büro/WG-Zimmer heimlich den Heizlüfter laufen lässt; Kommentarfrage: Wie viele Stunden läuft deiner am Tag?",
-    "spannung": "Taxameter-Grafik, die mitläuft; Vergleich 1 Std. Heizlüfter = ca. 3 Std. Gasheizung (gleiche Wärmemenge); Wendung: Mini-Steckdosen-Lüfter aus der Werbung = Durchstreichen 'spart Geld'; Auflösung Monatsrechnung (z. B. 3 h/Tag × 30 Tage ≈ 67 €)."
-   },
-   "17:30": {
-    "thema": "Warum jede Schneeflocke sechs Arme hat",
-    "anlass": "Erster Schnee der Saison: in der Nacht auf Mo 23.11.2026 5–10 cm vom Schwarzwald bis zum Alpenvorland, Staulagen bis 30 cm (DWD via zdfheute/web.de 22.11.)",
-    "titelidee": "Warum hat jede Schneeflocke genau sechs Arme?",
-    "kernfakt": "Wassermoleküle ordnen sich beim Gefrieren sechseckig an (hexagonales Eisgitter) → Arme in 60°/120°-Winkeln; aus den sechs Ecken eines winzigen Prismas wachsen die Arme. Die sechs Arme 'wissen nichts voneinander' – sie sehen gleich aus, weil sie auf ihrer Reise durch die Wolke dieselbe Temperatur und Feuchte erleben. Rund 120 Grundformen; jede Flocke braucht einen Kern (Staub, Salz). Twist: Unregelmäßige Kristalle sind laut Caltech-Physiker Libbrecht mit Abstand am häufigsten – perfekte Sterne sind selten.",
-    "quellen": "TUHH 12.01.2026 https://www.tuhh.de/tuhh/en/tu-hamburg/newsroom/all-campusnews/2026-01-12-naturwunder-im-anflug-wie-entsteht-eine-schneeflocke ; Caltech/Libbrecht https://www.its.caltech.edu/~atomic/snowcrystals/faqs/faqs.htm",
-    "hook": "Sechs Arme, null Absprache – und heute Nacht fallen Milliarden davon auf Süddeutschland.",
-    "teilmoment": "Erster Schnee → jeder fängt Flocken mit dem Handschuh; Kommentarfrage: Hat es bei dir schon geschneit?",
-    "spannung": "Live-Wachstum eines Kristalls aus Sechseck (leuchtend, V2); Rätsel 'Woher weiß Arm 1, was Arm 4 macht?' erst am Ende auflösen; Wendung: die meisten Flocken sind gar keine Sterne."
-   },
-   "20:00": {
-    "thema": "Motor warmlaufen lassen: verboten – und sinnlos",
-    "anlass": "Frost bis −5 °C und Glätte zum Wochenstart 23.11.2026 (DWD) – Kratz-Morgen in ganz Deutschland",
-    "titelidee": "Auto warmlaufen lassen – 80 € für nichts?",
-    "kernfakt": "Motor im Stand laufen lassen ist verboten (StVO §30, unnötiger Lärm/Abgas), laut ADAC 80 € Bußgeld (Stand 30.10.2026 – §-Nummer vor dem Skript im Bußgeldkatalog gegenprüfen). ADAC-Test bei −10 °C: Nach 4 Minuten Standgas hatte das Motoröl erst etwa −7 °C, der Innenraum etwa 13 °C, Verbrauch ca. 0,1 l. Im Stand braucht das Öl länger bis zur Betriebstemperatur → mehr Verschleiß; besser sofort losfahren, schonend.",
-    "quellen": "ADAC https://www.adac.de/verkehr/verkehrsvorschriften-verkehrssicherheit/sicher-unterwegs-wetter/motor-warmlaufen-lassen/ ; Correctiv-Faktencheck https://correctiv.org/faktencheck/2024/11/20/kein-neues-heizungsverbot-fuer-autos-nur-wer-den-motor-im-stand-laufen-laesst-riskiert-ein-bussgeld/",
-    "hook": "Vier Minuten Standgas bei minus zehn Grad – und das Motoröl hat immer noch minus sieben. Trotzdem machen das diese Woche Tausende.",
-    "teilmoment": "An Eltern/Nachbarn schicken, die jeden Morgen den Motor laufen lassen; Kommentarfrage: Kratzen oder Motor an – was machst du?",
-    "spannung": "Entweder-oder-Karten 'Motor warmlaufen' vs. 'sofort losfahren'; Thermometer am Öl zählt quälend langsam; Vollbild-Zahl '80 €'; Durchstreichen 'schont den Motor'."
-   }
-  },
-  {
-   "datum": "2026-11-24",
-   "11:30": {
-    "thema": "Deutschlandticket 66,80 €: Wer hat den Preis ausgerechnet?",
-    "anlass": "Ab 1.1.2027 kostet das Deutschlandticket 66,80 €; DB-Abokunden müssen bis Mo 30.11.2026 zustimmen, sonst endet das Abo zum 31.12. (zdfheute, bahn.de, leinetal24)",
-    "titelidee": "66,80 € – wer hat diesen krummen Preis ausgerechnet?",
-    "kernfakt": "Preisverlauf 49 € (Mai 2023) → 58 € (2025) → 63 € (2026) → 66,80 € (2027) = +36 % seit Start (eigene Rechnung). Erstmals entscheidet keine Politik-Runde, sondern ein Preisindex (Verkehrsministerkonferenz März 2026): Personal-, Energie- und allgemeine Kosten werden gewichtet, Zuschuss von Bund und Ländern fix 3 Mrd. €/Jahr. DB-Bestandskunden müssen bis 30.11. zustimmen; andere Verbünde passen meist automatisch an – im Skript so sagen, keine Rechtsberatung.",
-    "quellen": "zdfheute https://www.zdfheute.de/politik/deutschland/deutschlandticket-preis-2027-regionalverkehr-nahverkehr-100.html ; StMB Bayern https://www.stmb.bayern.de/med/pressemitteilungen/pressearchiv/2026/115/index.php ; DB https://www.bahn.de/bahnbusiness/faq/deutschlandticket-vertragsaenderung-zustimmen",
-    "hook": "Aus 49 Euro werden 66 Euro 80 – und diesmal hat das kein Politiker entschieden, sondern eine Formel. Wer bei der Bahn nicht bis Montag klickt, ist sein Ticket los.",
-    "teilmoment": "Jeder Pendler/Student; Kommentarfrage: Behältst du es oder kündigst du?",
-    "spannung": "Preistreppe 49→58→63→66,80 als leuchtende Stufen; Formel-Maschine (Personal/Energie/Kosten rein, 66,80 raus); Wendung DB-Frist 30.11.; Auflösung: ab wie vielen Fahrten im Monat es sich bei dir noch lohnt (Beispiel mit Einzelticket-Preis aus Quelle, sonst weglassen).",
-    "hook_v3": "Bis Montag klicken – sonst ist dein Deutschlandticket weg.",
-    "hook_bild": "BIS MONTAG\nKLICKEN!",
-    "teilgrund": "a) Frist-Warnung – an Pendler/Studenten schicken",
-    "titel_v3": "Deutschlandticket: Bis Montag klicken – sonst ist es weg",
-    "format_v3": "Frist-Warnung (V3 final, Loop)",
-    "saeule": "A",
-    "hooks": [
-     "Bis Montag klicken – sonst ist dein Deutschlandticket weg.",
-     "Wenn du bis Montag nichts tust, endet dein Deutschlandticket.",
-     "Dein Deutschlandticket kostet ab Januar 66 Euro 80 – oder ist weg."
-    ],
-    "hook_formel": "frist",
-    "bitte": "teilen: „Kennst du jemanden mit Deutschlandticket? Dann schick ihm das –\"",
-    "loop": "… und sag ihm:"
-   },
-   "17:30": {
-    "thema": "Supermond heute: kaum super – und dein Gehirn trickst dich aus",
-    "anlass": "Supermond (Bibermond) am Di 24.11.2026, Vollmond 15:54 MEZ, ca. 360.800 km; erster von drei Supermonden in Folge; Di meist klar (NASA, sterngucker, weather.com)",
-    "titelidee": "Supermond heute: Warum der Mond am Horizont riesig wirkt",
-    "kernfakt": "Supermond = Vollmond nahe Erdnähe: bis 14 % größer und 30 % heller als der kleinste Vollmond des Jahres (nicht als ein normaler) – mit bloßem Auge kaum zu unterscheiden (NatGeo). Der riesige Mond am Horizont ist eine optische Täuschung, die bei jedem Vollmond auftritt; ihre Ursache ist laut NASA/JPL bis heute nicht endgültig geklärt. Mitmach-Test: Mond lässt sich mit dem Fingernagel am ausgestreckten Arm abdecken – oben wie am Horizont.",
-    "quellen": "NASA https://science.nasa.gov/moon/supermoons/ ; NASA JPL https://www.jpl.nasa.gov/edu/resources/teachable-moment/whats-a-supermoon-and-just-how-super-is-it ; sterngucker https://www.sterngucker.de/?p=10741 ; Spektrum Lexikon Mondtäuschung",
-    "hook": "Heute Abend geht der Supermond auf – und am Horizont wirkt er riesig. Ist er aber nicht: Das macht dein Gehirn.",
-    "teilmoment": "Heute Abend rausgehen und Fingernagel-Test machen → Freunden schicken; Kommentarfrage: Wie groß sah er bei dir aus?",
-    "spannung": "Mond über Stadt-Silhouette vs. Mond oben – gleich große Kreise; Fingernagel-Test-Grafik; Vollbild-Zahl '14 %'; offene Schleife: 'Forscher streiten bis heute, warum' – erst am Ende die zwei Haupterklärungen.",
-    "hook_v3": "Wetten, der Supermond heute ist nicht größer als dein Fingernagel?",
-    "hook_bild": "SUPERMOND\n= FINGERNAGEL?",
-    "teilgrund": "c) Mitmach-Test (Daumen/Fingernagel am ausgestreckten Arm) – heute Abend draußen ausprobieren",
-    "titel_v3": "Supermond heute: nicht größer als dein Fingernagel? Mach den Test",
-    "format_v3": "Mitmach-Test (V3 final, Loop)",
-    "saeule": "B",
-    "hooks": [
-     "Wetten, der Supermond heute ist nicht größer als dein Fingernagel?",
-     "Halte heute Abend deinen Fingernagel neben den Mond.",
-     "Dein Gehirn lügt dich heute Abend an – beim Supermond."
-    ],
-    "hook_formel": "wette",
-    "bitte": "kommentar: „Schreib mir, was du siehst.\"",
-    "loop": "Und wer zweifelt:"
-   },
-   "20:00": {
-    "thema": "Black Friday: So erkennst du Fake-Rabatte in 5 Sekunden",
-    "anlass": "Black Week läuft, Black Friday Fr 27.11.2026",
-    "titelidee": "Black Friday: Dieser Rabatt ist oft Fake – so erkennst du es",
-    "kernfakt": "Idealo-Preisstudie: Am Black Friday 2025 waren 79 % der 10.000 untersuchten Produkte günstiger als im Oktober, die Ersparnis lag im Schnitt bei 8 %. Durchgestrichene Preise sind oft die UVP, die kaum ein Händler verlangt („Mondpreise\", Verbraucherzentrale Niedersachsen 16.11.2026; Stiftung Warentest). Prüfen: Preisverlauf im Preisvergleich. NICHT behaupten: „bei UVP gilt die 30-Tage-Regel nicht\" (Rechtslage hängt von der Art der Werbung ab, Urteile LG/OLG Köln 2025/26).",
-    "quellen": "retail-news.de (idealo-Preisstudie 2026) https://retail-news.de/black-friday-2026-idealo-preisstudie-rabatte/ ; heidelberg24 https://www.heidelberg24.de/verbraucher/einkauf-test/experten-vergleichen-black-friday-angebote-lohnen-94594835.html ; Verbraucherzentrale Niedersachsen (16.11.2026) ; Stiftung Warentest (Streichpreise/UVP)",
-    "hook_v3": "Am Black Friday sparst du im Schnitt nur 8 Prozent.",
-    "hook_bild": "BLACK FRIDAY:\nNUR −8 %",
-    "teilgrund": "a) Geld-Warnung + b) Recht haben – vor dem Black-Friday-Shopping an Freunde schicken",
-    "titel_v3": "Black Friday: Im Schnitt sparst du nur 8 % – so erkennst du den Trick",
-    "format_v3": "Zahl gegen Erwartung (V3 final, Loop)",
-    "spannung": "Preisschild mit Streichpreis groß; Lupe aufs Kleingedruckte (30-Tage-Bestpreis); Aldi-Bananen-Beispiel 1,69 → 1,29 '-23 %' aber Tiefstpreis 1,29 → Rabatt 0 %; UVP-Stempel 'zahlt keiner'; Ende: 'Hast du schon mal einen Fake-Rabatt erwischt – ja oder nein?'",
-    "saeule": "A",
-    "hooks": [
-     "Am Black Friday sparst du im Schnitt nur 8 Prozent.",
-     "Kauf am Freitag nichts, bevor du diesen Trick kennst.",
-     "Minus 50 Prozent? Achte auf dieses eine Wort."
-    ],
-    "hook_formel": "zahl",
-    "bitte": "teilen: „Schick das jemandem, der am Freitag zuschlagen will.\"",
-    "loop": "Und sag ihm vorher:"
-   },
-   "20:00_alt": {
-    "thema": "Black Friday heißt nicht wegen schwarzer Zahlen so",
-    "anlass": "Black Week läuft, Black Friday Fr 27.11.2026 (Reserve-Terminthema 24.–26.11.)",
-    "titelidee": "Warum heißt Black Friday so? Die Händler hassten den Namen",
-    "kernfakt": "Der Begriff kam von der Polizei in Philadelphia (1950er/frühe 1960er): Verkehrschaos, Doppelschichten, Ladendiebstahl am Tag nach Thanksgiving. Händler versuchten vergeblich, 'Big Friday' durchzusetzen. Die Geschichte 'rote → schwarze Zahlen' kam erst Ende der 1980er auf. Unabhängig davon gab es schon am 24.9.1869 einen 'Black Friday' (Goldcrash, Gould/Fisk).",
-    "quellen": "Britannica https://www.britannica.com/story/why-is-it-called-black-friday ; History.com https://www.history.com/articles/black-friday-thanksgiving-origins-history",
-    "hook": "Diesen Freitag ist Black Friday – und fast jeder erklärt den Namen falsch. Erfunden haben ihn genervte Polizisten.",
-    "teilmoment": "Klugscheißer-Fakt für die Black-Friday-Gruppe; Kommentarfrage: Kaufst du dieses Jahr etwas?",
-    "spannung": "Entweder-oder 'schwarze Zahlen' vs. 'Polizei'; Durchstreichen 'Gewinne'; Stempel 'BIG FRIDAY? GESCHEITERT'; Zeitstrahl 1869 → 1961 → 1980er; Logos/Marken nicht zeigen."
-   }
-  },
-  {
-   "datum": "2026-11-25",
-   "11:30": {
-    "thema": "„Später bezahlen“ ist jetzt ein Kredit: PayPal fragt nach deinem Einkommen",
-    "saeule": "A",
-    "anlass": "Neues Verbraucherkreditrecht gilt seit 20.11.2026 (Umsetzung der EU-Verbraucherkreditrichtlinie); Black Friday am 27.11.2026. Marktsuche 24.11.: Thema hat bei vier kleinen Konten gezündet (bis 1,4 Mio. Aufrufe).",
-    "kernfakt": "Seit 20.11.2026 fallen auch Kleinkredite unter 200 €, Null-Prozent-Finanzierungen und „Buy now, pay later“ über Zahlungsdienste unter das Verbraucherkreditrecht. Anbieter müssen vor Vertragsschluss unabhängig von der Summe die Kreditwürdigkeit prüfen (Einkommen, Ausgaben, andere finanzielle Verpflichtungen); bei negativem Ergebnis darf kein Kredit vergeben werden. PayPal und Klarna fragen nach Haushaltseinkommen, Miete und Alter. Ausnahme: Rechnungskauf, bei dem der Shop selbst kostenlos ein kurzes Zahlungsziel gibt. NICHT sagen: „macht deine Schufa kaputt“.",
-    "quellen": "Verbraucherzentrale https://www.verbraucherzentrale.de/node/127103 ; Bundesregierung https://www.bundesregierung.de/breg-de/aktuelles/schutz-kreditvertraege-2382528 ; Stiftung Warentest https://www.test.de/Verbraucherkreditrichtlinie-6337900-0/ ; t3n https://t3n.de/news/klarna-paypal-miete-auskunft-1772382/ ; netzwelt https://www.netzwelt.de/news/260721-paypal-klarna-ab-20-november-kunden-deutschland-aendert.html",
-    "hook": "Du zahlst später? PayPal fragt jetzt nach deinem Einkommen.",
-    "bitte": "teilen: „Schick das jemandem, der immer später bezahlt“",
-    "loop": "… und sag ihm:",
-    "zentrale": true,
-    "status": "Fassung 3 (ruhiges Tempo) von Lukas am 25.11. freigegeben, eingeplant."
-   },
-   "17:30": {
-    "thema": "Steuerbescheid ab 1.1.2027 nur noch digital für ELSTER-Nutzer – gilt am 4. Tag als zugestellt",
-    "saeule": "A",
-    "hook": "Ab Januar kommt dein Steuerbescheid nicht mehr per Post.",
-    "bitte": "teilen: „Schick das jemandem, der nie in sein Postfach schaut“",
-    "loop": "… und sag ihm:",
-    "quellen": "Bund der Steuerzahler https://steuerzahler.de/bayern/newsticker-archiv/newsticker/news/ab-2027-steuerbescheide-werden-digital/ ; PwC (BMF-Schreiben 13.08.2026, § 122a AO) https://blogs.pwc.de/de/steuern-und-recht/article/257477/elektronische-bekanntgabe-von-steuerbescheiden-ab-2027/ ; Steuertipps https://www.steuertipps.de/finanzamt-formalitaeten/steuerbescheid-elektronische-bekanntgabe-wird-standard",
-    "zentrale": true,
-    "status": "Von der Zentrale am 25.11. gebaut (33,6 s, Hook 95/100), von Lukas freigegeben, eingeplant 17:30."
-   },
-   "20:00": {
-    "thema": "Amazon Prime: Die Preiserhöhung von 2022 war unwirksam – Geld gibt es nur auf Antrag",
-    "saeule": "A",
-    "anlass": "BGH-Urteil vom 1.10.2026 (Az. III ZR 205/25); Marktsuche 24.11.: zwei kleine Konten mit 1,6 Mio. und 976.000 Aufrufen.",
-    "kernfakt": "BGH, Urteil vom 1.10.2026 (Az. III ZR 205/25): Die Preisanpassungsklausel, auf die Amazon die Prime-Preiserhöhung vom 15.9.2022 stützte (jährlich 69 → 89,90 €, monatlich 7,99 → 8,99 €), ist unwirksam. Rückzahlung nicht automatisch: Sammelklage der Verbraucherzentrale NRW vor dem OLG Hamm (Az. I-13 VKl 1/25), Eintrag ins Klageregister beim Bundesamt für Justiz kostenlos und ohne Kostenrisiko; rund 145.000 Eingetragene (Stand Oktober 2026). Betroffen: Bestands-Abos zur Zeit der Erhöhung (auch Prime Student), Neuverträge nicht. Eigene Rechnung: 89,90 − 69 = 20,90 € pro Jahr bei Jahreszahlung. NICHT sagen, dass Amazon zahlen MUSS – die Sammelklage läuft noch.",
-    "quellen": "Verbraucherzentrale https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/primepreiserhoehung-unzulaessig-amazon-scheitert-vor-dem-bgh-126181 ; Verbraucherzentrale Niedersachsen https://www.verbraucherzentrale-niedersachsen.de/themen/kaufen-reklamieren/produkte-kaufen/sammelklage-gegen-amazon-preiserhoehungen-der-prime-mitgliedschaft-von-2022 ; LTO https://www.lto.de/recht/nachrichten/n/bgh-iiizr20525-amazon-prime-preiserhoehung-agb ; t3n https://t3n.de/news/amazon-prime-guenstiger-bundesgerichtshof-urteil-1766262/",
-    "zentrale": true,
-    "status": "Fassung 3 (ruhiges Tempo) von Lukas am 25.11. freigegeben, eingeplant.",
-    "hook": "Du hast zu viel Geld gezahlt. (Satz 2: Prime vor September 2022?)",
-    "bitte": "teilen: „Schick das jemandem, der seit Jahren Prime hat“",
-    "loop": "… und sag ihm:"
-   },
-   "17:30_alt": {
-    "thema": "Kfz-Versicherung: Bis Montag kündigen – sonst ein Jahr länger",
-    "saeule": "A",
-    "anlass": "Stichtag Montag, 30.11.2026: Bei den meisten Kfz-Verträgen (Laufzeit bis 31.12.) muss die Kündigung bis dahin beim Versicherer EINGEGANGEN sein.",
-    "titelidee": "Kfz-Versicherung: Bis Montag muss die Kündigung da sein",
-    "kernfakt": "Versicherungsjahr endet meist am 31.12., Kündigungsfrist ein Monat → Stichtag 30.11.2026 (Montag). Entscheidend ist der Zugang beim Versicherer, nicht das Absenden. Wer nicht kündigt, bleibt ein weiteres Jahr. Ausnahmen: Verträge mit anderer Hauptfälligkeit; Sonderkündigung nach Beitragserhöhung oder Schaden (ein Monat). Keine Tarifempfehlung, keine Sparversprechen mit erfundenen Beträgen.",
-    "quellen": "Stiftung Warentest https://www.test.de/Kfz-Versicherung-wechseln-so-gehts-6160032-0/ ; ZDFheute https://www.zdfheute.de/ratgeber/autoversicherung-kfz-versicherung-wechsel-kuendigungsfrist-100.html ; Verbraucherzentrale Hamburg https://www.vzhh.de/themen/versicherungen/versicherungsbedarf/guenstigere-kfz-versicherung-abschliessen ; Stuttgarter Zeitung https://www.stuttgarter-zeitung.de/panorama/kfz-versicherung-kuendigen-diese-frist-sollten-autofahrer-nicht-verpassen-79662932.html",
-    "hooks": [
-     "Bis Montag kündigen – sonst hängst du ein Jahr in deiner Kfz-Versicherung.",
-     "Deine Kfz-Kündigung muss Montag DA sein – abschicken reicht nicht.",
-     "Wenn du Montag nichts tust, zahlst du 2027 denselben Kfz-Beitrag."
-    ],
-    "bitte": "teilen: „Schick das jemandem mit Auto“",
-    "loop": "… und sag ihm:",
-    "teilmoment": "Jeder Autofahrer; Eltern/Freunde mit Auto",
-    "spannung": "Kalenderblatt 30.11., Brief unterwegs vs. angekommen (Zugang zählt), Ausnahmen als Auflösung",
-    "status": "Von Lukas am 25.11. verworfen („find ich nicht gut“) – ersetzt durch Steuerbescheid.",
-    "zentrale": true,
-    "hook": "Bis Montag kündigen – sonst hängst du ein Jahr fest."
-   },
-   "11:30_alt": {
-    "thema": "Tanken: 11:55 oder 12:05 – bis zu 18 Cent Unterschied",
-    "anlass": "Koalitionsbeschluss 18.11.2026 zum Spritpreisdeckel ab 2027; Tankrabatt (Energiesteuer −14 ct/l) endet am 31.12.2026 (Bundesregierung, euronews, Stuttgarter Zeitung)",
-    "titelidee": "Wann ist Tanken am billigsten? Die 12-Uhr-Regel",
-    "kernfakt": "Seit 1.4.2026 dürfen Tankstellen Preise nur einmal am Tag um 12 Uhr erhöhen (senken jederzeit). ADAC (Mai 2026, >14.000 Tankstellen): kurz vor 12 Uhr am günstigsten, nach 12 Uhr im Schnitt +14,6 ct (E10) bzw. +18,4 ct (Diesel). Tankrabatt: −14 ct/l Energiesteuer (≈17 ct brutto) seit 1.10., endet 31.12.2026; ab 2027 nur ein Krisen-Preisdeckel unter Bedingungen. NICHT '14,04 ct' sagen.",
-    "quellen": "ADAC Spritpreise Tagesverlauf https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/tipps-zum-tanken/spritpreise-tagesverlauf/ ; Bundesregierung https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/entlastung-spritpreise-2453192",
-    "hook": "Fünf Minuten Unterschied – bis zu 18 Cent pro Liter. Und in fünf Wochen wird Tanken sowieso teurer.",
-    "teilmoment": "Jeder Autofahrer, Fahranfänger; Kommentarfrage: Wann tankst du normalerweise?",
-    "spannung": "Große Uhr mit Zeiger kurz vor 12, Preistafel springt um 12:00; Vollbild-Zahl '+18 ct'; Rechnung 50-l-Tank (≈9 €); Wendung Tankrabatt-Ende; aktuelle ADAC-Zahlen vor dem Skript prüfen.",
-    "saeule": "A",
-    "v3_hinweis": "Bleibt. Im Lauf nach VIRAL-AUFBAU V3 umsetzen: 3 Hooks + hookcheck, EINE Bitte, Loop-Zeile, 26–34 s.",
-    "status": "Am 24.11. von der Zentrale im Cartoon-Look (ohne Show-Schnitt) fertig gebaut (ep_tanken). Reserve – vor dem Einsatz im FINN-Show-Stil neu schneiden."
-   },
-   "20:00_alt": {
-    "thema": "Black Week: Der Countdown-Timer, der dich anlügt",
-    "anlass": "Black Week bis 27.11.2026; EU-Kommission hat am 11.11.2026 den Digital Fairness Act vorgelegt (Verbot von Dark Patterns)",
-    "titelidee": "Nur noch 10 Minuten?! Warum Countdown-Timer lügen",
-    "kernfakt": "EU-Sweep 2023: 399 Online-Shops geprüft, 148 mit manipulativen Tricks, 42 mit falschen Countdown-Timern. EU-Check März 2026: 314 Shops, 30 % mit falschen Rabattangaben, 18 % mit Druck ('bald ausverkauft'/Countdown), mehr als die Hälfte davon irreführend. Digital Fairness Act (11.11.2026) soll Dark Patterns EU-weit verbieten – noch Verhandlung in Parlament/Rat. Psychologie dahinter: Verknappung/Zeitdruck.",
-    "quellen": "EU-Kommission 2023 https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_23_418/IP_23_418_EN.pdf ; EU-Kommission 26.03.2026 https://commission.europa.eu/news-and-media/news/eu-check-reveals-misleading-sales-practices-online-2026-03-26_de ; netzpolitik.org 2026",
-    "hook": "Jeder zehnte Shop hatte einen falschen Countdown – lad die Seite neu, und die Zeit fängt wieder von vorn an. Genau diese Woche ticken sie überall.",
-    "teilmoment": "Für alle, die bei 'nur noch 2 auf Lager' panisch kaufen; Kommentarfrage: Auf welchen Trick bist du schon reingefallen?",
-    "spannung": "Countdown 09:59 läuft, 'Reload' → springt auf 10:00 zurück (Stempel 'FAKE!'); Zähler 42 von 399; Quiz: welcher von drei Tricks ist verboten?; keine echten Shop-Logos.",
-    "saeule": "C",
-    "v3_hinweis": "Bleibt. Im Lauf nach VIRAL-AUFBAU V3 umsetzen: 3 Hooks + hookcheck, EINE Bitte, Loop-Zeile, 26–34 s."
-   }
-  },
-  {
-   "datum": "2026-11-26",
+   "datum": "2026-11-30",
    "11:30": {
     "serie": "kleingedruckt",
-    "folge": 1,
-    "thema": "Großpackung-Falle: Die große Packung ist oft teurer pro Kilo",
-    "kernfakt": "„Große Packung = billiger“ stimmt oft nicht. Idealo-Vergleich (via t-online): Glasreiniger im 1-Liter-Gebinde bis rund 52 % teurer pro Liter als die 500-ml-Flasche, Schokoriegel in der Großpackung im Schnitt 65 % teurer. Verbraucherzentrale Hamburg (Mogelpackungen, Stand 10.07.2026): kleinere Packung nominal billiger (2,99 → 2,29 €), pro Kilo aber rund 38 % teurer. Trick: Grundpreis am Regal (Pflicht, € pro kg oder Liter) vergleichen, nicht den Packungspreis. NICHT einzelne Marken anprangern, keine Logos.",
-    "quellen": "t-online/Idealo https://www.t-online.de/leben/essen-und-trinken/id_85064070/so-wird-im-supermarkt-mit-grosspackungen-abgezockt.html ; VZ Hamburg https://www.vzhh.de/node/1075 ; Verbraucherzentrale Grundpreis https://www.verbraucherzentrale.de/node/10621",
-    "hook": "Die große Packung ist eine Falle.",
-    "bitte": "speichern: „Speicher das für deinen nächsten Einkauf“",
-    "loop": "Und deshalb schau immer auf …",
-    "zentrale": false,
-    "status": "geplant (Serienplan 26.11.)"
+    "folge": 5,
+    "saeule": "A",
+    "thema": "Umtausch-Falle: Im Laden hast du kein Recht auf Umtausch",
+    "anlass": "Cyber Monday (30.11.) und Start der Geschenke-Käufe im Advent",
+    "titelidee": "Kleingedruckt #5: Online 14 Tage, im Laden null – die Umtausch-Falle",
+    "kernfakt": "Mangelfreie Ware im Laden darf der Händler nicht zurücknehmen müssen – Umtausch ist dort reine Kulanz. Online gilt dagegen ein gesetzliches Widerrufsrecht von 14 Tagen ab Erhalt der Ware (§ 355 BGB). Trick: Umtausch beim Kauf auf den Kassenbon schreiben lassen, sonst entscheidet der Laden.",
+    "quellen": "Verbraucherzentrale https://www.verbraucherzentrale.de/kundenrechte/geschenke-umtauschen-das-sind-ihre-rechte-10498 ; VZ Hamburg https://www.vzhh.de/themen/einkauf-reise-freizeit/umtausch/umtausch-rueckgabe-welche-rechte-habe-ich ; Bundesregierung https://www.bundesregierung.de/breg-de/aktuelles/weihnachtsgeschenke-richtig-umtauschen-451220",
+    "hooks": [
+     "Im Laden hast du null Recht auf Umtausch.",
+     "Online 14 Tage zurück, im Laden – nichts.",
+     "Lass dir den Umtausch auf den Bon schreiben – sonst weg."
+    ],
+    "hook": "Im Laden hast du null Recht auf Umtausch.",
+    "bitte": "teilen: „Schick das jemandem, der gerade Geschenke kauft“",
+    "loop": "Also, bevor du im Laden bezahlst:",
+    "teilmoment": "Fast jeder glaubt an ein Umtauschrecht im Laden – das Video räumt das in 30 s ab",
+    "spannung": "Kontrast-Bild: Paket (14 Tage-Stempel) gegen Ladentüte (Stempel „KULANZ“); Auflösung mit dem Bon-Trick"
    },
    "17:30": {
     "serie": "mythos",
-    "folge": 1,
-    "thema": "Bleibt verschluckter Kaugummi 7 Jahre im Magen?",
-    "kernfakt": "MYTHOS. Der Körper kann die Kaumasse nicht verdauen, aber sie bleibt nicht im Magen: Sie wandert wie anderes Essen durch den Darm und ist nach wenigen Tagen wieder draußen (Mayo Clinic; Duke Health: Magen entleert sich 30–120 Min. nach dem Essen). Nur sehr viel Kaugummi auf einmal kann bei Kindern selten zu Verstopfung führen – also nicht zur Gewohnheit machen.",
-    "quellen": "Mayo Clinic https://www.mayoclinic.org/digestive-system/expert-answers/faq-20058446 ; Duke Health https://www.dukehealth.org/blog/myth-or-fact-it-takes-seven-years-digest-chewing-gum ; Scientific American https://www.scientificamerican.com/article/fact-or-fiction-chewing-gum-takes-seven-years-to-digest/",
-    "hook": "Kaugummi verschluckt? Sieben Jahre im Magen – Mythos oder Fakt?",
-    "bitte": "kommentieren: „Hast du das als Kind auch geglaubt?“",
-    "loop": "Also: Mythos oder …",
-    "zentrale": false,
-    "status": "geplant (Serienplan 26.11.)"
-   },
-   "20:00": {
-    "serie": "test",
-    "folge": 1,
-    "thema": "Kopfrechen-Falle: 1000 + 40 + 1000 + 30 + 1000 + 20 + 1000 + 10",
-    "kernfakt": "Zahlen erscheinen nacheinander, Zuschauer rechnen im Kopf mit. Die meisten sagen 5000 – richtig ist 4100. Grund: Beim Kopfrechnen springt man beim letzten Schritt (4090 + 10) fälschlich auf den nächsten Tausender, weil der Zehner-Übertrag mit dem Tausender-Rhythmus verwechselt wird. Rechnung im Video selbst nachrechnen lassen (Ergebnis 4100 ist reine Arithmetik).",
-    "quellen": "Arithmetik (selbst geprüft: 4×1000 + 40+30+20+10 = 4100)",
-    "hook": "Rechne im Kopf mit. Nur wenige kommen auf das richtige Ergebnis.",
-    "bitte": "kommentieren: „Schreib dein Ergebnis in die Kommentare“",
-    "loop": "Probier es nochmal: 1000 plus …",
-    "zentrale": false,
-    "status": "geplant (Serienplan 26.11.)"
-   },
-   "17:30_alt": {
-    "thema": "Warum Schnee alles leise macht – und bei Frost knirscht",
-    "anlass": "Schneefall in der Nacht auf Fr 27.11. in Bayern bis in tiefe Lagen, Fr Schnee im Südosten (weather.com 22.11.; vor Skript DWD prüfen)",
-    "titelidee": "Warum ist es nach Schneefall so still?",
-    "kernfakt": "Schneeflocken bestehen zu etwa 90 % aus Luft; frischer Schnee schluckt Schall (Absorptionsgrad 0,5–0,9; schon ca. 5 cm reichen, University of Kentucky via AccuWeather) – wie ein Dämmstoff. Wieder gefrorener Schnee reflektiert dagegen. Knirschen ab etwa −7 °C: Kristalle sind spröde, bei jedem Schritt brechen Millionen Verbindungen; nahe 0 °C gleiten sie auf einem Wasserfilm, deshalb leise.",
-    "quellen": "AccuWeather (Prof. David Herrin, Univ. Kentucky; NSIDC) https://www.accuweather.com/en/weather-news/why-does-it-become-so-quiet-after-a-fresh-snowfall/70000676 ; wissen.de https://www.wissen.de/warum-knirscht-schnee",
-    "hook": "Fünf Zentimeter Neuschnee – und eine ganze Stadt wird leiser. Heute Nacht passiert das in Bayern.",
-    "teilmoment": "Teilen beim ersten Schnee-Spaziergang; Kommentarfrage: Knirscht er bei dir schon?",
-    "spannung": "Schallwellen prallen auf poröse Flocken und verlieren sich (leuchtend); Dezibel-Balken vorher/nachher (nur qualitativ, keine erfundenen dB); Thermometer bei −7 °C → Knack-Grafik; Ton-Gag: Schritte bei −2 °C vs. −10 °C (selbst erzeugt, kein Rauschen)."
-   },
-   "11:30_alt": {
-    "thema": "Pinguin-Gang: So fällst du auf Glatteis nicht hin",
-    "anlass": "Schnee und Glätte: Do 26.11. nachmittags Regen/Schnee im Südosten, Nacht auf Fr in Bayern bis in tiefe Lagen weiß, Sa örtlich Eisregen im Westen (weather.com 22.11.; vor Skript DWD prüfen)",
-    "titelidee": "Warum Pinguine auf Eis nicht hinfallen – und du schon",
-    "kernfakt": "DGUV: An Tagen unter 0 °C fast doppelt so viele Sturz-/Stolperunfälle auf dem Arbeitsweg wie bei 10–15 °C; 2024 über 11.800 meldepflichtige Glätte-Wegeunfälle von Fußgängern. Orthopäden (DGOU) empfehlen den Pinguin-Gang: Körperschwerpunkt über das vordere Bein, kleine Schritte, ganze Sohle aufsetzen, Hände aus den Taschen → man fällt eher nach vorn und kann sich abfangen. Physik: Schwerpunkt über dem Standbein = keine Seitwärtskraft, die den Fuß wegrutschen lässt. Keine Gesundheitsversprechen.",
-    "quellen": "DGUV PM 25.11.2025 https://www.dguv.de/de/mediencenter/pm/pressearchiv/2025/quartal_4/details_4_673923.jsp ; DGUV Temperatur & Unfälle https://dguv.de/de/mediencenter/pm/temperatur-unfallhaeufigkeit.jsp ; DGOU via Apotheken Umschau",
-    "hook": "Unter null Grad passieren auf dem Weg zur Arbeit fast doppelt so viele Stürze. Ab heute Abend wird's in Bayern glatt – und die Lösung watschelt.",
-    "teilmoment": "An Oma/Eltern schicken; Kommentarfrage: Bist du dieses Jahr schon ausgerutscht?",
-    "spannung": "FINN und Pinguin nebeneinander, Schwerpunkt-Linie leuchtet; Normaler Schritt (Kraftpfeil schräg → rutscht) vs. Pinguin-Schritt (Pfeil senkrecht); Vollbild 'x2'; 3-Punkte-Merkkarte zum Abschluss.",
-    "saeule": "B",
-    "v3_hinweis": "Bleibt. Im Lauf nach VIRAL-AUFBAU V3 umsetzen: 3 Hooks + hookcheck, EINE Bitte, Loop-Zeile, 26–34 s."
-   },
-   "20:00_alt": {
-    "thema": "Last Christmas: 37 Jahre warten auf Platz 1",
-    "anlass": "Weihnachtssongs steigen um den 1. Advent wieder in die Charts ein (2024: Mariah Carey am 23.11. auf Platz 19); Weihnachtsmärkte seit 23.11. offen",
-    "titelidee": "Warum Last Christmas jedes Jahr zurückkommt",
-    "kernfakt": "'Last Christmas' (1984) war in Deutschland erst im Dezember 2021 erstmals Nr. 1 – 37 Jahre nach Erscheinen. Stand Dez. 2024: 173 Wochen in den deutschen Charts (nur 'Another Love' und 'Roller' länger). Heiligabend 2025: über 950 Mio. Streams in DE, Tagesrekord. Grund: Streaming zählt jedes Abspielen – Weihnachtssongs kommen jedes Jahr wieder. Warum es im Laden nervt: Mere-Exposure-Effekt kippt bei Überdosis (Psychologin Linda Blair). Kein Ton aus dem Song verwenden (Content-ID!), Titel nur sachlich nennen.",
-    "quellen": "zdfheute https://www.zdfheute.de/panorama/prominente/last-christmas-40-jahre-fakten-100.html ; evangelisch.de 29.12.2025 https://www.evangelisch.de/inhalte/251071/29-12-2025/last-christmas-ohne-pause-musikstreaming-rekord-heiligabend",
-    "hook": "Siebenunddreißig Jahre – so lange hat Last Christmas auf Platz eins in Deutschland gewartet. Und ab dieser Woche kommt es wieder.",
-    "teilmoment": "Für den Kollegen, der 'Whamageddon' spielt; Kommentarfrage: Hast du's dieses Jahr schon gehört?",
-    "spannung": "Charts-Treppe, Song klettert jedes Dezember hoch und fällt im Januar (Loop); Zähler 37 Jahre; Vollbild '173 Wochen'; Wendung Streaming; keine Musik, keine Personen abbilden.",
-    "saeule": "D",
-    "v3_hinweis": "Bleibt. Im Lauf nach VIRAL-AUFBAU V3 umsetzen: 3 Hooks + hookcheck, EINE Bitte, Loop-Zeile, 26–34 s."
-   }
-  },
-  {
-   "datum": "2026-11-27",
-   "11:30": {
-    "serie": "kleingedruckt",
-    "folge": 2,
-    "thema": "Black Friday: So erkennst du den Fake-Rabatt in 3 Sekunden",
-    "hauptwette": true,
-    "kernfakt": "Seit Mai 2022 (§ 11 PAngV): Wirbt ein Shop mit einer Preissenkung, muss sich der Rabatt auf den NIEDRIGSTEN Preis der letzten 30 Tage beziehen. Trick, der verboten ist: Preis kurz vorher hochsetzen und dann „-30 %“ draufschreiben (Beispiel: erst 350 €, dann 500 € mit 30 % = 350 €). Der BGH hat im Oktober 2025 klargestellt: Der 30-Tage-Preis muss klar und gut lesbar dastehen, Fußnote reicht nicht. Achtung: Vergleich mit der UVP des Herstellers ist kein Rabatt auf den eigenen Preis – UVP-Streichpreise sagen nichts über den echten Vorpreis. Tipp: Preisverlauf mit einem Preisvergleichsportal prüfen. KEINE Shopnamen nennen.",
-    "quellen": "§ 11 PAngV https://www.gesetze-im-internet.de/pangv_2022/__11.html ; Händlerbund https://www.haendlerbund.de/de/ratgeber/recht/streichpreise ; IHK Berlin (EuGH 26.09.2024) https://www.ihk.de/berlin/pangv ; IT-Recht Kanzlei (Beispiel 350/500 €) https://www.it-recht-kanzlei.de/streichpreise-was-gilt-es-hier-zu-beachten.html",
-    "hook": "Dieser Black-Friday-Rabatt ist fake.",
-    "bitte": "teilen: „Schick das jemandem, der heute shoppt“",
-    "loop": "Und genau so erkennst du …",
-    "anlass": "Black Friday Fr 27.11.2026 – größter Aufmerksamkeitstag der Woche. Früh posten (11:30 ist gut).",
-    "zentrale": false,
-    "status": "geplant (Serienplan 26.11.)"
-   },
-   "17:30": {
-    "serie": "mythos",
-    "folge": 2,
-    "thema": "Macht Kälte krank? Wer friert, erkältet sich",
-    "kernfakt": "TEILS FAKT. Kälte allein macht keine Erkältung – dafür braucht es ein Virus. Aber: Eine Studie (Mass Eye and Ear / Northeastern, Journal of Allergy and Clinical Immunology, Dez. 2022) zeigt, dass die Nase Viren mit Millionen winziger Bläschen (extrazelluläre Vesikel) abfängt. Sinkt die Temperatur in der Nase um etwa 5 °C, schüttet sie rund 42 % weniger davon aus – die Abwehr ist geschwächt. Einschränkung: Laborversuche mit menschlichem Gewebe. Schal vor die Nase hilft also tatsächlich ein bisschen.",
-    "quellen": "AAAAI-Zusammenfassung https://www.aaaai.org/Tools-for-the-Public/Latest-Research-Summaries/The-Journal-of-Allergy-and-Clinical-Immunology/2022/cold ; ScienceDaily https://www.sciencedaily.com/releases/2022/12/221206083120.htm ; CORDIS https://cordis.europa.eu/article/id/442719-trending-science-why-do-we-get-sick-more-easily-in-winter",
-    "hook": "Wer friert, wird krank. Mythos oder Fakt?",
-    "bitte": "kommentieren: „Wer hat dir das früher immer gesagt?“",
-    "loop": "Also: Mythos oder …",
-    "anlass": "Kältewoche, Erkältungszeit",
-    "zentrale": false,
-    "status": "geplant (Serienplan 26.11.)"
-   },
-   "20:00": {
-    "serie": "test",
-    "folge": 2,
-    "thema": "Finde deinen blinden Fleck",
-    "kernfakt": "Jedes Auge hat eine Stelle ohne Sehzellen: dort, wo der Sehnerv die Netzhaut verlässt. Im Alltag gleicht das andere Auge und das Gehirn die Lücke aus. Test im Video: links ein X, rechts ein Punkt (FINN). Rechtes Auge zu, mit dem linken auf das X schauen, Handy langsam näher holen (ca. 15–30 cm) – der Punkt verschwindet. Anleitung so gestalten, dass es auf dem Handybildschirm funktioniert (X und Punkt waagerecht, ca. 6–8 cm auseinander auf dem Display, also weit auseinander im 1080er-Bild).",
-    "quellen": "Lehrerfortbildung BW https://lehrerfortbildung-bw.de/st_digital/medienkompetenz/gestaltung-farbe/labor/BlinderFleck.pdf ; Spektrum https://www.spektrum.de/news/wie-man-den-blinden-fleck-schrumpfen-laesst/1363837 ; phaeno https://exponate.phaeno.de/media/pages/experimente/3210/75119e492a-1708694795/3210_Dein_blinder_Fleck_de.pdf",
-    "hook": "Du hast ein Loch im Auge. Ich beweise es dir in 10 Sekunden.",
-    "bitte": "kommentieren: „Ist der Punkt bei dir verschwunden?“",
-    "loop": "Mach es nochmal: rechtes Auge zu …",
-    "zentrale": false,
-    "status": "verworfen (Ok erst am 28.11. nach dem Slot, Lukas: verwerfen) – nicht veröffentlicht"
-   },
-   "11:30_alt": {
-    "thema": "Black Friday: Wie viel sparst du wirklich?",
-    "anlass": "Black Friday heute, Fr 27.11.2026; idealo-Preisstudie zum Black Friday 2025 (veröffentlicht Nov. 2026)",
-    "titelidee": "50 % Rabatt? Im Schnitt sind es 8 %",
-    "kernfakt": "idealo (ca. 10.000 Produkte, Okt.–Dez. 2025): 79 % waren am Black Friday günstiger als im Oktober – im Schnitt aber nur um 8 %; nur 13 % mindestens 20 % billiger; bei 52 % gab es den Tiefstpreis an einem anderen Novembertag. Stiftung Warentest: Rabatte werden oft gegen die UVP gerechnet ('490 € gespart' vs. real ca. 167 € gegenüber Onlinepreis). Seit 2022 muss ein Rabatt sich auf den niedrigsten Preis der letzten 30 Tage beziehen; EU-Check 2026: 30 % der Shops hielten sich nicht dran. Vor Skript idealo-Originalmeldung prüfen.",
-    "quellen": "retail-news.de zur idealo-Studie https://retail-news.de/black-friday-2026-idealo-preisstudie-rabatte/ ; test.de https://www.test.de/Tipps-zur-Rabattschlacht-Black-Friday-Ruhe-bewahren-und-clever-shoppen-6067833-0/ ; EU-Kommission 26.03.2026",
-    "hook": "Heute steht überall 50 Prozent. Echte Ersparnis im Schnitt: 8 Prozent.",
-    "teilmoment": "Für jeden, der heute shoppen will; Kommentarfrage: Was war dein bester echter Deal?",
-    "spannung": "Großes Preisschild '−50 %' wird zerlegt; Balken UVP vs. Onlinepreis vs. Black-Friday-Preis; Vollbild '8 %'; Schluss-Tipp: Preisverlauf anschauen statt UVP."
-   },
-   "17:30_alt": {
-    "thema": "Die Sonne ist im Winter am nächsten – warum frieren wir trotzdem?",
-    "anlass": "Heute (Fr 27.11.) geht die Sonne in Berlin erstmals vor 16 Uhr unter (15:59); Perihel am 3.1.2027 (sterngucker)",
-    "titelidee": "Die Erde ist im Januar am nächsten an der Sonne – warum ist dann Winter?",
-    "kernfakt": "Am 3.1.2027 ist die Erde der Sonne am nächsten (ca. 147,1 Mio. km), am 5.7.2027 am weitesten weg (ca. 152,1 Mio. km). Winter entsteht durch die Neigung der Erdachse (ca. 23,4°): Sonnenlicht trifft flacher auf und die Tage sind kurz. Sonnenuntergang Berlin: 27.11. um 15:59, frühester am 8.–18.12. um 15:52. Achsneigung vor Skript mit Quelle belegen; '7 % mehr Strahlung' nur mit Quelle verwenden.",
-    "quellen": "sterngucker Perihel https://www.sterngucker.de/?p=29749 ; Spektrum https://www.spektrum.de/news/erde-in-sonnennaehe-warum-die-supersonne-keinen-sommer-bringt/2303257 ; calendar.center Sonnenzeiten Berlin",
-    "hook": "Ab heute ist es in Berlin vor 16 Uhr dunkel. Dabei rasen wir gerade auf die Sonne zu – im Januar ist sie uns so nah wie nie im Jahr.",
-    "teilmoment": "Klugscheiß-Fakt gegen Winter-Blues; Kommentarfrage: Hättest du gedacht, dass wir im Sommer weiter weg sind?",
-    "spannung": "Erde auf Bahn um Sonne, Abstandsanzeige; Taschenlampe flach vs. steil auf Fläche (Lichtfleck größer = schwächer); Uhr 15:59; Entweder-oder 'Abstand' vs. 'Schräge'."
-   },
-   "20:00_alt": {
-    "thema": "Weißer Belag auf der Adventskalender-Schokolade: Schimmel?",
-    "anlass": "Adventskalender werden jetzt gekauft und aufgehängt – Türchen 1 am Di 1.12.2026",
-    "titelidee": "Weiße Schokolade im Adventskalender – noch essbar?",
-    "kernfakt": "Fettreif: Wärme/Temperaturwechsel lässt Fett an die Oberfläche wandern → fleckig, weich, schmilzt beim Anfassen. Zuckerreif: Schokolade aus der Kälte ins Warme, Kondenswasser löst Zucker → raue, körnige Schicht. Beides kein Schimmel, essbar, nur optischer Mangel (Öko-Test, LGL Bayern). Lagerung trocken bei 12–20 °C – also Kalender nicht über die Heizung. KEIN aktueller Adventskalender-Test 2026 bekannt – nicht behaupten.",
-    "quellen": "Öko-Test https://www.oekotest.de/essen-trinken/weisser-belag-auf-schokolade-warum-es-sich-nicht-um-schimmel-handelt_14115_1.html ; LGL Bayern https://www.lgl.bayern.de/lebensmittel/warengruppen/wc_44_schokoladen/index.htm",
-    "hook": "Der Adventskalender hängt über der Heizung – und am 1. Dezember ist die Schokolade weiß. Wegwerfen musst du sie trotzdem nicht.",
-    "teilmoment": "Für Eltern/WG, die den Kalender gerade aufhängen; Kommentarfrage: Wo hängt dein Kalender?",
-    "spannung": "Quiz: Schimmel, Fett oder Zucker?; 3-Sekunden-Fingertest (Fett schmilzt, Zucker bleibt körnig); Durchstreichen 'Schimmel'; Thermometer 12–20 °C",
+    "folge": 5,
     "saeule": "C",
-    "v3_hinweis": "Bleibt. Im Lauf nach VIRAL-AUFBAU V3 umsetzen: 3 Hooks + hookcheck, EINE Bitte, Loop-Zeile, 26–34 s."
-   }
-  },
-  {
-   "datum": "2026-11-28",
-   "11:30": {
-    "serie": "kleingedruckt",
-    "folge": 3,
-    "thema": "Warum fast jeder Preis auf ,99 endet",
-    "kernfakt": "Linksziffer-Effekt (Thomas & Morwitz, Journal of Consumer Research 2005): 2,99 € wirkt deutlich billiger als 3,00 €, weil wir die erste Ziffer stärker gewichten – der Effekt tritt nur auf, wenn sich die linke Ziffer ändert. Eine Auswertung von Werbematerial (Marketing Bulletin 1997) fand: rund 61 % der Preise enden auf 9. Neuere Studie (Leuphana Lüneburg, Juni 2026): Preisendungen beeinflussen Kaufabsicht nicht zuverlässig – also Effekt nicht übertreiben. Tipp: Preis im Kopf immer aufrunden.",
-    "quellen": "Thomas & Morwitz 2005 https://econpapers.repec.org/RePEc:oup:jconrs:v:32:y:2005:i:1:p:54-64 ; ScienceDaily https://sciencedaily.com/releases/2005/06/050607030351.htm ; Leuphana 2026 https://www.frontiersin.org/journals/behavioral-economics/articles/10.3389/frbhe.2026.1828446/full",
-    "hook": "Dieser eine Cent trickst dein Gehirn aus.",
-    "bitte": "teilen: „Schick das jemandem, der auf 9,99 reinfällt“",
-    "loop": "Ab jetzt rundest du …",
-    "zentrale": false,
-    "status": "geplant (Serienplan 26.11.)"
-   },
-   "17:30": {
-    "serie": "mythos",
-    "folge": 3,
-    "thema": "Verlieren wir die meiste Wärme über den Kopf?",
-    "kernfakt": "MYTHOS. Der Kopf macht nur etwa 7–10 % der Körperoberfläche aus und verliert auch ungefähr so viel Wärme (BMJ 2008, Vreeman & Carroll). Herkunft: US-Armee-Handbuch (1970er) mit „40 bis 45 %“, gestützt auf Versuche, bei denen Leute in Kälte-Anzügen steckten, aber ohne Mütze – klar, dass dann die meiste Wärme oben rausging. Jede unbedeckte Stelle verliert Wärme. Mütze lohnt sich trotzdem, wenn der Rest warm eingepackt ist.",
-    "quellen": "Live Science (BMJ 2008) https://www.livescience.com/34411-body-heat-loss-head.html ; Cleveland Clinic https://health.clevelandclinic.org/body-heat-loss/ ; Guardian via inkl https://www.inkl.com/news/scientists-debunk-the-myth-that-you-lose-most-heat-through-your-head",
-    "hook": "Ohne Mütze verlierst du die meiste Wärme. Mythos oder Fakt?",
-    "bitte": "kommentieren: „Mütze oder keine Mütze?“",
+    "thema": "Glühwein wärmt dich auf – Mythos oder Fakt?",
+    "anlass": "Weihnachtsmärkte haben geöffnet (seit Ende November), erste Frostnächte",
+    "titelidee": "Mythos oder Fakt? #5: Wärmt Glühwein wirklich?",
+    "kernfakt": "MYTHOS. Alkohol weitet die Blutgefäße in der Haut – das fühlt sich warm an. Dadurch gibt der Körper aber mehr Wärme nach außen ab, die Körperkerntemperatur sinkt. Das Warm-Gefühl täuscht also; bei großer Kälte erhöht Alkohol sogar das Risiko auszukühlen. Keine Trink-Ratschläge, nur Mechanismus.",
+    "quellen": "Pharmazeutische Zeitung (Wintermythen) https://www.pharmazeutische-zeitung.de/fuenf-wintermythen-im-faktencheck-160931/seite/2/ ; Pharmazeutische Zeitung (Kälte-Mythen) https://www.pharmazeutische-zeitung.de/kaelte-mythen-im-faktencheck-144723/seite/2/ ; Primärquelle zur Vasodilatation vor dem Skript ergänzen (z. B. Übersichtsarbeit Alkohol und Thermoregulation)",
+    "hooks": [
+     "Ein Glühwein, und dein Körper verliert mehr Wärme.",
+     "Zwei Glühwein wärmen dich auf. Mythos oder Fakt?",
+     "Du trinkst Glühwein gegen Kälte? Das machst du falsch."
+    ],
+    "hook": "Ein Glühwein, und dein Körper verliert mehr Wärme.",
+    "bitte": "kommentar: „Schreib, ob du das geglaubt hast – Mythos oder Fakt?“",
     "loop": "Also: Mythos oder …",
-    "zentrale": false,
-    "status": "geplant (Serienplan 26.11.)"
+    "teilmoment": "Der Satz „Trink was, dann wird dir warm“ fällt auf jedem Weihnachtsmarkt – perfekt zum Weiterschicken",
+    "spannung": "Wärmebild-Idee: Haut wird „rot/warm“, Kern-Thermometer fällt; Stempel MYTHOS bei 40 %"
    },
    "20:00": {
     "serie": "test",
-    "folge": 2,
-    "thema": "Welches Auge ist dein Chef? (dominantes Auge)",
-    "kernfakt": "Fast jeder hat ein dominantes Auge, auf das sich das Gehirn stärker verlässt (Cleveland Clinic). Miles-Test (Walter Miles, 1929): Mit beiden Händen ein kleines Dreieck bilden, einen entfernten Punkt darin zentrieren, abwechselnd ein Auge schließen. Das Auge, bei dem der Punkt im Dreieck bleibt, ist dein dominantes. Spannend: Es passt nicht immer zur Schreibhand. KEINE Prozentzahlen zur Verteilung nennen, solange nicht belegt.",
-    "quellen": "Cleveland Clinic https://my.clevelandclinic.org/health/articles/dominant-eye ; All About Vision https://www.allaboutvision.com/de/augentests/dominantes-auge-test/ ; Glasses Direct (Miles 1929) https://www.glassesdirect.co.uk/blog/how-to-tell-which-eye-is-dominant/",
-    "hook": "Eins deiner Augen ist der Chef. Finde in 10 Sekunden raus, welches.",
-    "bitte": "kommentieren: „Links oder rechts – und welche Hand schreibt?“",
-    "loop": "Mach das Dreieck nochmal …",
-    "zentrale": false,
-    "status": "geplant (Serienplan 26.11.) · Folge um 1 vorgezogen, weil #2 (blinder Fleck) verworfen wurde (Lukas, 28.11.)"
-   },
-   "17:30_alt": {
-    "thema": "Rentiere: Im Winter werden ihre Augen blau",
-    "anlass": "Advents-/Rentiersaison; Polarnacht in Nordnorwegen beginnt Ende November (Tromsø ab ca. 27.11. – vor Skript prüfen)",
-    "titelidee": "Dieses Tier ändert im Winter seine Augenfarbe",
-    "kernfakt": "Bei Rentieren ist die reflektierende Schicht hinter der Netzhaut (Tapetum lucidum) im Sommer golden, im Winter tiefblau – erster solcher Farbwechsel bei einem Säugetier (Stokkan et al., Proc. R. Soc. B 2013, Uni Tromsø/UCL). Grund: In der Polarnacht sind die Pupillen dauerhaft weit, der Augeninnendruck steigt, Kollagenfasern rücken zusammen → blaues Licht wird reflektiert, mehr Licht in der Netzhaut gestreut → empfindlicheres Sehen im Dunkeln.",
-    "quellen": "ScienceDaily 2013 https://www.sciencedaily.com/releases/2013/10/131029220802.htm ; Stokkan et al. 2013 (UCL) https://discovery-pp.ucl.ac.uk/1424253/1/Proc._R._Soc._B-2013-Stokkan-.pdf",
-    "hook": "Gold im Sommer, blau im Winter – genau jetzt, wo im hohen Norden die Polarnacht beginnt, wechseln Rentiere ihre Augenfarbe.",
-    "teilmoment": "Weihnachts-Fakt für Kinder/Familie; Kommentarfrage: Welche Augenfarbe hättest du gern im Winter?",
-    "spannung": "Auge in Nahaufnahme, Farbe blendet gold→blau mit Kalender-Animation; Kollagenfasern rücken zusammen (leuchtendes Gitter); Wendung: Augeninnendruck. Keine bekannte Rentier-Figur zeichnen (kein 'Rudolph'-Design)."
-   },
-   "11:30_alt": {
-    "thema": "Weihnachtsbaum 2026: Warum kostet eine Tanne bis zu 66 €?",
-    "anlass": "Verkaufsstart der Weihnachtsbäume am Wochenende vor dem 1. Advent; Preise 2026 laut Verband natürlicher Weihnachtsbaum (dpa 23.10.2026)",
-    "titelidee": "Warum ist der Weihnachtsbaum so teuer?",
-    "kernfakt": "Nordmanntanne 2026: 25–33 € pro Meter (Vorjahr 23–30 €, VnW) → 2-m-Baum bis 66 €. Blaufichte 17–22 €/m, Rotfichte 14–19 €/m (Bundesverband). 8–12 Jahre bis zum Verkauf; rund 16 Mio. echte Bäume pro Jahr in DE, ca. 80 % aus Deutschland. Staun-Teil: Viel Saatgut der Nordmanntanne stammt aus Georgien (Ambrolauri, Racha) – Pflücker klettern über 30, teils rund 40 m hoch, meist ohne Sicherung (National Geographic). Eigener Blickwinkel ggü. funk-Reportage: Rechnung pro Jahr Wachstum.",
-    "quellen": "zdfheute https://www.zdfheute.de/wirtschaft/weihnachtsbaum-tannenbaum-preise-hitze-trockenheit-100.html ; fundresearch/dpa https://www.fundresearch.de/nachrichten/agrar/2026/10/vor-der-weihnachtsbaum-saison-so-werden-die-preise-549782.php ; National Geographic https://www.nationalgeographic.com/science/article/georgia-mountains-christmas-tree-harvesting-fair-trees-danger",
-    "hook": "Bis zu 66 Euro für zwei Meter Tanne – dieses Wochenende kaufen ihn Millionen. Dabei hat dein Baum zehn Jahre gebraucht und jemand ist für ihn 40 Meter hoch geklettert.",
-    "teilmoment": "Gruppenchat vor dem Baumkauf; Kommentarfrage: Echter Baum, Plastik oder gar keiner?",
-    "spannung": "Zähler 0→66 €; Baum wächst Jahresringe 1–10 (Preis pro Jahr ≈ 6,60 €); Kletter-Szene am 40-m-Baum (FINN schaut hoch); Balken Nordmann/Blaufichte/Rotfichte.",
-    "saeule": "A",
-    "v3_hinweis": "Bleibt. Im Lauf nach VIRAL-AUFBAU V3 umsetzen: 3 Hooks + hookcheck, EINE Bitte, Loop-Zeile, 26–34 s."
-   },
-   "20:00_alt": {
-    "thema": "Warum sich Lichterketten von selbst verknoten",
-    "anlass": "Lichterketten kommen dieses Wochenende vor dem 1. Advent aus dem Karton; Lichterketten-Reel @_stefanie.le (20.11.2026, ~2 Mio. Aufrufe) zeigt, dass das Thema läuft",
-    "titelidee": "Warum ist die Lichterkette jedes Jahr verknotet?",
-    "kernfakt": "Raymer & Smith, PNAS 2007: 3.415 Versuche, Schnur in einer Box gedreht (10 Sekunden): unter 46 cm Länge kein Knoten, ab ca. 1,5 m Länge rund 50 % Knoten-Chance; längeres Schütteln erhöht sie, steife Schnur senkt sie (20 %), flexible 4,6-m-Schnur 85 %. Tipp aus der Physik: kurz und straff/aufgewickelt lagern statt lose in der Kiste.",
-    "quellen": "Raymer & Smith, PNAS 2007 https://pmc.ncbi.nlm.nih.gov/articles/PMC2034230 ; Physics Today https://physicstoday.aip.org/news/pieces-of-tumbled-string-form-topologically-simple-and-complex-knots",
-    "hook": "Zehn Sekunden schütteln – und die Hälfte aller langen Kabel hat einen Knoten. Darum ist deine Lichterkette dieses Wochenende wieder ein Klumpen.",
-    "teilmoment": "Für jeden, der gerade fluchend Lichterketten entwirrt; Kommentarfrage: Wie lange hast du dieses Jahr entknotet?",
-    "spannung": "Kiste dreht sich, Schnur bildet live Knoten (leuchtend); Balken nach Länge 46 cm → 1,5 m → 6 m; Vollbild '50 %'; Auflösung Lager-Tipp; eigener Blickwinkel: Physik statt Aufräum-Hack.",
-    "saeule": "C",
-    "v3_hinweis": "Bleibt. Im Lauf nach VIRAL-AUFBAU V3 umsetzen: 3 Hooks + hookcheck, EINE Bitte, Loop-Zeile, 26–34 s."
-   }
-  },
-  {
-   "datum": "2026-11-29",
-   "11:30": {
-    "serie": "kleingedruckt",
     "folge": 4,
-    "thema": "Dein alter Gutschein ist wahrscheinlich noch gültig",
-    "kernfakt": "Gutscheine verjähren in der Regel nach drei Jahren – und die Frist beginnt erst am Ende des Kaufjahres (§§ 195, 199 BGB). Heißt: Ein Gutschein von 2023 gilt bis 31.12.2026 – also jetzt noch schnell einlösen. Eine zu kurze Frist auf dem Gutschein (z. B. 1 Jahr) ist oft unwirksam; ist sie wirksam abgelaufen, aber die 3 Jahre noch nicht um, kann man laut Verbraucherzentrale den Geldwert (abzüglich entgangenen Gewinns) zurückverlangen.",
-    "quellen": "Verbraucherzentrale https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/gutscheine-als-geschenk-so-lange-sind-sie-gueltig-13861 ; VZ Hamburg https://www.vzhh.de/themen/einkauf-reise-freizeit/gutscheine/gutscheine-unbegrenzt-gueltig ; EVZ https://www.evz.de/aktuelles/pressemitteilungen/gutscheine-eu/",
-    "hook": "Wirf diesen Gutschein noch nicht weg.",
-    "bitte": "teilen: „Schick das jemandem mit einer Gutschein-Schublade“",
-    "loop": "Also schau in deine Schublade …",
-    "anlass": "1. Advent, Geschenkezeit; Gutscheine von 2023 verfallen am 31.12.2026",
-    "zentrale": true,
-    "status": "Zentrale hat das Video gebaut (FINN) und Lukas hat es am 29.11. um 00:06 freigegeben – Upload/Planung macht die Zentrale ab 09:00, der Lauf beendet sich sofort"
+    "saeule": "B",
+    "thema": "Wichtel-Test: Wie oft zieht sich jemand selbst?",
+    "anlass": "Wichtel-Auslosungen in Büros, Klassen und Freundeskreisen Anfang Dezember",
+    "titelidee": "Mach den Test #4: Wie wahrscheinlich müsst ihr beim Wichteln neu losen?",
+    "kernfakt": "Bei einer zufälligen Wichtel-Auslosung mit 6 Leuten zieht in rund 63 % der Fälle mindestens einer seinen eigenen Namen (265 von 720 Reihenfolgen sind „sauber“ = 36,8 %). Ab etwa 6 Leuten bleibt der Wert fast konstant bei 1 − 1/e ≈ 63 % – egal ob 6 oder 600. (Mathematik der Permutationen ohne Fixpunkt, „Derangements“.)",
+    "quellen": "Wolfram MathWorld „Derangement“ https://mathworld.wolfram.com/Derangement.html ; OEIS A000166 https://oeis.org/A000166 (selbst nachrechnen, kein Creator-Video zum Wichtel-Dreh gefunden)",
+    "hooks": [
+     "Ihr seid 6 beim Wichteln? Du musst wahrscheinlich neu losen.",
+     "Wetten, beim Wichteln zieht sich gleich jemand selbst?",
+     "Schätz: Wie oft muss eure Wichtelrunde neu losen? 6 Leute."
+    ],
+    "hook": "Ihr seid 6 beim Wichteln? Du musst wahrscheinlich neu losen.",
+    "bitte": "kommentar: „Schreib deine Schätzung in die Kommentare – bevor die Auflösung kommt“",
+    "loop": "Also, noch mal ziehen:",
+    "teilmoment": "Jede Wichtelgruppe kennt das „Ich hab mich selbst!“ – jetzt mit Zahl",
+    "spannung": "Test im Bild: 6 Zettel, Timer 3-2-1 für die Schätzung (10 / 30 / 63 %), dann Auflösung mit Balken"
+   }
+  },
+  {
+   "datum": "2026-12-01",
+   "11:30": {
+    "serie": "kleingedruckt",
+    "folge": 6,
+    "saeule": "A",
+    "thema": "Das ändert sich 2027: Briefporto steigt auf 1,15 €",
+    "anlass": "Reihe „Das ändert sich 2027“ (Dezember); Deutsche Post erhöht zum 1.1.2027 – Weihnachtskarten-Zeit",
+    "titelidee": "Kleingedruckt #6: Ab Januar kostet dein Brief 20 Cent mehr",
+    "kernfakt": "Ab 1.1.2027: Standardbrief und Postkarte 1,15 € statt 0,95 € (+21 %), Kompaktbrief 1,25 € statt 1,10 € (Deutsche Post, vorbehaltlich Genehmigung der Bundesnetzagentur – vor dem Skript prüfen). Trick: Weihnachtskarten noch 2026 verschicken; alte 95-Cent-Marken bleiben gültig, dann mit 20-Cent-Ergänzungsmarke (vor Skript bei deutschepost.de/aenderungen2027 bestätigen).",
+    "quellen": "Deutsche Post/DHL Pressemitteilung 20.10.2026 https://group.dhl.com/de/presse/pressemitteilungen/2026/deutsche-post-ag-passt-briefporto-und-produkte-zum-ersten-januar-2027-an.html ; Bundesnetzagentur https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261012_Post.html ; Deutsche Post https://www.deutschepost.de/de/a/aenderungen2027.html",
+    "hooks": [
+     "Ab Januar kostet dein Brief zwanzig Cent mehr.",
+     "Diese Briefmarke ist ab 1. Januar zu wenig.",
+     "Kauf jetzt keine Briefmarken auf Vorrat, bevor du das weißt."
+    ],
+    "hook": "Ab Januar kostet dein Brief zwanzig Cent mehr.",
+    "bitte": "teilen: „Schick das jemandem, der noch Weihnachtskarten schreibt“",
+    "loop": "Und bevor du die Karten einwirfst:",
+    "teilmoment": "Weihnachtskarten-Zeit + Preissprung = nützlich für Eltern/Großeltern",
+    "spannung": "Briefmarke 0,95 „wächst“ zu 1,15; Ergänzungsmarke klebt sich daneben"
    },
    "17:30": {
     "serie": "mythos",
-    "folge": 4,
-    "thema": "Haben Goldfische ein 3-Sekunden-Gedächtnis?",
-    "kernfakt": "MYTHOS. Goldfische erinnern sich Wochen bis Monate (Culum Brown, Macquarie University). Beispiele: In einer Studie der Universität Plymouth (1994) lernten Goldfische, einen Hebel für Futter zu drücken, und passten sich an, als Futter nur noch zu einer bestimmten Stunde kam. Gelernte Geruchsunterscheidungen behielten sie mindestens drei Monate. Goldfische sind sogar ein Standardmodell für Gedächtnisforschung bei Fischen.",
-    "quellen": "Live Science https://livescience.com/goldfish-memory.html ; Discover Wildlife https://www.discoverwildlife.com/animal-facts/fish/goldfish-memory ; Discover Magazine https://www.discovermagazine.com/planet-earth/goldfish-may-have-longer-memories-than-just-three-seconds",
-    "hook": "Goldfische vergessen alles nach 3 Sekunden. Mythos oder Fakt?",
-    "bitte": "kommentieren: „Wer hat ein Goldfischgedächtnis – du oder dein Fisch?“",
-    "loop": "Also: Mythos oder …",
-    "zentrale": true,
-    "status": "Zentrale hat das Video gebaut (FINN) und Lukas hat es am 29.11. um 00:06 freigegeben – Upload/Planung macht die Zentrale ab 09:00, der Lauf beendet sich sofort"
+    "folge": 6,
+    "saeule": "C",
+    "thema": "Gekipptes Fenster lüftet besser als Stoßlüften – Mythos oder Fakt?",
+    "anlass": "Heizsaison, kalte Dezembertage – Lüften und Heizkosten sind Thema",
+    "titelidee": "Mythos oder Fakt? #6: Fenster kippen statt Stoßlüften?",
+    "kernfakt": "MYTHOS. Ein dauerhaft gekipptes Fenster tauscht nur wenig Luft aus, kühlt aber Wände und Fensterlaibung aus – das kostet Heizenergie und fördert Schimmel. Besser: mehrmals täglich 5–10 Minuten Stoß- oder Querlüften mit abgedrehter Heizung. co2online nennt bis zu rund 200 € Mehrkosten pro Jahr für ein ständig gekipptes Fenster (Zahl vor Skript prüfen).",
+    "quellen": "Verbraucherzentrale „Heizen und Lüften“ https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizen-und-lueften-so-gehts-richtig-10426 ; co2online https://www.co2online.de/energie-sparen/heizenergie-sparen/lueften-lueftungsanlagen-fenster/fenster-und-lueftungstechnik-ratgeber",
+    "hooks": [
+     "Du lüftest im Winter falsch, wenn du kippst.",
+     "Gekippt lüftet besser als 5 Minuten auf. Mythos oder Fakt?",
+     "Dein Fenster ist 1 Stunde gekippt? Du heizt die Straße mit."
+    ],
+    "hook": "Du lüftest im Winter falsch, wenn du kippst.",
+    "bitte": "kommentar: „Team Kippen oder Team Stoßlüften? Schreib’s in die Kommentare“",
+    "loop": "Also: Kippen oder …",
+    "teilmoment": "Klassischer WG-/Familienstreit ums Fenster – jeder hat eine Meinung",
+    "spannung": "Split-Screen: Kippfenster (kalte Wand, Schimmel-Fleck) vs. weit offen 5 min (Luft komplett getauscht); Stempel MYTHOS"
    },
    "20:00": {
     "serie": "test",
-    "folge": 3,
-    "thema": "Stroop-Test: Sag die Farbe, nicht das Wort",
-    "kernfakt": "Farbwörter erscheinen in falscher Farbe (z. B. „ROT“ in Blau). Aufgabe: laut die SCHRIFTFARBE sagen. Das Gehirn liest automatisch und muss das Lesen unterdrücken – man wird langsamer und verspricht sich (Stroop-Effekt, John Ridley Stroop, 1935). Vor dem Skript Quelle prüfen und ergänzen. Ablauf: 3 Runden, steigendes Tempo, Timer-Balken.",
-    "quellen": "Vor Skript prüfen: Stroop 1935, Journal of Experimental Psychology (z. B. APA / Lehrbuch-Quelle) ergänzen",
-    "hook": "Sag die Farbe, nicht das Wort. Klingt leicht – ist es nicht.",
-    "bitte": "kommentieren: „Bis zu welcher Runde hast du es geschafft?“",
-    "loop": "Runde eins nochmal: Sag die Farbe …",
-    "zentrale": true,
-    "status": "Zentrale hat das Video gebaut (FINN) und Lukas hat es am 29.11. um 00:06 freigegeben – Upload/Planung macht die Zentrale ab 09:00, der Lauf beendet sich sofort"
+    "folge": 5,
+    "saeule": "B",
+    "thema": "Adventskalender-Test: Punkte, die gar nicht da sind (Hermann-Gitter)",
+    "anlass": "1. Dezember – erstes Türchen",
+    "titelidee": "Mach den Test #5: Zähl die Punkte in diesem Adventskalender",
+    "kernfakt": "Im Hermann-Gitter (schwarze Felder, weiße Linien) erscheinen an den Kreuzungen graue Flecken – aber nie an der Kreuzung, auf die du direkt schaust. Erklärung: In der Netzhaut-Mitte (Fovea) sind die rezeptiven Felder kleiner; klassisch über laterale Hemmung erklärt, neuere Forschung sieht auch Verarbeitung im Gehirn. Als Adventskalender mit 24 Türchen gestaltet.",
+    "quellen": "Michael Bach, Uni-Augenklinik Freiburg „Hermann Grid“ https://michaelbach.de/ot/lum-herGrid/ ; Schiller & Carvajal, Trends in Cognitive Sciences 2015 (Hermann-Gitter neu erklärt) – vor Skript Primärquelle öffnen",
+    "hooks": [
+     "Wetten, du siehst in 5 Sekunden Punkte, die fehlen?",
+     "Zähl die grauen Punkte im Kalender – du schaffst es nie.",
+     "Schau 5 Sekunden auf Türchen 1, dann zähl."
+    ],
+    "hook": "Wetten, du siehst in 5 Sekunden Punkte, die fehlen?",
+    "bitte": "kommentar: „Schreib, wie viele Punkte du gezählt hast“",
+    "loop": "Also, noch mal zählen:",
+    "teilmoment": "Mitmach-Täuschung zum 1. Advent-Türchen – Leute schicken sie sich zum Ausprobieren",
+    "spannung": "Gitter füllt den Bildschirm, Timer 5 s; Auflösung: Zoom zeigt, dass alle Kreuzungen weiß sind"
+   }
+  },
+  {
+   "datum": "2026-12-02",
+   "11:30": {
+    "serie": "kleingedruckt",
+    "folge": 7,
+    "saeule": "A",
+    "thema": "Das ändert sich 2027: Mindestlohn 14,60 € – prüf deine Januar-Abrechnung",
+    "anlass": "Reihe „Das ändert sich 2027“; Mindestlohn steigt am 1.1.2027",
+    "titelidee": "Kleingedruckt #7: Ab Januar musst du mindestens 14,60 € bekommen",
+    "kernfakt": "Ab 1.1.2027 steigt der gesetzliche Mindestlohn von 13,90 € auf 14,60 € brutto pro Stunde; die Minijob-Grenze steigt mit, von 603 € auf 633 € im Monat. Falle: Viele Abrechnungen im Januar laufen mit dem alten Stundenlohn weiter. Trick: Januar-Abrechnung nehmen, Brutto ÷ Stunden rechnen – unter 14,60 € = nachfordern. Minijobber: gleiche Stunden, mehr Lohn – oder bei 633 € weniger Stunden.",
+    "quellen": "Verbraucherzentrale NRW „Das ändert sich 2027“ https://www.verbraucherzentrale.nrw/aenderungen2027 ; Bundesregierung / Mindestlohnkommission (Beschluss 2025) – vor Skript Primärquelle verlinken",
+    "hooks": [
+     "Ab Januar musst du mindestens 14,60 Euro bekommen.",
+     "Dein Stundenlohn unter 14,60 Euro? Ab Januar verboten.",
+     "Rechne im Januar deinen Lohn nach – sonst fehlt Geld."
+    ],
+    "hook": "Ab Januar musst du mindestens 14,60 Euro bekommen.",
+    "bitte": "teilen: „Schick das jemandem mit Minijob oder Nebenjob“",
+    "loop": "Also nimm im Januar deine Abrechnung und:",
+    "teilmoment": "Betrifft Azubis, Studis, Minijobber – genau die Zielgruppe 16–35",
+    "spannung": "Rechen-Animation Brutto ÷ Stunden; Preisschild 13,90 springt auf 14,60"
    },
-   "17:30_alt": {
-    "thema": "Der erste Adventskranz hatte 23 Kerzen",
-    "anlass": "1. Advent heute, So 29.11.2026 (Reserve-Terminthema)",
-    "titelidee": "Wie viele Kerzen hatte der erste Adventskranz?",
-    "kernfakt": "1839 baute Johann Hinrich Wichern im Rauhen Haus in Hamburg ein Wagenrad mit einer Kerze für jeden Tag bis Heiligabend – 1839 waren es 23 (evangelisch.de). Die berühmte Version 'vier große weiße + viele kleine rote Kerzen' ist laut Rauhem Haus nicht belegt (Archivzeichnung zeigt gleich große Kerzen). Tannengrün erst ab ca. 1860, später auf 4 Kerzen geschrumpft. 2026 wären es je nach Zählung 25 oder 26 Kerzen (eigene Rechnung).",
-    "quellen": "evangelisch.de 2025 https://www.evangelisch.de/link/250343/07-12-2025/wer-hat-den-adventskranz-erfunden ; evangelisch.de 2020 https://www.evangelisch.de/inhalte/178946/27-11-2020/neue-erkenntnisse-zum-adventskranz",
-    "hook": "Heute zündest du eine Kerze an. Am ersten Adventskranz der Welt waren es dreiundzwanzig – und die Geschichte mit den roten Kerzen ist wohl erfunden.",
-    "teilmoment": "Familien-Fakt am Adventssonntag; Kommentarfrage: Wie viele Kerzen hat dein Kranz?",
-    "spannung": "Quiz-Karten 4 / 12 / 23; Wagenrad mit Kerzen, die nacheinander aufleuchten (Zähler); Durchstreichen 'rot-weiß'; Auflösung: so viele wären es 2026."
-   },
-   "11:30_alt": {
-    "thema": "Mit Kerzen heizen? So viele Teelichter ersetzen einen Heizlüfter",
-    "anlass": "1. Advent So 29.11.2026 – die ersten Kerzen brennen; Kältewoche",
-    "titelidee": "Kann man mit Teelichtern heizen?",
-    "kernfakt": "Ein Teelicht leistet etwa 30 W Wärme (Größenordnung, vor Skript mit Primärquelle belegen) → für 2.000 W bräuchte man rund 60 Teelichter (eigene Rechnung). Verbraucherzentrale NRW: Teelichtöfen kein Heizungsersatz, eng stehende Teelichter können sich zu großer Flamme hochschaukeln (Wachsbrand), dazu CO/CO2. GDV: rund 6.000 zusätzliche Feuerschäden in Advent/Weihnachten/Silvester (inkl. Feuerwerk); unbeaufsichtigte Kerze → Hausrat zahlt evtl. nicht voll (Verbraucherzentrale). Keine Bastelanleitung.",
-    "quellen": "Verbraucherzentrale https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/brandgefahr-durch-adventskranz-baum-und-boeller-20920 ; GDV https://www.dieversicherer.de/versicherer/wohnen/news/weihnachtsbraende-194620 ; Teelicht-Leistung: Primärquelle vor Skript",
-    "hook": "Sechzig Teelichter – so viele bräuchtest du, um einen einzigen Heizlüfter zu ersetzen. Heute brennen bei dir vielleicht vier.",
-    "teilmoment": "Für alle, die Teelichtofen-Videos gesehen haben; Kommentarfrage: Echte Kerzen oder LED am Adventskranz?",
-    "spannung": "Teelichter ploppen eins nach dem anderen auf bis 60 (Zähler) neben Heizlüfter-Balken; Wendung: 4 Teelichter dicht nebeneinander = Gefahr (Flamme wächst); Vollbild '6.000 Brände'; Bezug zum Heizlüfter-Video vom Montag.",
+   "17:30": {
+    "serie": "mythos",
+    "folge": 7,
     "saeule": "C",
-    "v3_hinweis": "Bleibt. Im Lauf nach VIRAL-AUFBAU V3 umsetzen: 3 Hooks + hookcheck, EINE Bitte, Loop-Zeile, 26–34 s."
+    "thema": "Coca-Cola hat den roten Weihnachtsmann erfunden – Mythos oder Fakt?",
+    "anlass": "Advent, Weihnachtswerbung startet überall",
+    "titelidee": "Mythos oder Fakt? #7: Ist der Weihnachtsmann nur wegen Cola rot?",
+    "kernfakt": "MYTHOS. Rote Weihnachtsmänner gab es schon Jahrzehnte vorher – z. B. auf Titelbildern des US-Magazins Puck (1902) und in Zeichnungen von Thomas Nast (19. Jh.). Coca-Cola ließ ihn ab 1931 von Haddon Sundblom malen und machte genau dieses Bild weltweit berühmt. Eigener Blickwinkel: Zahl „29 Jahre vor der Werbung“ statt allgemeiner Mythos-Erklärung (das Thema ist bei anderen Creatorn verbreitet – Hook und Aufbau eigenständig halten). Keine Logos.",
+    "quellen": "Coca-Cola FAQ (Konzern selbst: nicht erfunden) https://www.coca-cola.com/ch/de/about-us/faq/hat-coca-cola-den-weihnachtsmann-erfunden ; t-online Faktencheck https://www.t-online.de/leben/familie/id_51631640/hat-coca-cola-den-weihnachtsmann-erfunden-.html ; Library of Congress (Puck-Cover 1902) – vor Skript Digitalisat suchen",
+    "hooks": [
+     "Der Weihnachtsmann ist erst seit 1931 rot. Mythos oder Fakt?",
+     "Du glaubst, Cola machte ihn rot? Falsch – schon 1902.",
+     "Wetten, du weißt nicht, seit wann der Weihnachtsmann rot ist?"
+    ],
+    "hook": "Du glaubst, Cola machte ihn rot? Falsch – schon 1902.",
+    "bitte": "kommentar: „Hättest du’s gewusst? Schreib Mythos oder Fakt“",
+    "loop": "Also: Mythos oder …",
+    "teilmoment": "Klassiker-Streit am Familientisch, Zahlen zum Mitreden",
+    "spannung": "Zeitstrahl 1860 – 1902 – 1931 mit rotem Mantel; Stempel MYTHOS"
    },
-   "20:00_alt": {
-    "thema": "'Remember November 2026': Sind Eisbären überhaupt weiß?",
-    "anlass": "Virales Meme 'Remember November 2026 is coming' (KI-Eisbär, neue Welle seit 28.08.2026, Know Your Meme 10.09.2026) – der November 2026 endet diese Woche (VIRAL-REGEL)",
-    "titelidee": "Das Eisbär-Meme ist da – aber Eisbären sind gar nicht weiß",
-    "kernfakt": "Eisbärhaare sind pigmentlos und durchsichtig, darunter liegt schwarze Haut; weiß wirkt das Fell durch Lichtstreuung. Mythos-Wendung: Die beliebte Behauptung 'Haare leiten Licht wie Glasfasern zur Haut' wurde widerlegt (Koon, Applied Optics 1998). Meme nur beschreiben, KEINEN Originalton verwenden (Song von Oliver Tree = kommerzielle Musik, verboten), keine Bilder aus dem Meme. Vor Skript: Primärquellen zu Fell (z. B. Polar Bears International, US Fish & Wildlife) und Koon 1998 prüfen; Originalität: 'Eisbären sind nicht weiß' ist verbreitet → eigener Dreh über den Glasfaser-Mythos + Meme-Termin.",
-    "quellen": "Know Your Meme https://knowyourmeme.com/memes/remember-november-2026-is-coming ; US Fish & Wildlife https://www.fws.gov/sites/default/files/documents/Polar_bear_508%20compliant.pdf ; Koon 1998 (Applied Optics) / Library of Congress Everyday Mysteries – vor Skript prüfen",
-    "hook": "Seit drei Jahren warnt das Internet vor dem November 2026 – jetzt ist er fast vorbei. Und der Eisbär aus dem Meme hätte gar kein weißes Fell.",
-    "teilmoment": "Für jeden, der das Meme kennt; Kommentarfrage: Was war dein November-2026-Moment?",
-    "spannung": "Kalenderblatt 'NOVEMBER 2026' blättert auf letzten Tag; Haar in Nahaufnahme, durchsichtig, Licht streut; Durchstreichen 'Glasfaser'; Stempel 'SCHWARZ!' bei der Haut; format: viral.",
-    "format": "viral",
-    "saeule": "D",
-    "v3_hinweis": "Bleibt. Im Lauf nach VIRAL-AUFBAU V3 umsetzen: 3 Hooks + hookcheck, EINE Bitte, Loop-Zeile, 26–34 s."
+   "20:00": {
+    "serie": "test",
+    "folge": 6,
+    "saeule": "B",
+    "thema": "Glühwein-Pfand-Rechentest",
+    "anlass": "Weihnachtsmarkt-Saison: Glühwein mit Tassenpfand",
+    "titelidee": "Mach den Test #6: Rechnest du das Glühwein-Pfand richtig?",
+    "kernfakt": "Aufgabe (eigene Weihnachtsmarkt-Version des Cognitive Reflection Test): Glühwein und Tassenpfand kosten zusammen 6 €. Der Glühwein kostet 5 € mehr als das Pfand. Wie hoch ist das Pfand? Bauchgefühl: 1 € – richtig: 50 Cent (5,50 + 0,50 = 6). In Fredericks Original (Schläger und Ball) lag selbst an Elite-Unis ein großer Teil falsch. Preise sind erkennbares Rechenbeispiel, kein echter Marktpreis.",
+    "quellen": "Frederick, „Cognitive Reflection and Decision Making“, Journal of Economic Perspectives 19(4), 2005 https://www.aeaweb.org/articles?id=10.1257/089533005775196732",
+    "hooks": [
+     "Wetten, du rechnest das Glühwein-Pfand falsch?",
+     "Rechne mit: Glühwein plus Tasse kostet 6 Euro.",
+     "Nur wenige rechnen dieses Pfand in 5 Sekunden richtig."
+    ],
+    "hook": "Wetten, du rechnest das Glühwein-Pfand falsch?",
+    "bitte": "kommentar: „Schreib dein Ergebnis in die Kommentare – ehrlich!“",
+    "loop": "Also, noch mal von vorn:",
+    "teilmoment": "Rätsel zum Weiterschicken an Freunde vor dem Weihnachtsmarkt-Besuch",
+    "spannung": "Aufgabe groß auf der Tafel, Timer 5 s, dann „1 €?“ durchgestrichen → 50 ct"
+   }
+  },
+  {
+   "datum": "2026-12-03",
+   "11:30": {
+    "serie": "kleingedruckt",
+    "folge": 8,
+    "saeule": "A",
+    "thema": "Das ändert sich 2027: Tankrabatt endet an Silvester",
+    "anlass": "Reihe „Das ändert sich 2027“; Tankrabatt läuft am 31.12.2026 aus, Verlängerung laut Wirtschaftsministerium ausgeschlossen",
+    "titelidee": "Kleingedruckt #8: Ab 1. Januar fehlen dir 17 Cent pro Liter",
+    "kernfakt": "Seit 1.10.2026 ist die Energiesteuer auf Benzin und Diesel um 14 Cent pro Liter gesenkt, mit Mehrwertsteuer rund 17 Cent. Der Rabatt endet am 31.12.2026. Ob die Preise an der Säule um genau 17 Cent steigen, hängt vom Markt ab – Hook nur „Rabatt weg“, keinen fixen Preis versprechen. Trick: im Dezember Preise per App vergleichen und eher abends tanken (ADAC). Geplanter „Spritpreisdeckel“ ist nur Entwurf (vor Skript Stand prüfen).",
+    "quellen": "Bundesregierung FAQ Tankrabatt https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/entlastung-spritpreise-2453192 ; inside-digital https://www.inside-digital.de/news/spritpreise-so-teuer-werden-diesel-und-benzin-ab-januar-2027 ; ADAC Tank-Tipps https://www.adac.de",
+    "hooks": [
+     "Ab 1. Januar fehlen dir 17 Cent pro Liter.",
+     "Dein Tankrabatt ist an Silvester weg – 17 Cent.",
+     "Dein Tankrabatt von 17 Cent endet in 4 Wochen."
+    ],
+    "hook": "Dein Tankrabatt von 17 Cent endet in 4 Wochen.",
+    "bitte": "teilen: „Schick das jemandem, der viel Auto fährt“",
+    "loop": "Also, bevor das Jahr endet:",
+    "teilmoment": "Pendler, Fahranfänger, Familien – jeder mit Auto betroffen",
+    "spannung": "Zapfsäule mit Rabatt-Aufkleber, der an Silvester abfällt; Kalenderblatt 31.12."
+   },
+   "17:30": {
+    "serie": "mythos",
+    "folge": 8,
+    "saeule": "C",
+    "thema": "Ab 2027 wird Bargeld auf 10.000 € begrenzt – Mythos oder Fakt?",
+    "anlass": "Reihe „Das ändert sich 2027“; EU-Bargeldobergrenze gilt ab 10.7.2027, viele Falschmeldungen „Bargeld wird abgeschafft“",
+    "titelidee": "Mythos oder Fakt? #8: Wird dein Bargeld 2027 begrenzt?",
+    "kernfakt": "HALB WAHR. Ab 10.7.2027 gilt EU-weit: Barzahlungen über 10.000 € bei Händlern und Unternehmen sind verboten; bei bestimmten Händlern Identitätsprüfung schon ab 3.000 €. Zwischen Privatpersonen gilt die Grenze nicht, Bargeld wird nicht abgeschafft, Sparen zu Hause bleibt erlaubt. Ohne Politik-Wertung.",
+    "quellen": "Verbraucherzentrale NRW „Das ändert sich 2027“ https://www.verbraucherzentrale.nrw/aenderungen2027 ; EU-Geldwäscheverordnung (EU) 2024/1624, Art. 80 https://eur-lex.europa.eu/eli/reg/2024/1624/oj",
+    "hooks": [
+     "Ab Juli 2027 darfst du nur 10.000 Euro bar zahlen.",
+     "Bargeld wird 2027 abgeschafft? Das ist nur halb wahr.",
+     "Ab 2027 ist dein Bargeld begrenzt. Mythos oder Fakt?"
+    ],
+    "hook": "Ab Juli 2027 darfst du nur 10.000 Euro bar zahlen.",
+    "bitte": "kommentar: „Schreib: Hättest du auf Mythos oder Fakt getippt?“",
+    "loop": "Also: Mythos oder …",
+    "teilmoment": "Räumt mit WhatsApp-Gerüchten auf – Leute schicken es an Eltern",
+    "spannung": "Geldbündel 10.000 € an der Ladenkasse (Stopp) vs. Privatverkauf (erlaubt); Stempel HALB WAHR"
+   },
+   "20:00": {
+    "serie": "test",
+    "folge": 7,
+    "saeule": "B",
+    "thema": "Plätzchen-Gedächtnistest: Dein Gehirn erfindet ein Wort",
+    "anlass": "Advent – Plätzchen-Backzeit",
+    "titelidee": "Mach den Test #7: Merk dir diese 10 Wörter",
+    "kernfakt": "Liste: Mehl, Zucker, Butter, Teig, Ofen, Zimt, Ausstecher, Backblech, Vanille, Streusel. Frage danach: Kam „Plätzchen“ vor? Viele sagen ja – obwohl es fehlte. Deese-Roediger-McDermott-Effekt: Das Gehirn speichert das Thema mit und „erinnert“ das passende Wort; in Roediger & McDermotts Versuchen wurde das nie gezeigte Wort ähnlich oft wiedererkannt wie echte Wörter.",
+    "quellen": "Roediger & McDermott, Journal of Experimental Psychology: Learning, Memory, and Cognition 21(4), 1995 https://doi.org/10.1037/0278-7393.21.4.803",
+    "hooks": [
+     "Wetten, du erinnerst dich gleich an ein Wort, das nie kam?",
+     "Merk dir 10 Wörter – dein Gedächtnis lügt dich an.",
+     "Lies diese 10 Wörter, eins davon erfindest du."
+    ],
+    "hook": "Merk dir 10 Wörter – dein Gedächtnis lügt dich an.",
+    "bitte": "kommentar: „Schreib, ob du ‚Plätzchen‘ gesehen hast – ehrlich!“",
+    "loop": "Also, noch mal lesen:",
+    "teilmoment": "Funktioniert bei fast jedem – man will es sofort an Freunden testen",
+    "spannung": "Wörter erscheinen nacheinander je 1 s auf der Test-Tafel, dann Frage mit Timer, Auflösung: Liste ohne „Plätzchen“"
+   }
+  },
+  {
+   "datum": "2026-12-04",
+   "11:30": {
+    "serie": "kleingedruckt",
+    "folge": 9,
+    "saeule": "A",
+    "thema": "Das ändert sich 2027: Steuerbonus für Handwerker sinkt – auch Mieter betroffen",
+    "anlass": "Reihe „Das ändert sich 2027“; Handwerkerbonus sinkt ab 1.1.2027, Nebenkostenabrechnungen kommen",
+    "titelidee": "Kleingedruckt #9: In deiner Nebenkostenabrechnung steckt Steuergeld",
+    "kernfakt": "Handwerkerleistungen: Bisher 20 % der Arbeitskosten von der Steuer abziehbar, höchstens 1.200 € im Jahr; ab 2027 nur noch 15 %, höchstens 900 € (laut VZ NRW – Gesetzesstand vor Skript prüfen). Auch Mieter können Anteile aus der Nebenkostenabrechnung angeben (z. B. Hausmeister, Treppenhausreinigung, Wartung – § 35a EStG). Trick: Handwerkerrechnung per Überweisung noch 2026 zahlen; Nebenkostenabrechnung in die Steuererklärung.",
+    "quellen": "Verbraucherzentrale NRW „Das ändert sich 2027“ https://www.verbraucherzentrale.nrw/aenderungen2027 ; § 35a EStG https://www.gesetze-im-internet.de/estg/__35a.html ; Verbraucherzentrale zu haushaltsnahen Dienstleistungen (vor Skript verlinken)",
+    "hooks": [
+     "Ab Januar gibt’s für Handwerker nur noch 15 Prozent.",
+     "In deiner Nebenkostenabrechnung stecken Euro fürs Finanzamt.",
+     "Zahl den Handwerker vor Silvester, sonst sparst du weniger."
+    ],
+    "hook": "Zahl den Handwerker vor Silvester, sonst sparst du weniger.",
+    "bitte": "speichern: „Speicher dir das für deine Steuererklärung“",
+    "loop": "Also, bevor die Rechnung liegen bleibt:",
+    "teilmoment": "Mieter wissen meist nicht, dass sie Nebenkosten absetzen können",
+    "spannung": "Rechnung mit Stempel 20 % → 15 %; Nebenkostenabrechnung mit Lupe auf „Hausmeister“"
+   },
+   "17:30": {
+    "serie": "mythos",
+    "folge": 9,
+    "saeule": "C",
+    "thema": "Die Rentiere am Weihnachtsschlitten sind Weibchen – Mythos oder Fakt?",
+    "anlass": "Advent, Weihnachtsfilme laufen; Rentier-Bullen werfen jetzt ihr Geweih ab",
+    "titelidee": "Mythos oder Fakt? #9: Ziehen Weibchen den Weihnachtsschlitten?",
+    "kernfakt": "FAKT (mit Einschränkung). Rentier-Bullen werfen ihr Geweih nach der Brunft im Spätherbst ab, Weibchen behalten ihres bis ins Frühjahr. Ein Rentier mit Geweih zu Weihnachten ist also sehr wahrscheinlich ein Weibchen – oder ein kastriertes Männchen. Keine geschützten Figuren (Namen/Look bekannter Film-Rentiere) zeigen.",
+    "quellen": "Alaska Department of Fish and Game „Caribou/Reindeer“ https://www.adfg.alaska.gov/index.cfm?adfg=caribou.main ; vor Skript zweite Quelle (z. B. Uni-Wildbiologie) ergänzen",
+    "hooks": [
+     "Wetten, die Rentiere am Schlitten sind alle Weibchen?",
+     "Im Dezember trägt fast nur das Weibchen ein Geweih. Mythos oder Fakt?",
+     "Du denkst, das sind Männchen? Falsch – Dezember verrät’s."
+    ],
+    "hook": "Du denkst, das sind Männchen? Falsch – Dezember verrät’s.",
+    "bitte": "kommentar: „Schreib, ob du das gewusst hast“",
+    "loop": "Also: Mythos oder …",
+    "teilmoment": "Lustiger Aha-Fakt, den man an Weihnachten erzählt",
+    "spannung": "Kalender Okt–Apr mit Geweih an/aus für Bulle und Kuh; Stempel FAKT"
+   },
+   "20:00": {
+    "serie": "test",
+    "folge": 8,
+    "saeule": "B",
+    "thema": "Nachbild-Test: 20 Sekunden starren, dann leuchtet ein Weihnachtsbaum",
+    "anlass": "Advent – Weihnachtsbäume werden aufgestellt",
+    "titelidee": "Mach den Test #8: Starr 20 Sekunden auf den Punkt",
+    "kernfakt": "Ein Weihnachtsbaum in Gegenfarben (magenta/pink statt grün). Wer 20 s auf den Punkt starrt und dann auf eine weiße Fläche schaut, sieht einen grünen Baum. Grund: Die Farb-Sinneszellen und die Gegenfarben-Kanäle ermüden – danach überwiegt die Gegenfarbe (negatives Nachbild, Gegenfarbentheorie nach Hering). Test funktioniert auf dem Handy.",
+    "quellen": "Michael Bach, Uni-Augenklinik Freiburg (Nachbild-Demos) https://michaelbach.de/ot/ ; Lexikon der Neurowissenschaft/Spektrum „Nachbild“ https://www.spektrum.de/lexikon/neurowissenschaft/nachbild/8340",
+    "hooks": [
+     "Starr 20 Sekunden auf den Punkt – dann siehst du grün.",
+     "Wetten, du siehst gleich einen Baum, der nicht da ist?",
+     "Nur 20 Sekunden, und dein Auge malt einen Weihnachtsbaum."
+    ],
+    "hook": "Wetten, du siehst gleich einen Baum, der nicht da ist?",
+    "bitte": "kommentar: „Schreib, welche Farbe dein Baum hatte“",
+    "loop": "Also, noch mal 20 Sekunden:",
+    "teilmoment": "Echter Wow-Moment beim Selbermachen – wird oft weitergeschickt",
+    "spannung": "Timer-Balken 20 s, Baum in Gegenfarben, dann weiße Fläche; Auflösung mit Erklärung"
+   }
+  },
+  {
+   "datum": "2026-12-05",
+   "11:30": {
+    "serie": "kleingedruckt",
+    "folge": 10,
+    "saeule": "A",
+    "thema": "Schoko-Nikolaus-Falle: pro Kilo teurer als die Tafel",
+    "anlass": "Nikolaus am Sonntag (6.12.) – Samstag ist Großeinkaufstag für Schoko-Nikoläuse",
+    "titelidee": "Kleingedruckt #10: Dein Schoko-Nikolaus ist pro Kilo teurer als die Tafel",
+    "kernfakt": "Hohlfiguren kosten pro Kilo oft deutlich mehr als die Tafel derselben Sorte – man zahlt für Form, Folie und Saison. 2026 sind viele Eigenmarken-Figuren billiger geworden, Markenfiguren teils teurer. Trick: auf den Grundpreis (€/kg, Pflicht am Regal) schauen und mit der Tafel vergleichen. Konkrete Beispielzahlen vor dem Skript aus dem aktuellen VZHH-Preisvergleich übernehmen; keine Marken anprangern.",
+    "quellen": "Verbraucherzentrale Hamburg https://www.vzhh.de/themen/lebensmittel-ernaehrung/einkaufsfalle-supermarkt/schoko-weihnachtsmaenner-meist-guenstiger-aber-immer-noch-teuer ; ms-aktuell (03.11.2026) https://ms-aktuell.de/welt/schoko-weihnachtsmaenner-preise-03-11-2026/ ; zdfheute https://www.zdfheute.de/wirtschaft/schokolade-weihnachten-preise-anstieg-kakao-100.html",
+    "hooks": [
+     "Dieser Schoko-Nikolaus ist pro Kilo teurer als die Tafel.",
+     "Schau vor Sonntag auf den Kilopreis vom Nikolaus.",
+     "Du zahlst beim Schoko-Nikolaus mehr für Folie als gedacht."
+    ],
+    "hook": "Schau vor Sonntag auf den Kilopreis vom Nikolaus.",
+    "bitte": "teilen: „Schick das jemandem, der morgen Nikolaus-Stiefel füllt“",
+    "loop": "Also, bevor du den Stiefel füllst:",
+    "teilmoment": "Einen Tag vor Nikolaus – sofort anwendbar im Supermarkt",
+    "spannung": "Waage: Nikolaus vs. Tafel, Grundpreis-Schild mit Lupe; Detektiv-Stempel „FALLE“"
+   },
+   "17:30": {
+    "serie": "mythos",
+    "folge": 10,
+    "saeule": "C",
+    "thema": "Ab Februar 2027 tauschst du jeden Handy-Akku selbst – Mythos oder Fakt?",
+    "anlass": "Reihe „Das ändert sich 2027“; EU-Batterieverordnung greift im Februar 2027 – passend zum Handy-Kauf vor Weihnachten",
+    "titelidee": "Mythos oder Fakt? #10: Kannst du ab 2027 deinen Handy-Akku selbst tauschen?",
+    "kernfakt": "HALB WAHR. Ab Februar 2027 müssen neu verkaufte Geräte grundsätzlich einen Akku haben, den Nutzer mit handelsüblichem Werkzeug selbst tauschen können (Spezialwerkzeug nur, wenn kostenlos beigelegt). Aber: Smartphones und Tablets laufen über die Ökodesign-Regeln mit Ausnahme für wasserdichte Geräte mit besonders langlebigem Akku; Wearables sind ausgenommen. Alte Handys ändern sich nicht. Genaues Datum (18.2.2027) vor Skript in der Verordnung prüfen.",
+    "quellen": "Stiftung Warentest https://www.test.de/EU-Batterieverordnung-Austauschbare-Akkus-sind-bald-Pflicht-6321797-0/ ; EU-Batterieverordnung (EU) 2023/1542, Art. 11 https://eur-lex.europa.eu/eli/reg/2023/1542/oj",
+    "hooks": [
+     "Ab Februar tauschst du jeden Handy-Akku selbst. Mythos oder Fakt?",
+     "Ab 2027 Akku selbst tauschen? Nur halb wahr.",
+     "Du tauschst ab Februar jeden Akku selbst? Nur halb wahr."
+    ],
+    "hook": "Du tauschst ab Februar jeden Akku selbst? Nur halb wahr.",
+    "bitte": "kommentar: „Würdest du deinen Akku selbst tauschen? Schreib’s“",
+    "loop": "Also: Mythos oder …",
+    "teilmoment": "Handy-Kauf vor Weihnachten – jeder will wissen, ob sich Warten lohnt",
+    "spannung": "Handy öffnet sich, Akku gleitet raus; Haken bei Laptop/Kamera, Fragezeichen bei wasserdichtem Handy; Stempel HALB WAHR"
+   },
+   "20:00": {
+    "serie": "test",
+    "folge": 9,
+    "saeule": "B",
+    "thema": "Plätzchen-Größentest (Ebbinghaus-Täuschung)",
+    "anlass": "Advent – Plätzchenteller überall",
+    "titelidee": "Mach den Test #9: Welches Plätzchen ist größer?",
+    "kernfakt": "Zwei gleich große Plätzchen: eins umringt von großen Lebkuchen, eins von kleinen Plätzchen. Fast jeder hält das zweite für größer. Ebbinghaus-Täuschung (Titchener-Kreise): Das Gehirn schätzt Größe im Vergleich zur Umgebung. Auflösung: Umgebung wegschieben, beide liegen übereinander.",
+    "quellen": "Michael Bach, Uni-Augenklinik Freiburg „Ebbinghaus Illusion“ https://michaelbach.de/ot/cog-Ebbinghaus/ ; Roberts, Harris & Yates, Perception 2005 (Ebbinghaus-Täuschung) – vor Skript Primärquelle öffnen",
+    "hooks": [
+     "Wetten, du hältst das falsche Plätzchen für größer?",
+     "Tipp in 3 Sekunden aufs größere Plätzchen.",
+     "Nur wenige erkennen in 3 Sekunden das größere Plätzchen."
+    ],
+    "hook": "Wetten, du hältst das falsche Plätzchen für größer?",
+    "bitte": "kommentar: „Schreib links oder rechts – bevor du die Auflösung siehst“",
+    "loop": "Also, noch mal hinschauen:",
+    "teilmoment": "Schnelles Mitmachen, Auflösung zum Staunen",
+    "spannung": "Plätzchenteller in Draufsicht, Timer 3 s, Auflösung: Ringe fliegen weg, Plätzchen schieben sich übereinander"
+   }
+  },
+  {
+   "datum": "2026-12-06",
+   "11:30": {
+    "serie": "kleingedruckt",
+    "folge": 11,
+    "saeule": "A",
+    "thema": "Steuererklärung 2022: Bis Silvester holst du dein Geld noch zurück",
+    "anlass": "Frist 31.12.2026 für die freiwillige Steuererklärung 2022; Reihe „Das ändert sich 2027“ (ab 1.1. ist es zu spät)",
+    "titelidee": "Kleingedruckt #11: Ab 1. Januar ist dein Steuergeld von 2022 weg",
+    "kernfakt": "Wer nicht zur Abgabe verpflichtet ist (z. B. Azubis, Studis mit Nebenjob, Arbeitnehmer mit Steuerklasse 1), kann die Steuererklärung bis zu 4 Jahre rückwirkend abgeben. Für 2022 muss sie bis 31.12.2026 beim Finanzamt sein. Viele bekommen Geld zurück (Durchschnittswert der Erstattung vor Skript bei Destatis prüfen – Hook ohne Euro-Betrag). Trick: per ELSTER kostenlos, Lohnsteuerbescheinigung 2022 reicht als Start.",
+    "quellen": "Finanzverwaltung NRW „Abgabepflichten und -fristen“ https://www.finanzamt.nrw.de/steuerinfos/weitere-themen/steuererklaerung/abgabepflichten-und-fristen ; § 169 AO https://www.gesetze-im-internet.de/ao_1977/__169.html ; Destatis Lohn- und Einkommensteuer https://www.destatis.de/DE/Themen/Staat/Steuern/Lohnsteuer-Einkommensteuer/_inhalt.html",
+    "hooks": [
+     "Ab 1. Januar ist dein Steuergeld von 2022 weg.",
+     "Du hast 2022 gejobbt? Nur noch 25 Tage für dein Geld.",
+     "Bis Silvester holst du dein Steuergeld von 2022."
+    ],
+    "hook": "Ab 1. Januar ist dein Steuergeld von 2022 weg.",
+    "bitte": "teilen: „Schick das jemandem, der 2022 Azubi oder Student war“",
+    "loop": "Also, hol dir die Lohnsteuerbescheinigung von 2022 und:",
+    "teilmoment": "Konkrete Frist + Geld zurück – sehr teilbar unter Azubis/Studis",
+    "spannung": "Kalender mit Countdown bis 31.12., Steuerbescheid mit Erstattung als Beispiel-Schild"
+   },
+   "17:30": {
+    "serie": "mythos",
+    "folge": 11,
+    "saeule": "C",
+    "thema": "Nikolaus-Zucker macht Kinder hyperaktiv – Mythos oder Fakt?",
+    "anlass": "Nikolaustag (6.12.) – Stiefel voller Süßigkeiten",
+    "titelidee": "Mythos oder Fakt? #11: Macht Zucker Kinder zappelig?",
+    "kernfakt": "MYTHOS. Eine Auswertung von 16 Doppelblind-Studien (Wolraich u. a., JAMA 1995) fand keinen Effekt von Zucker auf Verhalten oder Denkleistung von Kindern. In einem Experiment (Hoover & Milich 1994) bewerteten Mütter ihr Kind als hyperaktiver, wenn sie glaubten, es habe Zucker bekommen – obwohl es ein Placebo war. Keine Ernährungs-Ratschläge.",
+    "quellen": "Wolraich, Wilson & White, JAMA 274(20), 1995 https://jamanetwork.com/journals/jama/fullarticle/391812 ; Hoover & Milich, Journal of Abnormal Child Psychology 22, 1994 https://doi.org/10.1007/BF02168088",
+    "hooks": [
+     "Du denkst, Zucker macht Kinder wild? 16 Studien sagen nein.",
+     "Zwei Schoko-Nikoläuse machen dein Kind zappelig. Mythos oder Fakt?",
+     "Wetten, das Zappeln kommt nicht vom Zucker?"
+    ],
+    "hook": "Zwei Schoko-Nikoläuse machen dein Kind zappelig. Mythos oder Fakt?",
+    "bitte": "kommentar: „Schreib, ob du das bei Kindern auch beobachtet hast“",
+    "loop": "Also: Mythos oder …",
+    "teilmoment": "Eltern und Geschwister streiten jedes Jahr an Nikolaus darüber",
+    "spannung": "Zwei Kinder, eins mit Zucker, eins mit Placebo – Eltern-Brille färbt das Urteil; Stempel MYTHOS"
+   },
+   "20:00": {
+    "serie": "test",
+    "folge": 10,
+    "saeule": "B",
+    "thema": "Christbaumkugel-Test: Zwei Kugeln, gleiche Farbe (Schatten-Täuschung)",
+    "anlass": "2. Advent (6.12.) – Christbäume werden geschmückt",
+    "titelidee": "Mach den Test #10: Welche Kugel ist heller?",
+    "kernfakt": "Zwei Christbaumkugeln, eine im Schatten eines Zweigs, eine im Licht. Die im Schatten wirkt heller – beide haben exakt denselben Grauton. Wie bei Adelsons Schachbrett-Schatten-Täuschung (MIT, 1995) rechnet das Gehirn den Schatten heraus. Auflösung: Verbindungsbalken in der gleichen Farbe zieht sich zwischen beiden Kugeln.",
+    "quellen": "Edward H. Adelson, MIT „Checker Shadow Illusion“ https://persci.mit.edu/gallery/checkershadow ; Adelson, Science 262, 1993 (Lightness perception) – vor Skript prüfen",
+    "hooks": [
+     "Wetten, du siehst diese 2 Kugeln in verschiedenen Farben?",
+     "Sag in 3 Sekunden, welche Kugel heller ist.",
+     "Diese 2 Christbaumkugeln sind gleich – dein Auge lügt."
+    ],
+    "hook": "Diese 2 Christbaumkugeln sind gleich – dein Auge lügt.",
+    "bitte": "kommentar: „Schreib, welche Kugel du heller fandest – oben oder unten“",
+    "loop": "Also, noch mal vergleichen:",
+    "teilmoment": "Unglaubliche Auflösung, man will sie Freunden zeigen",
+    "spannung": "Baum-Ausschnitt mit Schatten, Timer 3 s, Auflösung: Balken verbindet die Kugeln, Hintergrund wird ausgeblendet"
    }
   }
  ],
- "v3_umstellung": "23.11.2026: Mi–So auf die vier Säulen umgestellt. Sechs Staun-/Doppel-Themen ersetzt (alte Einträge unter <Slot>_alt).",
  "serien_umstellung": "26.11.2026: Ab Do 26.11. drei feste Reihen: 11:30 Kleingedruckt (Geld-Fallen im Alltag, FINN Detektiv), 17:30 Mythos oder Fakt? (FINN Forscher), 20:00 Mach den Test (FINN Sport). Regeln: WORKFLOW.md Abschnitt SERIEN. Alte Einträge unter <Slot>_alt. 20:00-Lauf seit 26.11. wieder eingeschaltet (baut „Mach den Test“).",
  "studio_umstellung": "28.11.2026 23:38: Umstellung auf den Look STUDIO auf nächste Woche verschoben (Lukas: Videos brauchen mehr Handlung/Szenenwechsel, ohne Figur). Bis dahin bauen die Läufe normal im FINN-Look."
 }
