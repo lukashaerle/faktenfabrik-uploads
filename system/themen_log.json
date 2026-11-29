@@ -468,5 +468,24 @@
     "hook_score": 95,
     "hook_formel": "zahl",
     "laenge": 35.4
+  },
+  {
+    "datum": "2026-11-29",
+    "slot": "11:30 (veröffentlicht 13:10)",
+    "thema": "Kleingedruckt #4: Dein alter Gutschein ist wahrscheinlich noch gültig – Gutscheine verjähren in der Regel nach 3 Jahren ab Ende des Kaufjahres (§§ 195, 199 BGB), Gutschein von 2023 gilt bis 31.12.2026; zu kurze Fristen oft unwirksam (Verbraucherzentrale)",
+    "titel": "Dein Gutschein von 2023 gilt nur noch bis Silvester.",
+    "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7713563352022207777",
+    "youtube_url": "https://www.youtube.com/watch?v=BS6EoV99Coo",
+    "instagram_url": "https://www.instagram.com/reel/DgUyfeMIuPh/",
+    "format": "standard",
+    "look": "show",
+    "stil": "v3",
+    "saeule": "A",
+    "serie": "kleingedruckt",
+    "folge": 4,
+    "vorspann": true,
+    "hook_formel": null,
+    "laenge": null,
+    "hinweis": "Video von der Zentrale gebaut; Entwurf blieb liegen, auf Lukas' Ok um 13:10 aus dem 11:30-Lauf veröffentlicht. hook_formel/laenge nicht bekannt (Episodendateien nicht im Lauf)."
   }
 ]
