@@ -590,6 +590,140 @@
      "hinweis": "bis 21:10 auf keiner Plattform veröffentlicht (YouTube-Feed, TikTok-Profil, IG-Insights)"
     }
    ]
+  },
+  {
+   "datum": "2026-11-28",
+   "stand": "21:05 (Tagesreview; Instagram vidIQ-Insights 0 Credits; TikTok Apify-Profil-Scraper (15 Videos, Gratisguthaben); YouTube: RSS-Feed per WebFetch gesperrt (robots) – keine Daten; 20:00-Video bis 21:05 nicht veröffentlicht)",
+   "kanaele": {
+    "tiktok": {
+     "follower": 30,
+     "herzen_gesamt": 531,
+     "videos": 38,
+     "aufrufe_letzte15": 15568,
+     "likes_letzte15": 162,
+     "kommentare_letzte15": 6,
+     "quelle": "Apify clockworks/tiktok-profile-scraper"
+    },
+    "youtube": {
+     "hinweis": "keine Daten – RSS-Feed per WebFetch abgelehnt (robots_disallowed), vidIQ-YouTube-Tools kosten Credits"
+    },
+    "instagram": {
+     "follower": 28,
+     "aufrufe_gesamt": 20112,
+     "likes_gesamt": 444,
+     "kommentare_gesamt": 17,
+     "shares": 105,
+     "speicherungen": 71,
+     "videos": 38,
+     "quelle": "vidIQ instagram_owner_insights (0 Credits), Summe aller Reels"
+    }
+   },
+   "videos": [
+    {
+     "slot": "11:30",
+     "thema": "Kleingedruckt #3: 99-Cent-Falle (Linksziffer-Effekt)",
+     "format": "standard",
+     "look": "show",
+     "stil": "v3",
+     "saeule": "A",
+     "hook_formel": "falle",
+     "serie": "kleingedruckt",
+     "vorspann": true,
+     "laenge": 36.3,
+     "tiktok": {
+      "id": "7713167724142267681",
+      "aufrufe": 215,
+      "likes": 2,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "aufrufe": 151,
+      "likes": 0,
+      "kommentare": 0,
+      "shares": 0,
+      "speicherungen": 0,
+      "wegwisch_quote": 56.7,
+      "avg_wiedergabe_s": 8.7,
+      "gesehen_anteil": 0.24,
+      "shares_pro_1000": 0.0
+     },
+     "hinweis": "YouTube Cjn1V5Q79uM ohne Zahlen"
+    },
+    {
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #3: Wärmeverlust über den Kopf – MYTHOS",
+     "format": "standard",
+     "look": "show",
+     "stil": "v3",
+     "saeule": "C",
+     "hook_formel": "zahl",
+     "serie": "mythos",
+     "vorspann": true,
+     "laenge": 35.4,
+     "tiktok": {
+      "id": "7713260504445160743",
+      "aufrufe": 189,
+      "likes": 4,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "aufrufe": 142,
+      "likes": 3,
+      "kommentare": 0,
+      "shares": 0,
+      "speicherungen": 0,
+      "wegwisch_quote": 52.3,
+      "avg_wiedergabe_s": 8.9,
+      "gesehen_anteil": 0.25,
+      "shares_pro_1000": 0.0
+     },
+     "hinweis": "ca. 3,5 h alt; YouTube beuXluSWhbk ohne Zahlen"
+    },
+    {
+     "slot": "20:00",
+     "thema": "Mach den Test #2: dominantes Auge (geplant)",
+     "hinweis": "bis 21:05 auf TikTok und Instagram nicht veröffentlicht"
+    },
+    {
+     "datum": "2026-11-27",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #2 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 221,
+      "likes": 8,
+      "kommentare": 0
+     },
+     "instagram": {
+      "aufrufe": 148,
+      "likes": 2,
+      "shares": 0,
+      "speicherungen": 1,
+      "wegwisch_quote": 58.7,
+      "gesehen_anteil": 0.21
+     }
+    },
+    {
+     "datum": "2026-11-27",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #2 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 209,
+      "likes": 4,
+      "kommentare": 0
+     },
+     "instagram": {
+      "aufrufe": 199,
+      "likes": 2,
+      "shares": 1,
+      "speicherungen": 0,
+      "wegwisch_quote": 54.1,
+      "gesehen_anteil": 0.24,
+      "shares_pro_1000": 5.0
+     }
+    }
+   ]
   }
  ]
 }
