@@ -724,6 +724,130 @@
      }
     }
    ]
+  },
+  {
+   "datum": "2026-11-29",
+   "stand": "21:15 (Tagesreview; Instagram vidIQ-Insights 0 Credits; TikTok Apify clockworks/tiktok-profile-scraper (15 Videos, Gratisguthaben); YouTube: RSS-Feed per WebFetch nicht freigegeben – keine Daten; 17:30 (Goldfisch) und 20:00 (Stroop) bis 21:15 auf TikTok/Instagram nicht veröffentlicht)",
+   "kanaele": {
+    "tiktok": {
+     "follower": 30,
+     "herzen_gesamt": 541,
+     "videos": 39,
+     "aufrufe_letzte15": 15679,
+     "likes_letzte15": 157,
+     "kommentare_letzte15": 6,
+     "shares_letzte15": 38,
+     "quelle": "Apify clockworks/tiktok-profile-scraper"
+    },
+    "youtube": {
+     "hinweis": "keine Daten – RSS-Feed per WebFetch nicht freigegeben, vidIQ-YouTube-Tools kosten Credits"
+    },
+    "instagram": {
+     "follower": 28,
+     "aufrufe_30_tage": 20259,
+     "aufrufe_letzte12": 3088,
+     "likes_letzte12": 41,
+     "kommentare_letzte12": 1,
+     "shares_letzte12": 5,
+     "speicherungen_letzte12": 8,
+     "quelle": "vidIQ instagram_owner_insights (0 Credits), 12 neueste Reels + 30-Tage-Summe"
+    }
+   },
+   "videos": [
+    {
+     "slot": "11:30 (veröffentlicht 13:05)",
+     "thema": "Kleingedruckt #4: Alter Gutschein noch gültig (3 Jahre ab Ende Kaufjahr)",
+     "format": "standard",
+     "look": "show",
+     "stil": "v3",
+     "saeule": "A",
+     "hook_formel": null,
+     "serie": "kleingedruckt",
+     "vorspann": true,
+     "laenge": 33,
+     "tiktok": {
+      "id": "7713563352022207777",
+      "aufrufe": 216,
+      "likes": 5,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "aufrufe": 148,
+      "likes": 0,
+      "kommentare": 0,
+      "shares": 0,
+      "speicherungen": 0,
+      "wegwisch_quote": 49.2,
+      "avg_wiedergabe_s": 9.96,
+      "gesehen_anteil": 0.3,
+      "shares_pro_1000": 0.0
+     },
+     "hinweis": "Länge aus Insights (33 s), in themen_log fehlt sie; YouTube BS6EoV99Coo ohne Zahlen"
+    },
+    {
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #4: Goldfisch-Gedächtnis (geplant)",
+     "hinweis": "bis 21:15 auf TikTok und Instagram nicht veröffentlicht"
+    },
+    {
+     "slot": "20:00",
+     "thema": "Mach den Test #3: Stroop-Test (geplant)",
+     "hinweis": "bis 21:15 auf TikTok und Instagram nicht veröffentlicht"
+    },
+    {
+     "datum": "2026-11-28",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #3 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 220,
+      "likes": 3,
+      "kommentare": 0
+     },
+     "instagram": {
+      "aufrufe": 192,
+      "likes": 0,
+      "shares": 0,
+      "speicherungen": 0,
+      "wegwisch_quote": 52.0,
+      "avg_wiedergabe_s": 9.72,
+      "gesehen_anteil": 0.27,
+      "shares_pro_1000": 0.0
+     }
+    },
+    {
+     "datum": "2026-11-28",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #3 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 201,
+      "likes": 5,
+      "kommentare": 0
+     },
+     "instagram": {
+      "aufrufe": 209,
+      "likes": 5,
+      "shares": 0,
+      "speicherungen": 0,
+      "wegwisch_quote": 50.8,
+      "avg_wiedergabe_s": 9.04,
+      "gesehen_anteil": 0.26,
+      "shares_pro_1000": 0.0
+     }
+    }
+   ],
+   "vorspann_test": {
+    "mit": {
+     "n": 6,
+     "wegwisch_quote": 52.8,
+     "gesehen_anteil": 0.31
+    },
+    "ohne": {
+     "n": 6,
+     "wegwisch_quote": 59.0,
+     "gesehen_anteil": 0.23
+    }
+   }
   }
  ]
 }
