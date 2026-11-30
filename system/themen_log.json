@@ -487,5 +487,24 @@
     "hook_formel": null,
     "laenge": null,
     "hinweis": "Video von der Zentrale gebaut; Entwurf blieb liegen, auf Lukas' Ok um 13:10 aus dem 11:30-Lauf veröffentlicht. hook_formel/laenge nicht bekannt (Episodendateien nicht im Lauf)."
+  },
+  {
+    "datum": "2026-11-30",
+    "slot": "11:30",
+    "thema": "Kleingedruckt #5: Umtausch-Falle – mangelfreie Ware muss der Laden nicht zurücknehmen, Umtausch ist reine Kulanz (oft nur Gutschein); online 14 Tage Widerrufsrecht ab Lieferung; Trick: Umtausch auf dem Kassenbon bestätigen lassen; Defekt: 2 Jahre Gewährleistung (VZ Niedersachsen, Bundesregierung)",
+    "titel": "Kleingedruckt #5: Null Recht auf Umtausch – das gilt für dich im Laden.",
+    "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7713909865864908065",
+    "youtube_url": "https://www.youtube.com/watch?v=7L3KJAo9kyY",
+    "instagram_url": "https://www.instagram.com/reel/DgXMpySh5fM/",
+    "format": "standard",
+    "look": "show",
+    "stil": "v3",
+    "saeule": "A",
+    "serie": "kleingedruckt",
+    "folge": 5,
+    "vorspann": true,
+    "hook_formel": "zahl",
+    "hook_punkte": 95,
+    "laenge": 34.9
   }
 ]
