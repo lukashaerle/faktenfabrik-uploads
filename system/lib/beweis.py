@@ -261,3 +261,71 @@ def sprechblase(c, x, y, w, h, s, size=58, col=PAPIER, txt=GRAPHIT, k=1.0):
     text(c, s, x + w / 2, y + h / 2 + size * 0.36, font('black', size), P(txt, a), 'c')
     c.restore()
     S._reg('blase', s, x, y, x + w, y + h)
+
+
+# ---------------------------------------------------------------- Knall-Momente, Tiefe, Zähler (Verbesserung 30.11.2026)
+def blitz(c, t, t0, col=ROT, dur=0.28, a=0.55):
+    """Ganzes Bild kurz in Signalfarbe (Knall-Moment) – kein Wackeln, nur Farbe."""
+    if t0 <= t < t0 + dur:
+        k = 1 - (t - t0) / dur
+        c.drawRect(skia.Rect.MakeWH(W, H), P(col, a * k * k))
+
+
+def blasen(c, t, n=10, seed=3, vorn=True, x0=60, x1=900, y0=500, y1=1500, a=0.5):
+    """Luftblasen; vorn = groß, unscharf, schneller (Vordergrund-Ebene)."""
+    import random
+    rnd = random.Random(seed)
+    sp, rmin, rmax, bl = (120, 14, 30, 4) if vorn else (60, 5, 11, 0)
+    for i in range(n):
+        x = rnd.uniform(x0, x1); ph = rnd.uniform(0, 1); r = rnd.uniform(rmin, rmax)
+        y = y1 - ((t * sp / (y1 - y0) + ph) % 1.0) * (y1 - y0)
+        x += sin(t * 2 + i) * 12
+        c.drawCircle(x, y, r, P(PAPIER, a * 0.6, stroke=3, blur=bl or None))
+        c.drawCircle(x - r * 0.35, y - r * 0.35, r * 0.25, P('#ffffff', a * 0.7, blur=bl or None))
+
+
+def teilchen(c, t, n=26, seed=5, a=0.35):
+    """Schwebende unscharfe Lichtpunkte im Vordergrund (Tiefe auch außerhalb von Wasser)."""
+    import random
+    rnd = random.Random(seed)
+    for i in range(n):
+        x = (rnd.uniform(0, W) + t * rnd.uniform(-18, 18)) % W; y = (rnd.uniform(0, H) - t * rnd.uniform(8, 30)) % H
+        r = rnd.uniform(3, 12)
+        c.drawCircle(x, y, r, P(PAPIER if i % 4 else GELB, a * rnd.uniform(0.3, 1.0), blur=r * 0.8))
+
+
+def zaehler(c, v0, v1, k, x, y, size, fmt='%d', col=GELB, suffix='', align='c'):
+    """Zahl, die von v0 nach v1 läuft (k 0..1), mit kleinem Einrast-Federn am Ende."""
+    v = v0 + (v1 - v0) * eio(clamp(k))
+    s = (fmt % v) + suffix
+    sc = 1.0 + 0.08 * sin(pi * clamp((k - 0.92) / 0.08)) if k > 0.92 else 1.0
+    f = font('black', size); w = f.measureText(s)
+    x0 = x - w / 2 if align == 'c' else x
+    c.save(); c.translate(x0 + w / 2, y); c.scale(sc, sc)
+    c.drawString(s, -w / 2 + 5, 8, f, P('#000000', 0.5, blur=14)); c.drawString(s, -w / 2, 0, f, P(col))
+    c.restore()
+    S._reg('zahl', s, x0, y - size * 0.8, x0 + w, y + size * 0.2)
+
+
+def einflug(c, s_, x, y, size, k, von=-1, col=PAPIER):
+    """Wort fliegt von der Seite ein (von=-1 links, 1 rechts) und rastet ein."""
+    if k <= 0:
+        return
+    xx = x + von * (1 - eo3(clamp(k * 1.3))) * 30
+    titel(c, s_, xx, y, size, k=k, col=col, maxw=760)
+
+
+def gedanke(c, x, y, r, inhalt, k=1.0, platzen=0.0):
+    """Gedankenblase mit Inhalt; platzen 0..1 lässt sie zerplatzen (Inhalt weg)."""
+    if k <= 0 or platzen >= 1:
+        return
+    sc = lerp(0.6, 1.0, back(clamp(k), 1.5)) * (1 + 0.25 * platzen); a = 1 - platzen
+    c.save(); c.translate(x, y); c.scale(sc, sc)
+    for (dx, dy, rr) in ((-r * 0.9, r * 1.15, r * 0.12), (-r * 0.6, r * 0.9, r * 0.18)):
+        c.drawCircle(dx, dy, rr, P(PAPIER, 0.9 * a))
+    c.drawCircle(0, 0, r, P(PAPIER, 0.95 * a))
+    for (dx, dy, rr) in ((-r * 0.7, -r * 0.35, r * 0.5), (r * 0.65, -r * 0.4, r * 0.55), (r * 0.1, -r * 0.75, r * 0.5), (r * 0.75, r * 0.3, r * 0.45), (-r * 0.75, r * 0.3, r * 0.45)):
+        c.drawCircle(dx, dy, rr, P(PAPIER, 0.95 * a))
+    if platzen < 0.3:
+        inhalt(c)
+    c.restore()
