@@ -59,6 +59,24 @@ OBJ, OBJ_CREAM, OBJ_GREY, OBJ_GREY_D, OBJ_DARK = '#FFFFFF', '#F7F4EC', '#D9DEE3'
 GOLD, GOLD_D = '#F2C14E', '#C99A2E'
 SERIEN = {'kleingedruckt': 'KLEINGEDRUCKT', 'mythos': 'MYTHOS ODER FAKT?', 'test': 'MACH DEN TEST'}
 
+# Vollbild-Gründe (Film-Modus): Petrol = Standard, Nacht = Gefahr/Frist/Dunkel, Hell = Lösung/Papier. Nie mehr als zwei Einstellungen hintereinander derselbe.
+NACHT, HELL = '#0E2A31', '#E2DCCF'
+HOLZ, HOLZ_D = '#D9B98A', '#B8925F'
+# Einstellungsgröße -> (Zoom am Anfang, Zoom am Ende, Neigung der Kamera in Grad). Die Kamera fährt in jeder Einstellung ruhig von Anfang nach Ende.
+GROESSEN = {'totale': (0.78, 0.84, 44.0), 'halbnah': (1.10, 1.18, 36.0), 'nah': (1.55, 1.66, 34.0), 'detail': (2.20, 2.36, 34.0), 'drauf': (1.30, 1.38, 66.0)}
+_GRUNDFARBE = [None]            # Farbe des Vollbild-Grunds der laufenden Einstellung (Film-Modus)
+_GRUND = ['hell']               # Grundton der laufenden Einstellung ('hell' | 'dunkel') – danach richtet sich die Schriftfarbe
+CAP_STIL = ['dunkel']           # Untertitel-Pille: 'dunkel' (alter Look auf Papier) | 'hell' (Film-Modus: weiße Pille auf jedem Grund)
+
+
+def lum(h):
+    h = h.lstrip('#'); r, g, b = (int(h[i:i + 2], 16) / 255.0 for i in (0, 2, 4)); return 0.2126 * r + 0.7152 * g + 0.0722 * b
+
+
+def fgc():
+    """Schriftfarbe passend zum Grund: weiß auf dunklem, Tinte auf hellem Grund."""
+    return WHITE if _GRUND[0] == 'dunkel' else INK
+
 _TF = {}
 
 
@@ -250,20 +268,21 @@ def chip(c, s, x, y, f, fg, bg, padx=18, pady=10, r=8, align='l', track=3.0, str
 
 def header(c, serie=None, folge=None):
     """Kopfzeile: Kanalname links, Reihe als Chip + Folgennummer rechts (die Reihe wird NICHT gesprochen)."""
-    text(c, 'FAKTENFABRIK', 84, 268, font('mono', 25), P(INK), 'l', 7)
+    text(c, 'FAKTENFABRIK', 84, 268, font('mono', 25), P(fgc()), 'l', 7)
     if serie:
         nm = SERIEN.get(serie, str(serie).upper()); x = 996
         if folge is not None:
-            w = text(c, '%02d' % int(folge), 996, 268, font('mono', 25), P(INK), 'r', 2); x = 996 - w - 16
+            w = text(c, '%02d' % int(folge), 996, 268, font('mono', 25), P(fgc()), 'r', 2); x = 996 - w - 16
         chip(c, nm, x, 238, font('mono', 22), WHITE, ACC, padx=16, pady=11, r=7, align='r', track=4)
-    c.drawLine(84, 302, 996, 302, P(INK, 0.14, stroke=2.5))
+    c.drawLine(84, 302, 996, 302, P(fgc(), 0.14 if _GRUND[0] == 'hell' else 0.24, stroke=2.5))
     _reg('kopf', 'Kopfzeile', 84, 236, 996, 304)
 
 
-def headline(c, big, small='', k=1.0, x=80, y=482, size=210, col=ACC, col2=INK, sub=None):
+def headline(c, big, small='', k=1.0, x=80, y=482, size=210, col=ACC, col2=None, sub=None):
     """Große Zahl + Wort oben links (z. B. „3 JAHRE“). k = Fortschritt 0..1 (pop()). sub = kleine Zeile darunter."""
     if k <= 0:
         return
+    col2 = col2 or fgc()
     f1, f2 = font('black', size), font('black', size * 0.533); w1 = f1.measureText(big); sc = lerp(0.88, 1.0, back(k, 1.5)); a = eo3(k)
     w2 = f2.measureText(small) if small else 0
     c.save(); c.translate(x, y); c.scale(sc, sc)
@@ -277,11 +296,11 @@ def headline(c, big, small='', k=1.0, x=80, y=482, size=210, col=ACC, col2=INK, 
         _reg('zahl2', sub, x + 4, y + 26, x + 4 + font('bold', 44).measureText(sub), y + 70)
 
 
-def kicker(c, s, x=84, y=352, k=1.0, col=INK, size=28):
+def kicker(c, s, x=84, y=352, k=1.0, col=None, size=28):
     """Kleine Mono-Zeile über einer großen Zahl (z. B. „DEIN GUTSCHEIN VON“ über „2023“)."""
     if k <= 0:
         return
-    f = font('mono', size); w = text(c, s, x, y, f, P(col, eo3(k)), 'l', 4)
+    f = font('mono', size); w = text(c, s, x, y, f, P(col or fgc(), eo3(k)), 'l', 4)
     _reg('zeile', s, x, y - size * 0.8, x + w, y + 6)
 
 
@@ -303,8 +322,9 @@ def label(c, ax, ay, s, dx, dy, k=1.0, fg=INK, bg=WHITE, size=30, a=1.0, edge=No
         return
     f = font('mono', size); w = tw(s, f, 2.5) + 40; x, y = ax + dx, ay + dy; hh = size + 30; edge = edge or fg
     x = clamp(x, 64 + w / 2, (866 if 930 < y + hh / 2 and y - hh / 2 < 1543 else 1013) - w / 2)       # nie unter die App-Knöpfe
-    c.drawLine(ax, ay, x, y + (hh / 2 - 4) * (1 if dy < 0 else -1), P(INK, a * k, stroke=4))
-    c.drawCircle(ax, ay, 8, P(INK, a * k)); c.drawCircle(ax, ay, 3.5, P(WHITE, a * k))
+    lc = fgc()
+    c.drawLine(ax, ay, x, y + (hh / 2 - 4) * (1 if dy < 0 else -1), P(lc, a * k, stroke=4))
+    c.drawCircle(ax, ay, 8, P(lc, a * k)); c.drawCircle(ax, ay, 3.5, P(INK if lc == WHITE else WHITE, a * k))
     c.save(); c.translate(x, y); c.scale(back(k, 1.5), back(k, 1.5))
     rrect(c, -w / 2, -hh / 2, w, hh, 10, P(bg, a)); rrect(c, -w / 2, -hh / 2, w, hh, 10, P(edge, a, stroke=5))
     text(c, s, -w / 2 + 20, size * 0.36, f, P(fg, a), 'l', 2.5)
@@ -406,15 +426,20 @@ def captions(c, t):
             size = size * 600 / tot; f = font('bold', size); tot = 600.0
         sp = f.measureText(' '); a_in = eo3(pr(t, t0, 0.14)); y = CAP_Y + (1 - a_in) * 14; x = 540 - tot / 2
         hh = size * 0.74
-        rrect(c, x - 30, y - hh - 20, tot + 60, hh + 40, 22, P(INK, a_in))
+        hell = CAP_STIL[0] == 'hell'
+        if hell:
+            rrect(c, x - 30, y - hh - 14, tot + 60, hh + 40, 22, P('#000000', 0.26 * a_in, blur=14))
+        rrect(c, x - 30, y - hh - 20, tot + 60, hh + 40, 22, P(WHITE if hell else INK, a_in))
         _reg('untertitel', ' '.join(ws), x - 30, y - hh - 20, x + tot + 30, y + 20)
         for s, w in zip(ws, g):
             said = t >= w['start'] - 0.03
-            c.drawString(s, x, y, f, P(WHITE, (1.0 if said else 0.42) * a_in)); x += f.measureText(s) + sp
+            c.drawString(s, x, y, f, P(INK if hell else WHITE, (1.0 if said else (0.36 if hell else 0.42)) * a_in)); x += f.measureText(s) + sp
 
 
 def finish(c, t, serie=None):
-    """Kopfzeile und Untertitel – immer als Letztes in draw() aufrufen."""
+    """Kopfzeile und Untertitel – immer als Letztes in draw() aufrufen (im Film-Modus macht das film() selbst)."""
+    if _GRUNDFARBE[0]:                                                    # Schleier in der Farbe des Grunds: die Kopfzeile bleibt lesbar, auch wenn etwas dahinter vorbeifliegt
+        c.drawRect(skia.Rect.MakeWH(W, 338), lin(0, 170, 0, 338, [C(_GRUNDFARBE[0], 0.90), C(_GRUNDFARBE[0], 0.0)]))
     header(c, *(serie or (None, None)))
     captions(c, t)
 
@@ -611,15 +636,56 @@ class Stage:
     Standard-Plattform 680 × 480: x von -340 bis 340, z von -240 bis 240. Wichtiges eher links/mittig (rechts unten liegen die App-Knöpfe).
     """
 
-    def __init__(s, c, t, plat=(680, 480, 64), yaw=(20.0, 29.0), pitch=34.0, zoom=(1.15, 1.18), center=(530, 990), T=None, col=PETROL):
-        s.c, s.t = c, t; T = T or total(); ph = (1 - cos(2 * pi * clamp(t / T))) / 2
-        s.cam = Cam(radians(lerp(yaw[0], yaw[1], ph)), radians(pitch), lerp(zoom[0], zoom[1], ph), *center)
-        s.plat, s.col = plat, col; s.F, s.SH = [], []
+    def __init__(s, c, t, plat=(680, 480, 64), yaw=(20.0, 29.0), pitch=None, zoom=None, center=None, T=None, col=PETROL, shot=None,
+                 boden=None, groesse=None, ziel=None, blick=None, raster=150):
+        """Zwei Arten:
+        ALT (Look STUDIO 1): Stage(c, t) – Petrol-Plattform auf Papier, eine Kamerafahrt über das ganze Video.
+        FILM (Look STUDIO 2): Stage(c, t, shot=(t0, t1), boden=PETROL | NACHT | HELL, groesse='nah', ziel=(x, y, z), blick=(sx, sy))
+          – der farbige Grund füllt das ganze Bild, die Kamera fährt ruhig und gleichmäßig über die Einstellung (kein Rucken).
+          groesse: totale | halbnah | nah | detail | drauf (setzt Zoom und Neigung; mit zoom=(a, b), pitch=… oder pitch=(a, b) überschreibbar).
+          ziel = Welt-Punkt, der an der Bildschirm-Stelle blick steht (Standard 540, 900) – darf sich je Bild ändern (Verfolgung).
+          yaw=(a, b): Blickrichtung um die Hochachse (positiv = Kamera steht rechts vorn)."""
+        s.c, s.t = c, t
+        if shot:
+            ph = pr(t, shot[0], max(0.05, shot[1] - shot[0]))
+        else:
+            T = T or total(); ph = (1 - cos(2 * pi * clamp(t / T))) / 2
+        if groesse:
+            z0, z1, p0 = GROESSEN[groesse]; zoom = zoom or (z0, z1); pitch = p0 if pitch is None else pitch
+        zoom = zoom or (1.15, 1.18); pitch = 34.0 if pitch is None else pitch
+        if boden is not None:
+            plat = None
+        center = center or ((540, 900) if boden is not None else (530, 990))
+        pt_ = lerp(pitch[0], pitch[1], ph) if isinstance(pitch, (tuple, list)) else pitch
+        cen = (lerp(center[0][0], center[1][0], ph), lerp(center[0][1], center[1][1], ph)) if isinstance(center[0], (tuple, list)) else center
+        s.cam = Cam(radians(lerp(yaw[0], yaw[1], ph)), radians(pt_), lerp(zoom[0], zoom[1], ph), *cen)
+        if ziel is not None:
+            bx, by = blick or cen
+            if isinstance(bx, (tuple, list)):
+                bx, by = lerp(blick[0][0], blick[1][0], ph), lerp(blick[0][1], blick[1][1], ph)
+            ax, ay = s.cam.lin(ziel); s.cam.cx, s.cam.cy = bx - ax, by - ay
+        s.plat, s.col, s.boden, s.raster = plat, col, boden, raster; s.F, s.SH, s.G, s.U = [], [], [], []
 
     def begin(s, bg=True):
-        c, cam = s.c, s.cam; w, d, r = s.plat
+        c, cam = s.c, s.cam
+        if s.boden is not None:                                           # FILM: farbiger Grund füllt das Bild, feines Bodenraster, Licht von links oben
+            dark = lum(s.boden) < 0.5; _GRUND[0] = 'dunkel' if dark else 'hell'; _GRUNDFARBE[0] = s.boden; full = skia.Rect.MakeWH(W, H)
+            c.drawRect(full, P(s.boden))
+            if s.raster:
+                gp = P(WHITE if dark else INK, 0.06 if dark else 0.05, stroke=2); R = 2400
+                for v in range(-R, R + 1, s.raster):
+                    c.drawLine(*cam.pt((v, 0, -R)), *cam.pt((v, 0, R)), gp); c.drawLine(*cam.pt((-R, 0, v)), *cam.pt((R, 0, v)), gp)
+            c.drawRect(full, rad(300, 560, 1500, [C(WHITE, 0.11 if dark else 0.42), C(WHITE, 0.0)]))
+            c.drawRect(full, rad(540, 900, 1380, [C('#000000', 0.0), C('#000000', 0.30 if dark else 0.10)], [0.52, 1.0]))
+            s.ptop = None
+            return s
+        _GRUND[0] = 'hell'; _GRUNDFARBE[0] = None
         if bg:
             background(c)
+        if s.plat is None:
+            s.ptop = None
+            return s
+        w, d, r = s.plat
         top = prism(rrpoly(w, d, r, 8), -44, 0, s.col, layer=0) + prism(rrpoly(w - 28, d - 28, max(8, r - 10), 8), -70, -44, PETROL_D, layer=-1)
         s.ptop = fpath(cam, top[0]['p'])
         sh = fpath(cam, [(x, -70, z) for x, z in rrpoly(w - 10, d - 10, r, 8)])
@@ -653,6 +719,15 @@ class Stage:
             s.SH.append((pts, a, blur, ground))
         return s
 
+    def malen(s, fn):
+        """Auf den Boden malen: fn(c) zeichnet in Boden-Koordinaten (x nach rechts, y = z nach vorn; 1 Einheit = 1 Welt-Einheit).
+        Liegt unter allen Dingen und ihren Schatten – für Bahnen, Felder, Schrift auf dem Boden, Schnüre."""
+        s.G.append(fn); return s
+
+    def ueber(s, fn):
+        """Über alle Dinge zeichnen: fn(c) in Bildschirm-Koordinaten (Punkte mit st.pt(x, y, z) holen) – für Funken, Glühen, Rauch, Lupe."""
+        s.U.append(fn); return s
+
     def hole(s, x, z, r):
         """Dunkle Öffnung in der Plattform (für Dinge, die hinein- oder herausfahren)."""
         if r > 1:
@@ -660,7 +735,15 @@ class Stage:
 
     def end(s):
         c, cam = s.c, s.cam
-        c.save(); c.clipPath(s.ptop, True)
+        if s.G:
+            c.save(); c.concat(skia.Matrix.MakeAll(cam.sc * cam.c1, -cam.sc * cam.s1, cam.cx, cam.sc * cam.sp * cam.s1, cam.sc * cam.sp * cam.c1, cam.cy, 0, 0, 1))
+            for fn in s.G:
+                fn(c)
+            c.restore()
+        c.save()
+        if s.ptop is not None:
+            c.clipPath(s.ptop, True)
+        scol, sk = ('#3A3122', 0.80) if (s.boden is not None and _GRUND[0] == 'hell') else ('#020F12', 1.5)
         for pts, a, bl, gr in s.SH:
             P2 = []
             for p in pts:
@@ -670,9 +753,11 @@ class Stage:
                 P2.append((float(p[0]) + LX * h, float(p[2]) + LZ * h))
             hl = _hull(P2)
             if len(hl) >= 3:
-                c.drawPath(fpath(cam, [(x, 0.4, z) for x, z in hl]), P('#020F12', a * 1.5, blur=bl))
+                c.drawPath(fpath(cam, [(x, 0.4, z) for x, z in hl]), P(scol, a * sk, blur=bl))
         c.restore()
         draw_faces(c, cam, s.F)
+        for fn in s.U:
+            fn(c)
         return s
 
 
@@ -847,7 +932,170 @@ def thumb(draw, t=0.0, out='thumb.png'):
     _frame(draw, t).makeImageSnapshot().save(out, skia.kPNG); print('geschrieben:', out)
 
 
+# ---------------------------------------------------------------- FILM: Einstellungen, Schnitt auf das Wort (Look STUDIO 2 „Handlung“)
+_FILM = None
+VERBOTENE_VERBEN = ('erscheint', 'erscheinen', 'steht', 'stehen', 'zeigt', 'zeigen', 'eingeblendet', 'einblenden', 'ist zu sehen', 'wird gezeigt')
+
+
+class E:
+    """Eine Einstellung. fn(s) zeichnet sie (s = Shot, siehe unten). Der harte Schnitt liegt auf einem gesprochenen Wort:
+        E(e02, 'gilt', p=1, groesse='halbnah', ort='Nacht · Rakete', verb='Blätter reißen ab – der Funke flammt auf',
+          text='BIS SILVESTER', ton='swipe · hit', bild=0.8)
+    wort/p/nth wie bei wt(); vor = Vorlauf in Sekunden; t = feste Sekunde statt Wort (z. B. stille Testfenster).
+    groesse: totale | halbnah | nah | detail | drauf.   ort: Schauplatz.   verb: was passiert (Auslöser → Folge).
+    bild = Stelle 0..1 in der Einstellung, an der das Vorschaubild entsteht (genau 10 Einstellungen bekommen eines)."""
+
+    def __init__(s, fn, wort=None, p=None, nth=0, vor=0.05, t=None, groesse='halbnah', ort='', verb='', text='', ton='', bild=None):
+        s.fn, s.wort, s.p, s.nth, s.vor, s.tfix = fn, wort, p, nth, vor, t
+        s.groesse, s.ort, s.verb, s.text, s.ton, s.bild = groesse, ort, verb, text, ton, bild
+        s.t0 = s.t1 = 0.0
+
+
+class Shot:
+    """Was eine Einstellungs-Funktion bekommt: s.c (Canvas), s.t (Sekunde im Video – für wt(), rise(), pop(), snd()),
+    s.t0 / s.t1 (Schnitt davor / danach), s.d (Dauer), s.lt (Sekunden seit dem Schnitt), s.k (Fortschritt 0..1), s.nr (Nummer ab 1)."""
+
+    def __init__(s, c, t, e, i):
+        s.c, s.t, s.e, s.i, s.nr = c, t, e, i, i + 1; s.t0, s.t1 = e.t0, e.t1; s.d = e.t1 - e.t0; s.lt = t - e.t0; s.k = clamp(s.lt / s.d)
+
+    def buehne(s, boden=None, **kw):
+        """Vollbild-Bühne dieser Einstellung: boden = PETROL | NACHT | HELL. Die Größe kommt aus E(…, groesse=…).
+        Weitere Angaben wie bei Stage: yaw=(a, b), zoom=(a, b), pitch, ziel=(x, y, z), blick=(sx, sy)."""
+        kw.setdefault('groesse', s.e.groesse)
+        return Stage(s.c, s.t, shot=(s.t0, s.t1), boden=boden or PETROL, **kw).begin()
+
+
+def film(liste, serie=None):
+    """Aus der Liste der Einstellungen wird das Video: immer genau eine Einstellung im Bild, Wechsel = harter Schnitt auf das Wort.
+    Kopfzeile und Untertitel zeichnet der Film selbst (finish() NICHT in den Einstellungen aufrufen)."""
+    global _FILM
+    T = total()
+    for i, e in enumerate(liste):
+        e.t0 = 0.0 if i == 0 else (e.tfix if e.tfix is not None else max(0.0, wt(e.wort, e.p, e.nth) - e.vor))
+    for i, e in enumerate(liste):
+        e.t1 = liste[i + 1].t0 if i + 1 < len(liste) else T
+        if e.t1 <= e.t0:
+            raise SystemExit(f'Einstellung {i + 1}: der Schnitt ({e.t1:.2f} s) liegt nicht nach dem vorigen ({e.t0:.2f} s)')
+    CAP_STIL[0] = 'hell'
+
+    def draw(c, t):
+        i = 0
+        for k, e in enumerate(liste):
+            if t >= e.t0:
+                i = k
+        liste[i].fn(Shot(c, t, liste[i], i)); finish(c, t, serie)
+    _FILM = (liste, serie, draw)
+    return draw
+
+
+def _gesprochen(e):
+    return ' '.join(w['text'] for w in _load() if e.t0 <= w['start'] < e.t1)
+
+
+def drehbuch(out='drehbuch.md'):
+    """Schreibt das Drehbuch mit Zeitstempeln (Stufe A): eine Zeile je Einstellung."""
+    liste = _FILM[0]; T = total()
+    L = [f'Länge {T:.1f} s · {len(liste)} Einstellungen · im Schnitt {T / len(liste):.1f} s', '',
+         '| Nr. | Zeit | Dauer | Gesprochen | Ort · Größe | Was passiert (Auslöser → Folge) | Text im Bild | Ton | Vorschau |', '|---|---|---|---|---|---|---|---|---|']
+    n = 0
+    for i, e in enumerate(liste):
+        if e.bild is not None:
+            n += 1
+        L.append(f'| {i + 1} | {e.t0:.2f}–{e.t1:.2f} | {e.t1 - e.t0:.1f} s | „{_gesprochen(e)}“ | {e.ort} · {e.groesse} | {e.verb} | {e.text or "–"} | {e.ton or "–"} | {("Bild %d" % n) if e.bild is not None else ""} |')
+    open(out, 'w', encoding='utf-8').write('\n'.join(L) + '\n'); print('\n'.join(L)); print('geschrieben:', out)
+
+
+def vorschau(draw, cols=5, scale=0.4):
+    """Die Vorschaubilder (Stufe B): je markierter Einstellung ein Bild in voller Größe (vorschau_01.png …) und ein Bogen (vorschau.png)."""
+    liste = _FILM[0]; B = [(i, e) for i, e in enumerate(liste) if e.bild is not None]
+    cw, ch, pad, lab = int(W * scale), int(H * scale), 18, 58; rows = (len(B) + cols - 1) // cols
+    S = skia.Surface(cols * (cw + pad) + pad, rows * (ch + lab + pad) + pad); k = S.getCanvas(); k.clear(C('#101214'))
+    for n, (i, e) in enumerate(B):
+        t = e.t0 + clamp(e.bild) * (e.t1 - e.t0 - 1.5 / FPS); img = _frame(draw, t).makeImageSnapshot(); img.save('vorschau_%02d.png' % (n + 1), skia.kPNG)
+        x, y = pad + (n % cols) * (cw + pad), pad + (n // cols) * (ch + lab + pad)
+        k.drawImageRect(img, skia.Rect.MakeXYWH(x, y, cw, ch), skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear))
+        text(k, f'{n + 1}', x + 4, y + ch + 40, font('black', 34), P(ACC_L), 'l')
+        text(k, f'{t:4.1f} s · {e.ort}'[:34], x + 46, y + ch + 38, font('mono', 20), P(WHITE, 0.86), 'l', 0.5)
+    S.makeImageSnapshot().save('vorschau.png', skia.kPNG); print(f'geschrieben: vorschau.png und vorschau_01.png … vorschau_{len(B):02d}.png')
+
+
+def filmcheck(draw):
+    """Prüft die Film-Regeln aus dem Masterprompt: Schnitt-Tempo, Wechsel der Einstellungsgröße, Handlung (Bewegung + Ton) in jeder
+    Einstellung, Text-Menge, Bewegung ab Bild 0, Loop (letztes Bild = erstes Bild), 10 Vorschaubilder."""
+    global _REG
+    liste = _FILM[0]; T = total(); probs = []; n = len(liste)
+    if T / n > 3.2:
+        probs.append(f'nur {n} Einstellungen für {T:.1f} s (im Schnitt {T / n:.1f} s) – Ziel: alle 1,5–3,5 s ein Schnitt, im Schnitt höchstens 3,2 s')
+    for i, e in enumerate(liste):
+        d = e.t1 - e.t0; nr = i + 1
+        if d > 4.5:
+            probs.append(f'Einstellung {nr} dauert {d:.1f} s – höchstens 4,5 s (teilen: neuer Schnitt auf ein Wort)')
+        if d < 0.8:
+            probs.append(f'Einstellung {nr} dauert nur {d:.1f} s – mindestens 0,8 s')
+        if not e.ort or not e.verb:
+            probs.append(f'Einstellung {nr}: ort und verb fehlen (Drehbuch: wo, und was passiert?)')
+        if any(v in e.verb.lower() for v in VERBOTENE_VERBEN):
+            probs.append(f'Einstellung {nr}: „{e.verb}“ ist keine Handlung – gesucht ist Auslöser → Folge (fällt, reißt, zündet, rastet ein …)')
+        if e.groesse not in GROESSEN:
+            probs.append(f'Einstellung {nr}: unbekannte Größe „{e.groesse}“')
+        if i and e.groesse == liste[i - 1].groesse and e.ort == liste[i - 1].ort:
+            probs.append(f'Einstellung {nr}: gleiche Größe am gleichen Ort wie davor – Größe oder Ort wechseln')
+
+    def px(t):
+        a = np.frombuffer(_frame(draw, t, 0.2).makeImageSnapshot().tobytes(), np.uint8).reshape(int(H * 0.2), int(W * 0.2), 4)[48:256, :, :3].astype(float)
+        return a                                                         # y 240–1280: ohne Kopfzeile und Untertitel
+    for i, e in enumerate(liste):
+        a, b, c_ = px(e.t0 + 0.04), px((e.t0 + e.t1) / 2), px(e.t1 - 0.05)
+        m1, m2 = float(np.abs(a - b).mean()), float(np.abs(b - c_).mean())
+        if min(m1, m2) < 1.6:
+            probs.append(f'Einstellung {i + 1} steht fast still (Bewegung {m1:.1f} / {m2:.1f}) – es muss die ganze Zeit etwas passieren')
+    if float(np.abs(px(0.0) - px(0.4)).mean()) < 2.0:
+        probs.append('Die ersten 0,4 s bewegen sich kaum – Bild 0 muss schon in Bewegung sein')
+    lo = float(np.abs(px(0.0) - px(T - 1.0 / FPS)).mean()); schritt = float(np.abs(px(0.0) - px(1.0 / FPS)).mean())
+    if lo > max(3.0, 2.2 * schritt):                                      # die Naht darf nicht größer sein als ein normaler Bildschritt in Bewegung
+        probs.append(f'Loop: letztes Bild ≠ erstes Bild (Abweichung {lo:.1f}, normaler Bildschritt {schritt:.1f}) – die letzte Einstellung muss genau im Startbild enden')
+    _SFX.clear(); _collect(draw)
+    for i, e in enumerate(liste):
+        if not any(e.t0 <= te < e.t1 for (te, kind) in _SFX):
+            probs.append(f'Einstellung {i + 1} hat keinen Effekt-Ton – jede Handlung bekommt ihren Ton (snd/rise/drop/pop)')
+    null = skia.Surface(W // 4, H // 4).getCanvas(); t = 0.0; seen = set()
+    while t < T:
+        _REG = []; draw(null, t); R = [r for r in _REG if r[0] not in ('kopf', 'untertitel')]; _REG = None
+        i = max(k for k, e in enumerate(liste) if t >= e.t0); wn = sum(len(r[1].split()) for r in R)
+        if (len(R) > 3 or wn > 9) and i not in seen:
+            seen.add(i); probs.append(f'Einstellung {i + 1} ({t:.1f} s): {len(R)} Textelemente / {wn} Wörter – höchstens 3 Elemente und 9 Wörter gleichzeitig')
+        t += 0.2
+    nb = sum(1 for e in liste if e.bild is not None)
+    if nb != 10:
+        probs.append(f'{nb} Vorschaubilder markiert – es müssen genau 10 sein (bild=… bei den wichtigsten Einstellungen, Bild 1 = Bild 0 des Videos)')
+    for p_ in probs:
+        print('  PROBLEM:', p_)
+    print(f'{n} Einstellungen · im Schnitt {T / n:.1f} s · längste {max(e.t1 - e.t0 for e in liste):.1f} s · Loop-Naht {lo:.1f} (Bildschritt {schritt:.1f})')
+    print('FILMCHECK OK' if not probs else f'FILMCHECK: {len(probs)} Problem(e) – erst beheben, dann rendern')
+    return not probs
+
+
+def probe(draw, name, sek=12.0):
+    """Kurztest (Stufe C): die ersten Sekunden in Full HD mit Ton -> PROBE_<Name>.mp4."""
+    audio(draw); n = int(min(sek, total()) * FPS); h = n // 2; pid = os.fork()
+    if pid == 0:
+        try:
+            _render_part(draw, 0, h, 1, 'probe_0.mp4'); os._exit(0)
+        except BaseException as ex:                                       # noqa
+            print('Fehler:', repr(ex)); os._exit(1)
+    _render_part(draw, h, n, 1, 'probe_1.mp4')
+    if os.waitpid(pid, 0)[1]:
+        raise SystemExit('Probe fehlgeschlagen')
+    open('probe.txt', 'w').write("file 'probe_0.mp4'\nfile 'probe_1.mp4'\n"); out = f'PROBE_{name}.mp4'
+    subprocess.check_call(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', 'probe.txt', '-i', 'mix.wav', '-map', '0:v', '-map', '1:a',
+                           '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out])
+    print('geschrieben:', out)
+
+
 def main(draw, serie=None, name='Folge'):
+    """draw = Zeichenfunktion draw(c, t) (alter Look) ODER eine Liste von Einstellungen [E(…), …] (Film-Modus)."""
+    if isinstance(draw, (list, tuple)):
+        draw = film(list(draw), serie)
     cmd = sys.argv[1] if len(sys.argv) > 1 else 'sheet'; a = sys.argv[2:]
     if cmd == 'timing':
         timing()
@@ -860,7 +1108,14 @@ def main(draw, serie=None, name='Folge'):
     elif cmd == 'still':
         still(draw, float(a[0]))
     elif cmd == 'check':
-        sys.exit(0 if check(draw) else 1)
+        ok = check(draw); ok2 = filmcheck(draw) if _FILM else True
+        sys.exit(0 if ok and ok2 else 1)
+    elif cmd == 'drehbuch':
+        drehbuch()
+    elif cmd == 'vorschau':
+        vorschau(draw)
+    elif cmd == 'probe':
+        probe(draw, name, float(a[0]) if a else 12.0)
     elif cmd == 'audio':
         audio(draw)
     elif cmd == 'render':                      # render | render hd | render teil 1 (nur die zweite Hälfte neu) | render teil 0

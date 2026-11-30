@@ -15,8 +15,9 @@ from math import sin, cos, pi, radians
 import numpy as np
 import skia
 
-from studio import (ACC, ACC_D, ACC_L, GOLD, GOLD_D, INK, MUTE, OBJ, OBJ_CREAM, OBJ_DARK, OBJ_GREY, OBJ_GREY_D, PETROL, PETROL_D, WHITE,
-                    C, P, box, circle, clamp, face, font, frustum, lerp, lin, prism, relayer, rot, rrect, rrpoly, sphere, text, tw, xf)
+from studio import (ACC, ACC_D, ACC_L, AMBER, GOLD, GOLD_D, GREEN, HOLZ, HOLZ_D, INK, MUTE, OBJ, OBJ_CREAM, OBJ_DARK, OBJ_GREY, OBJ_GREY_D, PETROL,
+                    PETROL_D, WHITE, C, P, back, box, circle, clamp, eo3, face, font, frustum, lerp, lin, pr, prism, rad, relayer, rot, rrect, rrpoly,
+                    sphere, text, tw, xf)
 
 
 def oben(x0, z0, y, fn):
@@ -330,3 +331,288 @@ def schalter(k=0.0, an=True, w=260, d=150, h=30):
     F += xf(hebel_, rot(rz=lerp(-30.0, 30.0, clamp(k))), (0, h, 0))
     F += frustum(w / 2 - 30, -d / 2 + 28, 13, 12, h, h + 9, OBJ_DARK, n=18, top_col='#35D07F' if an else '#3A4A50')
     return F
+
+
+# ================================================================ Look STUDIO 2 „Handlung“ (Film-Modus): Requisiten
+# ---------------------------------------------------------------- Gutschein als Held (sieht in jeder Einstellung gleich aus)
+def gutschein(jahr=0.0, stempel=0.0, betrag='50 €', klein='Gültig: 1 Jahr ab Kaufdatum', w=KW, d=KD, layer=6):
+    """Weiße Karte mit Korallen-Band und Schleife, Betrag und Kleingedrucktem. Liegt flach um den Ursprung.
+    jahr 0..1 = Jahresstempel „2023“ oben rechts (fällt auf seine Größe); stempel 0..1 = Abdruck „UNWIRKSAM“ über dem Kleingedruckten."""
+    def fn(c):
+        c.drawRect(skia.Rect.MakeWH(w, d), lin(0, 0, w, d, [C(WHITE, 0.0), C('#5C6F7A', 0.10)]))
+        c.drawRect(skia.Rect.MakeXYWH(40, 0, 38, d), P(ACC)); c.drawRect(skia.Rect.MakeXYWH(40, 0, 7, d), P('#000000', 0.10))
+        for sx in (-1, 1):
+            c.save(); c.translate(59, 92); c.scale(sx, 1)
+            pth = skia.Path(); pth.moveTo(0, 0); pth.cubicTo(18, -34, 62, -40, 58, -6); pth.cubicTo(56, 14, 22, 10, 0, 0); pth.close()
+            c.drawPath(pth, P(ACC_D)); c.restore()
+        rrect(c, 45, 78, 28, 28, 7, P('#A82E14'))
+        text(c, 'GUTSCHEIN', 124, 52, font('black', 24), P(INK), 'l', 2.2)
+        text(c, betrag, 120, 142, font('black', 90), P(INK), 'l', -2)
+        c.drawLine(124, 162, w - 30, 162, P(INK, 0.16, stroke=1.5))
+        if klein:
+            text(c, klein, 124, 184, font('monom', 13.5), P(INK, 0.86), 'l', 0.4)
+            for yy, ww in ((198, 0.92), (208, 0.64)):
+                c.drawLine(124, yy, 124 + (w - 156) * ww, yy, P(INK, 0.22, stroke=2))
+        if jahr > 0:
+            k = clamp(jahr); sc = lerp(1.7, 1.0, eo3(k)); a = eo3(pr(k, 0, 0.5))
+            c.save(); c.translate(w - 58, 44); c.rotate(-10); c.scale(sc, sc)
+            rrect(c, -44, -21, 88, 42, 7, P(ACC, a, stroke=4)); text(c, '2023', 0, 13, font('cond', 36), P(ACC, a), 'c', 1.2)
+            c.restore()
+        if stempel > 0:
+            k = clamp(stempel); a = eo3(pr(k, 0, 0.4))
+            c.save(); c.translate(226, 188); c.rotate(-7)
+            rrect(c, -112, -25, 224, 50, 8, P(WHITE, 0.84 * a)); rrect(c, -112, -25, 224, 50, 8, P(ACC, a, stroke=5))
+            text(c, 'UNWIRKSAM', 0, 15, font('cond', 42), P(ACC, a), 'c', 2.5)
+            c.restore()
+    return karte(fn, w, d, layer=layer)
+
+
+# ---------------------------------------------------------------- Kommode mit zwei Schubladen
+def kommode(auf=0.0, auf2=0.0, karten=0, w=520, d=280, h=340):
+    """Kommode (weiß, Holzplatte, dunkle Knöpfe). auf / auf2 = 0..1: obere / untere Schublade fährt nach vorn heraus.
+    karten = Zahl der Gutscheine, die aufrecht in der oberen Schublade stehen (sichtbar, sobald sie weit genug heraus ist)."""
+    z1 = d / 2; F = []
+    for sx in (-1, 1):
+        for sz in (-1, 1):
+            cx_, cz_ = sx * (w / 2 - 36), sz * (d / 2 - 36); F += box(cx_ - 14, cx_ + 14, cz_ - 14, cz_ + 14, 0, 26, HOLZ_D, layer=1)
+    def front(c):
+        for yy in (30, 176):
+            rrect(c, 24, yy, w - 48, 124, 8, P('#0D1E22'))
+    B = box(-w / 2, w / 2, -d / 2, d / 2, 26, h, OBJ, layer=2)
+    for fc in B:
+        if fc['n'][2] > 0.9:
+            fc['decal'] = vorn(-w / 2, h, z1, front)
+    F += B + prism(rrpoly(w + 28, d + 28, 14), h, h + 16, HOLZ, layer=3)
+    for n, (k, y_top) in enumerate(((auf2, h - 176), (auf, h - 30))):          # erst die untere, dann die obere Schublade (liegt davor)
+        out = (d - 50) * clamp(k); x0, x1, y1, y0 = -w / 2 + 28, w / 2 - 28, y_top - 4, y_top - 120; L = 3 + 2 * n
+        if out > 3:
+            F += box(x0, x1, z1, z1 + out, y0, y0 + 8, '#C7CED5', layer=L)
+            F += box(x0, x0 + 9, z1, z1 + out, y0, y1 - 16, '#E9EDF0', layer=L) + box(x1 - 9, x1, z1, z1 + out, y0, y1 - 16, '#E9EDF0', layer=L)
+            if n == 1 and karten == 0 and out > 90:                                # ein paar Umschläge liegen drin
+                za = max(z1 + 12, z1 + out - 170)
+                F += box(x0 + 26, x0 + 200, za, z1 + out - 36, y0 + 8, y0 + 15, '#E9D9B6', layer=L)
+                F += box(x1 - 210, x1 - 40, max(z1 + 12, z1 + out - 140), z1 + out - 26, y0 + 8, y0 + 13, '#9CC9CF', layer=L)
+            if n == 1:
+                for i in range(karten):
+                    zc = z1 + out - 40 - i * 34
+                    if zc > z1 + 16:
+                        F += relayer(xf(gutschein(jahr=1.0), rot(rx=76, ry=(-7, 5, -3, 6, -5, 3)[i % 6], scale=0.56),
+                                        ((-78, 62, -16, 96, -104, 30)[i % 6], y0 + 76, zc)), L)
+        F += box(x0 - 12, x1 + 12, z1 + out, z1 + out + 16, y0 - 10, y1 + 6, '#FBFCFC', layer=L + 1)
+        F += frustum(0, z1 + out + 26, 15, 13, (y0 + y1) / 2 - 8, (y0 + y1) / 2 + 8, INK, 18, layer=L + 2)
+    return F
+
+
+# ---------------------------------------------------------------- Silvesterrakete, Zündschnur, Funke, Rauch
+def rakete(staender=True):
+    """Silvesterrakete auf einem Holzstab; Höhe ca. 350. staender=False: ohne den kleinen Ständer (bleibt beim Start am Boden: raketenstaender())."""
+    F = raketenstaender() if staender else []
+    F += box(-4.5, 4.5, -4.5, 4.5, 16, 200, HOLZ, layer=2)
+    for y0, y1, col in ((170, 206, OBJ), (206, 232, ACC), (232, 268, OBJ), (268, 290, ACC)):
+        F += frustum(0, 0, 27, 27, y0, y1, col, n=24, layer=3, top=False)
+    F += frustum(0, 0, 27, 2, 290, 352, ACC, n=24, layer=3)
+    for a in (30, 150, 270):
+        F += xf(box(-3, 3, 24, 50, 170, 214, ACC_D, layer=3), rot(ry=a))
+    return F
+
+
+def raketenstaender():
+    return frustum(0, 0, 40, 46, 0, 16, OBJ_DARK, n=24, layer=2)
+
+
+def knaeuel(r=34):
+    """Schnur-Knäuel (rollt und legt die Schnur)."""
+    return sphere(0, r, 0, r, '#E3CFA0', n=18, m=9, layer=3)
+
+
+def bogen(cx, cz, r, a0, a1, n=14):
+    """Punkte eines Kreisbogens auf dem Boden (Grad; 0° = +x, 90° = +z) – für die Kurven einer Schnur oder Bahn."""
+    return [(cx + r * cos(radians(a0 + (a1 - a0) * i / n)), cz + r * sin(radians(a0 + (a1 - a0) * i / n))) for i in range(n + 1)]
+
+
+def _dash(paint, an, aus):
+    paint.setPathEffect(skia.DashPathEffect.Make([an, aus], 0)); return paint
+
+
+class Schnur:
+    """Zündschnur, die auf dem Boden liegt:  s = Schnur([(x, z), …])
+    s.ort(f)                      -> (x, z) beim Anteil f (0..1) der Länge
+    s.male(st, von, bis, brand)   sichtbar von Anteil `von` bis `bis`; bis `brand` ist sie abgebrannt (nur noch Asche).
+    Den Funken dazu:  x, z = s.ort(brand);  st.ueber(lambda c: PR.funke(c, *st.pt(x, 8, z), t))"""
+
+    def __init__(s, pts, schritt=6.0):
+        Q = [np.array(pts[0], float)]
+        for a, b in zip(pts, pts[1:]):
+            a, b = np.array(a, float), np.array(b, float); n = max(1, int(np.linalg.norm(b - a) / schritt))
+            for i in range(1, n + 1):
+                Q.append(a + (b - a) * i / n)
+        s.P = np.array(Q); s.L = np.concatenate([[0.0], np.cumsum(np.linalg.norm(np.diff(s.P, axis=0), axis=1))]); s.len = float(s.L[-1])
+
+    def ort(s, f):
+        d = clamp(f) * s.len; i = int(min(len(s.L) - 2, max(0, np.searchsorted(s.L, d, 'right') - 1)))
+        u = (d - s.L[i]) / max(1e-6, s.L[i + 1] - s.L[i]); q = s.P[i] + (s.P[i + 1] - s.P[i]) * u
+        return float(q[0]), float(q[1])
+
+    def _pfad(s, f0, f1):
+        d0, d1 = clamp(f0) * s.len, clamp(f1) * s.len
+        pts = [s.ort(f0)] + [(float(s.P[i][0]), float(s.P[i][1])) for i in range(len(s.L)) if d0 < s.L[i] < d1] + [s.ort(f1)]
+        pth = skia.Path(); pth.moveTo(*pts[0])
+        for q in pts[1:]:
+            pth.lineTo(*q)
+        return pth
+
+    def male(s, st, von=0.0, bis=1.0, brand=0.0, dicke=13.0):
+        def fn(c):
+            if brand > von:
+                c.drawPath(s._pfad(von, min(brand, bis)), _dash(P('#04090B', 0.80, stroke=dicke * 0.55), 6, 8))
+            if bis > max(von, brand) + 1e-4:
+                pth = s._pfad(max(von, brand), bis)
+                c.save(); c.translate(5, 4); c.drawPath(pth, P('#020F12', 0.30, stroke=dicke + 4, blur=5)); c.restore()
+                c.drawPath(pth, P('#E3CFA0', 1.0, stroke=dicke)); c.drawPath(pth, _dash(P('#B79A62', 1.0, stroke=dicke * 0.34), 7, 12))
+        st.malen(fn)
+
+
+def funke(c, x, y, t, r=1.0, stark=1.0):
+    """Funke mit Glühen (Bildschirm-Koordinaten; flackert mit t)."""
+    c.drawCircle(x, y, 84 * r, P('#FF9A3C', 0.22 * stark, blur=32 * r)); c.drawCircle(x, y, 34 * r, P('#FFC56B', 0.60 * stark, blur=12 * r))
+    k = int(t * 24)
+    for j in range(9):
+        h = ((k * 7919 + j * 104729) % 1000) / 1000.0; a_ = 2 * pi * (j / 9 + h * 0.11); ln = (24 + 44 * h) * r * stark
+        c.drawLine(x + cos(a_) * 10 * r, y + sin(a_) * 10 * r, x + cos(a_) * ln, y + sin(a_) * ln, P('#FFE2A8' if j % 3 else ACC_L, 0.95, stroke=4.5 * r))
+    c.drawCircle(x, y, 10 * r, P(WHITE))
+
+
+def rauch(c, x, y, k, r=1.0, col=WHITE):
+    """Rauchwölkchen (Bildschirm-Koordinaten): k 0..1 – wächst, steigt und verblasst."""
+    if 0 < k < 1:
+        a = (1 - k) * 0.8
+        for dx, dy, rr in ((-26, 8, 30), (0, -6, 38), (28, 6, 28), (10, -30, 24)):
+            c.drawCircle(x + dx * r * (0.6 + 0.7 * k), y + dy * r - 60 * k * r, rr * r * (0.5 + 0.9 * k), P(col, a))
+
+
+def stern(c, x, y, k, r=120.0, n=12, col=ACC_L, col2='#FFE2A8'):
+    """Feuerwerks-Stern (Bildschirm-Koordinaten): k 0..1 – Strahlen fliegen nach außen und verblassen."""
+    if 0 < k < 1:
+        e = eo3(k); a = 1 - k ** 2
+        for j in range(n):
+            w_ = 2 * pi * j / n + 0.2
+            c.drawLine(x + cos(w_) * r * (0.25 + 0.45 * e), y + sin(w_) * r * (0.25 + 0.45 * e), x + cos(w_) * r * e, y + sin(w_) * r * e + 14 * k * k,
+                       P(col if j % 2 else col2, a, stroke=7))
+
+
+# ---------------------------------------------------------------- Kalenderblatt, Fallblatt-Anzeige, Lupe, Stempel
+def blatt(tag, monat, w=190, h=150, col=OBJ):
+    """Abgerissenes Kalenderblatt (dünn, steht und zeigt nach vorn) – fliegt weg, wenn der Kalender umblättert."""
+    def fn(c):
+        c.drawRect(skia.Rect.MakeWH(w, 40), P(ACC)); text(c, monat, w / 2, 32, font('cond', 30), P(WHITE), 'c', 3)
+        text(c, tag, w / 2, h - 22, font('black', 92), P(INK), 'c', -2)
+    F = box(-w / 2, w / 2, -2, 2, 0, h, col, layer=4)
+    for fc in F:
+        if fc['n'][2] > 0.9:
+            fc['decal'] = vorn(-w / 2, h, 2, fn)
+    return F
+
+
+def fallblatt(zeichen='156', oben_txt='NOCH', unten_txt='WOCHEN', n=3, klapp=0.0, akzent=False, zw=128, zh=176):
+    """Fallblatt-Anzeige (wie am Bahnhof), steht aufrecht und zeigt nach vorn. zeichen = Text (rechtsbündig auf n Felder),
+    klapp 0..1 = Blätter mitten im Umklappen (fürs Rattern), akzent = Zeichen in Koralle (Endstand)."""
+    Wd = n * (zw + 14) + 46; Hh = zh + 150; dp = 84
+    def fn(c):
+        text(c, oben_txt, Wd / 2, 52, font('mono', 30), P(WHITE, 0.80), 'c', 8)
+        s_ = str(zeichen).rjust(n)
+        for i in range(n):
+            x = 30 + i * (zw + 14); y = 74
+            rrect(c, x, y, zw, zh, 12, P('#081619'))
+            if s_[i] != ' ':
+                c.save(); c.clipRect(skia.Rect.MakeXYWH(x, y, zw, zh))
+                text(c, s_[i], x + zw / 2, y + zh * 0.81, font('cond', zh * 0.98), P(ACC_L if akzent else WHITE), 'c')
+                if klapp > 0:
+                    c.drawRect(skia.Rect.MakeXYWH(x, y, zw, zh / 2 * clamp(klapp)), P('#081619', 0.94))
+                c.restore()
+            c.drawLine(x, y + zh / 2, x + zw, y + zh / 2, P('#000000', 0.85, stroke=3, butt=True))
+            for xx in (x + 9, x + zw - 9):
+                c.drawCircle(xx, y + zh / 2, 5, P('#2C4047'))
+        text(c, unten_txt, Wd / 2, 74 + zh + 50, font('mono', 30), P(WHITE, 0.80), 'c', 8)
+    F = box(-Wd / 2, Wd / 2, -dp / 2, dp / 2, 24, 24 + Hh, '#1A4B55', layer=2)
+    for fc in F:
+        if fc['n'][2] > 0.9:
+            fc['decal'] = vorn(-Wd / 2, 24 + Hh, dp / 2, fn)
+    for sx in (-1, 1):
+        F += box(sx * (Wd / 2 - 60) - 34, sx * (Wd / 2 - 60) + 34, -dp / 2 - 14, dp / 2 + 14, 0, 24, OBJ_DARK, layer=2)
+    return F
+
+
+def lupe(c, x, y, r, inhalt=None, winkel=42.0):
+    """Lupe (Bildschirm-Koordinaten), Griff nach rechts unten. inhalt(c) zeichnet das Vergrößerte (Mitte = 0, 0; auf die Linse begrenzt)."""
+    gx, gy = cos(radians(winkel)), sin(radians(winkel))
+    c.drawCircle(x + 16, y + 22, r + 10, P('#000000', 0.24, blur=20))
+    c.drawLine(x + gx * (r + 30) + 14, y + gy * (r + 30) + 20, x + gx * (r + 200) + 14, y + gy * (r + 200) + 20, P('#000000', 0.22, stroke=44, blur=12))
+    c.drawLine(x + gx * (r + 6), y + gy * (r + 6), x + gx * (r + 200), y + gy * (r + 200), P(INK, 1.0, stroke=42))
+    c.drawLine(x + gx * (r + 6), y + gy * (r + 6), x + gx * (r + 44), y + gy * (r + 44), P(OBJ_GREY_D, 1.0, stroke=46, butt=True))
+    c.drawCircle(x, y, r, P('#FDFDFB'))
+    if inhalt:
+        pth = skia.Path(); pth.addCircle(x, y, r - 4)
+        c.save(); c.clipPath(pth, True); c.translate(x, y); inhalt(c); c.restore()
+    c.drawCircle(x, y, r, P(INK, 1.0, stroke=20)); c.drawCircle(x, y, r - 11, P(WHITE, 0.55, stroke=3))
+    c.drawArc(skia.Rect.MakeLTRB(x - r + 28, y - r + 28, x + r - 28, y + r - 28), 200, 46, False, P(WHITE, 0.80, stroke=9))
+
+
+def stempelgeraet(w=250, d=74):
+    """Handstempel: Korallen-Gummi unten, dunkler Sockel, Holzgriff. Steht um den Ursprung (Gummi-Unterseite = y 0)."""
+    F = box(-w / 2, w / 2, -d / 2, d / 2, 0, 8, ACC, layer=7)
+    F += box(-w / 2 - 6, w / 2 + 6, -d / 2 - 6, d / 2 + 6, 8, 52, OBJ_DARK, layer=7)
+    F += frustum(0, 0, 21, 15, 52, 140, HOLZ_D, n=20, layer=8)
+    F += sphere(0, 162, 0, 37, HOLZ, n=18, m=9, layer=8)
+    return F
+
+
+# ---------------------------------------------------------------- Kasse, Geschenk, Papierflieger
+def kasse(lade=0.0, anzeige='50,00 €', ok=False):
+    """Ladenkasse: dunkler Sockel mit Tasten, nach hinten geneigtes Display, Geldlade fährt mit lade 0..1 nach vorn heraus.
+    ok=True: Display zeigt grünes Häkchen + „EINGELÖST“."""
+    def tasten(c):
+        for i in range(4):
+            for j in range(3):
+                rrect(c, 34 + i * 50, 96 + j * 36, 38, 26, 6, P(ACC if (i, j) == (3, 2) else '#41545B'))
+    F = box(-130, 130, -110, 110, 0, 92, OBJ_DARK, layer=3)
+    for fc in F:
+        if fc['n'][1] > 0.9:
+            fc['decal'] = oben(-130, -110, 92, tasten)
+    def disp(c):
+        rrect(c, 10, 10, 220, 92, 10, P('#06181C'))
+        if ok:
+            pth = skia.Path(); pth.moveTo(34, 58); pth.lineTo(52, 76); pth.lineTo(84, 38)
+            c.drawPath(pth, P('#56E0A0', 1.0, stroke=11)); text(c, 'EINGELÖST', 98, 66, font('mono', 21), P('#9FE8C5'), 'l', 1.5)
+        else:
+            text(c, anzeige, 216, 78, font('cond', 62), P('#9FE8C5'), 'r', 1)
+    D = box(-120, 120, -9, 9, 0, 112, OBJ_GREY, layer=4)
+    for fc in D:
+        if fc['n'][2] > 0.9:
+            fc['decal'] = vorn(-120, 112, 9, disp)
+    F += xf(D, rot(rx=-20), (0, 88, -70))
+    out = 104 * clamp(lade)
+    if out > 2:
+        F += box(-116, 116, 110, 110 + out, 14, 22, '#C7CED5', layer=4)
+        if out > 40:
+            for i, x in enumerate((-78, -26, 26, 78)):
+                F += frustum(x, 110 + out - 34, 18, 18, 22, 30 + 4 * (i % 2), GOLD, n=16, layer=5, top_col='#F3CE5A')
+    F += box(-122, 122, 110 + out, 110 + out + 12, 8, 60, OBJ_CREAM, layer=6)
+    F += box(-26, 26, 110 + out + 12, 110 + out + 18, 30, 40, OBJ_DARK, layer=6)
+    return F
+
+
+def geschenk(w=150, d=120, h=110, col=OBJ_CREAM, band=ACC):
+    """Geschenk-Päckchen mit Band und Schleife."""
+    F = box(-w / 2, w / 2, -d / 2, d / 2, 0, h, col, layer=3)
+    F += box(-w / 2 - 1.5, w / 2 + 1.5, -15, 15, 0, h + 1.5, band, layer=4) + box(-15, 15, -d / 2 - 1.5, d / 2 + 1.5, 0, h + 2, band, layer=4)
+    F += sphere(-21, h + 17, 0, 19, band, n=12, m=6, layer=5) + sphere(21, h + 17, 0, 19, band, n=12, m=6, layer=5)
+    return F
+
+
+def papierflieger(col=WHITE):
+    """Papierflieger, Nase nach +x (mit setze(…, ry=…, rz=…) ausrichten)."""
+    nose, tl, tr, kc = (95.0, 14.0, 0.0), (-75.0, 30.0, -58.0), (-75.0, 30.0, 58.0), (-75.0, 20.0, 0.0)
+    def tri(a, b, c_, farbe):
+        a_, b_, c2 = np.array(a), np.array(b), np.array(c_); nn = np.cross(b_ - a_, c2 - a_); nn = nn / np.linalg.norm(nn)
+        return face([a, b, c_], nn if nn[1] > 0 else -nn, farbe, layer=8)
+    return [tri(nose, tl, kc, col), tri(nose, kc, tr, '#DCE3E8'), face([nose, kc, (-62.0, -18.0, 0.0)], [0, 0, 1.0], '#C3CDD4', layer=8)]
