@@ -239,6 +239,36 @@ def pb9_plus(key):
     S.makeImageSnapshot().save(OUT + 'pb_09' + key + '_plus.png', skia.kPNG)
 
 
+def pb9_handy(key, rot_mark='#FF4D4D'):
+    """Die ganze Geschichte in einem Bild: Frage fährt ein -> Presse stempelt den Fakt -> er landet geprüft auf dem Handy."""
+    f = F9[key]; N = 1080; S = skia.Surface(N, N); c = S.getCanvas()
+    grund(c, N, N, f['bg1'], f['bg2'], 540, 420, 780)
+    zahnrad(c, 96, 330, 168, '#ffffff', 0.13, z=11, rot=0.2); zahnrad(c, 800, 172, 80, '#ffffff', 0.13, z=8, rot=0.1)
+    zahnrad(c, 1000, 250, 120, '#ffffff', 0.13, z=10, rot=0.5)
+    c.drawRect(skia.Rect.MakeWH(N, N), rad(465, 580, 400, [C(f['glow'], 0.50), C(f['glow'], 0.0)]))
+    band(c, 62, 1018, 746, 108, f['belt'], f['top'], f['rolle'], f['nabe'], beine=(300, 780), beincol=f['bein'])
+    for i in range(3):                                                  # Fahrtstriche: die Frage fährt ein
+        c.drawLine(36 - i * 2, 606 + i * 44, 76 - i * 2, 606 + i * 44, P('#ffffff', 0.6, stroke=13))
+    presse(c, 445, 122, 360, 150, 336, f)
+    for (px, py, pr_) in ((246, 424, 32), (204, 394, 21), (172, 420, 13), (650, 424, 30), (690, 396, 19)):   # Dampf
+        c.drawCircle(px, py, pr_, P('#ffffff', 0.92))
+    kiste(c, 96, 582, 170, 170, 24, mix(f['kiste'], f['bg2'], 0.10), mix(f['ink'], f['bg2'], 0.25), mark='?')
+    kiste(c, 300, 462, 290, 290, 40, f['held'], f['hink'])
+    for ang in (200, 222, 244, -64, -42, -20):                          # Funken am Stempel
+        a_ = radians(ang); ox = 300 if ang > 100 else 630; oy = 424
+        c.drawLine(ox + cos(a_) * 24, oy + sin(a_) * 24, ox + cos(a_) * 62, oy + sin(a_) * 62, P(f['funke'] if ang % 4 else '#ffffff', 1.0, stroke=11))
+    for i in range(3):                                                  # weiter aufs Handy
+        x0 = 648 + i * 26; a_ = 0.45 + i * 0.25
+        ch = skia.Path(); ch.moveTo(x0, 596); ch.lineTo(x0 + 16, 618); ch.lineTo(x0, 640); c.drawPath(ch, P('#ffffff', a_, stroke=11))
+    c.save(); c.translate(856, 612); c.rotate(8)
+    handy(c, 226, 432, f['belt'], f['top'], '#FFFFFF', '#EAF2F8', rot_mark, rot_mark, f['ink'])
+    c.restore()
+    c.drawCircle(980, 410, 48, P('#000000', 0.28, blur=10)); c.drawCircle(976, 404, 44, P('#22C55E')); c.drawCircle(976, 404, 44, P('#ffffff', 1.0, stroke=7))   # geprüft
+    hk = skia.Path(); hk.moveTo(955, 406); hk.lineTo(970, 421); hk.lineTo(998, 389); c.drawPath(hk, P('#ffffff', 1.0, stroke=12))
+    stern(c, 250, 318, 28, f['funke']); stern(c, 690, 300, 32, '#ffffff'); stern(c, 742, 884, 22, '#ffffff')
+    S.makeImageSnapshot().save(OUT + 'pb_09' + key + '_handy.png', skia.kPNG)
+
+
 def pb14(key):
     f = F14[key]; N = 1080; S = skia.Surface(N, N); c = S.getCanvas()
     grund(c, N, N, f['bg1'], f['bg2'], 540, 420, 780)
@@ -276,7 +306,7 @@ def banner9(key):
         text(c, name, xm, 724 + 42, font('bold', 30), P(ink), 'c', 1.0)
         text(c, zeit, xm, 724 + 92, font('black', 46), P(ink), 'c')
     kiste(c, 2082, 834 - 84, 84, 84, 12, f['kiste'], f['ink'])
-    g = F14['b_graphit'] if key == 'b_graphit' else dict(body='#0B1D2E', rim='#35506b', s1='#FFFFFF', s2='#EAF2F8', mark='#FF4D4D' if key == 'c_gelb' else '#0A63C9', prog='#FF4D4D', ui='#0B1D2E')
+    g = F14['b_graphit'] if key == 'b_graphit' else dict(body='#0B1D2E', rim='#35506b', s1='#FFFFFF', s2='#EAF2F8', mark='#FF4D4D', prog='#FF4D4D', ui='#0B1D2E')
     c.save(); c.translate(2350, 720); c.rotate(8); handy(c, 174, 330, g['body'], g['rim'], g['s1'], g['s2'], g['mark'], g['prog'], g['ui'], icons=False); c.restore()
     stern(c, 2470, 590, 24, f['funke']); stern(c, 2232, 610, 16, '#ffffff')
     S.makeImageSnapshot().save(OUT + 'banner_09' + key + '.png', skia.kPNG)
@@ -327,7 +357,7 @@ def uebersicht():
 def vergleich(key='a_blau'):
     samp = skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear)
     N = 640; S = skia.Surface(2 * (N + 40) + 40, N + 190); c = S.getCanvas(); c.clear(C('#ffffff'))
-    for i, (fn, n) in enumerate((('pb_09' + key, 'ruhig'), ('pb_09' + key + '_plus', 'mit mehr Geschehen'))):
+    for i, (fn, n) in enumerate((('pb_09' + key + '_plus', 'bisher'), ('pb_09' + key + '_handy', 'neu: mit Handy'))):
         im = skia.Image.open(OUT + fn + '.png'); x = 40 + i * (N + 40); y = 20
         for (cx, cy, d) in ((x + N / 2, y + N / 2, N), (x + 56, y + N + 82, 112), (x + 160, y + N + 82, 56), (x + 226, y + N + 82, 36)):
             p = skia.Path(); p.addCircle(cx, cy, d / 2); c.save(); c.clipPath(p, doAntiAlias=True)
@@ -338,7 +368,7 @@ def vergleich(key='a_blau'):
 
 if __name__ == '__main__':
     for k in F9:
-        pb9(k); pb9_plus(k)
+        pb9(k); pb9_plus(k); pb9_handy(k)
     for k in F14:
         pb14(k)
     for k in ('a_blau', 'b_graphit'):
