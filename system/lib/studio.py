@@ -817,6 +817,9 @@ ZONES = [('oben', lambda l, t, r, b: t < 119), ('oben Mitte (Tabs)', lambda l, t
          ('rechts unten (Like/Kommentar/Teilen)', lambda l, t, r, b: r > 886 and b > 956 and t < 1543), ('unten', lambda l, t, r, b: b > 1543)]
 
 
+TEXTARTEN = ('zahl', 'zahl2', 'untertitel', 'label', 'blase', 'stempel', 'kopf', 'etikett', 'zeile', 'banner')
+
+
 def check(draw, step=0.1):
     """Prüft die flache Ebene (Kopfzeile, Zahlen, Etiketten, Banner, Stempel, Untertitel): Sperrzonen und Überlappungen; dazu Länge und erstes Bild."""
     global _REG
@@ -825,6 +828,10 @@ def check(draw, step=0.1):
     while t < T:
         _REG = []; draw(null, t); R = _REG; _REG = None
         for kind, txt, (l, tp, r, b) in R:
+            if kind in TEXTARTEN and (l < 0 or r > W or tp < 0 or b > H) and (kind, txt, 'rand') not in seen:
+                seen.add((kind, txt, 'rand')); probs.append(f'{t:5.2f} s  TEXT ABGESCHNITTEN (Bildrand): {kind} „{txt}“')
+            if kind in ('objekt', 'effekt'):
+                continue
             for zn, fn in ZONES:
                 if fn(l, tp, r, b) and (kind, txt, zn) not in seen:
                     seen.add((kind, txt, zn)); probs.append(f'{t:5.2f} s  SPERRZONE {zn}: {kind} „{txt}“  ({l:.0f},{tp:.0f})–({r:.0f},{b:.0f})')
@@ -833,7 +840,13 @@ def check(draw, step=0.1):
                 (k1, t1, a), (k2, t2, b_) = R[i], R[j]
                 ox = min(a[2], b_[2]) - max(a[0], b_[0]); oy = min(a[3], b_[3]) - max(a[1], b_[1])
                 if ox > 6 and oy > 6 and (k1, t1, k2, t2) not in seen:
-                    seen.add((k1, t1, k2, t2)); probs.append(f'{t:5.2f} s  ÜBERLAPPUNG: {k1} „{t1}“ × {k2} „{t2}“')
+                    seen.add((k1, t1, k2, t2))
+                    if k1 in TEXTARTEN and k2 in ('objekt', 'effekt'):             # später gezeichnet = liegt über dem Text
+                        probs.append(f'{t:5.2f} s  TEXT VERDECKT: {k2} „{t2}“ liegt über {k1} „{t1}“')
+                    elif k1 in ('objekt', 'effekt') or k2 in ('objekt', 'effekt'):
+                        pass                                                        # Text liegt über dem Objekt: lesbar
+                    else:
+                        probs.append(f'{t:5.2f} s  ÜBERLAPPUNG: {k1} „{t1}“ × {k2} „{t2}“')
         t += step
     if not 22 <= T <= 42:
         probs.append(f'Länge {T:.1f} s – erlaubt 22 bis 42 s (Ziel 28–36)')
@@ -1090,7 +1103,7 @@ def filmcheck(draw):
             probs.append(f'Einstellung {i + 1} hat keinen Effekt-Ton – jede Handlung bekommt ihren Ton (snd/rise/drop/pop)')
     null = skia.Surface(W // 4, H // 4).getCanvas(); t = 0.0; seen = set()
     while t < T:
-        _REG = []; draw(null, t); R = [r for r in _REG if r[0] not in ('kopf', 'untertitel')]; _REG = None
+        _REG = []; draw(null, t); R = [r for r in _REG if r[0] not in ('kopf', 'untertitel', 'objekt', 'effekt', 'label')]; _REG = None
         i = max(k for k, e in enumerate(liste) if t >= e.t0); wn = sum(len(r[1].split()) for r in R)
         if (len(R) > 3 or wn > 9) and i not in seen:
             seen.add(i); probs.append(f'Einstellung {i + 1} ({t:.1f} s): {len(R)} Textelemente / {wn} Wörter – höchstens 3 Elemente und 9 Wörter gleichzeitig')

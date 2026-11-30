@@ -136,6 +136,7 @@ def mono(c, s, x, y, size, col=PAPIER, a=1.0, align='c', track=2.0):
 # ---------------------------------------------------------------- Gegenstände (abstrahiert, ohne Marken)
 def fisch(c, x, y, s, t, rot=0.0, col=GELB, schwimm=1.0, blick=1, auge=True):
     """Goldfisch-Symbol: Körper als Tropfen, Schwanz schlägt, Lichtkante oben. Länge ≈ 300·s, schaut nach rechts (blick=-1 links)."""
+    obj('fisch', x - 180 * s, y - 100 * s, x + 180 * s, y + 100 * s)
     c.save(); c.translate(x, y); c.rotate(rot); c.scale(s * blick, s)
     sw = sin(t * 9) * 14 * schwimm
     tail = skia.Path(); tail.moveTo(-90, 0); tail.cubicTo(-130, -20 + sw * 0.3, -165, -70 + sw, -175, -62 + sw)
@@ -159,6 +160,7 @@ def fisch(c, x, y, s, t, rot=0.0, col=GELB, schwimm=1.0, blick=1, auge=True):
 
 def uhr(c, x, y, r, frac, col=GELB, ring=FLAECHE, ziffer=None, bogen=None, a=1.0):
     """Stoppuhr: frac = Anteil des Zeigers (0..1 = eine Runde). bogen = gefüllter Anteil in Signalfarbe."""
+    obj('uhr', x - r, y - r * 1.3, x + r, y + r)
     c.drawCircle(x + 8, y + 22, r, P('#000000', 0.5 * a, blur=26))
     c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(x - r * 0.18, y - r - r * 0.26, r * 0.36, r * 0.2), 8, 8), P(FLAECHE_L, a))
     c.drawCircle(x, y, r, P(ring, a))
@@ -178,6 +180,7 @@ def uhr(c, x, y, r, frac, col=GELB, ring=FLAECHE, ziffer=None, bogen=None, a=1.0
 
 def becken(c, x, y, w, h, wasser=0.82, t=0.0):
     """Aquarium als Schnittzeichnung: Glas mit Messakzent, Wasser mit Licht von oben."""
+    obj('becken', x, y, x + w, y + h)
     c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(x + 10, y + 30, w, h), 30, 30), P('#000000', 0.5, blur=30))
     wy = y + h * (1 - wasser)
     c.save(); c.clipRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(x, y, w, h), 30, 30), doAntiAlias=True)
@@ -208,6 +211,7 @@ def _poly(pts):
 
 def hebel(c, x, y, s, druck=0.0, col=GELB):
     """Hebel von oben ins Becken: Stange mit Drucktaste unten; druck 0..1 senkt die Taste."""
+    obj('hebel', x - 46 * s, y - 400 * s, x + 46 * s, y + 20 * s)
     c.save(); c.translate(x, y); c.scale(s, s)
     c.drawRect(skia.Rect.MakeXYWH(-14, -400, 28, 340 + 30 * druck), P(FLAECHE_L))
     c.drawRect(skia.Rect.MakeXYWH(-14, -400, 8, 340 + 30 * druck), P('#ffffff', 0.12))
@@ -224,6 +228,7 @@ def futter(c, x, y, n, k, t, col='#c9853a'):
 
 def tageskreis(c, x, y, r, fenster=1.0, zeiger=None, start=13.0, stunden=1.0):
     """24-h-Kreis; fenster 0..1 schließt alles außer dem gelben Zeitfenster (start, Länge stunden)."""
+    obj('tageskreis', x - r, y - r, x + r, y + r)
     c.drawCircle(x + 8, y + 22, r, P('#000000', 0.5, blur=26))
     c.drawCircle(x, y, r, P(FLAECHE))
     rr = skia.Rect.MakeLTRB(x - r * 0.84, y - r * 0.84, x + r * 0.84, y + r * 0.84)
@@ -249,6 +254,7 @@ LAB_WEG = [(1, 1), (1, 2), (1, 3), (1, 4), (1, 5), (2, 5), (3, 5), (3, 6), (3, 7
 def labyrinth(c, x, y, zelle, k, t):
     """Labyrinth von oben; k 0..1 zeichnet den Weg des Fischs bis zum Ziel."""
     n = len(LAB); w = n * zelle
+    obj('labyrinth', x - 30, y - 30, x + w + 30, y + w + 30)
     karte(c, x - 30, y - 30, w + 60, w + 60, FLAECHE, 30)
     for r, row in enumerate(LAB):
         for q, ch in enumerate(row):
@@ -337,6 +343,7 @@ def gedanke(c, x, y, r, inhalt, k=1.0, platzen=0.0):
     """Gedankenblase mit Inhalt; platzen 0..1 lässt sie zerplatzen (Inhalt weg)."""
     if k <= 0 or platzen >= 1:
         return
+    obj('gedanke', x - r * 1.5, y - r * 1.4, x + r * 1.5, y + r * 1.4)
     sc = lerp(0.6, 1.0, back(clamp(k), 1.5)) * (1 + 0.25 * platzen); a = 1 - platzen
     c.save(); c.translate(x, y); c.scale(sc, sc)
     for (dx, dy, rr) in ((-r * 0.9, r * 1.15, r * 0.12), (-r * 0.6, r * 0.9, r * 0.18)):
@@ -356,6 +363,7 @@ def burst(c, t, t0, x, y, col=GELB, n=14, r0=40, r1=230, dur=0.45, dicke=10, sou
     if not (t0 <= t < t0 + dur):
         return
     k = (t - t0) / dur; e = eo3(k); a = 1 - k
+    obj('einschlag', x - r1 * 1.15, y - r1 * 1.15, x + r1 * 1.15, y + r1 * 1.15, 'effekt')
     for i in range(n):
         ang = radians(i * 360 / n + 9)
         ra, rb = lerp(r0, r1, e * 0.7), lerp(r0, r1, e)
@@ -383,12 +391,14 @@ def symbol(c, ch, x, y, size, t0, t, col=GELB, sound='pop'):
     if k >= 1:
         return
     sc = back(clamp(k * 4), 1.8); a = 1 - clamp((k - 0.6) / 0.4)
+    obj('symbol ' + ch, x - size * 0.4, y - k * 90 - size * 0.5, x + size * 0.4, y - k * 90 + size * 0.5)
     c.save(); c.translate(x, y - k * 90); c.scale(sc, sc)
     text(c, ch, 0, size * 0.36, font('black', size), P(col, a), 'c')
     c.restore()
 
 
 def herz(c, x, y, r, col=ROT, a=1.0):
+    obj('herz', x - r * 1.6, y - r * 1.4, x + r * 1.6, y + r)
     p = skia.Path(); p.moveTo(x, y + r * 0.9)
     p.cubicTo(x - r * 1.6, y - r * 0.2, x - r * 0.7, y - r * 1.4, x, y - r * 0.5)
     p.cubicTo(x + r * 0.7, y - r * 1.4, x + r * 1.6, y - r * 0.2, x, y + r * 0.9); p.close()
@@ -404,3 +414,16 @@ def hook(c, zeilen, k=1.0, y=470, size=118, akzent=None):
         f = font('black', size); w = f.measureText(z)
         sz = size * min(1.0, 830 / w) if w > 830 else size
         titel(c, z, 470, y + i * sz * 1.02, sz, k=kk, col=GELB if akzent and akzent in z else PAPIER, maxw=830)
+
+
+# ---------------------------------------------------------------- Textschutz: Objekte und Beschriftungen anmelden (check prüft: nichts liegt ÜBER einem Text)
+def obj(name, l, t, r, b, art='objekt'):
+    S._reg(art, name, l, t, r, b)
+
+
+def label(c, s, x, y, size, col=PAPIER, a=1.0, align='c', fnt='mono', track=2.0):
+    """Beschriftung im Bild (auf Karten, Kacheln, Achsen) – wird angemeldet, damit nichts darüber gezeichnet wird."""
+    f = font(fnt, size); w = f.measureText(s) + track * max(0, len(s) - 1)
+    text(c, s, x, y, f, P(col, a), align, track)
+    x0 = x - w / 2 if align == 'c' else (x - w if align == 'r' else x)
+    S._reg('label', s, x0, y - size * 0.78, x0 + w, y + size * 0.2)
