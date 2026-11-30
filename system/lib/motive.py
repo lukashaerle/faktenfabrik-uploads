@@ -687,3 +687,60 @@ def vesicles(c, x, y, n, T, spread=260, col=None, a=255):
         c.drawCircle(bx, by, rad + 5, P(INK, a))
         c.drawCircle(bx, by, rad, P(mixc(col, WHITE, 0.35), a))
         c.drawCircle(bx - rad * 0.35, by - rad * 0.35, rad * 0.28, P(WHITE, a))
+
+
+# ---------------------------------------------------------------- Geschenk / Paket / Kassenbon (aus „Kleingedruckt #5: Umtausch“, 30.11.)
+def gift(c, x, y, s=1.0, col=None, ribbon=YEL, lid=0.0, rot=0.0):
+    """Geschenk mit Schleife. lid 0..1 = Deckel hebt sich (öffnen); col Standard = Serienfarbe K.SF."""
+    col = col or K.SF
+    c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s)
+    C.box(c, -150, -70, 300, 230, col, r=22)
+    C.box(c, -26, -70, 52, 230, ribbon, r=6, out=7, shadow=0)
+    ly = -70 - 120 * clamp(lid)
+    c.save(); c.translate(0, ly); c.rotate(-14 * clamp(lid))
+    C.box(c, -172, -66, 344, 76, mixc(col, WHITE, 0.15), r=18)
+    C.box(c, -26, -66, 52, 76, ribbon, r=6, out=7, shadow=0)
+    for sx in (-1, 1):
+        p = skia.Path(); p.moveTo(0, -64); p.cubicTo(sx * 40, -150, sx * 120, -120, sx * 74, -70); p.cubicTo(sx * 50, -50, sx * 20, -60, 0, -64); p.close()
+        C.path(c, p, ribbon, out=8, shadow=0)
+    C.circle(c, 0, -66, 22, ribbon, out=8, shadow=0)
+    c.restore()
+    c.restore()
+
+
+def parcel(c, x, y, s=1.0, rot=0.0, label=''):
+    """Versand-Paket (Karton mit Klebeband und Adress-Etikett)."""
+    c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s)
+    C.box(c, -170, -130, 340, 260, '#d9a066', r=16)
+    c.drawRect(skia.Rect.MakeXYWH(-28, -128, 56, 256), P('#f2d39a'))
+    c.drawLine(-28, -128, -28, 128, P(INK, stroke=6)); c.drawLine(28, -128, 28, 128, P(INK, stroke=6))
+    C.box(c, 46, 20, 104, 76, WHITE, r=10, out=6, shadow=0)
+    for k in range(3):
+        c.drawLine(62, 40 + k * 18, 134 - (20 if k == 2 else 0), 40 + k * 18, P(GREY, stroke=7))
+    if label:
+        C.text(c, label, -100, -60, 44, INK, maxw=120)
+    c.restore()
+
+
+def receipt(c, x, y, s=1.0, title='KASSENBON', hl=None, hl_text='', lines=6, rot=0.0, w=330, h=560):
+    """Kassenbon: weißer Streifen mit Zackenkante unten; Zeile hl gelb markiert (mit Wort)."""
+    c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s)
+    p = skia.Path(); p.moveTo(-w / 2, -h / 2); p.lineTo(w / 2, -h / 2); p.lineTo(w / 2, h / 2)
+    n = 8
+    for k in range(n):
+        x1 = w / 2 - (k + 0.5) * w / n; x2 = w / 2 - (k + 1) * w / n
+        p.lineTo(x1, h / 2 - 26); p.lineTo(x2, h / 2)
+    p.close()
+    C.path(c, p, WHITE)
+    C.text(c, title, 0, -h / 2 + 70, 42, INK, maxw=w - 50)
+    c.drawLine(-w / 2 + 30, -h / 2 + 98, w / 2 - 30, -h / 2 + 98, P(INK, stroke=5))
+    gap = (h - 210) / lines
+    for k in range(lines):
+        ly = -h / 2 + 140 + k * gap
+        if hl is not None and k == hl:
+            C.box(c, -w / 2 + 18, ly - 32, w - 36, 64, YEL, r=14, out=7, shadow=0)
+            if hl_text:
+                C.text(c, hl_text, 0, ly + 15, 40, INK, maxw=w - 60)
+        else:
+            c.drawLine(-w / 2 + 34, ly, w / 2 - 34 - (70 if k % 2 else 0), ly, P(GREY, stroke=13))
+    c.restore()
