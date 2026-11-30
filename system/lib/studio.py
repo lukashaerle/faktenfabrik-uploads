@@ -377,6 +377,7 @@ def _groups():
     if _GR is None:
         ws = _load(); _GR = []
         ln = lambda g: len(' '.join(x['text'] for x in g))
+        GW, GZ = (2, 16) if CAP_STIL[0] == 'graphit' else (3, 24)      # Stil A: höchstens 2 Wörter / 16 Zeichen (CapCut-Art)
         for p in range(1, len(_PI) + 1):
             a, b = _prange(p); clauses, cur = [], []
             for i in range(a, b):
@@ -390,21 +391,21 @@ def _groups():
             for ci, cl in enumerate(clauses):
                 gs, g = [], []
                 for w in cl:                                             # gierig: bis 3 Wörter / 24 Zeichen
-                    if g and (len(g) >= 3 or ln(g + [w]) > 24):
+                    if g and (len(g) >= GW or ln(g + [w]) > GZ):
                         gs.append(g); g = []
                     g.append(w)
                 if g:
                     gs.append(g)
-                if len(gs) >= 2 and len(gs[-1]) == 1 and len(gs[-2]) == 3 and ln([gs[-2][-1]] + gs[-1]) <= 24:
+                if GW == 3 and len(gs) >= 2 and len(gs[-1]) == 1 and len(gs[-2]) == 3 and ln([gs[-2][-1]] + gs[-1]) <= 24:
                     gs[-1] = [gs[-2].pop()] + gs[-1]                     # 3+1 -> 2+2
                 G.append(gs)
             flat = []
             for ci, gs in enumerate(G):                                  # Ein-Wort-Teilsätze („Also:“, „denn:“) anhängen
                 if len(gs) == 1 and len(gs[0]) == 1:
                     nxt = G[ci + 1] if ci + 1 < len(G) else None
-                    if nxt and len(nxt[0]) <= 2 and ln(gs[0] + nxt[0]) <= 24:
+                    if nxt and len(nxt[0]) <= GW - 1 and ln(gs[0] + nxt[0]) <= GZ:
                         nxt[0] = gs[0] + nxt[0]; continue
-                    if flat and len(flat[-1]) <= 2 and ln(flat[-1] + gs[0]) <= 24:
+                    if flat and len(flat[-1]) <= GW - 1 and ln(flat[-1] + gs[0]) <= GZ:
                         flat[-1] = flat[-1] + gs[0]; continue
                 flat += gs
             _GR += flat
@@ -428,16 +429,30 @@ def captions(c, t):
         if tot > mx:
             size = size * mx / tot; f = font('bold', size); tot = float(mx)
         sp = f.measureText(' '); a_in = eo3(pr(t, t0, 0.14)); y = CAP_Y + (1 - a_in) * 14; x = CAP_X[0] - tot / 2
-        if CAP_STIL[0] == 'graphit':                                      # Stil A: dunkler Streifen, Wörter weiß, aktives Wort gelb
-            hh = size * 0.74
-            rrect(c, x - 26, y - hh - 20, tot + 52, hh + 40, 12, P('#0B0D11', 0.78 * a_in))
-            _reg('untertitel', ' '.join(ws), x - 26, y - hh - 20, x + tot + 26, y + 20)
+        if CAP_STIL[0] == 'graphit':                                      # Stil A (CapCut-Art): 1–2 Wörter, groß, jedes Wort ploppt rein
+            size = 96; f = font('black', size); sp = f.measureText(' ')
+            tot = sum(f.measureText(s) for s in ws) + sp * (len(ws) - 1)
+            if tot > 700:
+                size = size * 700 / tot; f = font('black', size); sp = f.measureText(' '); tot = 700.0
+            x = CAP_X[0] - tot / 2; y = CAP_Y
+            _reg('untertitel', ' '.join(ws), x - 10, y - size * 0.8, x + tot + 10, y + 16)
             akt = None
             for i_, w in enumerate(g):
                 if t >= w['start'] - 0.03:
                     akt = i_
             for i_, (s, w) in enumerate(zip(ws, g)):
-                c.drawString(s, x, y, f, P('#FFD33D' if i_ == akt else '#F5F2E9', a_in)); x += f.measureText(s) + sp
+                ws_ = f.measureText(s)
+                ta = w['start'] - 0.05
+                if t < ta:                                                    # Wort noch nicht gesprochen: unsichtbar
+                    x += ws_ + sp; continue
+                kk = clamp((t - ta) / 0.12); sc = 0.7 + 0.3 * back(kk, 2.2); a = eo3(kk)
+                c.save(); c.translate(x + ws_ / 2, y - size * 0.3); c.scale(sc, sc); c.translate(-(x + ws_ / 2), -(y - size * 0.3))
+                o = skia.Paint(AntiAlias=True, Style=skia.Paint.kStroke_Style, StrokeWidth=size * 0.16, StrokeJoin=skia.Paint.kRound_Join, Color=C('#0B0D11', a))
+                c.drawString(s, x + 4, y + 8, f, P('#000000', 0.55 * a, blur=10))
+                c.drawString(s, x, y, f, o)
+                c.drawString(s, x, y, f, P('#FFD33D' if i_ == akt else '#F5F2E9', a))
+                c.restore()
+                x += ws_ + sp
             continue
         hh = size * 0.74
         hell = CAP_STIL[0] == 'hell'

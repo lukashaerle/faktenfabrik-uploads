@@ -21,6 +21,7 @@ from studio import C, P, lin, rad, mix, font, text, rrect, clamp, lerp, pr, eo3,
 
 GRAPHIT, FLAECHE, PAPIER, GELB, ROT, CYAN = '#111318', '#1B2028', '#F5F2E9', '#FFD33D', '#FF5C4D', '#71D6D1'
 FLAECHE_L = '#262C36'
+_BG = [GRAPHIT]
 
 
 def setup():
@@ -30,10 +31,26 @@ def setup():
 
 
 # ---------------------------------------------------------------- Grund, Korn, Kamera
-def grund(c, t, licht=(300, 520), raster=True, dx=0.0, dy=0.0, warm=False):
-    c.drawRect(skia.Rect.MakeLTRB(-400, -400, W + 400, H + 400), P(GRAPHIT))
+# Szenen-Töne: jede Art von Szene hat ihren eigenen Grundton (Wiedererkennung + Abwechslung), Licht in derselben Farbfamilie
+TOENE = {
+    None:      (GRAPHIT, '#3a4250'),
+    'urteil':  ('#1d1214', '#5a2a2c'),      # Mythos/Fakt, Stempel, Warnung
+    'wasser':  ('#0c1a1f', '#1f5560'),      # Becken, Natur, Körper
+    'zeit':    ('#17150c', '#5a4a1c'),      # Uhr, Kalender, Fristen
+    'beleg':   ('#101521', '#2c3d64'),      # Studie, Gesetz, Quelle
+    'geld':    ('#0e1812', '#24543a'),      # Preise, Kosten, Sparen
+    'du':      ('#1a1222', '#4a2f66'),      # Mitmachen, Kommentare, Teilen
+}
+
+
+def grund(c, t, licht=(300, 520), raster=True, dx=0.0, dy=0.0, warm=False, ton=None):
+    bg, li = TOENE.get(ton, TOENE[None])
+    if warm and ton is None:
+        li = '#4a3a2a'
+    _BG[0] = bg
+    c.drawRect(skia.Rect.MakeLTRB(-400, -400, W + 400, H + 400), P(bg))
     c.drawRect(skia.Rect.MakeLTRB(-400, -400, W + 400, H + 400),
-               rad(licht[0], licht[1], 1300, [C('#3a4250' if not warm else '#4a3a2a', 0.55), C(GRAPHIT, 0.0)]))
+               rad(licht[0], licht[1], 1300, [C(li, 0.6), C(bg, 0.0)]))
     if raster:                                                       # feines Punktraster (Hintergrundebene, bewegt sich langsamer = Tiefe)
         p = P(PAPIER, 0.06)
         ox, oy = (dx * 0.4) % 60, (dy * 0.4) % 60
@@ -57,7 +74,7 @@ def korn(c, t, a=0.07):
     c.drawImageRect(img, skia.Rect.MakeWH(W, H), skia.SamplingOptions(skia.FilterMode.kNearest), p)
 
 
-def push(c, s, cx=540, cy=900, amt=0.06, dur=0.8, drift=0.012):
+def push(c, s, cx=540, cy=900, amt=0.06, dur=0.8, drift=0.045):
     """Gezielter Push-in: amt (4–8 %) über dur Sekunden ab Schnitt, danach nur noch ein Hauch Drift. Mit ende() zurücknehmen."""
     z = 1.0 + amt * eio(pr(s.t, s.t0, dur)) + drift * s.k
     c.save(); c.translate(cx, cy); c.scale(z, z); c.translate(-cx, -cy)
@@ -68,7 +85,8 @@ def ende(c, s, korn_a=0.07):
     c.restore()
     c.drawRect(skia.Rect.MakeWH(W, H), rad(W / 2, H * 0.48, H * 0.8, [C('#000000', 0.0), C('#000000', 0.0), C('#05060a', 0.55)], [0, 0.55, 1]))
     korn(c, s.t, korn_a)
-    c.drawRect(skia.Rect.MakeWH(W, 350), lin(0, 150, 0, 350, [C(GRAPHIT, 0.92), C(GRAPHIT, 0.0)]))
+    c.drawRect(skia.Rect.MakeWH(W, 350), lin(0, 150, 0, 350, [C(_BG[0], 0.92), C(_BG[0], 0.0)]))
+    S._GRUNDFARBE[0] = _BG[0]
 
 
 # ---------------------------------------------------------------- Karten und Text
@@ -329,3 +347,60 @@ def gedanke(c, x, y, r, inhalt, k=1.0, platzen=0.0):
     if platzen < 0.3:
         inhalt(c)
     c.restore()
+
+
+def burst(c, t, t0, x, y, col=GELB, n=14, r0=40, r1=230, dur=0.45, dicke=10, sound=None, gain=0.6):
+    """Einschlag-Strahlen + Funken, die von (x, y) wegfliegen (Treffer, Stempel, Zahl rastet ein)."""
+    if sound:
+        snd(t0, sound, gain)
+    if not (t0 <= t < t0 + dur):
+        return
+    k = (t - t0) / dur; e = eo3(k); a = 1 - k
+    for i in range(n):
+        ang = radians(i * 360 / n + 9)
+        ra, rb = lerp(r0, r1, e * 0.7), lerp(r0, r1, e)
+        c.drawLine(x + cos(ang) * ra, y + sin(ang) * ra, x + cos(ang) * rb, y + sin(ang) * rb, P(col, a, stroke=dicke * (1 - k * 0.6)))
+        c.drawCircle(x + cos(ang + 0.2) * rb * 1.15, y + sin(ang + 0.2) * rb * 1.15, dicke * 0.5 * a, P(PAPIER, a))
+
+
+def schreck(c, t, x, y, k, col=PAPIER):
+    """Schrecklinien über einem Kopf/Fisch (k 0..1 Einblendung)."""
+    if k <= 0:
+        return
+    a = clamp(k * 2); w = 1 + 0.08 * sin(t * 30)
+    for i, ang in enumerate((-50, -20, 10, 40)):
+        r0, r1 = 40 * w, 90 * w
+        c.drawLine(x + sin(radians(ang)) * r0, y - cos(radians(ang)) * r0, x + sin(radians(ang)) * r1, y - cos(radians(ang)) * r1, P(col, a, stroke=8))
+
+
+def symbol(c, ch, x, y, size, t0, t, col=GELB, sound='pop'):
+    """Ein Zeichen (? ! ♥ ✓) ploppt auf, schwebt hoch und verblasst (1,2 s)."""
+    if t < t0:
+        return
+    if sound:
+        snd(t0, sound, 0.35)
+    k = (t - t0) / 1.2
+    if k >= 1:
+        return
+    sc = back(clamp(k * 4), 1.8); a = 1 - clamp((k - 0.6) / 0.4)
+    c.save(); c.translate(x, y - k * 90); c.scale(sc, sc)
+    text(c, ch, 0, size * 0.36, font('black', size), P(col, a), 'c')
+    c.restore()
+
+
+def herz(c, x, y, r, col=ROT, a=1.0):
+    p = skia.Path(); p.moveTo(x, y + r * 0.9)
+    p.cubicTo(x - r * 1.6, y - r * 0.2, x - r * 0.7, y - r * 1.4, x, y - r * 0.5)
+    p.cubicTo(x + r * 0.7, y - r * 1.4, x + r * 1.6, y - r * 0.2, x, y + r * 0.9); p.close()
+    c.drawPath(p, P(col, a))
+
+
+def hook(c, zeilen, k=1.0, y=470, size=118, akzent=None):
+    """Startbild-Aussage über die ganze Breite (max. 2 Zeilen, max. 6 Wörter). akzent = Wort, das gelb wird."""
+    for i, z in enumerate(zeilen):
+        kk = clamp(k * 1.4 - i * 0.25)
+        if kk <= 0:
+            continue
+        f = font('black', size); w = f.measureText(z)
+        sz = size * min(1.0, 830 / w) if w > 830 else size
+        titel(c, z, 470, y + i * sz * 1.02, sz, k=kk, col=GELB if akzent and akzent in z else PAPIER, maxw=830)
