@@ -68,7 +68,8 @@ _GRUNDFARBE = [None]            # Farbe des Vollbild-Grunds der laufenden Einste
 _GRUND = ['hell']               # Grundton der laufenden Einstellung ('hell' | 'dunkel') – danach richtet sich die Schriftfarbe
 CAP_STIL = ['dunkel']
 CHIP = ['#EC4B31', '#FFFFFF']   # Reihen-Chip: Hintergrund, Schrift (Stil A: Gelb/Graphit)
-CAP_X = [540]                  # Mitte der Untertitel (Stil A: 440, Breite höchstens 680 -> x 100–780)           # Untertitel-Pille: 'dunkel' (alter Look auf Papier) | 'hell' (Film-Modus: weiße Pille auf jedem Grund)
+CAP_X = [540]
+LOGO = [False]                 # Stil A: Marken-Logo (gelbe !-Kiste) in der Kopfzeile                  # Mitte der Untertitel (Stil A: 440, Breite höchstens 680 -> x 100–780)           # Untertitel-Pille: 'dunkel' (alter Look auf Papier) | 'hell' (Film-Modus: weiße Pille auf jedem Grund)
 
 
 def lum(h):
@@ -270,7 +271,13 @@ def chip(c, s, x, y, f, fg, bg, padx=18, pady=10, r=8, align='l', track=3.0, str
 
 def header(c, serie=None, folge=None):
     """Kopfzeile: Kanalname links, Reihe als Chip + Folgennummer rechts (die Reihe wird NICHT gesprochen)."""
-    text(c, 'FAKTENFABRIK', 84, 268, font('mono', 25), P(fgc()), 'l', 7)
+    if LOGO[0]:                                                       # Marke wie im Profilbild: gelbe Kiste mit „!“ + Schriftzug
+        rrect(c, 84 + 4, 236 + 5, 40, 40, 8, P('#000000', 0.35)); rrect(c, 84, 236, 40, 40, 8, P('#FFD33D'))
+        c.drawRect(skia.Rect.MakeXYWH(84, 236, 40, 4), P('#ffffff', 0.5))
+        text(c, '!', 104, 270, font('black', 34), P('#111318'), 'c')
+        text(c, 'FAKTENFABRIK', 138, 268, font('mono', 25), P(fgc()), 'l', 7)
+    else:
+        text(c, 'FAKTENFABRIK', 84, 268, font('mono', 25), P(fgc()), 'l', 7)
     if serie:
         nm = SERIEN.get(serie, str(serie).upper()); x = 996
         if folge is not None:

@@ -32,6 +32,7 @@ Baukasten: `lib/beweis.py` (als `B`) + Film-Modus in `lib/studio.py` (`E(...)`, 
 6. Befehle: `python3 episode.py timing` → `python3 ../lib/hookcheck.py` (bis HOOKCHECK OK) → `python3 episode.py check` (bis STUDIOCHECK OK und FILMCHECK OK – meldet TEXT VERDECKT / ABGESCHNITTEN / SPERRZONE / Tempo / Ton / Loop) → `python3 episode.py vorschau` (vorschau.png ansehen!) → `python3 episode.py big <sek> <sek> …` an den 3–4 vollsten Momenten ansehen und Fehler beheben → `python3 episode.py render <Kurzname>` (4K-Master `FAKTENFABRIK_<Name>.mp4` + `FAKTENFABRIK_<Name>_IG.mp4` in Full HD, ca. 10–15 min; nur EIN Render gleichzeitig) → `python3 episode.py thumb` (thumb.png = Bild 0).
 7. Rechte-Check (9c), Übergabe (10), Entwurf (11), Ok, Instagram, Log wie bisher. Caption Zeile 1 = „<Reihe> #<folge>: <Hook-Satz>“. themen_log: `"look": "stil_a"`, `"stil": "v3"`, `"vorspann": false`.
 8. In der Freigabe-Nachricht an Lukas zusätzlich `vorschau.png` schicken.
+9. **Marke wie im Profilbild (Lukas 30.11.: „damit das matcht“):** Die Kopfzeile trägt automatisch das Logo (gelbe Kiste mit „!“). Die Einstellung mit der Bitte (Teilen oder Kommentar) läuft im Profilbild-Blau (`ton='marke'`). Bei Teilen-Bitten dort das Fließband aus Profilbild und Banner zeigen: `B.fliessband(c, s.t, y=1120, k=pr(s.t, s.t0, 0.6), fakt='<max. 6 Zeichen>')` – Kiste „?“ fährt ein, gelbe Fakt-Kiste, Handy mit rotem „!“ (Vorlage `episode_a_gutschein.py`, e12).
 
 ## SERIEN (seit 26.11.2026 · gilt VOR allen anderen Regeln zu Thema, Hook und Aufbau)
 

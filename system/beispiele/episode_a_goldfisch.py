@@ -267,7 +267,7 @@ def e12(s):
 # ---------------------------------------------------------------- 13 + 14: Mitmachen in den Kommentaren
 def e13(s):
     c = s.c
-    B.grund(c, s.t, ton='du', licht=(540, 900)); B.push(c, s, 470, 1000, 0.05, 0.8)
+    B.grund(c, s.t, ton='marke', licht=(540, 900)); B.push(c, s, 470, 1000, 0.05, 0.8)
     B.karte(c, 90, 840, 760, 150, FLAECHE, 75)
     msg = 'Wer vergisst mehr …'
     n = int(clamp((s.t - s.t0 - 0.2) / 1.0) * len(msg))

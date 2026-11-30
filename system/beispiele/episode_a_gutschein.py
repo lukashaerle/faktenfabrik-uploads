@@ -177,19 +177,15 @@ def e11(s):
     B.titel(c, 'SO GEHT\'S', 470, 470, 130, k=pop(s.t, s.t0 + 0.05, 0.3, None))
 
 
-# ---------------------------------------------------------------- 12: teilen – die Gutschein-Schublade
+# ---------------------------------------------------------------- 12: teilen – Fließband wie im Profilbild (Marke)
 def e12(s):
     c = s.c
-    B.grund(c, s.t, ton='du', licht=(470, 900)); B.push(c, s, 470, 950)
-    rrect(c, 110, 1060, 720, 260, 26, P('#5a3d2b')); rrect(c, 110, 1060, 720, 40, 20, P('#7a5640'))
-    for i, (dx, rot_, col) in enumerate(((180, -12, '#C8372D'), (380, 6, '#2f7a63'), (560, -4, '#3d6ea8'))):
-        kk = pr(s.t, s.t0 + 0.15 + i * 0.25, 0.4)
-        c.save(); c.translate(110 + dx + 80, 1060 - 120 * eo3(kk)); c.rotate(rot_); rrect(c, -90, -55, 180, 110, 14, P(col)); c.restore()
-        snd(s.t0 + 0.15 + i * 0.25, 'pop', 0.4)
-    B.obj('schublade', 110, 880, 830, 1320)
-    B.handy_teilen(c, 470 + 18 * sin(s.t * 3), 720 - 12 * abs(sin(s.t * 4)), 0.7, s.t)
+    B.grund(c, s.t, ton='marke', licht=(470, 900)); B.push(c, s, 470, 950)
+    B.fliessband(c, s.t, y=1120, k=pr(s.t, s.t0, 0.6), fakt='3 J.')
+    snd(s.t0 + 0.1, 'whoosh', 0.6); snd(s.t0 + 0.7, 'pop', 0.5)
     B.ende(c, s)
     B.titel(c, 'SCHICK DAS', 470, 470, 120, k=pop(s.t, s.t0 + 0.05, 0.3, None), col=GELB)
+    B.titel(c, 'AN DEN GUTSCHEIN-SAMMLER', 470, 600, 64, k=pop(s.t, s.t0 + 0.3, 0.3, None))
 
 
 FILM = [
@@ -204,7 +200,7 @@ FILM = [
     E(e09, 'So', 7, groesse='nah', ort='Urteil', verb='Stempel UNWIRKSAM knallt', text='OFT UNWIRKSAM', ton='hit', bild=0.85),
     E(e10, 'dann', 7, groesse='halbnah', ort='Gesetz', verb='§ 195 BGB fliegt rein, Stempel GILT', text='3 JAHRE ZÄHLEN', ton='hit', bild=0.8),
     E(e11, 'Also', 8, groesse='totale', ort='Checkliste', verb='Drei Schritte mit Haken', text='SO GEHT\'S', ton='tick × 3', bild=0.85),
-    E(e12, 'Schick', 9, groesse='halbnah', ort='Schublade', verb='Gutscheine springen aus der Schublade, Teilen-Handy', text='SCHICK DAS', ton='pop × 3', bild=0.8),
+    E(e12, 'Schick', 9, groesse='halbnah', ort='Fließband (Marke)', verb='Fließband wie im Profilbild: ? fährt ein, Fakt-Kiste, Handy', text='SCHICK DAS', ton='whoosh · pop', bild=0.8),
     E(e13, 'Und', 10, groesse='halbnah', ort='Gutschein', verb='zurück zum Startbild (Loop)', text='DEIN GUTSCHEIN VON 2023?', ton='swipe'),
 ]
 

@@ -184,7 +184,7 @@ def e09c(s):
 # ---------------------------------------------------------------- 10: Kommentar-Bitte
 def e10(s):
     c = s.c
-    B.grund(c, s.t, ton='du', licht=(470, 900)); B.push(c, s, 470, 950)
+    B.grund(c, s.t, ton='marke', licht=(470, 900)); B.push(c, s, 470, 950)
     B.karte(c, 90, 840, 760, 150, FLAECHE, 75)
     msg = 'Ich bin 3× gestolpert …'
     n = int(clamp((s.t - s.t0 - 0.2) / 1.2) * len(msg))

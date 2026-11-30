@@ -28,6 +28,7 @@ def setup():
     S._GRUND[0] = 'dunkel'; S._GRUNDFARBE[0] = GRAPHIT
     S.CAP_STIL[0] = 'graphit'; S.CAP_X[0] = 440
     S.CHIP[0], S.CHIP[1] = GELB, GRAPHIT
+    S.LOGO[0] = True
 
 
 # ---------------------------------------------------------------- Grund, Korn, Kamera
@@ -39,7 +40,8 @@ TOENE = {
     'zeit':    ('#17150c', '#5a4a1c'),      # Uhr, Kalender, Fristen
     'beleg':   ('#101521', '#2c3d64'),      # Studie, Gesetz, Quelle
     'geld':    ('#0e1812', '#24543a'),      # Preise, Kosten, Sparen
-    'du':      ('#1a1222', '#4a2f66'),      # Mitmachen, Kommentare, Teilen
+    'du':      ('#1a1222', '#4a2f66'),      # Mitmachen, Kommentare
+    'marke':   ('#0A2F5C', '#1E8FE0'),      # Profilbild-Blau: Teilen, Fließband, Abschluss vor dem Loop
 }
 
 
@@ -516,3 +518,30 @@ def handy_teilen(c, x, y, s, t, k=1.0):
     c.drawPath(p, P(GELB))
     c.restore()
     obj('handy', x - 110 * s, y - 200 * s, x + 110 * s, y + 200 * s)
+
+
+# ---------------------------------------------------------------- Marke (wie Profilbild und Banner): Fließband „aus ? wird !“
+def fliessband(c, t, y=1080, k=1.0, x0=40, x1=900, fakt=None, handy=True):
+    """Fließband aus dem Profilbild: Kiste „?“ fährt ein, gelbe Kiste „!“ in der Mitte, rechts das Handy mit rotem „!“.
+    fakt = kurzer Text auf der gelben Kiste statt „!“ (max. 6 Zeichen). k 0..1 = Einfahren."""
+    obj('fliessband', x0, y - 330, x1, y + 120)
+    hb = 70
+    rrect(c, x0 + 6, y + 12, x1 - x0, hb, hb / 2, P('#000000', 0.35, blur=14))
+    rrect(c, x0, y, x1 - x0, hb, hb / 2, P('#0B1D2E')); c.drawRect(skia.Rect.MakeXYWH(x0 + hb / 2, y, x1 - x0 - hb, 12), P('#35506b'))
+    n = int((x1 - x0 - hb) / 90); off = (t * 120) % ((x1 - x0 - hb) / n)
+    for i in range(n + 1):
+        cx = x0 + hb / 2 + i * (x1 - x0 - hb) / n
+        c.drawCircle(cx, y + hb * 0.6, hb * 0.26, P('#6f879f')); c.drawCircle(cx + 6 * sin(t * 8 + i), y + hb * 0.6, hb * 0.08, P('#0B1D2E'))
+    sh = 160 * eo3(clamp(k))
+    def box(x, w, col, ink, ch):
+        rrect(c, x + 8, y - w + 10, w, w, w * 0.13, P('#000000', 0.3, blur=10))
+        rrect(c, x, y - w, w, w, w * 0.13, P(col)); c.drawRect(skia.Rect.MakeXYWH(x + w * 0.1, y - w, w * 0.8, w * 0.05), P('#ffffff', 0.45))
+        fs = w * (0.7 if len(ch) == 1 else min(0.36, 1.6 / max(1, len(ch))))
+        text(c, ch, x + w / 2, y - w / 2 + fs * 0.36, font('black', fs), P(ink), 'c')
+    box(x0 + 30 - (160 - sh), 150, '#E9EEF5', '#0B1D2E', '?')
+    box(x0 + 260, 230, GELB, GRAPHIT, fakt or '!')
+    if handy:
+        c.save(); c.translate(x1 - 120, y - 150); c.rotate(8)
+        rrect(c, -85, -160, 170, 320, 28, P('#0B1D2E')); rrect(c, -73, -148, 146, 296, 20, P(PAPIER))
+        text(c, '!', 0, 60, font('black', 200), P(ROT), 'c')
+        c.restore()
