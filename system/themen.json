@@ -1,449 +1,442 @@
 {
- "woche": "2026-11-30 bis 2026-12-06",
- "hinweis": "Erstellt am 29.11.2026 vom Wochenauftrag (Sicherheitsnetz hatte keine Tage dieser Woche belegt). Drei Reihen laut WORKFLOW.md „SERIEN“: 11:30 Kleingedruckt (Säule A), 17:30 Mythos oder Fakt? (Säule C), 20:00 Mach den Test (Säule B). Dezember-Reihe „Das ändert sich 2027“: Porto (1.12.), Mindestlohn (2.12.), Tankrabatt + Bargeld (3.12.), Handwerkerbonus (4.12.), Handy-Akku (5.12.), Frist Steuererklärung 2022 (6.12.). Hooks per hookcheck.py (Gewinner ≥ 70), ohne gesprochenen Vorspann (Lukas 28.11.). Angaben mit „vor Skript prüfen“ im Lauf gegenchecken. Originalitäts-Check gegen themen_log.json und themen.json gemacht; Coca-Cola-Weihnachtsmann ist bei anderen Creatorn verbreitet → eigener Zahlen-Blickwinkel (1902). Keine Reserve-Themen verwendet (Dune-Kängururatte/Geminiden passen in die Woche danach).",
- "tage": [
-  {
-   "datum": "2026-11-30",
-   "11:30": {
-    "serie": "kleingedruckt",
-    "folge": 5,
-    "saeule": "A",
-    "thema": "Umtausch-Falle: Im Laden hast du kein Recht auf Umtausch",
-    "anlass": "Cyber Monday (30.11.) und Start der Geschenke-Käufe im Advent",
-    "titelidee": "Kleingedruckt #5: Online 14 Tage, im Laden null – die Umtausch-Falle",
-    "kernfakt": "Mangelfreie Ware im Laden muss der Händler nicht zurücknehmen – Umtausch ist dort reine Kulanz. Online gilt dagegen ein gesetzliches Widerrufsrecht von 14 Tagen ab Erhalt der Ware (§ 355 BGB). Trick: Umtausch beim Kauf auf den Kassenbon schreiben lassen, sonst entscheidet der Laden.",
-    "quellen": "Verbraucherzentrale https://www.verbraucherzentrale.de/kundenrechte/geschenke-umtauschen-das-sind-ihre-rechte-10498 ; VZ Hamburg https://www.vzhh.de/themen/einkauf-reise-freizeit/umtausch/umtausch-rueckgabe-welche-rechte-habe-ich ; Bundesregierung https://www.bundesregierung.de/breg-de/aktuelles/weihnachtsgeschenke-richtig-umtauschen-451220",
-    "hooks": [
-     "Im Laden hast du null Recht auf Umtausch.",
-     "Online 14 Tage zurück, im Laden – nichts.",
-     "Lass dir den Umtausch auf den Bon schreiben – sonst weg."
-    ],
-    "hook": "Im Laden hast du null Recht auf Umtausch.",
-    "bitte": "teilen: „Schick das jemandem, der gerade Geschenke kauft“",
-    "loop": "Also, bevor du im Laden bezahlst:",
-    "teilmoment": "Fast jeder glaubt an ein Umtauschrecht im Laden – das Video räumt das in 30 s ab",
-    "spannung": "Kontrast-Bild: Paket (14 Tage-Stempel) gegen Ladentüte (Stempel „KULANZ“); Auflösung mit dem Bon-Trick"
-   },
-   "17:30": {
-    "serie": "mythos",
-    "folge": 5,
-    "saeule": "C",
-    "thema": "Glühwein wärmt dich auf – Mythos oder Fakt?",
-    "anlass": "Weihnachtsmärkte haben geöffnet (seit Ende November), erste Frostnächte",
-    "titelidee": "Mythos oder Fakt? #5: Wärmt Glühwein wirklich?",
-    "kernfakt": "MYTHOS. Alkohol weitet die Blutgefäße in der Haut – das fühlt sich warm an. Dadurch gibt der Körper aber mehr Wärme nach außen ab, die Körperkerntemperatur sinkt. Das Warm-Gefühl täuscht also; bei großer Kälte erhöht Alkohol sogar das Risiko auszukühlen. Keine Trink-Ratschläge, nur Mechanismus.",
-    "quellen": "Pharmazeutische Zeitung (Wintermythen) https://www.pharmazeutische-zeitung.de/fuenf-wintermythen-im-faktencheck-160931/seite/2/ ; Pharmazeutische Zeitung (Kälte-Mythen) https://www.pharmazeutische-zeitung.de/kaelte-mythen-im-faktencheck-144723/seite/2/ ; Primärquelle zur Vasodilatation vor dem Skript ergänzen (z. B. Übersichtsarbeit Alkohol und Thermoregulation)",
-    "hooks": [
-     "Ein Glühwein, und dein Körper verliert mehr Wärme.",
-     "Zwei Glühwein wärmen dich auf. Mythos oder Fakt?",
-     "Du trinkst Glühwein gegen Kälte? Das machst du falsch."
-    ],
-    "hook": "Ein Glühwein, und dein Körper verliert mehr Wärme.",
-    "bitte": "kommentar: „Schreib, ob du das geglaubt hast – Mythos oder Fakt?“",
-    "loop": "Also: Mythos oder …",
-    "teilmoment": "Der Satz „Trink was, dann wird dir warm“ fällt auf jedem Weihnachtsmarkt – perfekt zum Weiterschicken",
-    "spannung": "Wärmebild-Idee: Haut wird „rot/warm“, Kern-Thermometer fällt; Stempel MYTHOS bei 40 %"
-   },
-   "20:00": {
-    "serie": "test",
-    "folge": 4,
-    "saeule": "B",
-    "thema": "Wichtel-Test: Wie oft zieht sich jemand selbst?",
-    "anlass": "Wichtel-Auslosungen in Büros, Klassen und Freundeskreisen Anfang Dezember",
-    "titelidee": "Mach den Test #4: Wie wahrscheinlich müsst ihr beim Wichteln neu losen?",
-    "kernfakt": "Bei einer zufälligen Wichtel-Auslosung mit 6 Leuten zieht in rund 63 % der Fälle mindestens einer seinen eigenen Namen (265 von 720 Reihenfolgen sind „sauber“ = 36,8 %). Ab etwa 6 Leuten bleibt der Wert fast konstant bei 1 − 1/e ≈ 63 % – egal ob 6 oder 600. (Mathematik der Permutationen ohne Fixpunkt, „Derangements“.)",
-    "quellen": "Wolfram MathWorld „Derangement“ https://mathworld.wolfram.com/Derangement.html ; OEIS A000166 https://oeis.org/A000166 (selbst nachrechnen, kein Creator-Video zum Wichtel-Dreh gefunden)",
-    "hooks": [
-     "Ihr seid 6 beim Wichteln? Du musst wahrscheinlich neu losen.",
-     "Wetten, beim Wichteln zieht sich gleich jemand selbst?",
-     "Schätz: Wie oft muss eure Wichtelrunde neu losen? 6 Leute."
-    ],
-    "hook": "Ihr seid 6 beim Wichteln? Du musst wahrscheinlich neu losen.",
-    "bitte": "kommentar: „Schreib deine Schätzung in die Kommentare – bevor die Auflösung kommt“",
-    "loop": "Also, noch mal ziehen:",
-    "teilmoment": "Jede Wichtelgruppe kennt das „Ich hab mich selbst!“ – jetzt mit Zahl",
-    "spannung": "Test im Bild: 6 Zettel, Timer 3-2-1 für die Schätzung (10 / 30 / 63 %), dann Auflösung mit Balken"
-   }
-  },
-  {
-   "datum": "2026-12-01",
-   "11:30": {
-    "serie": "kleingedruckt",
-    "folge": 6,
-    "saeule": "A",
-    "thema": "Das ändert sich 2027: Briefporto steigt auf 1,15 €",
-    "anlass": "Reihe „Das ändert sich 2027“ (Dezember); Deutsche Post erhöht zum 1.1.2027 – Weihnachtskarten-Zeit",
-    "titelidee": "Kleingedruckt #6: Ab Januar kostet dein Brief 20 Cent mehr",
-    "kernfakt": "Ab 1.1.2027: Standardbrief und Postkarte 1,15 € statt 0,95 € (+21 %), Kompaktbrief 1,25 € statt 1,10 € (Deutsche Post, vorbehaltlich Genehmigung der Bundesnetzagentur – vor dem Skript prüfen). Trick: Weihnachtskarten noch 2026 verschicken; alte 95-Cent-Marken bleiben gültig, dann mit 20-Cent-Ergänzungsmarke (vor Skript bei deutschepost.de/aenderungen2027 bestätigen).",
-    "quellen": "Deutsche Post/DHL Pressemitteilung 20.10.2026 https://group.dhl.com/de/presse/pressemitteilungen/2026/deutsche-post-ag-passt-briefporto-und-produkte-zum-ersten-januar-2027-an.html ; Bundesnetzagentur https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261012_Post.html ; Deutsche Post https://www.deutschepost.de/de/a/aenderungen2027.html",
-    "hooks": [
-     "Ab Januar kostet dein Brief zwanzig Cent mehr.",
-     "Diese Briefmarke ist ab 1. Januar zu wenig.",
-     "Kauf jetzt keine Briefmarken auf Vorrat, bevor du das weißt."
-    ],
-    "hook": "Ab Januar kostet dein Brief zwanzig Cent mehr.",
-    "bitte": "teilen: „Schick das jemandem, der noch Weihnachtskarten schreibt“",
-    "loop": "Und bevor du die Karten einwirfst:",
-    "teilmoment": "Weihnachtskarten-Zeit + Preissprung = nützlich für Eltern/Großeltern",
-    "spannung": "Briefmarke 0,95 „wächst“ zu 1,15; Ergänzungsmarke klebt sich daneben"
-   },
-   "17:30": {
-    "serie": "mythos",
-    "folge": 6,
-    "saeule": "C",
-    "thema": "Gekipptes Fenster lüftet besser als Stoßlüften – Mythos oder Fakt?",
-    "anlass": "Heizsaison, kalte Dezembertage – Lüften und Heizkosten sind Thema",
-    "titelidee": "Mythos oder Fakt? #6: Fenster kippen statt Stoßlüften?",
-    "kernfakt": "MYTHOS. Ein dauerhaft gekipptes Fenster tauscht nur wenig Luft aus, kühlt aber Wände und Fensterlaibung aus – das kostet Heizenergie und fördert Schimmel. Besser: mehrmals täglich 5–10 Minuten Stoß- oder Querlüften mit abgedrehter Heizung. co2online nennt bis zu rund 200 € Mehrkosten pro Jahr für ein ständig gekipptes Fenster (Zahl vor Skript prüfen).",
-    "quellen": "Verbraucherzentrale „Heizen und Lüften“ https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizen-und-lueften-so-gehts-richtig-10426 ; co2online https://www.co2online.de/energie-sparen/heizenergie-sparen/lueften-lueftungsanlagen-fenster/fenster-und-lueftungstechnik-ratgeber",
-    "hooks": [
-     "Du lüftest im Winter falsch, wenn du kippst.",
-     "Gekippt lüftet besser als 5 Minuten auf. Mythos oder Fakt?",
-     "Dein Fenster ist 1 Stunde gekippt? Du heizt die Straße mit."
-    ],
-    "hook": "Du lüftest im Winter falsch, wenn du kippst.",
-    "bitte": "kommentar: „Team Kippen oder Team Stoßlüften? Schreib’s in die Kommentare“",
-    "loop": "Also: Kippen oder …",
-    "teilmoment": "Klassischer WG-/Familienstreit ums Fenster – jeder hat eine Meinung",
-    "spannung": "Split-Screen: Kippfenster (kalte Wand, Schimmel-Fleck) vs. weit offen 5 min (Luft komplett getauscht); Stempel MYTHOS"
-   },
-   "20:00": {
-    "serie": "test",
-    "folge": 5,
-    "saeule": "B",
-    "thema": "Adventskalender-Test: Punkte, die gar nicht da sind (Hermann-Gitter)",
-    "anlass": "1. Dezember – erstes Türchen",
-    "titelidee": "Mach den Test #5: Zähl die Punkte in diesem Adventskalender",
-    "kernfakt": "Im Hermann-Gitter (schwarze Felder, weiße Linien) erscheinen an den Kreuzungen graue Flecken – aber nie an der Kreuzung, auf die du direkt schaust. Erklärung: In der Netzhaut-Mitte (Fovea) sind die rezeptiven Felder kleiner; klassisch über laterale Hemmung erklärt, neuere Forschung sieht auch Verarbeitung im Gehirn. Als Adventskalender mit 24 Türchen gestaltet.",
-    "quellen": "Michael Bach, Uni-Augenklinik Freiburg „Hermann Grid“ https://michaelbach.de/ot/lum-herGrid/ ; Schiller & Carvajal, Trends in Cognitive Sciences 2015 (Hermann-Gitter neu erklärt) – vor Skript Primärquelle öffnen",
-    "hooks": [
-     "Wetten, du siehst in 5 Sekunden Punkte, die fehlen?",
-     "Zähl die grauen Punkte im Kalender – du schaffst es nie.",
-     "Schau 5 Sekunden auf Türchen 1, dann zähl."
-    ],
-    "hook": "Wetten, du siehst in 5 Sekunden Punkte, die fehlen?",
-    "bitte": "kommentar: „Schreib, wie viele Punkte du gezählt hast“",
-    "loop": "Also, noch mal zählen:",
-    "teilmoment": "Mitmach-Täuschung zum 1. Advent-Türchen – Leute schicken sie sich zum Ausprobieren",
-    "spannung": "Gitter füllt den Bildschirm, Timer 5 s; Auflösung: Zoom zeigt, dass alle Kreuzungen weiß sind"
-   }
-  },
-  {
-   "datum": "2026-12-02",
-   "11:30": {
-    "serie": "kleingedruckt",
-    "folge": 7,
-    "saeule": "A",
-    "thema": "Das ändert sich 2027: Mindestlohn 14,60 € – prüf deine Januar-Abrechnung",
-    "anlass": "Reihe „Das ändert sich 2027“; Mindestlohn steigt am 1.1.2027",
-    "titelidee": "Kleingedruckt #7: Ab Januar musst du mindestens 14,60 € bekommen",
-    "kernfakt": "Ab 1.1.2027 steigt der gesetzliche Mindestlohn von 13,90 € auf 14,60 € brutto pro Stunde; die Minijob-Grenze steigt mit, von 603 € auf 633 € im Monat. Falle: Viele Abrechnungen im Januar laufen mit dem alten Stundenlohn weiter. Trick: Januar-Abrechnung nehmen, Brutto ÷ Stunden rechnen – unter 14,60 € = nachfordern. Minijobber: gleiche Stunden, mehr Lohn – oder bei 633 € weniger Stunden.",
-    "quellen": "Verbraucherzentrale NRW „Das ändert sich 2027“ https://www.verbraucherzentrale.nrw/aenderungen2027 ; Bundesregierung / Mindestlohnkommission (Beschluss 2025) – vor Skript Primärquelle verlinken",
-    "hooks": [
-     "Ab Januar musst du mindestens 14,60 Euro bekommen.",
-     "Dein Stundenlohn unter 14,60 Euro? Ab Januar verboten.",
-     "Rechne im Januar deinen Lohn nach – sonst fehlt Geld."
-    ],
-    "hook": "Ab Januar musst du mindestens 14,60 Euro bekommen.",
-    "bitte": "teilen: „Schick das jemandem mit Minijob oder Nebenjob“",
-    "loop": "Also nimm im Januar deine Abrechnung und:",
-    "teilmoment": "Betrifft Azubis, Studis, Minijobber – genau die Zielgruppe 16–35",
-    "spannung": "Rechen-Animation Brutto ÷ Stunden; Preisschild 13,90 springt auf 14,60"
-   },
-   "17:30": {
-    "serie": "mythos",
-    "folge": 7,
-    "saeule": "C",
-    "thema": "Coca-Cola hat den roten Weihnachtsmann erfunden – Mythos oder Fakt?",
-    "anlass": "Advent, Weihnachtswerbung startet überall",
-    "titelidee": "Mythos oder Fakt? #7: Ist der Weihnachtsmann nur wegen Cola rot?",
-    "kernfakt": "MYTHOS. Rote Weihnachtsmänner gab es schon Jahrzehnte vorher – z. B. auf Titelbildern des US-Magazins Puck (1902) und in Zeichnungen von Thomas Nast (19. Jh.). Coca-Cola ließ ihn ab 1931 von Haddon Sundblom malen und machte genau dieses Bild weltweit berühmt. Eigener Blickwinkel: Zahl „29 Jahre vor der Werbung“ statt allgemeiner Mythos-Erklärung (das Thema ist bei anderen Creatorn verbreitet – Hook und Aufbau eigenständig halten). Keine Logos.",
-    "quellen": "Coca-Cola FAQ (Konzern selbst: nicht erfunden) https://www.coca-cola.com/ch/de/about-us/faq/hat-coca-cola-den-weihnachtsmann-erfunden ; t-online Faktencheck https://www.t-online.de/leben/familie/id_51631640/hat-coca-cola-den-weihnachtsmann-erfunden-.html ; Library of Congress (Puck-Cover 1902) – vor Skript Digitalisat suchen",
-    "hooks": [
-     "Der Weihnachtsmann ist erst seit 1931 rot. Mythos oder Fakt?",
-     "Du glaubst, Cola machte ihn rot? Falsch – schon 1902.",
-     "Wetten, du weißt nicht, seit wann der Weihnachtsmann rot ist?"
-    ],
-    "hook": "Du glaubst, Cola machte ihn rot? Falsch – schon 1902.",
-    "bitte": "kommentar: „Hättest du’s gewusst? Schreib Mythos oder Fakt“",
-    "loop": "Also: Mythos oder …",
-    "teilmoment": "Klassiker-Streit am Familientisch, Zahlen zum Mitreden",
-    "spannung": "Zeitstrahl 1860 – 1902 – 1931 mit rotem Mantel; Stempel MYTHOS"
-   },
-   "20:00": {
-    "serie": "test",
-    "folge": 6,
-    "saeule": "B",
-    "thema": "Glühwein-Pfand-Rechentest",
-    "anlass": "Weihnachtsmarkt-Saison: Glühwein mit Tassenpfand",
-    "titelidee": "Mach den Test #6: Rechnest du das Glühwein-Pfand richtig?",
-    "kernfakt": "Aufgabe (eigene Weihnachtsmarkt-Version des Cognitive Reflection Test): Glühwein und Tassenpfand kosten zusammen 6 €. Der Glühwein kostet 5 € mehr als das Pfand. Wie hoch ist das Pfand? Bauchgefühl: 1 € – richtig: 50 Cent (5,50 + 0,50 = 6). In Fredericks Original (Schläger und Ball) lag selbst an Elite-Unis ein großer Teil falsch. Preise sind erkennbares Rechenbeispiel, kein echter Marktpreis.",
-    "quellen": "Frederick, „Cognitive Reflection and Decision Making“, Journal of Economic Perspectives 19(4), 2005 https://www.aeaweb.org/articles?id=10.1257/089533005775196732",
-    "hooks": [
-     "Wetten, du rechnest das Glühwein-Pfand falsch?",
-     "Rechne mit: Glühwein plus Tasse kostet 6 Euro.",
-     "Nur wenige rechnen dieses Pfand in 5 Sekunden richtig."
-    ],
-    "hook": "Wetten, du rechnest das Glühwein-Pfand falsch?",
-    "bitte": "kommentar: „Schreib dein Ergebnis in die Kommentare – ehrlich!“",
-    "loop": "Also, noch mal von vorn:",
-    "teilmoment": "Rätsel zum Weiterschicken an Freunde vor dem Weihnachtsmarkt-Besuch",
-    "spannung": "Aufgabe groß auf der Tafel, Timer 5 s, dann „1 €?“ durchgestrichen → 50 ct"
-   }
-  },
-  {
-   "datum": "2026-12-03",
-   "11:30": {
-    "serie": "kleingedruckt",
-    "folge": 8,
-    "saeule": "A",
-    "thema": "Das ändert sich 2027: Tankrabatt endet an Silvester",
-    "anlass": "Reihe „Das ändert sich 2027“; Tankrabatt läuft am 31.12.2026 aus, Verlängerung laut Wirtschaftsministerium ausgeschlossen",
-    "titelidee": "Kleingedruckt #8: Ab 1. Januar fehlen dir 17 Cent pro Liter",
-    "kernfakt": "Seit 1.10.2026 ist die Energiesteuer auf Benzin und Diesel um 14 Cent pro Liter gesenkt, mit Mehrwertsteuer rund 17 Cent. Der Rabatt endet am 31.12.2026. Ob die Preise an der Säule um genau 17 Cent steigen, hängt vom Markt ab – Hook nur „Rabatt weg“, keinen fixen Preis versprechen. Trick: im Dezember Preise per App vergleichen und eher abends tanken (ADAC). Geplanter „Spritpreisdeckel“ ist nur Entwurf (vor Skript Stand prüfen).",
-    "quellen": "Bundesregierung FAQ Tankrabatt https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/entlastung-spritpreise-2453192 ; inside-digital https://www.inside-digital.de/news/spritpreise-so-teuer-werden-diesel-und-benzin-ab-januar-2027 ; ADAC Tank-Tipps https://www.adac.de",
-    "hooks": [
-     "Ab 1. Januar fehlen dir 17 Cent pro Liter.",
-     "Dein Tankrabatt ist an Silvester weg – 17 Cent.",
-     "Dein Tankrabatt von 17 Cent endet in 4 Wochen."
-    ],
-    "hook": "Dein Tankrabatt von 17 Cent endet in 4 Wochen.",
-    "bitte": "teilen: „Schick das jemandem, der viel Auto fährt“",
-    "loop": "Also, bevor das Jahr endet:",
-    "teilmoment": "Pendler, Fahranfänger, Familien – jeder mit Auto betroffen",
-    "spannung": "Zapfsäule mit Rabatt-Aufkleber, der an Silvester abfällt; Kalenderblatt 31.12."
-   },
-   "17:30": {
-    "serie": "mythos",
-    "folge": 8,
-    "saeule": "C",
-    "thema": "Ab 2027 wird Bargeld auf 10.000 € begrenzt – Mythos oder Fakt?",
-    "anlass": "Reihe „Das ändert sich 2027“; EU-Bargeldobergrenze gilt ab 10.7.2027, viele Falschmeldungen „Bargeld wird abgeschafft“",
-    "titelidee": "Mythos oder Fakt? #8: Wird dein Bargeld 2027 begrenzt?",
-    "kernfakt": "HALB WAHR. Ab 10.7.2027 gilt EU-weit: Barzahlungen über 10.000 € bei Händlern und Unternehmen sind verboten; bei bestimmten Händlern Identitätsprüfung schon ab 3.000 €. Zwischen Privatpersonen gilt die Grenze nicht, Bargeld wird nicht abgeschafft, Sparen zu Hause bleibt erlaubt. Ohne Politik-Wertung.",
-    "quellen": "Verbraucherzentrale NRW „Das ändert sich 2027“ https://www.verbraucherzentrale.nrw/aenderungen2027 ; EU-Geldwäscheverordnung (EU) 2024/1624, Art. 80 https://eur-lex.europa.eu/eli/reg/2024/1624/oj",
-    "hooks": [
-     "Ab Juli 2027 darfst du nur 10.000 Euro bar zahlen.",
-     "Bargeld wird 2027 abgeschafft? Das ist nur halb wahr.",
-     "Ab 2027 ist dein Bargeld begrenzt. Mythos oder Fakt?"
-    ],
-    "hook": "Ab Juli 2027 darfst du nur 10.000 Euro bar zahlen.",
-    "bitte": "kommentar: „Schreib: Hättest du auf Mythos oder Fakt getippt?“",
-    "loop": "Also: Mythos oder …",
-    "teilmoment": "Räumt mit WhatsApp-Gerüchten auf – Leute schicken es an Eltern",
-    "spannung": "Geldbündel 10.000 € an der Ladenkasse (Stopp) vs. Privatverkauf (erlaubt); Stempel HALB WAHR"
-   },
-   "20:00": {
-    "serie": "test",
-    "folge": 7,
-    "saeule": "B",
-    "thema": "Plätzchen-Gedächtnistest: Dein Gehirn erfindet ein Wort",
-    "anlass": "Advent – Plätzchen-Backzeit",
-    "titelidee": "Mach den Test #7: Merk dir diese 10 Wörter",
-    "kernfakt": "Liste: Mehl, Zucker, Butter, Teig, Ofen, Zimt, Ausstecher, Backblech, Vanille, Streusel. Frage danach: Kam „Plätzchen“ vor? Viele sagen ja – obwohl es fehlte. Deese-Roediger-McDermott-Effekt: Das Gehirn speichert das Thema mit und „erinnert“ das passende Wort; in Roediger & McDermotts Versuchen wurde das nie gezeigte Wort ähnlich oft wiedererkannt wie echte Wörter.",
-    "quellen": "Roediger & McDermott, Journal of Experimental Psychology: Learning, Memory, and Cognition 21(4), 1995 https://doi.org/10.1037/0278-7393.21.4.803",
-    "hooks": [
-     "Wetten, du erinnerst dich gleich an ein Wort, das nie kam?",
-     "Merk dir 10 Wörter – dein Gedächtnis lügt dich an.",
-     "Lies diese 10 Wörter, eins davon erfindest du."
-    ],
-    "hook": "Merk dir 10 Wörter – dein Gedächtnis lügt dich an.",
-    "bitte": "kommentar: „Schreib, ob du ‚Plätzchen‘ gesehen hast – ehrlich!“",
-    "loop": "Also, noch mal lesen:",
-    "teilmoment": "Funktioniert bei fast jedem – man will es sofort an Freunden testen",
-    "spannung": "Wörter erscheinen nacheinander je 1 s auf der Test-Tafel, dann Frage mit Timer, Auflösung: Liste ohne „Plätzchen“"
-   }
-  },
-  {
-   "datum": "2026-12-04",
-   "11:30": {
-    "serie": "kleingedruckt",
-    "folge": 9,
-    "saeule": "A",
-    "thema": "Das ändert sich 2027: Steuerbonus für Handwerker sinkt – auch Mieter betroffen",
-    "anlass": "Reihe „Das ändert sich 2027“; Handwerkerbonus sinkt ab 1.1.2027, Nebenkostenabrechnungen kommen",
-    "titelidee": "Kleingedruckt #9: In deiner Nebenkostenabrechnung steckt Steuergeld",
-    "kernfakt": "Handwerkerleistungen: Bisher 20 % der Arbeitskosten von der Steuer abziehbar, höchstens 1.200 € im Jahr; ab 2027 nur noch 15 %, höchstens 900 € (laut VZ NRW – Gesetzesstand vor Skript prüfen). Auch Mieter können Anteile aus der Nebenkostenabrechnung angeben (z. B. Hausmeister, Treppenhausreinigung, Wartung – § 35a EStG). Trick: Handwerkerrechnung per Überweisung noch 2026 zahlen; Nebenkostenabrechnung in die Steuererklärung.",
-    "quellen": "Verbraucherzentrale NRW „Das ändert sich 2027“ https://www.verbraucherzentrale.nrw/aenderungen2027 ; § 35a EStG https://www.gesetze-im-internet.de/estg/__35a.html ; Verbraucherzentrale zu haushaltsnahen Dienstleistungen (vor Skript verlinken)",
-    "hooks": [
-     "Ab Januar gibt’s für Handwerker nur noch 15 Prozent.",
-     "In deiner Nebenkostenabrechnung stecken Euro fürs Finanzamt.",
-     "Zahl den Handwerker vor Silvester, sonst sparst du weniger."
-    ],
-    "hook": "Zahl den Handwerker vor Silvester, sonst sparst du weniger.",
-    "bitte": "speichern: „Speicher dir das für deine Steuererklärung“",
-    "loop": "Also, bevor die Rechnung liegen bleibt:",
-    "teilmoment": "Mieter wissen meist nicht, dass sie Nebenkosten absetzen können",
-    "spannung": "Rechnung mit Stempel 20 % → 15 %; Nebenkostenabrechnung mit Lupe auf „Hausmeister“"
-   },
-   "17:30": {
-    "serie": "mythos",
-    "folge": 9,
-    "saeule": "C",
-    "thema": "Die Rentiere am Weihnachtsschlitten sind Weibchen – Mythos oder Fakt?",
-    "anlass": "Advent, Weihnachtsfilme laufen; Rentier-Bullen werfen jetzt ihr Geweih ab",
-    "titelidee": "Mythos oder Fakt? #9: Ziehen Weibchen den Weihnachtsschlitten?",
-    "kernfakt": "FAKT (mit Einschränkung). Rentier-Bullen werfen ihr Geweih nach der Brunft im Spätherbst ab, Weibchen behalten ihres bis ins Frühjahr. Ein Rentier mit Geweih zu Weihnachten ist also sehr wahrscheinlich ein Weibchen – oder ein kastriertes Männchen. Keine geschützten Figuren (Namen/Look bekannter Film-Rentiere) zeigen.",
-    "quellen": "Alaska Department of Fish and Game „Caribou/Reindeer“ https://www.adfg.alaska.gov/index.cfm?adfg=caribou.main ; vor Skript zweite Quelle (z. B. Uni-Wildbiologie) ergänzen",
-    "hooks": [
-     "Wetten, die Rentiere am Schlitten sind alle Weibchen?",
-     "Im Dezember trägt fast nur das Weibchen ein Geweih. Mythos oder Fakt?",
-     "Du denkst, das sind Männchen? Falsch – Dezember verrät’s."
-    ],
-    "hook": "Du denkst, das sind Männchen? Falsch – Dezember verrät’s.",
-    "bitte": "kommentar: „Schreib, ob du das gewusst hast“",
-    "loop": "Also: Mythos oder …",
-    "teilmoment": "Lustiger Aha-Fakt, den man an Weihnachten erzählt",
-    "spannung": "Kalender Okt–Apr mit Geweih an/aus für Bulle und Kuh; Stempel FAKT"
-   },
-   "20:00": {
-    "serie": "test",
-    "folge": 8,
-    "saeule": "B",
-    "thema": "Nachbild-Test: 20 Sekunden starren, dann leuchtet ein Weihnachtsbaum",
-    "anlass": "Advent – Weihnachtsbäume werden aufgestellt",
-    "titelidee": "Mach den Test #8: Starr 20 Sekunden auf den Punkt",
-    "kernfakt": "Ein Weihnachtsbaum in Gegenfarben (magenta/pink statt grün). Wer 20 s auf den Punkt starrt und dann auf eine weiße Fläche schaut, sieht einen grünen Baum. Grund: Die Farb-Sinneszellen und die Gegenfarben-Kanäle ermüden – danach überwiegt die Gegenfarbe (negatives Nachbild, Gegenfarbentheorie nach Hering). Test funktioniert auf dem Handy.",
-    "quellen": "Michael Bach, Uni-Augenklinik Freiburg (Nachbild-Demos) https://michaelbach.de/ot/ ; Lexikon der Neurowissenschaft/Spektrum „Nachbild“ https://www.spektrum.de/lexikon/neurowissenschaft/nachbild/8340",
-    "hooks": [
-     "Starr 20 Sekunden auf den Punkt – dann siehst du grün.",
-     "Wetten, du siehst gleich einen Baum, der nicht da ist?",
-     "Nur 20 Sekunden, und dein Auge malt einen Weihnachtsbaum."
-    ],
-    "hook": "Wetten, du siehst gleich einen Baum, der nicht da ist?",
-    "bitte": "kommentar: „Schreib, welche Farbe dein Baum hatte“",
-    "loop": "Also, noch mal 20 Sekunden:",
-    "teilmoment": "Echter Wow-Moment beim Selbermachen – wird oft weitergeschickt",
-    "spannung": "Timer-Balken 20 s, Baum in Gegenfarben, dann weiße Fläche; Auflösung mit Erklärung"
-   }
-  },
-  {
-   "datum": "2026-12-05",
-   "11:30": {
-    "serie": "kleingedruckt",
-    "folge": 10,
-    "saeule": "A",
-    "thema": "Schoko-Nikolaus-Falle: pro Kilo teurer als die Tafel",
-    "anlass": "Nikolaus am Sonntag (6.12.) – Samstag ist Großeinkaufstag für Schoko-Nikoläuse",
-    "titelidee": "Kleingedruckt #10: Dein Schoko-Nikolaus ist pro Kilo teurer als die Tafel",
-    "kernfakt": "Hohlfiguren kosten pro Kilo oft deutlich mehr als die Tafel derselben Sorte – man zahlt für Form, Folie und Saison. 2026 sind viele Eigenmarken-Figuren billiger geworden, Markenfiguren teils teurer. Trick: auf den Grundpreis (€/kg, Pflicht am Regal) schauen und mit der Tafel vergleichen. Konkrete Beispielzahlen vor dem Skript aus dem aktuellen VZHH-Preisvergleich übernehmen; keine Marken anprangern.",
-    "quellen": "Verbraucherzentrale Hamburg https://www.vzhh.de/themen/lebensmittel-ernaehrung/einkaufsfalle-supermarkt/schoko-weihnachtsmaenner-meist-guenstiger-aber-immer-noch-teuer ; ms-aktuell (03.11.2026) https://ms-aktuell.de/welt/schoko-weihnachtsmaenner-preise-03-11-2026/ ; zdfheute https://www.zdfheute.de/wirtschaft/schokolade-weihnachten-preise-anstieg-kakao-100.html",
-    "hooks": [
-     "Dieser Schoko-Nikolaus ist pro Kilo teurer als die Tafel.",
-     "Schau vor Sonntag auf den Kilopreis vom Nikolaus.",
-     "Du zahlst beim Schoko-Nikolaus mehr für Folie als gedacht."
-    ],
-    "hook": "Schau vor Sonntag auf den Kilopreis vom Nikolaus.",
-    "bitte": "teilen: „Schick das jemandem, der morgen Nikolaus-Stiefel füllt“",
-    "loop": "Also, bevor du den Stiefel füllst:",
-    "teilmoment": "Einen Tag vor Nikolaus – sofort anwendbar im Supermarkt",
-    "spannung": "Waage: Nikolaus vs. Tafel, Grundpreis-Schild mit Lupe; Detektiv-Stempel „FALLE“"
-   },
-   "17:30": {
-    "serie": "mythos",
-    "folge": 10,
-    "saeule": "C",
-    "thema": "Ab Februar 2027 tauschst du jeden Handy-Akku selbst – Mythos oder Fakt?",
-    "anlass": "Reihe „Das ändert sich 2027“; EU-Batterieverordnung greift im Februar 2027 – passend zum Handy-Kauf vor Weihnachten",
-    "titelidee": "Mythos oder Fakt? #10: Kannst du ab 2027 deinen Handy-Akku selbst tauschen?",
-    "kernfakt": "HALB WAHR. Ab Februar 2027 müssen neu verkaufte Geräte grundsätzlich einen Akku haben, den Nutzer mit handelsüblichem Werkzeug selbst tauschen können (Spezialwerkzeug nur, wenn kostenlos beigelegt). Aber: Smartphones und Tablets laufen über die Ökodesign-Regeln mit Ausnahme für wasserdichte Geräte mit besonders langlebigem Akku; Wearables sind ausgenommen. Alte Handys ändern sich nicht. Genaues Datum (18.2.2027) vor Skript in der Verordnung prüfen.",
-    "quellen": "Stiftung Warentest https://www.test.de/EU-Batterieverordnung-Austauschbare-Akkus-sind-bald-Pflicht-6321797-0/ ; EU-Batterieverordnung (EU) 2023/1542, Art. 11 https://eur-lex.europa.eu/eli/reg/2023/1542/oj",
-    "hooks": [
-     "Ab Februar tauschst du jeden Handy-Akku selbst. Mythos oder Fakt?",
-     "Ab 2027 Akku selbst tauschen? Nur halb wahr.",
-     "Du tauschst ab Februar jeden Akku selbst? Nur halb wahr."
-    ],
-    "hook": "Du tauschst ab Februar jeden Akku selbst? Nur halb wahr.",
-    "bitte": "kommentar: „Würdest du deinen Akku selbst tauschen? Schreib’s“",
-    "loop": "Also: Mythos oder …",
-    "teilmoment": "Handy-Kauf vor Weihnachten – jeder will wissen, ob sich Warten lohnt",
-    "spannung": "Handy öffnet sich, Akku gleitet raus; Haken bei Laptop/Kamera, Fragezeichen bei wasserdichtem Handy; Stempel HALB WAHR"
-   },
-   "20:00": {
-    "serie": "test",
-    "folge": 9,
-    "saeule": "B",
-    "thema": "Plätzchen-Größentest (Ebbinghaus-Täuschung)",
-    "anlass": "Advent – Plätzchenteller überall",
-    "titelidee": "Mach den Test #9: Welches Plätzchen ist größer?",
-    "kernfakt": "Zwei gleich große Plätzchen: eins umringt von großen Lebkuchen, eins von kleinen Plätzchen. Fast jeder hält das zweite für größer. Ebbinghaus-Täuschung (Titchener-Kreise): Das Gehirn schätzt Größe im Vergleich zur Umgebung. Auflösung: Umgebung wegschieben, beide liegen übereinander.",
-    "quellen": "Michael Bach, Uni-Augenklinik Freiburg „Ebbinghaus Illusion“ https://michaelbach.de/ot/cog-Ebbinghaus/ ; Roberts, Harris & Yates, Perception 2005 (Ebbinghaus-Täuschung) – vor Skript Primärquelle öffnen",
-    "hooks": [
-     "Wetten, du hältst das falsche Plätzchen für größer?",
-     "Tipp in 3 Sekunden aufs größere Plätzchen.",
-     "Nur wenige erkennen in 3 Sekunden das größere Plätzchen."
-    ],
-    "hook": "Wetten, du hältst das falsche Plätzchen für größer?",
-    "bitte": "kommentar: „Schreib links oder rechts – bevor du die Auflösung siehst“",
-    "loop": "Also, noch mal hinschauen:",
-    "teilmoment": "Schnelles Mitmachen, Auflösung zum Staunen",
-    "spannung": "Plätzchenteller in Draufsicht, Timer 3 s, Auflösung: Ringe fliegen weg, Plätzchen schieben sich übereinander"
-   }
-  },
-  {
-   "datum": "2026-12-06",
-   "11:30": {
-    "serie": "kleingedruckt",
-    "folge": 11,
-    "saeule": "A",
-    "thema": "Steuererklärung 2022: Bis Silvester holst du dein Geld noch zurück",
-    "anlass": "Frist 31.12.2026 für die freiwillige Steuererklärung 2022; Reihe „Das ändert sich 2027“ (ab 1.1. ist es zu spät)",
-    "titelidee": "Kleingedruckt #11: Ab 1. Januar ist dein Steuergeld von 2022 weg",
-    "kernfakt": "Wer nicht zur Abgabe verpflichtet ist (z. B. Azubis, Studis mit Nebenjob, Arbeitnehmer mit Steuerklasse 1), kann die Steuererklärung bis zu 4 Jahre rückwirkend abgeben. Für 2022 muss sie bis 31.12.2026 beim Finanzamt sein. Viele bekommen Geld zurück (Durchschnittswert der Erstattung vor Skript bei Destatis prüfen – Hook ohne Euro-Betrag). Trick: per ELSTER kostenlos, Lohnsteuerbescheinigung 2022 reicht als Start.",
-    "quellen": "Finanzverwaltung NRW „Abgabepflichten und -fristen“ https://www.finanzamt.nrw.de/steuerinfos/weitere-themen/steuererklaerung/abgabepflichten-und-fristen ; § 169 AO https://www.gesetze-im-internet.de/ao_1977/__169.html ; Destatis Lohn- und Einkommensteuer https://www.destatis.de/DE/Themen/Staat/Steuern/Lohnsteuer-Einkommensteuer/_inhalt.html",
-    "hooks": [
-     "Ab 1. Januar ist dein Steuergeld von 2022 weg.",
-     "Du hast 2022 gejobbt? Nur noch 25 Tage für dein Geld.",
-     "Bis Silvester holst du dein Steuergeld von 2022."
-    ],
-    "hook": "Ab 1. Januar ist dein Steuergeld von 2022 weg.",
-    "bitte": "teilen: „Schick das jemandem, der 2022 Azubi oder Student war“",
-    "loop": "Also, hol dir die Lohnsteuerbescheinigung von 2022 und:",
-    "teilmoment": "Konkrete Frist + Geld zurück – sehr teilbar unter Azubis/Studis",
-    "spannung": "Kalender mit Countdown bis 31.12., Steuerbescheid mit Erstattung als Beispiel-Schild"
-   },
-   "17:30": {
-    "serie": "mythos",
-    "folge": 11,
-    "saeule": "C",
-    "thema": "Nikolaus-Zucker macht Kinder hyperaktiv – Mythos oder Fakt?",
-    "anlass": "Nikolaustag (6.12.) – Stiefel voller Süßigkeiten",
-    "titelidee": "Mythos oder Fakt? #11: Macht Zucker Kinder zappelig?",
-    "kernfakt": "MYTHOS. Eine Auswertung von 16 Doppelblind-Studien (Wolraich u. a., JAMA 1995) fand keinen Effekt von Zucker auf Verhalten oder Denkleistung von Kindern. In einem Experiment (Hoover & Milich 1994) bewerteten Mütter ihr Kind als hyperaktiver, wenn sie glaubten, es habe Zucker bekommen – obwohl es ein Placebo war. Keine Ernährungs-Ratschläge.",
-    "quellen": "Wolraich, Wilson & White, JAMA 274(20), 1995 https://jamanetwork.com/journals/jama/fullarticle/391812 ; Hoover & Milich, Journal of Abnormal Child Psychology 22, 1994 https://doi.org/10.1007/BF02168088",
-    "hooks": [
-     "Du denkst, Zucker macht Kinder wild? 16 Studien sagen nein.",
-     "Zwei Schoko-Nikoläuse machen dein Kind zappelig. Mythos oder Fakt?",
-     "Wetten, das Zappeln kommt nicht vom Zucker?"
-    ],
-    "hook": "Zwei Schoko-Nikoläuse machen dein Kind zappelig. Mythos oder Fakt?",
-    "bitte": "kommentar: „Schreib, ob du das bei Kindern auch beobachtet hast“",
-    "loop": "Also: Mythos oder …",
-    "teilmoment": "Eltern und Geschwister streiten jedes Jahr an Nikolaus darüber",
-    "spannung": "Zwei Kinder, eins mit Zucker, eins mit Placebo – Eltern-Brille färbt das Urteil; Stempel MYTHOS"
-   },
-   "20:00": {
-    "serie": "test",
-    "folge": 10,
-    "saeule": "B",
-    "thema": "Christbaumkugel-Test: Zwei Kugeln, gleiche Farbe (Schatten-Täuschung)",
-    "anlass": "2. Advent (6.12.) – Christbäume werden geschmückt",
-    "titelidee": "Mach den Test #10: Welche Kugel ist heller?",
-    "kernfakt": "Zwei Christbaumkugeln, eine im Schatten eines Zweigs, eine im Licht. Die im Schatten wirkt heller – beide haben exakt denselben Grauton. Wie bei Adelsons Schachbrett-Schatten-Täuschung (MIT, 1995) rechnet das Gehirn den Schatten heraus. Auflösung: Verbindungsbalken in der gleichen Farbe zieht sich zwischen beiden Kugeln.",
-    "quellen": "Edward H. Adelson, MIT „Checker Shadow Illusion“ https://persci.mit.edu/gallery/checkershadow ; Adelson, Science 262, 1993 (Lightness perception) – vor Skript prüfen",
-    "hooks": [
-     "Wetten, du siehst diese 2 Kugeln in verschiedenen Farben?",
-     "Sag in 3 Sekunden, welche Kugel heller ist.",
-     "Diese 2 Christbaumkugeln sind gleich – dein Auge lügt."
-    ],
-    "hook": "Diese 2 Christbaumkugeln sind gleich – dein Auge lügt.",
-    "bitte": "kommentar: „Schreib, welche Kugel du heller fandest – oben oder unten“",
-    "loop": "Also, noch mal vergleichen:",
-    "teilmoment": "Unglaubliche Auflösung, man will sie Freunden zeigen",
-    "spannung": "Baum-Ausschnitt mit Schatten, Timer 3 s, Auflösung: Balken verbindet die Kugeln, Hintergrund wird ausgeblendet"
-   }
-  }
- ],
- "serien_umstellung": "26.11.2026: Ab Do 26.11. drei feste Reihen: 11:30 Kleingedruckt (Geld-Fallen im Alltag, FINN Detektiv), 17:30 Mythos oder Fakt? (FINN Forscher), 20:00 Mach den Test (FINN Sport). Regeln: WORKFLOW.md Abschnitt SERIEN. Alte Einträge unter <Slot>_alt. 20:00-Lauf seit 26.11. wieder eingeschaltet (baut „Mach den Test“).",
- "studio_umstellung": "28.11.2026 23:38: Umstellung auf den Look STUDIO auf nächste Woche verschoben (Lukas: Videos brauchen mehr Handlung/Szenenwechsel, ohne Figur). Bis dahin bauen die Läufe normal im FINN-Look."
+  "woche": "2026-11-30 bis 2026-12-06",
+  "hinweis": "Erstellt am 29.11.2026 vom Wochenauftrag (Sicherheitsnetz hatte keine Tage dieser Woche belegt). Drei Reihen laut WORKFLOW.md „SERIEN“: 11:30 Kleingedruckt (Säule A), 17:30 Mythos oder Fakt? (Säule C), 20:00 Mach den Test (Säule B). Dezember-Reihe „Das ändert sich 2027“: Porto (1.12.), Mindestlohn (2.12.), Tankrabatt + Bargeld (3.12.), Handwerkerbonus (4.12.), Handy-Akku (5.12.), Frist Steuererklärung 2022 (6.12.). Hooks per hookcheck.py (Gewinner ≥ 70), ohne gesprochenen Vorspann (Lukas 28.11.). Angaben mit „vor Skript prüfen“ im Lauf gegenchecken. Originalitäts-Check gegen themen_log.json und themen.json gemacht; Coca-Cola-Weihnachtsmann ist bei anderen Creatorn verbreitet → eigener Zahlen-Blickwinkel (1902). Keine Reserve-Themen verwendet (Dune-Kängururatte/Geminiden passen in die Woche danach).",
+  "tage": [
+    {
+      "datum": "2026-11-30",
+      "11:30": {
+        "serie": "kleingedruckt",
+        "folge": 5,
+        "saeule": "A",
+        "thema": "Umtausch-Falle: Im Laden hast du kein Recht auf Umtausch",
+        "anlass": "Cyber Monday (30.11.) und Start der Geschenke-Käufe im Advent",
+        "titelidee": "Kleingedruckt #5: Online 14 Tage, im Laden null – die Umtausch-Falle",
+        "kernfakt": "Mangelfreie Ware im Laden muss der Händler nicht zurücknehmen – Umtausch ist dort reine Kulanz. Online gilt dagegen ein gesetzliches Widerrufsrecht von 14 Tagen ab Erhalt der Ware (§ 355 BGB). Trick: Umtausch beim Kauf auf den Kassenbon schreiben lassen, sonst entscheidet der Laden.",
+        "quellen": "Verbraucherzentrale https://www.verbraucherzentrale.de/kundenrechte/geschenke-umtauschen-das-sind-ihre-rechte-10498 ; VZ Hamburg https://www.vzhh.de/themen/einkauf-reise-freizeit/umtausch/umtausch-rueckgabe-welche-rechte-habe-ich ; Bundesregierung https://www.bundesregierung.de/breg-de/aktuelles/weihnachtsgeschenke-richtig-umtauschen-451220",
+        "hooks": [
+          "Im Laden hast du null Recht auf Umtausch.",
+          "Online 14 Tage zurück, im Laden – nichts.",
+          "Lass dir den Umtausch auf den Bon schreiben – sonst weg."
+        ],
+        "hook": "Im Laden hast du null Recht auf Umtausch.",
+        "bitte": "teilen: „Schick das jemandem, der gerade Geschenke kauft“",
+        "loop": "Also, bevor du im Laden bezahlst:",
+        "teilmoment": "Fast jeder glaubt an ein Umtauschrecht im Laden – das Video räumt das in 30 s ab",
+        "spannung": "Kontrast-Bild: Paket (14 Tage-Stempel) gegen Ladentüte (Stempel „KULANZ“); Auflösung mit dem Bon-Trick"
+      },
+      "17:30": {
+        "serie": "mythos",
+        "folge": 5,
+        "saeule": "C",
+        "thema": "Glühwein wärmt dich auf – Mythos oder Fakt?",
+        "anlass": "Weihnachtsmärkte haben geöffnet (seit Ende November), erste Frostnächte",
+        "titelidee": "Mythos oder Fakt? #5: Wärmt Glühwein wirklich?",
+        "kernfakt": "MYTHOS. Alkohol weitet die Blutgefäße in der Haut – das fühlt sich warm an. Dadurch gibt der Körper aber mehr Wärme nach außen ab, die Körperkerntemperatur sinkt. Das Warm-Gefühl täuscht also; bei großer Kälte erhöht Alkohol sogar das Risiko auszukühlen. Keine Trink-Ratschläge, nur Mechanismus.",
+        "quellen": "Pharmazeutische Zeitung (Wintermythen) https://www.pharmazeutische-zeitung.de/fuenf-wintermythen-im-faktencheck-160931/seite/2/ ; Pharmazeutische Zeitung (Kälte-Mythen) https://www.pharmazeutische-zeitung.de/kaelte-mythen-im-faktencheck-144723/seite/2/ ; Primärquelle zur Vasodilatation vor dem Skript ergänzen (z. B. Übersichtsarbeit Alkohol und Thermoregulation)",
+        "hooks": [
+          "Ein Glühwein, und dein Körper verliert mehr Wärme.",
+          "Zwei Glühwein wärmen dich auf. Mythos oder Fakt?",
+          "Du trinkst Glühwein gegen Kälte? Das machst du falsch."
+        ],
+        "hook": "Ein Glühwein, und dein Körper verliert mehr Wärme.",
+        "bitte": "kommentar: „Schreib, ob du das geglaubt hast – Mythos oder Fakt?“",
+        "loop": "Also: Mythos oder …",
+        "teilmoment": "Der Satz „Trink was, dann wird dir warm“ fällt auf jedem Weihnachtsmarkt – perfekt zum Weiterschicken",
+        "spannung": "Wärmebild-Idee: Haut wird „rot/warm“, Kern-Thermometer fällt; Stempel MYTHOS bei 40 %"
+      },
+      "20:00": {
+        "serie": "test",
+        "folge": 4,
+        "saeule": "B",
+        "thema": "Wichtel-Test: Wie oft zieht sich jemand selbst?",
+        "anlass": "Wichtel-Auslosungen in Büros, Klassen und Freundeskreisen Anfang Dezember",
+        "titelidee": "Mach den Test #4: Wie wahrscheinlich müsst ihr beim Wichteln neu losen?",
+        "kernfakt": "Bei einer zufälligen Wichtel-Auslosung mit 6 Leuten zieht in rund 63 % der Fälle mindestens einer seinen eigenen Namen (265 von 720 Reihenfolgen sind „sauber“ = 36,8 %). Ab etwa 6 Leuten bleibt der Wert fast konstant bei 1 − 1/e ≈ 63 % – egal ob 6 oder 600. (Mathematik der Permutationen ohne Fixpunkt, „Derangements“.)",
+        "quellen": "Wolfram MathWorld „Derangement“ https://mathworld.wolfram.com/Derangement.html ; OEIS A000166 https://oeis.org/A000166 (selbst nachrechnen, kein Creator-Video zum Wichtel-Dreh gefunden)",
+        "hooks": [
+          "Ihr seid 6 beim Wichteln? Du musst wahrscheinlich neu losen.",
+          "Wetten, beim Wichteln zieht sich gleich jemand selbst?",
+          "Schätz: Wie oft muss eure Wichtelrunde neu losen? 6 Leute."
+        ],
+        "hook": "Ihr seid 6 beim Wichteln? Du musst wahrscheinlich neu losen.",
+        "bitte": "kommentar: „Schreib deine Schätzung in die Kommentare – bevor die Auflösung kommt“",
+        "loop": "Also, noch mal ziehen:",
+        "teilmoment": "Jede Wichtelgruppe kennt das „Ich hab mich selbst!“ – jetzt mit Zahl",
+        "spannung": "Test im Bild: 6 Zettel, Timer 3-2-1 für die Schätzung (10 / 30 / 63 %), dann Auflösung mit Balken"
+      }
+    },
+    {
+      "datum": "2026-12-01",
+      "11:30": {
+        "serie": "kleingedruckt",
+        "folge": 6,
+        "saeule": "A",
+        "thema": "Das ändert sich 2027: Briefporto steigt auf 1,15 €",
+        "anlass": "Reihe „Das ändert sich 2027“ (Dezember); Deutsche Post erhöht zum 1.1.2027 – Weihnachtskarten-Zeit",
+        "titelidee": "Kleingedruckt #6: Ab Januar kostet dein Brief 20 Cent mehr",
+        "kernfakt": "Ab 1.1.2027: Standardbrief und Postkarte 1,15 € statt 0,95 € (+21 %), Kompaktbrief 1,25 € statt 1,10 € (Deutsche Post, vorbehaltlich Genehmigung der Bundesnetzagentur – vor dem Skript prüfen). Trick: Weihnachtskarten noch 2026 verschicken; alte 95-Cent-Marken bleiben gültig, dann mit 20-Cent-Ergänzungsmarke (vor Skript bei deutschepost.de/aenderungen2027 bestätigen).",
+        "quellen": "Deutsche Post/DHL Pressemitteilung 20.10.2026 https://group.dhl.com/de/presse/pressemitteilungen/2026/deutsche-post-ag-passt-briefporto-und-produkte-zum-ersten-januar-2027-an.html ; Bundesnetzagentur https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261012_Post.html ; Deutsche Post https://www.deutschepost.de/de/a/aenderungen2027.html",
+        "hooks": [
+          "Ab Januar kostet dein Brief zwanzig Cent mehr.",
+          "Diese Briefmarke ist ab 1. Januar zu wenig.",
+          "Kauf jetzt keine Briefmarken auf Vorrat, bevor du das weißt."
+        ],
+        "hook": "Ab Januar kostet dein Brief zwanzig Cent mehr.",
+        "bitte": "teilen: „Schick das jemandem, der noch Weihnachtskarten schreibt“",
+        "loop": "Und bevor du die Karten einwirfst:",
+        "teilmoment": "Weihnachtskarten-Zeit + Preissprung = nützlich für Eltern/Großeltern",
+        "spannung": "Briefmarke 0,95 „wächst“ zu 1,15; Ergänzungsmarke klebt sich daneben"
+      },
+      "17:30": {
+        "serie": "mythos",
+        "folge": 6,
+        "saeule": "C",
+        "thema": "Gekipptes Fenster lüftet besser als Stoßlüften – Mythos oder Fakt?",
+        "anlass": "Heizsaison, kalte Dezembertage – Lüften und Heizkosten sind Thema",
+        "titelidee": "Mythos oder Fakt? #6: Fenster kippen statt Stoßlüften?",
+        "kernfakt": "MYTHOS. Ein dauerhaft gekipptes Fenster tauscht nur wenig Luft aus, kühlt aber Wände und Fensterlaibung aus – das kostet Heizenergie und fördert Schimmel. Besser: mehrmals täglich 5–10 Minuten Stoß- oder Querlüften mit abgedrehter Heizung. co2online nennt bis zu rund 200 € Mehrkosten pro Jahr für ein ständig gekipptes Fenster (Zahl vor Skript prüfen).",
+        "quellen": "Verbraucherzentrale „Heizen und Lüften“ https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizen-und-lueften-so-gehts-richtig-10426 ; co2online https://www.co2online.de/energie-sparen/heizenergie-sparen/lueften-lueftungsanlagen-fenster/fenster-und-lueftungstechnik-ratgeber",
+        "hooks": [
+          "Du lüftest im Winter falsch, wenn du kippst.",
+          "Gekippt lüftet besser als 5 Minuten auf. Mythos oder Fakt?",
+          "Dein Fenster ist 1 Stunde gekippt? Du heizt die Straße mit."
+        ],
+        "hook": "Du lüftest im Winter falsch, wenn du kippst.",
+        "bitte": "kommentar: „Team Kippen oder Team Stoßlüften? Schreib’s in die Kommentare“",
+        "loop": "Also: Kippen oder …",
+        "teilmoment": "Klassischer WG-/Familienstreit ums Fenster – jeder hat eine Meinung",
+        "spannung": "Split-Screen: Kippfenster (kalte Wand, Schimmel-Fleck) vs. weit offen 5 min (Luft komplett getauscht); Stempel MYTHOS"
+      },
+      "20:00": {
+        "serie": "test",
+        "folge": 5,
+        "saeule": "B",
+        "thema": "Adventskalender-Test: Punkte, die gar nicht da sind (Hermann-Gitter)",
+        "anlass": "1. Dezember – erstes Türchen",
+        "titelidee": "Mach den Test #5: Zähl die Punkte in diesem Adventskalender",
+        "kernfakt": "Im Hermann-Gitter (schwarze Felder, weiße Linien) erscheinen an den Kreuzungen graue Flecken – aber nie an der Kreuzung, auf die du direkt schaust. Erklärung: In der Netzhaut-Mitte (Fovea) sind die rezeptiven Felder kleiner; klassisch über laterale Hemmung erklärt, neuere Forschung sieht auch Verarbeitung im Gehirn. Als Adventskalender mit 24 Türchen gestaltet.",
+        "quellen": "Michael Bach, Uni-Augenklinik Freiburg „Hermann Grid“ https://michaelbach.de/ot/lum-herGrid/ ; Schiller & Carvajal, Trends in Cognitive Sciences 2015 (Hermann-Gitter neu erklärt) – vor Skript Primärquelle öffnen",
+        "hooks": [
+          "Wetten, du siehst in 5 Sekunden Punkte, die fehlen?",
+          "Zähl die grauen Punkte im Kalender – du schaffst es nie.",
+          "Schau 5 Sekunden auf Türchen 1, dann zähl."
+        ],
+        "hook": "Wetten, du siehst in 5 Sekunden Punkte, die fehlen?",
+        "bitte": "kommentar: „Schreib, wie viele Punkte du gezählt hast“",
+        "loop": "Also, noch mal zählen:",
+        "teilmoment": "Mitmach-Täuschung zum 1. Advent-Türchen – Leute schicken sie sich zum Ausprobieren",
+        "spannung": "Gitter füllt den Bildschirm, Timer 5 s; Auflösung: Zoom zeigt, dass alle Kreuzungen weiß sind"
+      }
+    },
+    {
+      "datum": "2026-12-02",
+      "11:30": {
+        "serie": "kleingedruckt",
+        "folge": 7,
+        "saeule": "A",
+        "thema": "Das ändert sich 2027: Mindestlohn 14,60 € – prüf deine Januar-Abrechnung",
+        "anlass": "Reihe „Das ändert sich 2027“; Mindestlohn steigt am 1.1.2027",
+        "titelidee": "Kleingedruckt #7: Ab Januar musst du mindestens 14,60 € bekommen",
+        "kernfakt": "Ab 1.1.2027 steigt der gesetzliche Mindestlohn von 13,90 € auf 14,60 € brutto pro Stunde; die Minijob-Grenze steigt mit, von 603 € auf 633 € im Monat. Falle: Viele Abrechnungen im Januar laufen mit dem alten Stundenlohn weiter. Trick: Januar-Abrechnung nehmen, Brutto ÷ Stunden rechnen – unter 14,60 € = nachfordern. Minijobber: gleiche Stunden, mehr Lohn – oder bei 633 € weniger Stunden.",
+        "quellen": "Verbraucherzentrale NRW „Das ändert sich 2027“ https://www.verbraucherzentrale.nrw/aenderungen2027 ; Bundesregierung / Mindestlohnkommission (Beschluss 2025) – vor Skript Primärquelle verlinken",
+        "hooks": [
+          "Ab Januar musst du mindestens 14,60 Euro bekommen.",
+          "Dein Stundenlohn unter 14,60 Euro? Ab Januar verboten.",
+          "Rechne im Januar deinen Lohn nach – sonst fehlt Geld."
+        ],
+        "hook": "Ab Januar musst du mindestens 14,60 Euro bekommen.",
+        "bitte": "teilen: „Schick das jemandem mit Minijob oder Nebenjob“",
+        "loop": "Also nimm im Januar deine Abrechnung und:",
+        "teilmoment": "Betrifft Azubis, Studis, Minijobber – genau die Zielgruppe 16–35",
+        "spannung": "Rechen-Animation Brutto ÷ Stunden; Preisschild 13,90 springt auf 14,60"
+      },
+      "17:30": {
+        "serie": "mythos",
+        "folge": 7,
+        "saeule": "C",
+        "thema": "Coca-Cola hat den roten Weihnachtsmann erfunden – Mythos oder Fakt?",
+        "anlass": "Advent, Weihnachtswerbung startet überall",
+        "titelidee": "Mythos oder Fakt? #7: Ist der Weihnachtsmann nur wegen Cola rot?",
+        "kernfakt": "MYTHOS. Rote Weihnachtsmänner gab es schon Jahrzehnte vorher – z. B. auf Titelbildern des US-Magazins Puck (1902) und in Zeichnungen von Thomas Nast (19. Jh.). Coca-Cola ließ ihn ab 1931 von Haddon Sundblom malen und machte genau dieses Bild weltweit berühmt. Eigener Blickwinkel: Zahl „29 Jahre vor der Werbung“ statt allgemeiner Mythos-Erklärung (das Thema ist bei anderen Creatorn verbreitet – Hook und Aufbau eigenständig halten). Keine Logos.",
+        "quellen": "Coca-Cola FAQ (Konzern selbst: nicht erfunden) https://www.coca-cola.com/ch/de/about-us/faq/hat-coca-cola-den-weihnachtsmann-erfunden ; t-online Faktencheck https://www.t-online.de/leben/familie/id_51631640/hat-coca-cola-den-weihnachtsmann-erfunden-.html ; Library of Congress (Puck-Cover 1902) – vor Skript Digitalisat suchen",
+        "hooks": [
+          "Der Weihnachtsmann ist erst seit 1931 rot. Mythos oder Fakt?",
+          "Du glaubst, Cola machte ihn rot? Falsch – schon 1902.",
+          "Wetten, du weißt nicht, seit wann der Weihnachtsmann rot ist?"
+        ],
+        "hook": "Du glaubst, Cola machte ihn rot? Falsch – schon 1902.",
+        "bitte": "kommentar: „Hättest du’s gewusst? Schreib Mythos oder Fakt“",
+        "loop": "Also: Mythos oder …",
+        "teilmoment": "Klassiker-Streit am Familientisch, Zahlen zum Mitreden",
+        "spannung": "Zeitstrahl 1860 – 1902 – 1931 mit rotem Mantel; Stempel MYTHOS"
+      },
+      "20:00": {
+        "serie": "test",
+        "folge": 6,
+        "saeule": "B",
+        "thema": "Glühwein-Pfand-Rechentest",
+        "anlass": "Weihnachtsmarkt-Saison: Glühwein mit Tassenpfand",
+        "titelidee": "Mach den Test #6: Rechnest du das Glühwein-Pfand richtig?",
+        "kernfakt": "Aufgabe (eigene Weihnachtsmarkt-Version des Cognitive Reflection Test): Glühwein und Tassenpfand kosten zusammen 6 €. Der Glühwein kostet 5 € mehr als das Pfand. Wie hoch ist das Pfand? Bauchgefühl: 1 € – richtig: 50 Cent (5,50 + 0,50 = 6). In Fredericks Original (Schläger und Ball) lag selbst an Elite-Unis ein großer Teil falsch. Preise sind erkennbares Rechenbeispiel, kein echter Marktpreis.",
+        "quellen": "Frederick, „Cognitive Reflection and Decision Making“, Journal of Economic Perspectives 19(4), 2005 https://www.aeaweb.org/articles?id=10.1257/089533005775196732",
+        "hooks": [
+          "Wetten, du rechnest das Glühwein-Pfand falsch?",
+          "Rechne mit: Glühwein plus Tasse kostet 6 Euro.",
+          "Nur wenige rechnen dieses Pfand in 5 Sekunden richtig."
+        ],
+        "hook": "Wetten, du rechnest das Glühwein-Pfand falsch?",
+        "bitte": "kommentar: „Schreib dein Ergebnis in die Kommentare – ehrlich!“",
+        "loop": "Also, noch mal von vorn:",
+        "teilmoment": "Rätsel zum Weiterschicken an Freunde vor dem Weihnachtsmarkt-Besuch",
+        "spannung": "Aufgabe groß auf der Tafel, Timer 5 s, dann „1 €?“ durchgestrichen → 50 ct"
+      }
+    },
+    {
+      "datum": "2026-12-03",
+      "11:30": {
+        "serie": "kleingedruckt",
+        "folge": 8,
+        "saeule": "A",
+        "thema": "Das ändert sich 2027: Tankrabatt endet an Silvester",
+        "anlass": "Reihe „Das ändert sich 2027“; Tankrabatt läuft am 31.12.2026 aus, Verlängerung laut Wirtschaftsministerium ausgeschlossen",
+        "titelidee": "Kleingedruckt #8: Ab 1. Januar fehlen dir 17 Cent pro Liter",
+        "kernfakt": "Seit 1.10.2026 ist die Energiesteuer auf Benzin und Diesel um 14 Cent pro Liter gesenkt, mit Mehrwertsteuer rund 17 Cent. Der Rabatt endet am 31.12.2026. Ob die Preise an der Säule um genau 17 Cent steigen, hängt vom Markt ab – Hook nur „Rabatt weg“, keinen fixen Preis versprechen. Trick: im Dezember Preise per App vergleichen und eher abends tanken (ADAC). Geplanter „Spritpreisdeckel“ ist nur Entwurf (vor Skript Stand prüfen).",
+        "quellen": "Bundesregierung FAQ Tankrabatt https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/entlastung-spritpreise-2453192 ; inside-digital https://www.inside-digital.de/news/spritpreise-so-teuer-werden-diesel-und-benzin-ab-januar-2027 ; ADAC Tank-Tipps https://www.adac.de",
+        "hooks": [
+          "Ab 1. Januar fehlen dir 17 Cent pro Liter.",
+          "Dein Tankrabatt ist an Silvester weg – 17 Cent.",
+          "Dein Tankrabatt von 17 Cent endet in 4 Wochen."
+        ],
+        "hook": "Dein Tankrabatt von 17 Cent endet in 4 Wochen.",
+        "bitte": "teilen: „Schick das jemandem, der viel Auto fährt“",
+        "loop": "Also, bevor das Jahr endet:",
+        "teilmoment": "Pendler, Fahranfänger, Familien – jeder mit Auto betroffen",
+        "spannung": "Zapfsäule mit Rabatt-Aufkleber, der an Silvester abfällt; Kalenderblatt 31.12."
+      },
+      "17:30": {
+        "serie": "mythos",
+        "folge": 8,
+        "saeule": "C",
+        "thema": "Ab 2027 wird Bargeld auf 10.000 € begrenzt – Mythos oder Fakt?",
+        "anlass": "Reihe „Das ändert sich 2027“; EU-Bargeldobergrenze gilt ab 10.7.2027, viele Falschmeldungen „Bargeld wird abgeschafft“",
+        "titelidee": "Mythos oder Fakt? #8: Wird dein Bargeld 2027 begrenzt?",
+        "kernfakt": "HALB WAHR. Ab 10.7.2027 gilt EU-weit: Barzahlungen über 10.000 € bei Händlern und Unternehmen sind verboten; bei bestimmten Händlern Identitätsprüfung schon ab 3.000 €. Zwischen Privatpersonen gilt die Grenze nicht, Bargeld wird nicht abgeschafft, Sparen zu Hause bleibt erlaubt. Ohne Politik-Wertung.",
+        "quellen": "Verbraucherzentrale NRW „Das ändert sich 2027“ https://www.verbraucherzentrale.nrw/aenderungen2027 ; EU-Geldwäscheverordnung (EU) 2024/1624, Art. 80 https://eur-lex.europa.eu/eli/reg/2024/1624/oj",
+        "hooks": [
+          "Ab Juli 2027 darfst du nur 10.000 Euro bar zahlen.",
+          "Bargeld wird 2027 abgeschafft? Das ist nur halb wahr.",
+          "Ab 2027 ist dein Bargeld begrenzt. Mythos oder Fakt?"
+        ],
+        "hook": "Ab Juli 2027 darfst du nur 10.000 Euro bar zahlen.",
+        "bitte": "kommentar: „Schreib: Hättest du auf Mythos oder Fakt getippt?“",
+        "loop": "Also: Mythos oder …",
+        "teilmoment": "Räumt mit WhatsApp-Gerüchten auf – Leute schicken es an Eltern",
+        "spannung": "Geldbündel 10.000 € an der Ladenkasse (Stopp) vs. Privatverkauf (erlaubt); Stempel HALB WAHR"
+      },
+      "20:00": {
+        "serie": "test",
+        "folge": 7,
+        "saeule": "B",
+        "thema": "Plätzchen-Gedächtnistest: Dein Gehirn erfindet ein Wort",
+        "anlass": "Advent – Plätzchen-Backzeit",
+        "titelidee": "Mach den Test #7: Merk dir diese 10 Wörter",
+        "kernfakt": "Liste: Mehl, Zucker, Butter, Teig, Ofen, Zimt, Ausstecher, Backblech, Vanille, Streusel. Frage danach: Kam „Plätzchen“ vor? Viele sagen ja – obwohl es fehlte. Deese-Roediger-McDermott-Effekt: Das Gehirn speichert das Thema mit und „erinnert“ das passende Wort; in Roediger & McDermotts Versuchen wurde das nie gezeigte Wort ähnlich oft wiedererkannt wie echte Wörter.",
+        "quellen": "Roediger & McDermott, Journal of Experimental Psychology: Learning, Memory, and Cognition 21(4), 1995 https://doi.org/10.1037/0278-7393.21.4.803",
+        "hooks": [
+          "Wetten, du erinnerst dich gleich an ein Wort, das nie kam?",
+          "Merk dir 10 Wörter – dein Gedächtnis lügt dich an.",
+          "Lies diese 10 Wörter, eins davon erfindest du."
+        ],
+        "hook": "Merk dir 10 Wörter – dein Gedächtnis lügt dich an.",
+        "bitte": "kommentar: „Schreib, ob du ‚Plätzchen‘ gesehen hast – ehrlich!“",
+        "loop": "Also, noch mal lesen:",
+        "teilmoment": "Funktioniert bei fast jedem – man will es sofort an Freunden testen",
+        "spannung": "Wörter erscheinen nacheinander je 1 s auf der Test-Tafel, dann Frage mit Timer, Auflösung: Liste ohne „Plätzchen“"
+      }
+    },
+    {
+      "datum": "2026-12-04",
+      "11:30": {
+        "serie": "kleingedruckt",
+        "folge": 9,
+        "saeule": "A",
+        "thema": "Das ändert sich 2027: Steuerbonus für Handwerker sinkt – auch Mieter betroffen",
+        "anlass": "Reihe „Das ändert sich 2027“; Handwerkerbonus sinkt ab 1.1.2027, Nebenkostenabrechnungen kommen",
+        "titelidee": "Kleingedruckt #9: In deiner Nebenkostenabrechnung steckt Steuergeld",
+        "kernfakt": "Handwerkerleistungen: Bisher 20 % der Arbeitskosten von der Steuer abziehbar, höchstens 1.200 € im Jahr; ab 2027 nur noch 15 %, höchstens 900 € (laut VZ NRW – Gesetzesstand vor Skript prüfen). Auch Mieter können Anteile aus der Nebenkostenabrechnung angeben (z. B. Hausmeister, Treppenhausreinigung, Wartung – § 35a EStG). Trick: Handwerkerrechnung per Überweisung noch 2026 zahlen; Nebenkostenabrechnung in die Steuererklärung.",
+        "quellen": "Verbraucherzentrale NRW „Das ändert sich 2027“ https://www.verbraucherzentrale.nrw/aenderungen2027 ; § 35a EStG https://www.gesetze-im-internet.de/estg/__35a.html ; Verbraucherzentrale zu haushaltsnahen Dienstleistungen (vor Skript verlinken)",
+        "hooks": [
+          "Ab Januar gibt’s für Handwerker nur noch 15 Prozent.",
+          "In deiner Nebenkostenabrechnung stecken Euro fürs Finanzamt.",
+          "Zahl den Handwerker vor Silvester, sonst sparst du weniger."
+        ],
+        "hook": "Zahl den Handwerker vor Silvester, sonst sparst du weniger.",
+        "bitte": "speichern: „Speicher dir das für deine Steuererklärung“",
+        "loop": "Also, bevor die Rechnung liegen bleibt:",
+        "teilmoment": "Mieter wissen meist nicht, dass sie Nebenkosten absetzen können",
+        "spannung": "Rechnung mit Stempel 20 % → 15 %; Nebenkostenabrechnung mit Lupe auf „Hausmeister“"
+      },
+      "17:30": {
+        "serie": "mythos",
+        "folge": 9,
+        "saeule": "C",
+        "thema": "Die Rentiere am Weihnachtsschlitten sind Weibchen – Mythos oder Fakt?",
+        "anlass": "Advent, Weihnachtsfilme laufen; Rentier-Bullen werfen jetzt ihr Geweih ab",
+        "titelidee": "Mythos oder Fakt? #9: Ziehen Weibchen den Weihnachtsschlitten?",
+        "kernfakt": "FAKT (mit Einschränkung). Rentier-Bullen werfen ihr Geweih nach der Brunft im Spätherbst ab, Weibchen behalten ihres bis ins Frühjahr. Ein Rentier mit Geweih zu Weihnachten ist also sehr wahrscheinlich ein Weibchen – oder ein kastriertes Männchen. Keine geschützten Figuren (Namen/Look bekannter Film-Rentiere) zeigen.",
+        "quellen": "Alaska Department of Fish and Game „Caribou/Reindeer“ https://www.adfg.alaska.gov/index.cfm?adfg=caribou.main ; vor Skript zweite Quelle (z. B. Uni-Wildbiologie) ergänzen",
+        "hooks": [
+          "Wetten, die Rentiere am Schlitten sind alle Weibchen?",
+          "Im Dezember trägt fast nur das Weibchen ein Geweih. Mythos oder Fakt?",
+          "Du denkst, das sind Männchen? Falsch – Dezember verrät’s."
+        ],
+        "hook": "Du denkst, das sind Männchen? Falsch – Dezember verrät’s.",
+        "bitte": "kommentar: „Schreib, ob du das gewusst hast“",
+        "loop": "Also: Mythos oder …",
+        "teilmoment": "Lustiger Aha-Fakt, den man an Weihnachten erzählt",
+        "spannung": "Kalender Okt–Apr mit Geweih an/aus für Bulle und Kuh; Stempel FAKT"
+      },
+      "20:00": {
+        "serie": "test",
+        "folge": 8,
+        "saeule": "B",
+        "thema": "Nachbild-Test: 20 Sekunden starren, dann leuchtet ein Weihnachtsbaum",
+        "anlass": "Advent – Weihnachtsbäume werden aufgestellt",
+        "titelidee": "Mach den Test #8: Starr 20 Sekunden auf den Punkt",
+        "kernfakt": "Ein Weihnachtsbaum in Gegenfarben (magenta/pink statt grün). Wer 20 s auf den Punkt starrt und dann auf eine weiße Fläche schaut, sieht einen grünen Baum. Grund: Die Farb-Sinneszellen und die Gegenfarben-Kanäle ermüden – danach überwiegt die Gegenfarbe (negatives Nachbild, Gegenfarbentheorie nach Hering). Test funktioniert auf dem Handy.",
+        "quellen": "Michael Bach, Uni-Augenklinik Freiburg (Nachbild-Demos) https://michaelbach.de/ot/ ; Lexikon der Neurowissenschaft/Spektrum „Nachbild“ https://www.spektrum.de/lexikon/neurowissenschaft/nachbild/8340",
+        "hooks": [
+          "Starr 20 Sekunden auf den Punkt – dann siehst du grün.",
+          "Wetten, du siehst gleich einen Baum, der nicht da ist?",
+          "Nur 20 Sekunden, und dein Auge malt einen Weihnachtsbaum."
+        ],
+        "hook": "Wetten, du siehst gleich einen Baum, der nicht da ist?",
+        "bitte": "kommentar: „Schreib, welche Farbe dein Baum hatte“",
+        "loop": "Also, noch mal 20 Sekunden:",
+        "teilmoment": "Echter Wow-Moment beim Selbermachen – wird oft weitergeschickt",
+        "spannung": "Timer-Balken 20 s, Baum in Gegenfarben, dann weiße Fläche; Auflösung mit Erklärung"
+      }
+    },
+    {
+      "datum": "2026-12-05",
+      "11:30": {
+        "serie": "kleingedruckt",
+        "folge": 10,
+        "saeule": "A",
+        "thema": "Schoko-Nikolaus-Falle: pro Kilo teurer als die Tafel",
+        "anlass": "Nikolaus am Sonntag (6.12.) – Samstag ist Großeinkaufstag für Schoko-Nikoläuse",
+        "titelidee": "Kleingedruckt #10: Dein Schoko-Nikolaus ist pro Kilo teurer als die Tafel",
+        "kernfakt": "Hohlfiguren kosten pro Kilo oft deutlich mehr als die Tafel derselben Sorte – man zahlt für Form, Folie und Saison. 2026 sind viele Eigenmarken-Figuren billiger geworden, Markenfiguren teils teurer. Trick: auf den Grundpreis (€/kg, Pflicht am Regal) schauen und mit der Tafel vergleichen. Konkrete Beispielzahlen vor dem Skript aus dem aktuellen VZHH-Preisvergleich übernehmen; keine Marken anprangern.",
+        "quellen": "Verbraucherzentrale Hamburg https://www.vzhh.de/themen/lebensmittel-ernaehrung/einkaufsfalle-supermarkt/schoko-weihnachtsmaenner-meist-guenstiger-aber-immer-noch-teuer ; ms-aktuell (03.11.2026) https://ms-aktuell.de/welt/schoko-weihnachtsmaenner-preise-03-11-2026/ ; zdfheute https://www.zdfheute.de/wirtschaft/schokolade-weihnachten-preise-anstieg-kakao-100.html",
+        "hooks": [
+          "Dieser Schoko-Nikolaus ist pro Kilo teurer als die Tafel.",
+          "Schau vor Sonntag auf den Kilopreis vom Nikolaus.",
+          "Du zahlst beim Schoko-Nikolaus mehr für Folie als gedacht."
+        ],
+        "hook": "Schau vor Sonntag auf den Kilopreis vom Nikolaus.",
+        "bitte": "teilen: „Schick das jemandem, der morgen Nikolaus-Stiefel füllt“",
+        "loop": "Also, bevor du den Stiefel füllst:",
+        "teilmoment": "Einen Tag vor Nikolaus – sofort anwendbar im Supermarkt",
+        "spannung": "Waage: Nikolaus vs. Tafel, Grundpreis-Schild mit Lupe; Detektiv-Stempel „FALLE“"
+      },
+      "17:30": {
+        "serie": "mythos",
+        "folge": 10,
+        "thema": "Goldfisch-Gedächtnis: 3 Sekunden? – Mythos oder Fakt?",
+        "fertig": {
+          "branch": "fertig-2026-12-05-1730",
+          "video": "FAKTENFABRIK_Goldfisch.mp4",
+          "ig": "FAKTENFABRIK_Goldfisch_IG.mp4",
+          "thumb": "thumb.png",
+          "texte": "texte.json"
+        },
+        "hinweis": "Von der Zentrale am 30.11. fertig gebaut (Stil A, vorhandene Aufnahme, keine Credits). Lauf baut NICHT neu, sondern übernimmt das Video – siehe WORKFLOW „ZUERST PRÜFEN“."
+      },
+      "20:00": {
+        "serie": "test",
+        "folge": 9,
+        "saeule": "B",
+        "thema": "Plätzchen-Größentest (Ebbinghaus-Täuschung)",
+        "anlass": "Advent – Plätzchenteller überall",
+        "titelidee": "Mach den Test #9: Welches Plätzchen ist größer?",
+        "kernfakt": "Zwei gleich große Plätzchen: eins umringt von großen Lebkuchen, eins von kleinen Plätzchen. Fast jeder hält das zweite für größer. Ebbinghaus-Täuschung (Titchener-Kreise): Das Gehirn schätzt Größe im Vergleich zur Umgebung. Auflösung: Umgebung wegschieben, beide liegen übereinander.",
+        "quellen": "Michael Bach, Uni-Augenklinik Freiburg „Ebbinghaus Illusion“ https://michaelbach.de/ot/cog-Ebbinghaus/ ; Roberts, Harris & Yates, Perception 2005 (Ebbinghaus-Täuschung) – vor Skript Primärquelle öffnen",
+        "hooks": [
+          "Wetten, du hältst das falsche Plätzchen für größer?",
+          "Tipp in 3 Sekunden aufs größere Plätzchen.",
+          "Nur wenige erkennen in 3 Sekunden das größere Plätzchen."
+        ],
+        "hook": "Wetten, du hältst das falsche Plätzchen für größer?",
+        "bitte": "kommentar: „Schreib links oder rechts – bevor du die Auflösung siehst“",
+        "loop": "Also, noch mal hinschauen:",
+        "teilmoment": "Schnelles Mitmachen, Auflösung zum Staunen",
+        "spannung": "Plätzchenteller in Draufsicht, Timer 3 s, Auflösung: Ringe fliegen weg, Plätzchen schieben sich übereinander"
+      }
+    },
+    {
+      "datum": "2026-12-06",
+      "11:30": {
+        "serie": "kleingedruckt",
+        "folge": 11,
+        "saeule": "A",
+        "thema": "Steuererklärung 2022: Bis Silvester holst du dein Geld noch zurück",
+        "anlass": "Frist 31.12.2026 für die freiwillige Steuererklärung 2022; Reihe „Das ändert sich 2027“ (ab 1.1. ist es zu spät)",
+        "titelidee": "Kleingedruckt #11: Ab 1. Januar ist dein Steuergeld von 2022 weg",
+        "kernfakt": "Wer nicht zur Abgabe verpflichtet ist (z. B. Azubis, Studis mit Nebenjob, Arbeitnehmer mit Steuerklasse 1), kann die Steuererklärung bis zu 4 Jahre rückwirkend abgeben. Für 2022 muss sie bis 31.12.2026 beim Finanzamt sein. Viele bekommen Geld zurück (Durchschnittswert der Erstattung vor Skript bei Destatis prüfen – Hook ohne Euro-Betrag). Trick: per ELSTER kostenlos, Lohnsteuerbescheinigung 2022 reicht als Start.",
+        "quellen": "Finanzverwaltung NRW „Abgabepflichten und -fristen“ https://www.finanzamt.nrw.de/steuerinfos/weitere-themen/steuererklaerung/abgabepflichten-und-fristen ; § 169 AO https://www.gesetze-im-internet.de/ao_1977/__169.html ; Destatis Lohn- und Einkommensteuer https://www.destatis.de/DE/Themen/Staat/Steuern/Lohnsteuer-Einkommensteuer/_inhalt.html",
+        "hooks": [
+          "Ab 1. Januar ist dein Steuergeld von 2022 weg.",
+          "Du hast 2022 gejobbt? Nur noch 25 Tage für dein Geld.",
+          "Bis Silvester holst du dein Steuergeld von 2022."
+        ],
+        "hook": "Ab 1. Januar ist dein Steuergeld von 2022 weg.",
+        "bitte": "teilen: „Schick das jemandem, der 2022 Azubi oder Student war“",
+        "loop": "Also, hol dir die Lohnsteuerbescheinigung von 2022 und:",
+        "teilmoment": "Konkrete Frist + Geld zurück – sehr teilbar unter Azubis/Studis",
+        "spannung": "Kalender mit Countdown bis 31.12., Steuerbescheid mit Erstattung als Beispiel-Schild"
+      },
+      "17:30": {
+        "serie": "mythos",
+        "folge": 11,
+        "saeule": "C",
+        "thema": "Nikolaus-Zucker macht Kinder hyperaktiv – Mythos oder Fakt?",
+        "anlass": "Nikolaustag (6.12.) – Stiefel voller Süßigkeiten",
+        "titelidee": "Mythos oder Fakt? #11: Macht Zucker Kinder zappelig?",
+        "kernfakt": "MYTHOS. Eine Auswertung von 16 Doppelblind-Studien (Wolraich u. a., JAMA 1995) fand keinen Effekt von Zucker auf Verhalten oder Denkleistung von Kindern. In einem Experiment (Hoover & Milich 1994) bewerteten Mütter ihr Kind als hyperaktiver, wenn sie glaubten, es habe Zucker bekommen – obwohl es ein Placebo war. Keine Ernährungs-Ratschläge.",
+        "quellen": "Wolraich, Wilson & White, JAMA 274(20), 1995 https://jamanetwork.com/journals/jama/fullarticle/391812 ; Hoover & Milich, Journal of Abnormal Child Psychology 22, 1994 https://doi.org/10.1007/BF02168088",
+        "hooks": [
+          "Du denkst, Zucker macht Kinder wild? 16 Studien sagen nein.",
+          "Zwei Schoko-Nikoläuse machen dein Kind zappelig. Mythos oder Fakt?",
+          "Wetten, das Zappeln kommt nicht vom Zucker?"
+        ],
+        "hook": "Zwei Schoko-Nikoläuse machen dein Kind zappelig. Mythos oder Fakt?",
+        "bitte": "kommentar: „Schreib, ob du das bei Kindern auch beobachtet hast“",
+        "loop": "Also: Mythos oder …",
+        "teilmoment": "Eltern und Geschwister streiten jedes Jahr an Nikolaus darüber",
+        "spannung": "Zwei Kinder, eins mit Zucker, eins mit Placebo – Eltern-Brille färbt das Urteil; Stempel MYTHOS"
+      },
+      "20:00": {
+        "serie": "test",
+        "folge": 10,
+        "saeule": "B",
+        "thema": "Christbaumkugel-Test: Zwei Kugeln, gleiche Farbe (Schatten-Täuschung)",
+        "anlass": "2. Advent (6.12.) – Christbäume werden geschmückt",
+        "titelidee": "Mach den Test #10: Welche Kugel ist heller?",
+        "kernfakt": "Zwei Christbaumkugeln, eine im Schatten eines Zweigs, eine im Licht. Die im Schatten wirkt heller – beide haben exakt denselben Grauton. Wie bei Adelsons Schachbrett-Schatten-Täuschung (MIT, 1995) rechnet das Gehirn den Schatten heraus. Auflösung: Verbindungsbalken in der gleichen Farbe zieht sich zwischen beiden Kugeln.",
+        "quellen": "Edward H. Adelson, MIT „Checker Shadow Illusion“ https://persci.mit.edu/gallery/checkershadow ; Adelson, Science 262, 1993 (Lightness perception) – vor Skript prüfen",
+        "hooks": [
+          "Wetten, du siehst diese 2 Kugeln in verschiedenen Farben?",
+          "Sag in 3 Sekunden, welche Kugel heller ist.",
+          "Diese 2 Christbaumkugeln sind gleich – dein Auge lügt."
+        ],
+        "hook": "Diese 2 Christbaumkugeln sind gleich – dein Auge lügt.",
+        "bitte": "kommentar: „Schreib, welche Kugel du heller fandest – oben oder unten“",
+        "loop": "Also, noch mal vergleichen:",
+        "teilmoment": "Unglaubliche Auflösung, man will sie Freunden zeigen",
+        "spannung": "Baum-Ausschnitt mit Schatten, Timer 3 s, Auflösung: Balken verbindet die Kugeln, Hintergrund wird ausgeblendet"
+      }
+    }
+  ],
+  "serien_umstellung": "26.11.2026: Ab Do 26.11. drei feste Reihen: 11:30 Kleingedruckt (Geld-Fallen im Alltag, FINN Detektiv), 17:30 Mythos oder Fakt? (FINN Forscher), 20:00 Mach den Test (FINN Sport). Regeln: WORKFLOW.md Abschnitt SERIEN. Alte Einträge unter <Slot>_alt. 20:00-Lauf seit 26.11. wieder eingeschaltet (baut „Mach den Test“).",
+  "studio_umstellung": "28.11.2026 23:38: Umstellung auf den Look STUDIO auf nächste Woche verschoben (Lukas: Videos brauchen mehr Handlung/Szenenwechsel, ohne Figur). Bis dahin bauen die Läufe normal im FINN-Look."
 }
