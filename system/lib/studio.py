@@ -66,7 +66,9 @@ HOLZ, HOLZ_D = '#D9B98A', '#B8925F'
 GROESSEN = {'totale': (0.78, 0.84, 44.0), 'halbnah': (1.10, 1.18, 36.0), 'nah': (1.55, 1.66, 34.0), 'detail': (2.20, 2.36, 34.0), 'drauf': (1.30, 1.38, 66.0)}
 _GRUNDFARBE = [None]            # Farbe des Vollbild-Grunds der laufenden Einstellung (Film-Modus)
 _GRUND = ['hell']               # Grundton der laufenden Einstellung ('hell' | 'dunkel') – danach richtet sich die Schriftfarbe
-CAP_STIL = ['dunkel']           # Untertitel-Pille: 'dunkel' (alter Look auf Papier) | 'hell' (Film-Modus: weiße Pille auf jedem Grund)
+CAP_STIL = ['dunkel']
+CHIP = ['#EC4B31', '#FFFFFF']   # Reihen-Chip: Hintergrund, Schrift (Stil A: Gelb/Graphit)
+CAP_X = [540]                  # Mitte der Untertitel (Stil A: 440, Breite höchstens 680 -> x 100–780)           # Untertitel-Pille: 'dunkel' (alter Look auf Papier) | 'hell' (Film-Modus: weiße Pille auf jedem Grund)
 
 
 def lum(h):
@@ -273,7 +275,7 @@ def header(c, serie=None, folge=None):
         nm = SERIEN.get(serie, str(serie).upper()); x = 996
         if folge is not None:
             w = text(c, '%02d' % int(folge), 996, 268, font('mono', 25), P(fgc()), 'r', 2); x = 996 - w - 16
-        chip(c, nm, x, 238, font('mono', 22), WHITE, ACC, padx=16, pady=11, r=7, align='r', track=4)
+        chip(c, nm, x, 238, font('mono', 22), CHIP[1], CHIP[0], padx=16, pady=11, r=7, align='r', track=4)
     c.drawLine(84, 302, 996, 302, P(fgc(), 0.14 if _GRUND[0] == 'hell' else 0.24, stroke=2.5))
     _reg('kopf', 'Kopfzeile', 84, 236, 996, 304)
 
@@ -422,9 +424,21 @@ def captions(c, t):
             continue
         size = CAP_SIZE; f = font('bold', size); ws = [w['text'] for w in g]
         tot = sum(f.measureText(s) for s in ws) + f.measureText(' ') * (len(ws) - 1)
-        if tot > 600:
-            size = size * 600 / tot; f = font('bold', size); tot = 600.0
-        sp = f.measureText(' '); a_in = eo3(pr(t, t0, 0.14)); y = CAP_Y + (1 - a_in) * 14; x = 540 - tot / 2
+        mx = 640 if CAP_STIL[0] == 'graphit' else 600
+        if tot > mx:
+            size = size * mx / tot; f = font('bold', size); tot = float(mx)
+        sp = f.measureText(' '); a_in = eo3(pr(t, t0, 0.14)); y = CAP_Y + (1 - a_in) * 14; x = CAP_X[0] - tot / 2
+        if CAP_STIL[0] == 'graphit':                                      # Stil A: dunkler Streifen, Wörter weiß, aktives Wort gelb
+            hh = size * 0.74
+            rrect(c, x - 26, y - hh - 20, tot + 52, hh + 40, 12, P('#0B0D11', 0.78 * a_in))
+            _reg('untertitel', ' '.join(ws), x - 26, y - hh - 20, x + tot + 26, y + 20)
+            akt = None
+            for i_, w in enumerate(g):
+                if t >= w['start'] - 0.03:
+                    akt = i_
+            for i_, (s, w) in enumerate(zip(ws, g)):
+                c.drawString(s, x, y, f, P('#FFD33D' if i_ == akt else '#F5F2E9', a_in)); x += f.measureText(s) + sp
+            continue
         hh = size * 0.74
         hell = CAP_STIL[0] == 'hell'
         if hell:
@@ -976,7 +990,8 @@ def film(liste, serie=None):
         e.t1 = liste[i + 1].t0 if i + 1 < len(liste) else T
         if e.t1 <= e.t0:
             raise SystemExit(f'Einstellung {i + 1}: der Schnitt ({e.t1:.2f} s) liegt nicht nach dem vorigen ({e.t0:.2f} s)')
-    CAP_STIL[0] = 'hell'
+    if CAP_STIL[0] == 'dunkel':
+        CAP_STIL[0] = 'hell'
 
     def draw(c, t):
         i = 0
