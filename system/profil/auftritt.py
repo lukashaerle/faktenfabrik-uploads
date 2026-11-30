@@ -171,6 +171,74 @@ def pb9(key):
     S.makeImageSnapshot().save(OUT + 'pb_09' + key + '.png', skia.kPNG)
 
 
+def zahnrad(c, x, y, r, col, a=1.0, z=10, loch=0.42, rot=0.0):
+    from math import pi
+    p = skia.Path(); ri = r * 0.80
+    for i in range(z):
+        w0 = rot + i * 2 * pi / z; dw = 2 * pi / z
+        for k, (da, rr) in enumerate(((0.00, ri), (0.10, r), (0.40, r), (0.50, ri))):
+            ang = w0 + da * dw
+            (p.moveTo if (i == 0 and k == 0) else p.lineTo)(x + cos(ang) * rr, y + sin(ang) * rr)
+    p.close(); p.addCircle(x, y, r * loch); p.setFillType(skia.PathFillType.kEvenOdd)
+    c.drawPath(p, P(col, a))
+
+
+def presse(c, cx, y0, w, h, kopf_y, f):
+    """Stempel-Presse von oben: Gehäuse mit Warnstreifen und Lampen, Kolben, Stempelkopf."""
+    body, hell = f['belt'], f['top']
+    rrect(c, cx - w / 2 + 8, y0 + 14, w, h, 30, P('#000000', 0.35, blur=18))
+    rr = skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(cx - w / 2, y0, w, h), 30, 30)
+    c.drawRRect(rr, P(body))
+    c.save(); c.clipRRect(rr, doAntiAlias=True)
+    c.drawRect(skia.Rect.MakeXYWH(cx - w / 2, y0, w, 10), P(hell))
+    bx, by, bw_, bh = cx - w / 2 + 22, y0 + h - 58, w - 44, 36                    # Warnstreifen
+    c.save(); c.clipRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(bx, by, bw_, bh), 10, 10), doAntiAlias=True)
+    c.drawRect(skia.Rect.MakeXYWH(bx, by, bw_, bh), P(f['held']))
+    for i in range(-2, 14):
+        c.drawPath(poly([(bx + i * 40, by + bh), (bx + i * 40 + 20, by + bh), (bx + i * 40 + 20 + bh, by), (bx + i * 40 + bh, by)]), P(body))
+    c.restore(); c.restore()
+    for k, (col, an) in enumerate((('#3DF0A0', 1.0), ('#FF5C5C', 0.55), (f['held'], 0.55))):   # Lampen
+        lx, ly = cx - w / 2 + 52 + k * 50, y0 + 50
+        if an == 1.0:
+            c.drawCircle(lx, ly, 30, P(col, 0.45, blur=12))
+        c.drawCircle(lx, ly, 16, P(col, an)); c.drawCircle(lx - 5, ly - 5, 5, P('#ffffff', 0.6 * an))
+    gx, gy = cx + w / 2 - 62, y0 + 52                                              # Anzeige
+    c.drawCircle(gx, gy, 32, P('#ffffff')); c.drawCircle(gx, gy, 32, P(hell, 1.0, stroke=5))
+    c.drawLine(gx, gy, gx + 17, gy - 15, P('#FF5C5C', 1.0, stroke=6)); c.drawCircle(gx, gy, 6, P(body))
+    c.drawRect(skia.Rect.MakeXYWH(cx - 36, y0 + h - 2, 72, kopf_y - (y0 + h) + 6), lin(cx - 36, 0, cx + 36, 0, [C('#8fa3b8'), C('#eef4fa'), C('#9fb2c6')], [0.0, 0.35, 1.0]))
+    for yy in (0.3, 0.62):
+        c.drawRect(skia.Rect.MakeXYWH(cx - 36, y0 + h + (kopf_y - y0 - h) * yy, 72, 5), P('#5d748c', 0.7))
+    rrect(c, cx - 160, kopf_y, 320, 52, 14, P(body)); rrect(c, cx - 160, kopf_y, 320, 9, 5, P(hell))
+    rrect(c, cx - 160, kopf_y + 40, 320, 14, 7, P(f['held']))
+    for sx_ in (-112, 112):                                                        # Schlag-Striche
+        c.drawLine(cx + sx_, kopf_y - 58, cx + sx_, kopf_y - 18, P('#ffffff', 0.65, stroke=11))
+
+
+def pb9_plus(key):
+    """Wie pb9, aber mit mehr Geschehen: Aus der Frage wird ein geprüfter Fakt (? -> Presse stempelt ! -> Haken)."""
+    f = F9[key]; N = 1080; S = skia.Surface(N, N); c = S.getCanvas()
+    grund(c, N, N, f['bg1'], f['bg2'], 540, 420, 780)
+    zahnrad(c, 112, 318, 168, '#ffffff', 0.13, z=11, rot=0.2); zahnrad(c, 968, 318, 168, '#ffffff', 0.13, z=11, rot=0.5)
+    zahnrad(c, 846, 150, 78, '#ffffff', 0.13, z=8, rot=0.1); zahnrad(c, 232, 152, 78, '#ffffff', 0.13, z=8, rot=0.4)
+    c.drawRect(skia.Rect.MakeWH(N, N), rad(540, 560, 420, [C(f['glow'], 0.50), C(f['glow'], 0.0)]))
+    band(c, 62, 1018, 740, 108, f['belt'], f['top'], f['rolle'], f['nabe'], beine=(300, 780), beincol=f['bein'])
+    for i in range(3):                                                  # Fahrtstriche: die Frage fährt ein
+        c.drawLine(44 - i * 2, 572 + i * 50, 92 - i * 2, 572 + i * 50, P('#ffffff', 0.6, stroke=14))
+    presse(c, 540, 88, 400, 160, 324, f)
+    for (px, py, pr_) in ((306, 404, 34), (262, 372, 22), (228, 398, 14), (792, 400, 34), (836, 368, 22), (868, 396, 14)):   # Dampf
+        c.drawCircle(px, py, pr_, P('#ffffff', 0.92))
+    kiste(c, 120, 538, 204, 204, 28, mix(f['kiste'], f['bg2'], 0.10), mix(f['ink'], f['bg2'], 0.25), mark='?')
+    kiste(c, 760, 538, 204, 204, 28, f['kiste'], f['ink'])
+    kiste(c, 385, 436, 310, 310, 42, f['held'], f['hink'])
+    for ang in (200, 222, 244, -64, -42, -20):                          # Funken am Stempel
+        a_ = radians(ang); ox = 385 if ang > 100 else 737; oy = 400
+        c.drawLine(ox + cos(a_) * 26, oy + sin(a_) * 26, ox + cos(a_) * 70, oy + sin(a_) * 70, P(f['funke'] if ang % 4 else '#ffffff', 1.0, stroke=12))
+    c.drawCircle(966, 548, 50, P('#000000', 0.28, blur=10)); c.drawCircle(962, 542, 46, P('#22C55E')); c.drawCircle(962, 542, 46, P('#ffffff', 1.0, stroke=7))   # geprüft
+    hk = skia.Path(); hk.moveTo(940, 544); hk.lineTo(956, 560); hk.lineTo(986, 526); c.drawPath(hk, P('#ffffff', 1.0, stroke=13))
+    stern(c, 356, 300, 30, f['funke']); stern(c, 744, 286, 34, '#ffffff')
+    S.makeImageSnapshot().save(OUT + 'pb_09' + key + '_plus.png', skia.kPNG)
+
+
 def pb14(key):
     f = F14[key]; N = 1080; S = skia.Surface(N, N); c = S.getCanvas()
     grund(c, N, N, f['bg1'], f['bg2'], 540, 420, 780)
@@ -196,7 +264,7 @@ def banner9(key):
     grund(c, BW, BH, f['bg1'], f['bg2'], 1280, 600, 1700)
     for i, x in enumerate((-80, 560, 1250, 1900)):                      # ganz leise Fabrik-Silhouetten (nur am Fernseher sichtbar)
         fabrik(c, x, 470, 620, 300, '#ffffff', 0.045, rauch=2)
-        fabrik(c, x + 240, 1440, 620, 380, '#ffffff', 0.045)
+        fabrik(c, x + 240, 1440, 620, 330, '#ffffff', 0.045, rauch=2)
     text(c, 'FAKTENFABRIK', 1280, 626, font('black', 112), P(f['txt']), 'c')
     text(c, 'Täglich frisch vom Band: 3 Fakten mit Quelle', 1280, 678, font('bold', 42), P(f['sub']), 'c')
     fabrik(c, 110, 886, 290, 262, mix(f['belt'], f['bg1'], 0.10), 1.0, rauch=2, fenster=f['held'], tor=mix(f['belt'], '#000000', 0.35))
@@ -256,14 +324,26 @@ def uebersicht():
     S.makeImageSnapshot().save(OUT + 'banner_final_desktop.png', skia.kPNG)
 
 
+def vergleich(key='a_blau'):
+    samp = skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear)
+    N = 640; S = skia.Surface(2 * (N + 40) + 40, N + 190); c = S.getCanvas(); c.clear(C('#ffffff'))
+    for i, (fn, n) in enumerate((('pb_09' + key, 'ruhig'), ('pb_09' + key + '_plus', 'mit mehr Geschehen'))):
+        im = skia.Image.open(OUT + fn + '.png'); x = 40 + i * (N + 40); y = 20
+        for (cx, cy, d) in ((x + N / 2, y + N / 2, N), (x + 56, y + N + 82, 112), (x + 160, y + N + 82, 56), (x + 226, y + N + 82, 36)):
+            p = skia.Path(); p.addCircle(cx, cy, d / 2); c.save(); c.clipPath(p, doAntiAlias=True)
+            c.drawImageRect(im, skia.Rect.MakeXYWH(cx - d / 2, cy - d / 2, d, d), samp); c.restore()
+        text(c, n, x + 270, y + N + 96, font('bold', 38), P('#222222'), 'l')
+    S.makeImageSnapshot().save(OUT + 'profilbild_vergleich.png', skia.kPNG)
+
+
 if __name__ == '__main__':
     for k in F9:
-        pb9(k)
+        pb9(k); pb9_plus(k)
     for k in F14:
         pb14(k)
     for k in ('a_blau', 'b_graphit'):
         banner9(k)
     for k in ('a_gruen', 'b_graphit'):
         banner14(k)
-    uebersicht()
+    uebersicht(); vergleich()
     print('fertig:', OUT)
