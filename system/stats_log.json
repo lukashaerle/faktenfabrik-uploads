@@ -848,6 +848,126 @@
      "gesehen_anteil": 0.23
     }
    }
+  },
+  {
+   "datum": "2026-11-30",
+   "stand": "21:10 (Tagesreview; TikTok Apify clockworks/tiktok-profile-scraper (15 Videos, Gratisguthaben); Instagram: keine Daten – vidiq_instagram_owner_insights gibt es nicht mehr, Nachfolger vidiq_instagram_my_post_analytics kostet 5 Credits, Guthaben 0; YouTube: RSS-Feed per WebFetch gesperrt (robots) – keine Daten; 17:30 und 20:00 jünger als 3 h)",
+   "kanaele": {
+    "tiktok": {
+     "follower": 31,
+     "herzen_gesamt": 549,
+     "videos": 42,
+     "aufrufe_letzte15": 15333,
+     "likes_letzte15": 142,
+     "kommentare_letzte15": 5,
+     "shares_letzte15": 37,
+     "quelle": "Apify clockworks/tiktok-profile-scraper"
+    },
+    "youtube": {
+     "hinweis": "keine Daten – RSS-Feed per WebFetch gesperrt (robots_disallowed), vidIQ-YouTube-Tools kosten Credits"
+    },
+    "instagram": {
+     "hinweis": "keine Daten – Insights-Tool kostet jetzt 5 vidIQ-Credits, Guthaben 0 (Reset 15.12.2026)"
+    }
+   },
+   "videos": [
+    {
+     "slot": "11:30",
+     "thema": "Kleingedruckt #5: Umtausch-Falle (Umtausch im Laden nur Kulanz, online 14 Tage Widerruf)",
+     "format": "standard",
+     "look": "show",
+     "stil": "v3",
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "serie": "kleingedruckt",
+     "vorspann": true,
+     "laenge": 34.9,
+     "tiktok": {
+      "id": "7713909865864908065",
+      "aufrufe": 224,
+      "likes": 3,
+      "kommentare": 0,
+      "shares": 0,
+      "speicherungen": 0
+     },
+     "hinweis": "Instagram DgXMpySh5fM, YouTube 7L3KJAo9kyY ohne Zahlen"
+    },
+    {
+     "slot": "17:30 (veröffentlicht 19:40)",
+     "thema": "Mythos oder Fakt? #5: Glühwein wärmt dich auf – MYTHOS",
+     "format": "standard",
+     "look": "show",
+     "stil": "v3",
+     "saeule": "C",
+     "hook_formel": "mythos",
+     "serie": "mythos",
+     "vorspann": true,
+     "laenge": 35.9,
+     "tiktok": {
+      "id": "7714036095939284257",
+      "aufrufe": 82,
+      "likes": 1,
+      "kommentare": 0,
+      "shares": 0,
+      "speicherungen": 0
+     },
+     "hinweis": "jünger als 3 h – nicht gewertet; Instagram DgYEbi_hgB3, YouTube LBzroDIzIm8 ohne Zahlen"
+    },
+    {
+     "slot": "20:00",
+     "thema": "Mach den Test #4: Wichtel-Test (63 % ziehen sich selbst)",
+     "format": "standard",
+     "look": "show",
+     "stil": "v3",
+     "saeule": "B",
+     "hook_formel": "wette",
+     "serie": "test",
+     "vorspann": true,
+     "laenge": 37.3,
+     "tiktok": {
+      "id": "7714041880354295073",
+      "aufrufe": 77,
+      "likes": 3,
+      "kommentare": 0,
+      "shares": 0,
+      "speicherungen": 0
+     },
+     "hinweis": "jünger als 3 h – nicht gewertet; Instagram DgYG5WVBrTV, YouTube NcmriBCqRI4 ohne Zahlen"
+    },
+    {
+     "datum": "2026-11-29",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #4: Gutschein (Nachstand)",
+     "tiktok": {
+      "aufrufe": 228,
+      "likes": 5,
+      "kommentare": 0,
+      "shares": 0
+     }
+    },
+    {
+     "datum": "2026-11-28",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #3 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 223,
+      "likes": 3,
+      "kommentare": 0
+     }
+    },
+    {
+     "datum": "2026-11-28",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #3 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 203,
+      "likes": 5,
+      "kommentare": 0,
+      "speicherungen": 1
+     }
+    }
+   ],
+   "tiktok_median_letzte10": 214.5
   }
  ]
 }
