@@ -8,6 +8,31 @@ Kanal: TikTok @faktenfabrik.tv und YouTube Shorts „Faktenfabrik“ (@faktenfab
 Steht in `themen.json` beim heutigen Datum und diesem Slot `"zentrale": true`, dann baut die Zentrale (Lukas' Haupt-Chat) dieses Video selbst.
 Der Lauf beendet sich in diesem Fall sofort: **keine Stimme erzeugen, kein Video bauen, nichts posten.** Nur ein Satz im Lauf-Chat („Slot von der Zentrale übernommen – nichts zu tun.“).
 
+## STIL A „BEWEIS-KARTE IN BEWEGUNG“ – PRODUKTION (Standard ab 01.12.2026 · gilt VOR „FINN-SHOW“, VOR dem gesprochenen Vorspann in „SERIEN“ und VOR Schritt 8/9/9b im „Ablauf pro Video“)
+
+**Warum (Lukas, 28.–30.11.2026):** FINN „zu kindisch“, Gegenstände auf Farbgrund „wie Erklär-Grafik, langweilig“, ruhige Figuren-Szenen „laden zum Weiterscrollen ein“. Neuer Masterprompt (`system/MASTERPROMPT.md`, aus ChatGPT, mit unseren Betriebsregeln oben) und Stil A: dunkles Graphit + Signalgelb, Szenen-Farbtöne, alle 2–3 s ein Schnitt genau auf ein gesprochenes Wort, etwa jede Sekunde eine sichtbare Veränderung, Knall-Momente, CapCut-Untertitel, Text NIE verdeckt. Lukas hat am 30.11. freigegeben („das sieht nun gut aus“) und die Umstellung ab 01.12. 11:30 bestellt.
+
+**Lies zuerst `system/MASTERPROMPT.md` ganz** (Betriebsregeln 1–7 oben gehen dem Text darunter vor). Dann eine Vorlage KOMPLETT lesen und den Aufbau übernehmen:
+- 11:30 Kleingedruckt → `beispiele/episode_a_gutschein.py` (Beleg, Zeitblöcke, Kalender, Urteil-Stempel, Gesetz, Checkliste, Teilen)
+- 17:30 Mythos oder Fakt? → `beispiele/episode_a_goldfisch.py` (Countdown-Start, MYTHOS/FAKT-Karten, Stempel, Versuch, Zähler, Waage)
+- 20:00 Mach den Test → `beispiele/episode_a_stroop.py` (Testmaterial, Anleitung, Testrunde mit Zeitleiste in der Sprechpause, Auflösung, Kommentar-Bitte)
+Baukasten: `lib/beweis.py` (als `B`) + Film-Modus in `lib/studio.py` (`E(...)`, `FILM`, `main`). Nicht mehr verwenden: pipeline.py, kino.py, cartoon.py, render.py, FINN, thumbnail.py.
+
+**Skript und Stimme (ändert Schritt 5–7):**
+- KEIN gesprochener Vorspann mehr („Kleingedruckt, Teil drei:“ entfällt – die Reihe steht oben im Bild im gelben Chip mit Folgennummer). Absatz 1 = nur der Hook-Satz, ab 0,00 s, fertig gesprochen nach höchstens 3,8 s (hookcheck prüft das ohne Vorspann selbst). Höchstens 9 kurze Wörter, du/dein, Zahl oder Datum, Widerspruch zu dem, was der Zuschauer glaubt. Keine Jahreszahl ausgeschrieben im Hook, wenn es kürzer geht.
+- Sonst wie bisher: 75–90 Wörter, 8–10 Absätze, genau eine Bitte, Loop-Zeile am Ende. Bei „Mach den Test“ die Testrunde als Sprechpause einplanen (Satz endet mit „Los!“, danach erklärt die Stimme weiter; die Pause entsteht beim Straffen über `recut.json` mit einer Lücke, siehe `beispiele/recut_a_stroop.json`).
+- Genau EINE Aufnahme (Jesco `PrIzXjAjNWO7Dj0sG14D`, eleven_v4, generations_count 1). Passt sie nicht: nur Pausen kürzen/umstellen (tighten.py, recut.py) – nie neu aufnehmen.
+
+**Bauen (ersetzt Schritt 8, 9 und 9b), alles im Episodenordner `system/ep_<datum>_<slot>/`:**
+1. Kopf: `SERIE, NAME = ('<kleingedruckt|mythos|test>', <folge>), '<Kurzname>'`, `B.setup()`, `T = total()`, Wortzeiten mit `wt('wort', absatz, nth)`.
+2. Einstellungen als Funktionen `eNN(s)`; jede: `B.grund(c, s.t, ton=…)` (Szenen-Ton: urteil · wasser · zeit · beleg · geld · du; Start/Loop ohne ton) → `B.push(...)` → Motiv → `B.ende(c, s)` → danach Überschriften/Stempel (`B.titel`, `B.stempel`, `B.zaehler`, `B.einflug`). Zeitpunkte immer aus Wortzeiten, Effekte mit `pop(...)`/`snd(...)`. Jede Einstellung hat mindestens einen Ton.
+3. `FILM = [E(e01, ..., bild=0.0), E(e02, 'schnittwort', absatz, ...), …]` – 10–15 Einstellungen, im Schnitt höchstens 3,2 s, keine länger als 4,5 s, genau 10 mit `bild=…` (Vorschaubilder). Erste Einstellung = Startbild mit `B.hook([...])` (max. 2 Zeilen, Schlüsselwort gelb) und dem Gegenstand groß; letzte Einstellung ruft dieselbe Startszene mit negativer Zeit auf (Loop, siehe Vorlagen `start_szene`).
+4. Knall-Momente: `B.blitz` + `B.burst` bei Urteil, Treffer, großer Zahl (Burst VOR dem Text zeichnen). Tiefe: `B.blasen`, `B.teilchen`. Bausteine: `B.beleg`, `B.jahre`, `B.checkliste`, `B.testwort`, `B.leiste`, `B.uhr`, `B.tageskreis`, `B.labyrinth`, `B.fisch`, `B.becken`, `B.hebel`, `B.gedanke`, `B.symbol`, `B.herz`, `B.handy_teilen`, `B.karte`. Fehlt ein Gegenstand, ihn in `episode.py` selbst zeichnen und mit `B.obj(name, l, t, r, b)` anmelden; jede eigene Beschriftung mit `B.label(...)`.
+5. TEXT IST HEILIG: Nichts liegt über Text, kein Text ragt aus dem Bild oder in die TikTok-Knöpfe, Schriftzüge werden nie zerbrochen oder durchgestrichen. Nicht über y ≈ 1300 zeichnen, was Text ist (dort laufen die Untertitel bei y 1392).
+6. Befehle: `python3 episode.py timing` → `python3 ../lib/hookcheck.py` (bis HOOKCHECK OK) → `python3 episode.py check` (bis STUDIOCHECK OK und FILMCHECK OK – meldet TEXT VERDECKT / ABGESCHNITTEN / SPERRZONE / Tempo / Ton / Loop) → `python3 episode.py vorschau` (vorschau.png ansehen!) → `python3 episode.py big <sek> <sek> …` an den 3–4 vollsten Momenten ansehen und Fehler beheben → `python3 episode.py render <Kurzname>` (4K-Master `FAKTENFABRIK_<Name>.mp4` + `FAKTENFABRIK_<Name>_IG.mp4` in Full HD, ca. 10–15 min; nur EIN Render gleichzeitig) → `python3 episode.py thumb` (thumb.png = Bild 0).
+7. Rechte-Check (9c), Übergabe (10), Entwurf (11), Ok, Instagram, Log wie bisher. Caption Zeile 1 = „<Reihe> #<folge>: <Hook-Satz>“. themen_log: `"look": "stil_a"`, `"stil": "v3"`, `"vorspann": false`.
+8. In der Freigabe-Nachricht an Lukas zusätzlich `vorschau.png` schicken.
+
 ## SERIEN (seit 26.11.2026 · gilt VOR allen anderen Regeln zu Thema, Hook und Aufbau)
 
 **Warum (Lukas, 25./26.11.2026):** Die Themen waren zu langweilig und zu rechtlich. Ab jetzt gibt es drei feste Reihen, pro Tag eine Folge je Reihe. Jede Reihe hat ihren eigenen Look (Farbe, FINN-Outfit, Titelkarte) und eine feste Hook-Formel, damit Zuschauer sie in der ersten Sekunde wiedererkennen. Gleich bleiben FINN mit gelbem Hoodie, Jescos Stimme, FINN-Show-Schnitt, Tempo und Länge (75–90 Wörter), KI-Kennzeichnung.
@@ -24,7 +49,7 @@ Der Lauf beendet sich in diesem Fall sofort: **keine Stimme erzeugen, kein Video
 - FINNs Hand-Accessoire (Lupe rechts / Stoppuhr links) erscheint nur, wenn die Hand frei ist und passend steht. Hält FINN etwas anderes, fällt es automatisch weg.
 - Prüfen wie immer: `safecheck`, `overlapcheck`, `contact`.
 
-**Gesprochener Vorspann (TEST seit 26.11.2026, Lukas: Reihe und Teil sollen im Hook vorkommen):** Absatz 1 von `script.txt` beginnt mit Reihe und Teil, danach direkt der Hook-Satz – alles in EINER Zeile:
+**Gesprochener Vorspann (ENTFÄLLT ab 01.12.2026 mit STIL A – Reihe steht im Chip oben im Bild; TEST seit 26.11.2026, Lukas: Reihe und Teil sollen im Hook vorkommen):** Absatz 1 von `script.txt` beginnt mit Reihe und Teil, danach direkt der Hook-Satz – alles in EINER Zeile:
 - `Kleingedruckt, Teil drei: Wirf diesen Gutschein noch nicht weg.`
 - `Mythos oder Fakt, Teil zwei: Wer friert, wird krank?`
 - `Mach den Test, Teil eins: Rechne im Kopf mit.`
@@ -55,7 +80,7 @@ Die Teilnummer als Wort schreiben (Jesco liest Ziffern manchmal falsch); Nummer 
 
 **20:00-Slot:** Der 20:00-Lauf ist seit 26.11. wieder eingeschaltet und baut „Mach den Test“.
 
-## FINN-SHOW – LOOK UND SCHNITT (Standard seit 25.11.2026 · gilt VOR Punkt 5 „Bild“ im VIRAL-AUFBAU V3 und VOR „LOOK-STANDARD SEIT 22.11.2026: EDITING V2“)
+## FINN-SHOW – LOOK UND SCHNITT (ALT seit 01.12.2026 – nur noch auf ausdrücklichen Wunsch von Lukas; Standard ist „STIL A“ oben · bis 30.11.: · gilt VOR Punkt 5 „Bild“ im VIRAL-AUFBAU V3 und VOR „LOOK-STANDARD SEIT 22.11.2026: EDITING V2“)
 
 **Warum (Lukas, 24.11.2026):** Die Videos vom 24.11. liefen am schlechtesten (Instagram: 41–60 % wischen in den ersten 3 s weg). Lukas fand den dunklen Neon-Look „absolut nicht schön“ (billig, kein Charakter, zu viel Text) und gab den Auftrag: Der Zuschauer wird ab der ersten Sekunde gepackt, das Video ist **spürbar stark geschnitten**, die Themen kommen aus dem Alltag („das ist bei mir auch so“ / „das schicke ich jemandem“) und die Videos haben **Wiedererkennungswert**. Die Regel „ruhige Kamera, keine Zooms“ (17.11.) ist damit aufgehoben. Skript-Regeln (Säulen, 3 Hooks + hookcheck, 10 Absätze, 80–95 Wörter, eine Bitte, Loop-Zeile) bleiben wie im VIRAL-AUFBAU V3.
 

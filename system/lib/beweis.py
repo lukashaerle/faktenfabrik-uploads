@@ -318,12 +318,15 @@ def teilchen(c, t, n=26, seed=5, a=0.35):
         c.drawCircle(x, y, r, P(PAPIER if i % 4 else GELB, a * rnd.uniform(0.3, 1.0), blur=r * 0.8))
 
 
-def zaehler(c, v0, v1, k, x, y, size, fmt='%d', col=GELB, suffix='', align='c'):
+def zaehler(c, v0, v1, k, x, y, size, fmt='%d', col=GELB, suffix='', align='c', maxw=800):
     """Zahl, die von v0 nach v1 läuft (k 0..1), mit kleinem Einrast-Federn am Ende."""
     v = v0 + (v1 - v0) * eio(clamp(k))
     s = (fmt % v) + suffix
     sc = 1.0 + 0.08 * sin(pi * clamp((k - 0.92) / 0.08)) if k > 0.92 else 1.0
     f = font('black', size); w = f.measureText(s)
+    wmax = f.measureText((fmt % max(abs(v0), abs(v1))) + suffix)
+    if wmax > maxw:
+        f = font('black', size * maxw / wmax); w = f.measureText(s)
     x0 = x - w / 2 if align == 'c' else x
     c.save(); c.translate(x0 + w / 2, y); c.scale(sc, sc)
     c.drawString(s, -w / 2 + 5, 8, f, P('#000000', 0.5, blur=14)); c.drawString(s, -w / 2, 0, f, P(col))
@@ -421,9 +424,95 @@ def obj(name, l, t, r, b, art='objekt'):
     S._reg(art, name, l, t, r, b)
 
 
-def label(c, s, x, y, size, col=PAPIER, a=1.0, align='c', fnt='mono', track=2.0):
-    """Beschriftung im Bild (auf Karten, Kacheln, Achsen) – wird angemeldet, damit nichts darüber gezeichnet wird."""
+def label(c, s, x, y, size, col=PAPIER, a=1.0, align='c', fnt='mono', track=2.0, maxw=None):
+    """Beschriftung im Bild (auf Karten, Kacheln, Achsen) – wird angemeldet, damit nichts darüber gezeichnet wird. maxw: schrumpft, bis es passt."""
     f = font(fnt, size); w = f.measureText(s) + track * max(0, len(s) - 1)
+    if maxw and w > maxw:
+        size = size * maxw / w; track = track * maxw / w; f = font(fnt, size); w = f.measureText(s) + track * max(0, len(s) - 1)
     text(c, s, x, y, f, P(col, a), align, track)
     x0 = x - w / 2 if align == 'c' else (x - w if align == 'r' else x)
     S._reg('label', s, x0, y - size * 0.78, x0 + w, y + size * 0.2)
+
+
+# ---------------------------------------------------------------- Bausteine für alle Reihen (30.11.2026): Belege, Zeit, Geld, Tests
+BLAU, GRUEN = '#4D8DFF', '#3DDC84'
+
+
+def beleg(c, x, y, w, h, kopf, zeilen=(), col=PAPIER, ink=GRAPHIT, a=1.0, rot=0.0, kopfcol=None, gross=None):
+    """Papier-Beleg (Gutschein, Rechnung, Vertrag, Etikett): Kopfzeile + Textzeilen (alle als Beschriftung angemeldet).
+    zeilen: Liste von (text, farbe|None); gross: großer Wert mittig (z. B. '50 €')."""
+    obj('beleg', x, y, x + w, y + h)
+    c.save(); c.translate(x + w / 2, y + h / 2); c.rotate(rot); c.translate(-(x + w / 2), -(y + h / 2))
+    karte(c, x, y, w, h, col, 22, a=a)
+    if kopfcol:
+        rrect(c, x, y, w, h * 0.22, 22, P(kopfcol, a)); c.drawRect(skia.Rect.MakeXYWH(x, y + h * 0.12, w, h * 0.10), P(kopfcol, a))
+    label(c, kopf, x + w / 2, y + h * 0.16, h * 0.10, PAPIER if kopfcol else ink, a, fnt='black', track=1, maxw=w * 0.86)
+    yy = y + h * 0.34
+    if gross:
+        label(c, gross, x + w / 2, y + h * 0.56, h * 0.26, kopfcol or ink, a, fnt='black', track=0, maxw=w * 0.86); yy = y + h * 0.74
+    for s_, f_ in zeilen:
+        label(c, s_, x + w / 2, yy, h * 0.075, f_ or mix(ink, PAPIER, 0.25), a, fnt='mono', track=1, maxw=w * 0.86); yy += h * 0.11
+    c.restore()
+
+
+def jahre(c, x, y, w, labels, k=1.0, hl=None, col=FLAECHE, hlcol=GELB, h=120):
+    """Reihe von Jahres-/Zeitblöcken (z. B. 2024 · 2025 · 2026), die nacheinander aufploppen (k 0..1). hl = Index, der gelb wird."""
+    n = len(labels); gap = 18; bw = (w - gap * (n - 1)) / n
+    for i, s_ in enumerate(labels):
+        ki = clamp(k * n - i)
+        if ki <= 0:
+            continue
+        sc = lerp(0.6, 1.0, back(ki, 1.6))
+        bx = x + i * (bw + gap)
+        c.save(); c.translate(bx + bw / 2, y + h / 2); c.scale(sc, sc); c.translate(-(bx + bw / 2), -(y + h / 2))
+        on = hl is not None and (i == hl or (hl == -1))
+        rrect(c, bx, y, bw, h, 18, P(hlcol if on else col))
+        label(c, s_, bx + bw / 2, y + h * 0.66, h * 0.42, GRAPHIT if on else PAPIER, fnt='black', track=0)
+        c.restore()
+
+
+def checkliste(c, x, y, punkte, zeiten, t, w=760, zh=120):
+    """Schritt-Liste: jeder Punkt schiebt sich zu seiner Zeit herein, der Haken kommt 0,25 s später (mit Ton)."""
+    for i, (s_, t0) in enumerate(zip(punkte, zeiten)):
+        if t < t0 - 0.05:
+            continue
+        k = eo3(clamp((t - t0 + 0.05) / 0.3)); yy = y + i * (zh + 22)
+        c.save(); c.translate((1 - k) * 60, 0)
+        karte(c, x, yy, w, zh, FLAECHE, 22, a=k)
+        c.drawCircle(x + 64, yy + zh / 2, 36, P(GELB if t > t0 + 0.25 else '#3a404c', k))
+        if t > t0 + 0.25:
+            hk = skia.Path(); hk.moveTo(x + 46, yy + zh / 2); hk.lineTo(x + 60, yy + zh / 2 + 14); hk.lineTo(x + 84, yy + zh / 2 - 14)
+            c.drawPath(hk, P(GRAPHIT, k, stroke=9))
+        label(c, s_, x + 130, yy + zh * 0.62, zh * 0.36, PAPIER, k, 'l', fnt='black', track=0)
+        c.restore()
+        snd(t0 + 0.25, 'tick', 0.7)
+
+
+def testwort(c, wort, farbe, x, y, size, k=1.0, karte_bg=True):
+    """Test-Karte für Wahrnehmungs-/Lesetests: Wort in einer (anderen) Farbe, groß und gut lesbar."""
+    if k <= 0:
+        return
+    f = font('black', size); w = f.measureText(wort)
+    sc = lerp(0.85, 1.0, back(clamp(k), 1.6)); a = eo3(clamp(k * 1.5))
+    c.save(); c.translate(x, y); c.scale(sc, sc)
+    if karte_bg:
+        karte(c, -w / 2 - size * 0.35, -size * 0.95, w + size * 0.7, size * 1.3, '#262C36', 26, a=a)   # dunkle Karte: alle Testfarben gut lesbar
+    c.drawString(wort, -w / 2, 0, f, P(farbe, a))
+    c.restore()
+    S._reg('label', wort, x - w / 2, y - size * 0.8, x + w / 2, y + size * 0.2)
+
+
+def leiste(c, x, y, w, k, col=GELB, h=22):
+    """Fortschritts-/Zeitleiste (Countdown eines Tests)."""
+    rrect(c, x, y, w, h, h / 2, P(FLAECHE_L)); rrect(c, x, y, max(h, w * clamp(k)), h, h / 2, P(col))
+    obj('leiste', x, y, x + w, y + h)
+
+
+def handy_teilen(c, x, y, s, t, k=1.0):
+    """Handy mit Teilen-Pfeil, der zu einer zweiten Person fliegt (Teil-Auslöser)."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    rrect(c, -110, -200, 220, 400, 34, P(GRAPHIT)); rrect(c, -96, -184, 192, 368, 24, P(PAPIER))
+    p = skia.Path(); p.moveTo(-40, 40); p.lineTo(40, -20); p.lineTo(40, -50); p.lineTo(90, 0); p.lineTo(40, 50); p.lineTo(40, 20); p.close()
+    c.drawPath(p, P(GELB))
+    c.restore()
+    obj('handy', x - 110 * s, y - 200 * s, x + 110 * s, y + 200 * s)
