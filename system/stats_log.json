@@ -968,6 +968,185 @@
     }
    ],
    "tiktok_median_letzte10": 214.5
+  },
+  {
+   "datum": "2026-12-01",
+   "stand": "21:05 Berlin (Tagesreview; TikTok Apify clockworks/tiktok-profile-scraper 15 Videos; Instagram Apify apify/instagram-reel-scraper 14 Reels, ohne Follower/Wegwisch-Quote; YouTube Apify grow_media/youtube-channel-video-scraper 10 Shorts + vidIQ user_channels; Gratisguthaben; 20:00-Slot jünger als 3 h)",
+   "kanaele": {
+    "tiktok": {
+     "follower": 31,
+     "herzen_gesamt": 571,
+     "videos": 45,
+     "aufrufe_letzte15": 15514,
+     "quelle": "Apify clockworks/tiktok-profile-scraper",
+     "hinweis": "inkl. Huss-Video vom 20.11. mit 12.600 Aufrufen; ohne dieses Video ca. 2.914"
+    },
+    "youtube": {
+     "abonnenten": 63,
+     "aufrufe_gesamt": 41201,
+     "videos": 45,
+     "aufrufe_letzte10_shorts": 5384,
+     "quelle": "vidIQ user_channels + Apify grow_media"
+    },
+    "instagram": {
+     "aufrufe_letzte10": 1599,
+     "hinweis": "Follower nicht abrufbar (Reel-Scraper liefert sie nicht)",
+     "quelle": "Apify apify/instagram-reel-scraper"
+    }
+   },
+   "videos": [
+    {
+     "slot": "11:30",
+     "thema": "Kleingedruckt #6: Briefporto 2027 (1,15 € ab 1.1.2027)",
+     "format": "standard",
+     "look": "stil_a",
+     "stil": "v3",
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "serie": "kleingedruckt",
+     "folge": 6,
+     "vorspann": false,
+     "laenge": 35.5,
+     "tiktok": {
+      "id": "7714280963508899111",
+      "aufrufe": 224,
+      "likes": 5,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgZxRaFiVFq",
+      "aufrufe": 143,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "1TqpYNtWNAc",
+      "aufrufe": 27,
+      "likes": 1,
+      "kommentare": 0
+     }
+    },
+    {
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #6: Kippfenster vs. Stoßlüften",
+     "format": "standard",
+     "look": "stil_a",
+     "stil": "v3",
+     "saeule": "C",
+     "hook_formel": "zahl",
+     "serie": "mythos",
+     "folge": 6,
+     "vorspann": false,
+     "laenge": 34.6,
+     "tiktok": {
+      "id": "7714373778511367463",
+      "aufrufe": 202,
+      "likes": 9,
+      "kommentare": 1,
+      "shares": 2
+     },
+     "instagram": {
+      "shortcode": "DgaacrTNIZt",
+      "aufrufe": 137,
+      "likes": 2,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "dQa_O3605IE",
+      "aufrufe": 55,
+      "likes": 2,
+      "kommentare": 0
+     }
+    },
+    {
+     "slot": "20:00",
+     "thema": "Mach den Test #5: Hermann-Gitter (Adventskalender Türchen 1)",
+     "format": "standard",
+     "look": "stil_a",
+     "stil": "v3",
+     "saeule": "B",
+     "hook_formel": "wette",
+     "serie": "test",
+     "folge": 5,
+     "vorspann": false,
+     "laenge": 37.9,
+     "tiktok": {
+      "id": "7714414742470692129",
+      "aufrufe": 79,
+      "likes": 2,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgarpD-zIQW",
+      "aufrufe": 158,
+      "likes": 1,
+      "kommentare": 1
+     },
+     "youtube": {
+      "id": "3ht3dG9TLvk",
+      "aufrufe": 0,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "hinweis": "jünger als 3 h – nicht gewertet; Instagram-Kommentar: 'alles weiß, nichts grau'"
+    },
+    {
+     "datum": "2026-11-30",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #5 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 225,
+      "likes": 3,
+      "kommentare": 0
+     },
+     "instagram": {
+      "aufrufe": 122,
+      "likes": 0
+     },
+     "youtube": {
+      "aufrufe": 783,
+      "likes": 15
+     }
+    },
+    {
+     "datum": "2026-11-30",
+     "slot": "17:30",
+     "thema": "Mythos #5 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 218,
+      "likes": 3,
+      "kommentare": 0
+     },
+     "instagram": {
+      "aufrufe": 149,
+      "likes": 0
+     },
+     "youtube": {
+      "aufrufe": 183,
+      "likes": 3
+     }
+    },
+    {
+     "datum": "2026-11-30",
+     "slot": "20:00",
+     "thema": "Test #4 Wichtel (Nachstand)",
+     "tiktok": {
+      "aufrufe": 216,
+      "likes": 7,
+      "kommentare": 0
+     },
+     "instagram": {
+      "aufrufe": 131,
+      "likes": 0
+     },
+     "youtube": {
+      "aufrufe": 326,
+      "likes": 2
+     }
+    }
+   ]
   }
  ]
 }
