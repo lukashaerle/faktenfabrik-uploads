@@ -1,0 +1,40 @@
+{
+ "datum": "2026-12-01",
+ "videos": [
+  {
+   "kanal": "faktenfabrik",
+   "slot": "11:30",
+   "serie": "kleingedruckt",
+   "folge": 6,
+   "thema": "Briefporto 2027: Standardbrief und Postkarte sollen ab 1.1.2027 1,15 € statt 0,95 € kosten (+20 Cent, +21 %), Maxibrief 2,90 → 5,00 €; Preisrahmen von der Bundesnetzagentur beschlossen, Einzelpreise noch zu genehmigen; alte Marken bleiben gültig (20-Cent-Ergänzungsmarke), im Dezember gilt noch der alte Preis (DHL-PM 20.10.2026, netz-trends 28.11.2026)",
+   "titel": "Kleingedruckt #6: Deine 95-Cent-Marke reicht ab Januar wohl nicht mehr",
+   "caption": "Kleingedruckt #6: Deine 95-Cent-Marke reicht ab Januar wohl nicht mehr.\nPorto 2027: Die Post will Standardbrief und Postkarte ab 1.1. auf 1,15 € anheben – die Bundesnetzagentur muss noch zustimmen. Alte Marken bleiben gültig.\nQuellen: Deutsche Post/DHL (PM 20.10.2026), Bundesnetzagentur\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n#faktenfabrik #kleingedruckt #porto #briefmarke #wissen",
+   "quellen_antwort": "Quelle: Deutsche Post/DHL, Pressemitteilung vom 20.10.2026 https://group.dhl.com/de/presse/pressemitteilungen/2026/deutsche-post-ag-passt-briefporto-und-produkte-zum-ersten-januar-2027-an.html – die Preise stehen unter Vorbehalt der Genehmigung durch die Bundesnetzagentur.",
+   "laenge": 35.5,
+   "hook": "Deine 95-Cent-Marke reicht ab Januar wohl nicht mehr.",
+   "hook_punkte": 95,
+   "originalitaet": "geprüft: Porto nicht in themen_log; kein bekanntes Creator-Video zum Hook gefunden; eigener Dreh (Ergänzungsmarke + Weihnachtskarten), Hook 95 statt 100 Pkt. gewählt, weil der 100er („Kauf jetzt keine Briefmarken…“) irreführend wäre",
+   "draft_id": "98706b1f-80c2-4e2d-aa69-9aedf623650b",
+   "draft_revision": "bdcbddaf-ffdad9de",
+   "ig_upload_id": "c1177278-b97e-4dac-a1e3-1c8e73474750",
+   "video": "2026-12-01/1130_IG.mp4",
+   "vorschau": "2026-12-01/1130_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-01",
+    "slot": "11:30",
+    "thema": "Kleingedruckt #6: Briefporto 2027: Standardbrief und Postkarte sollen ab 1.1.2027 1,15 € statt 0,95 € kosten (+20 Cent, +21 %), Maxibrief 2,90 → 5,00 €; Preisrahmen von der Bundesnetzagentur beschlossen, Einzelpreise noch zu genehmigen; alte Marken bleiben gültig (20-Cent-Ergänzungsmarke), im Dezember gilt noch der alte Preis (DHL-PM 20.10.2026, netz-trends 28.11.2026)",
+    "titel": "Kleingedruckt #6: Deine 95-Cent-Marke reicht ab Januar wohl nicht mehr",
+    "format": "standard",
+    "look": "stil_a",
+    "stil": "v3",
+    "saeule": "A",
+    "serie": "kleingedruckt",
+    "folge": 6,
+    "vorspann": false,
+    "hook_formel": "zahl",
+    "laenge": 35.5
+   },
+   "status": "bereit"
+  }
+ ]
+}
