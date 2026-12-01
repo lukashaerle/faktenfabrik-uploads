@@ -35,6 +35,42 @@
     "laenge": 35.5
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "17:30",
+   "serie": "mythos",
+   "folge": 6,
+   "thema": "Kippfenster vs. Stoßlüften: ständig gekippte Fenster erhöhen Energieverbrauch und Heizkosten drastisch, Wand am Fenster kühlt aus → Kondenswasser → Schimmel; besser in der kalten Jahreszeit 2–3× täglich ca. 5 Min. weit öffnen (UBA), Thermostat beim Lüften herunterregeln, danach schließen (Verbraucherzentrale)",
+   "urteil": "MYTHOS",
+   "titel": "Mythos oder Fakt? #6: Dein Kippfenster kostet Heizgeld – fünf Minuten offen reichen",
+   "caption": "Mythos oder Fakt? #6: Dein Kippfenster kostet Heizgeld – fünf Minuten offen reichen.\nKippen oder Stoßlüften im Winter? Das Umweltbundesamt rät: ständig gekippte Fenster vermeiden.\nQuellen: Umweltbundesamt, Verbraucherzentrale\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n#faktenfabrik #mythosoderfakt #lüften #heizkosten #wissen",
+   "quellen_antwort": "Quelle: Umweltbundesamt „Wie lüfte ich richtig?“ – „Ständig angekippte Fenster vermeiden“, im Winter 2–3-mal am Tag ca. 5 Minuten weit öffnen: https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/wie-luefte-ich-richtig-tipps-tricks-zur",
+   "laenge": 34.6,
+   "hook": "Dein Kippfenster kostet Heizgeld – fünf Minuten offen reichen.",
+   "hook_punkte": 100,
+   "originalitaet": "geprüft: Lüften/Kippen nicht in themen_log; Thema ist ein verbreiteter Ratgeber-Klassiker (u. a. US-TikTok-Trend „Lüften“), kein konkretes Creator-Video übernommen – eigener Hook (Heizgeld + 5 Min.), eigener Aufbau mit UBA-Zitat; co2online-Zahl „bis 200 €“ nicht belegbar, daher weggelassen",
+   "draft_id": "190d1eca-c914-448e-af9e-79ebffd95427",
+   "draft_revision": "4c458e43-7776863c",
+   "ig_upload_id": "68630920-cb34-4684-9bbb-1c7661029be2",
+   "video": "2026-12-01/1730_IG.mp4",
+   "vorschau": "2026-12-01/1730_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-01",
+    "slot": "17:30",
+    "thema": "Mythos oder Fakt? #6: Kippfenster vs. Stoßlüften: ständig gekippte Fenster erhöhen Energieverbrauch und Heizkosten drastisch, Wand am Fenster kühlt aus → Kondenswasser → Schimmel; besser in der kalten Jahreszeit 2–3× täglich ca. 5 Min. weit öffnen (UBA), Thermostat beim Lüften herunterregeln, danach schließen (Verbraucherzentrale)",
+    "titel": "Mythos oder Fakt? #6: Dein Kippfenster kostet Heizgeld – fünf Minuten offen reichen",
+    "format": "standard",
+    "look": "stil_a",
+    "stil": "v3",
+    "saeule": "C",
+    "serie": "mythos",
+    "folge": 6,
+    "vorspann": false,
+    "hook_formel": "zahl",
+    "laenge": 34.6
+   },
+   "status": "bereit"
   }
  ]
 }
