@@ -71,6 +71,40 @@
     "laenge": 34.6
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "20:00",
+   "serie": "test",
+   "folge": 5,
+   "thema": "Mach den Test #5: Hermann-Gitter als Adventskalender (Türchen 1) – graue Punkte an den weißen Kreuzungen, aber nie an der, auf die man schaut; alle 15 Kreuzungen sind weiß; beschrieben von L. Hermann 1870; Lehrbuch-Erklärung (Netzhaut, Baumgartner 1960) gilt als widerlegt, vermutet wird Verarbeitung in der Sehrinde (M. Bach, Uni Freiburg; Schiller & Carvey, Perception 2005)",
+   "titel": "Mach den Test #5: Wetten, du siehst in fünf Sekunden Punkte, die fehlen?",
+   "caption": "Mach den Test #5: Wetten, du siehst in fünf Sekunden Punkte, die fehlen?\nTürchen 1 im Adventskalender: Zähl die grauen Punkte im Hermann-Gitter – und schreib deine Zahl in die Kommentare.\nQuellen: L. Hermann 1870 (Pflügers Archiv); Schiller & Carvey 2005 (Perception); M. Bach, Uni-Augenklinik Freiburg\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n#faktenfabrik #machdentest #optischetäuschung #wissen",
+   "quellen_antwort": "Quelle: Michael Bach, Uni-Augenklinik Freiburg, „Hermann Grid“ https://michaelbach.de/ot/lum-herGrid/ – beschrieben von L. Hermann 1870; dass die Lehrbuch-Erklärung über die Netzhaut nicht trägt, zeigen u. a. Schiller & Carvey, Perception 34 (2005) https://journals.sagepub.com/doi/10.1068/p5447",
+   "laenge": 37.9,
+   "hook": "Wetten, du siehst in fünf Sekunden Punkte, die fehlen?",
+   "hook_punkte": 95,
+   "originalitaet": "geprüft: Hermann-Gitter nicht in themen_log; das Phänomen ist als Täuschung bei anderen Creatorn bekannt → eigener Blickwinkel (Adventskalender Türchen 1, Zähl-Test mit 5-s-Zeitleiste, Zoom-Beweis 15 weiße Kreuzungen, widerlegte Lehrbuch-Erklärung), eigener Hook und Aufbau",
+   "draft_id": "1e89c638-b0b7-4000-b4a5-d1446aa32a6d",
+   "ig_upload_id": "fe6839cd-7d1a-4236-ad6d-38a4d21645c6",
+   "video": "2026-12-01/2000_IG.mp4",
+   "vorschau": "2026-12-01/2000_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-01",
+    "slot": "20:00",
+    "thema": "Mach den Test #5: Hermann-Gitter als Adventskalender (Türchen 1) – graue Punkte an den weißen Kreuzungen, aber nie an der, auf die man schaut; alle 15 Kreuzungen sind weiß; beschrieben von L. Hermann 1870; Lehrbuch-Erklärung (Netzhaut, Baumgartner 1960) gilt als widerlegt, vermutet wird Verarbeitung in der Sehrinde (M. Bach, Uni Freiburg; Schiller & Carvey, Perception 2005)",
+    "titel": "Mach den Test #5: Wetten, du siehst in fünf Sekunden Punkte, die fehlen?",
+    "format": "standard",
+    "look": "stil_a",
+    "stil": "v3",
+    "saeule": "B",
+    "serie": "test",
+    "folge": 5,
+    "vorspann": false,
+    "hook_formel": "wette",
+    "laenge": 37.9
+   },
+   "status": "bereit"
   }
  ]
 }
