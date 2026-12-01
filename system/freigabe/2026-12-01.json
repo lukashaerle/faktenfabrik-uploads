@@ -34,7 +34,7 @@
     "hook_formel": "zahl",
     "laenge": 35.5
    },
-   "status": "bereit"
+   "status": "online"
   },
   {
    "kanal": "faktenfabrik",
@@ -70,7 +70,7 @@
     "hook_formel": "zahl",
     "laenge": 34.6
    },
-   "status": "bereit"
+   "status": "online"
   },
   {
    "kanal": "faktenfabrik",
@@ -104,7 +104,7 @@
     "hook_formel": "wette",
     "laenge": 37.9
    },
-   "status": "bereit"
+   "status": "online"
   }
  ]
 }
