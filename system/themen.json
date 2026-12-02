@@ -1,6 +1,6 @@
 {
-  "woche": "2026-11-30 bis 2026-12-06",
-  "hinweis": "Erstellt am 29.11.2026 vom Wochenauftrag (Sicherheitsnetz hatte keine Tage dieser Woche belegt). Drei Reihen laut WORKFLOW.md „SERIEN“: 11:30 Kleingedruckt (Säule A), 17:30 Mythos oder Fakt? (Säule C), 20:00 Mach den Test (Säule B). Dezember-Reihe „Das ändert sich 2027“: Porto (1.12.), Mindestlohn (2.12.), Tankrabatt + Bargeld (3.12.), Handwerkerbonus (4.12.), Handy-Akku (5.12.), Frist Steuererklärung 2022 (6.12.). Hooks per hookcheck.py (Gewinner ≥ 70), ohne gesprochenen Vorspann (Lukas 28.11.). Angaben mit „vor Skript prüfen“ im Lauf gegenchecken. Originalitäts-Check gegen themen_log.json und themen.json gemacht; Coca-Cola-Weihnachtsmann ist bei anderen Creatorn verbreitet → eigener Zahlen-Blickwinkel (1902). Keine Reserve-Themen verwendet (Dune-Kängururatte/Geminiden passen in die Woche danach).",
+  "woche": "2026-11-30 bis 2026-12-13",
+  "hinweis": "Erstellt am 29.11.2026 vom Wochenauftrag (Sicherheitsnetz hatte keine Tage dieser Woche belegt). Drei Reihen laut WORKFLOW.md „SERIEN“: 11:30 Kleingedruckt (Säule A), 17:30 Mythos oder Fakt? (Säule C), 20:00 Mach den Test (Säule B). Dezember-Reihe „Das ändert sich 2027“: Porto (1.12.), Mindestlohn (2.12.), Tankrabatt + Bargeld (3.12.), Handwerkerbonus (4.12.), Handy-Akku (5.12.), Frist Steuererklärung 2022 (6.12.). Hooks per hookcheck.py (Gewinner ≥ 70), ohne gesprochenen Vorspann (Lukas 28.11.). Angaben mit „vor Skript prüfen“ im Lauf gegenchecken. Originalitäts-Check gegen themen_log.json und themen.json gemacht; Coca-Cola-Weihnachtsmann ist bei anderen Creatorn verbreitet → eigener Zahlen-Blickwinkel (1902). Keine Reserve-Themen verwendet (Dune-Kängururatte/Geminiden passen in die Woche danach). 02.12.2026: 7 Tage vom Sicherheitsnetz ergänzt (07.–13.12.; Vorrat war 4 Tage bis 06.12.). Reserve: Dune-Kängururatte (07.12.) und Geminiden (12.12., als Mythos „Sternschnuppe = fallender Stern“) verwendet. Quellen mit „vor Skript prüfen“ im Lauf gegenchecken.",
   "tage": [
     {
       "datum": "2026-11-30",
@@ -434,6 +434,447 @@
         "loop": "Also, noch mal vergleichen:",
         "teilmoment": "Unglaubliche Auflösung, man will sie Freunden zeigen",
         "spannung": "Baum-Ausschnitt mit Schatten, Timer 3 s, Auflösung: Balken verbindet die Kugeln, Hintergrund wird ausgeblendet"
+      }
+    },
+    {
+      "datum": "2026-12-07",
+      "11:30": {
+        "serie": "kleingedruckt",
+        "folge": 12,
+        "saeule": "A",
+        "thema": "Das ändert sich 2027: Deutschlandticket kostet 66,80 € statt 63 €",
+        "anlass": "Reihe „Das ändert sich 2027“; neuer Preis gilt ab 1.1.2027 (Koordinierungsrat Bund/Länder 30.9.2026)",
+        "titelidee": "Kleingedruckt #12: Dein Deutschlandticket wird ab Januar 45 Euro im Jahr teurer",
+        "kernfakt": "Ab 1. Januar 2027 kostet das Deutschlandticket 66,80 € statt 63 € (+3,80 €/Monat, 12 × 66,80 = 801,60 € statt 756 €, also +45,60 € im Jahr). Preis am 30.09.2026 vom Koordinierungsrat festgelegt. Monatlich kündbar. Jobticket 63,46 €, Semesterticket 40,08 € (Schüler/Studis-Kontext nur nennen, wenn im Skript Platz). Trick: Wer es nur im Winter braucht, kann monatlich kündigen und neu buchen – Rechne Fahrten nach, ob sich 66,80 € gegen Einzeltickets lohnen.",
+        "quellen": "zdfheute „Deutschlandticket kostet ab Januar 66,80 Euro“ https://www.zdfheute.de/politik/deutschland/deutschlandticket-preis-2027-regionalverkehr-nahverkehr-100.html ; Bayerisches Verkehrsministerium PM „Preisanpassung bei Deutschlandticket“ https://www.stmb.bayern.de/med/pressemitteilungen/pressearchiv/2026/115/index.php",
+        "hooks": [
+          "Ab Januar kostet dich das Deutschlandticket über 45 Euro mehr.",
+          "Ab 1. Januar: 66,80 Euro statt 63 Euro für dein Ticket.",
+          "Dein Deutschlandticket wird teurer – wann ist Schluss?"
+        ],
+        "hook": "Ab Januar kostet dich das Deutschlandticket über 45 Euro mehr.",
+        "bitte": "teilen: „Schick das jedem, der ein Deutschlandticket hat“",
+        "loop": "Also, rechne nach, was dich das Ticket 2027 kostet:",
+        "teilmoment": "Jeder Ticket-Besitzer kennt den Preis, jeder schickt es in die WG-Gruppe",
+        "spannung": "Preisschild 63 → 66,80 mit Jahres-Rechnung, Kalender 1.1., Stempel „+45,60 €“"
+      },
+      "17:30": {
+        "serie": "mythos",
+        "folge": 12,
+        "saeule": "C",
+        "thema": "Die Wüstenmaus aus Dune trinkt nie Wasser – Mythos oder Fakt?",
+        "anlass": "Dune: Part Three startet am 17.12.2026 (Kino-Anlass, Maus „Muad’Dib“ aus der Reihe)",
+        "titelidee": "Mythos oder Fakt? #12: Trinkt die Dune-Wüstenmaus wirklich nie?",
+        "kernfakt": "HALB WAHR. Das Vorbild, die Kängururatte (US-Nationalparkdienst: Muad’Dib ähnelt Kängururatte/Taschenmaus), muss kaum Wasser trinken: Sie deckt ihren Bedarf größtenteils aus der Nahrung (Samen), ihre Nieren konzentrieren Urin mind. 4× effizienter, sie springt bis 3 m weit. „Nie“ stimmt also fast, aber sie braucht Wasser – nur aus dem Futter. Genaue Zahlen vor Skript in den Quellen prüfen.",
+        "quellen": "National Park Service „Surviving in the desert“ https://www.nps.gov/cabr/blogs/surviving-in-the-desert.htm ; EarthSky „Kangaroo rats are desert dwellers“ https://earthsky.org/earth/kangaroo-rats-are-desert-dwellers-lifeform-of-the-week/",
+        "hooks": [
+          "Die Dune-Wüstenmaus trinkt nie Wasser. Mythos oder Fakt?",
+          "Wetten, diese Wüstenmaus trinkt fast nie? Mythos oder Fakt?",
+          "Diese Maus braucht kein Wasser zum Trinken. Mythos oder Fakt?"
+        ],
+        "hook": "Wetten, diese Wüstenmaus trinkt fast nie? Mythos oder Fakt?",
+        "bitte": "kommentar: „Schreib, ob du Dune im Kino schaust“",
+        "loop": "Also: Mythos oder …",
+        "teilmoment": "Dune-Fans schicken es sich vor dem Kinostart",
+        "spannung": "Maus im Sand, Wasserglas „0“; Stempel HALB WAHR; Wasser steckt im Samenkorn. Keine „100 Tage“-Behauptung ohne Quelle – Hook-Variante 2 nur mit Beleg verwenden"
+      },
+      "20:00": {
+        "serie": "test",
+        "folge": 11,
+        "saeule": "B",
+        "thema": "Blinder-Fleck-Test: Dein Auge macht den Weihnachtsstern unsichtbar",
+        "anlass": "2. Advent (6.12.) / Baum-Schmücken-Zeit – Mitmach-Test mit Weihnachtsmotiv",
+        "titelidee": "Mach den Test #11: Wetten, dein Auge löscht diesen Stern?",
+        "kernfakt": "Jedes Auge hat einen blinden Fleck (dort verlässt der Sehnerv die Netzhaut, keine Lichtsinneszellen). Test: rechtes Auge zu, linkes starrt auf den Baum, Handy ca. 30 cm Abstand und näher/weiter bewegen – der Stern verschwindet. Das Gehirn füllt die Lücke mit dem Hintergrund auf. Entdeckt von Edme Mariotte (1660er). Auf dem Handy-Bildschirm so gestalten, dass es funktioniert (Abstand-Hinweis im Bild).",
+        "quellen": "National Eye Institute (NIH) Informationen zur Netzhaut/Sehnerv – URL vor Skript prüfen; Mariotte 1668/1670 (Wikipedia „Blinder Fleck“ nur zur Orientierung, Primärquelle vor Skript prüfen)",
+        "hooks": [
+          "Wetten, dein Auge löscht diesen Stern in 5 Sekunden?",
+          "Halte dir ein Auge zu: Dieser Stern verschwindet.",
+          "Nur wenn du es richtig machst, verschwindet der Stern."
+        ],
+        "hook": "Wetten, dein Auge löscht diesen Stern in 5 Sekunden?",
+        "bitte": "kommentar: „Schreib, bei welchem Abstand er verschwunden ist“",
+        "loop": "Also, noch mal von vorn:",
+        "teilmoment": "Man will es sofort dem Nächsten zeigen",
+        "spannung": "Baum links, Stern rechts, Countdown; Stern verschwindet, Hintergrund füllt sich"
+      }
+    },
+    {
+      "datum": "2026-12-08",
+      "11:30": {
+        "serie": "kleingedruckt",
+        "folge": 13,
+        "saeule": "A",
+        "thema": "Krankenkasse darf Beitrag erhöhen, ohne dir Bescheid zu sagen",
+        "anlass": "Reihe „Das ändert sich 2027“; viele Kassen erhöhen den Zusatzbeitrag zum Jahreswechsel; Informationspflicht ist seit dem GKV-Beitragssatzstabilisierungsgesetz weggefallen",
+        "titelidee": "Kleingedruckt #13: Deine Krankenkasse wird teurer – und schreibt dir nicht mal",
+        "kernfakt": "Gesetzliche Kassen müssen bei einer Zusatzbeitrags-Erhöhung nicht mehr schriftlich informieren (Wegfall der Informationspflicht). 76 % der Versicherten wissen das nicht (forsa im Auftrag des vzbv, 27.–31.8.2026, n = 1.021, vzbv-PM 11.9.2026). Trick: Sonderkündigungsrecht – bei Erhöhung kannst du die 12-monatige Bindung umgehen; die Kündigung muss bis Ende des Monats eingehen, in dem der höhere Beitrag erstmals erhoben wird (bei Erhöhung zum 1.1. also bis 31.1.). Zusatzbeitrag der eigenen Kasse selbst nachsehen (Gehaltsabrechnung / Kassen-Website). Keine Kassen-Empfehlung, keine Marken nennen.",
+        "quellen": "vzbv PM 11.9.2026 https://www.vzbv.de/pressemitteilungen/beitrag-steigt-kasse-schweigt-mehrheit-kennt-wegfall-der-informationspflicht ; Verbraucherzentrale „Zusatzbeitrag: Sonderkündigung und Wechsel möglich“ https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/krankenversicherung/zusatzbeitrag-der-krankenkasse-sonderkuendigung-und-wechsel-moeglich-10581",
+        "hooks": [
+          "Krankenkasse teurer? Bis 31. Januar darfst du wechseln.",
+          "76 Prozent wissen nicht, wann ihre Kasse teurer wird.",
+          "Deine Krankenkasse wird teurer – ohne Brief an dich."
+        ],
+        "hook": "Krankenkasse teurer? Bis 31. Januar darfst du wechseln.",
+        "bitte": "teilen: „Schick das jemandem, der gesetzlich versichert ist“",
+        "loop": "Also, schau nach, was deine Kasse ab Januar verlangt und:",
+        "teilmoment": "Fast jeder ist gesetzlich versichert, Ärger über „heimliche“ Erhöhung",
+        "spannung": "Briefkasten leer, Umfrage-Balken 76 %, Kalender 31.1. mit Frist-Stempel"
+      },
+      "17:30": {
+        "serie": "mythos",
+        "folge": 13,
+        "saeule": "C",
+        "thema": "Zu kalt zum Schneien – Mythos oder Fakt?",
+        "anlass": "Winter/Dezember: Schnee und Frost-Gespräche in der Adventszeit (Wetterlage vor Skript mit DWD prüfen)",
+        "titelidee": "Mythos oder Fakt? #13: Schneit es bei zu großer Kälte nicht mehr?",
+        "kernfakt": "MYTHOS (mit Haken). Schnee kann auch bei sehr tiefen Frostgraden fallen. Aber: kalte Luft kann weniger Wasserdampf halten, deshalb schneit es bei Extremkälte meist weniger ergiebig – die Wolken sind „leer“. Nicht die Kälte verbietet den Schnee, sondern die fehlende Feuchtigkeit. Zahlen (z. B. −30 °C) vor Skript in Quelle prüfen.",
+        "quellen": "NOAA / National Weather Service „Too cold to snow?“ – URL vor Skript prüfen (z. B. weather.gov); DWD Wetterlexikon „Schnee“ https://www.dwd.de/DE/service/lexikon/lexikon_node.html",
+        "hooks": [
+          "Bei minus 20 Grad kann es nicht mehr schneien. Mythos oder Fakt?",
+          "Zu kalt zum Schneien? Mythos oder Fakt?",
+          "Wetten, es schneit auch bei Extremfrost? Mythos oder Fakt?"
+        ],
+        "hook": "Wetten, es schneit auch bei Extremfrost? Mythos oder Fakt?",
+        "bitte": "kommentar: „Schreib, wie kalt es bei dir bisher war“",
+        "loop": "Also: Mythos oder …",
+        "teilmoment": "Jedes Jahr streiten Familien darüber („Es ist zu kalt zum Schneien!“)",
+        "spannung": "Thermometer fällt, Schneeflocken fallen weiter; Stempel MYTHOS; Wolke „leer“ bei Extremkälte"
+      },
+      "20:00": {
+        "serie": "test",
+        "folge": 12,
+        "saeule": "B",
+        "thema": "Lineal-Test: Fängst du den Zimt-Stern, bevor er fällt?",
+        "anlass": "Adventszeit – Plätzchen-Test mit Alltags-Gegenstand (Lineal)",
+        "titelidee": "Mach den Test #12: Wetten, du fängst das Lineal zu spät?",
+        "kernfakt": "Reaktionstest: Jemand lässt ein Lineal fallen, du fängst es mit Daumen und Zeigefinger. Je weniger cm es fällt, desto schneller bist du. Physik: Fallstrecke s = ½·g·t²; bei 0,2 s Reaktionszeit ≈ 20 cm (g = 9,81 m/s²: 0,5·9,81·0,04 = 19,6 cm). Typische einfache visuelle Reaktionszeit grob 0,2–0,3 s – genaue Mittelwerte vor Skript in der Quelle prüfen. Wer vorher weiß, wann es fällt, ist nicht schneller; das Gehirn braucht Zeit für Sehen → Entscheiden → Greifen.",
+        "quellen": "Woods et al., Frontiers in Human Neuroscience 2015 „Factors influencing the latency of simple reaction time“ https://doi.org/10.3389/fnhum.2015.00131 – vor Skript prüfen; Freier Fall s = ½gt² (Physik-Grundlage)",
+        "hooks": [
+          "Wetten, du fängst dieses Lineal erst nach 20 Zentimetern?",
+          "Fang das Lineal – aber du bist zu langsam.",
+          "Wenn dieses Lineal fällt, fängst du es zu spät."
+        ],
+        "hook": "Wetten, du fängst dieses Lineal erst nach 20 Zentimetern?",
+        "bitte": "kommentar: „Schreib, bei welcher Zahl du das Lineal gefangen hast“",
+        "loop": "Also, probier es noch mal:",
+        "teilmoment": "Zu zweit nachmachen, Zahl vergleichen",
+        "spannung": "Lineal mit Skala im Bild, fällt auf Countdown, Fangmoment bei x cm, Tabelle 5/10/15/20 cm"
+      }
+    },
+    {
+      "datum": "2026-12-09",
+      "11:30": {
+        "serie": "kleingedruckt",
+        "folge": 14,
+        "saeule": "A",
+        "thema": "Das ändert sich 2027: Paket im Laden kostet ab Januar mehr als online",
+        "anlass": "Reihe „Das ändert sich 2027“; Paketpreise zum 1.1.2027 (DHL-Mitteilung, Bundesnetzagentur muss noch genehmigen)",
+        "titelidee": "Kleingedruckt #14: Dasselbe Paket kostet ab Januar im Laden 60 Cent mehr",
+        "kernfakt": "Ab 1.1.2027 (geplant, Genehmigung der Bundesnetzagentur steht noch aus): Online-Preis Paket 2 kg bleibt 6,19 €, 5 kg 7,69 €; in der Filiale kostet das 2-kg-Paket 6,79 € (= 60 ct mehr als online). Packstation-Adresse spart 20 ct (5,99 €). Päckchen bekommt Sendungsverfolgung und Haftung bis 20 € (Päckchen S online ab 4,49 €); Päckchen nur noch bis 1 kg (Quelle inside-digital – vor Skript prüfen). Briefporto Standardbrief 1,15 €. Haushalt im Schnitt unter 75 ct/Monat mehr (laut Post). Weitere Erhöhung 1.1.2028 geplant. Trick: online frankieren. Vorherigen Filialpreis vor Skript prüfen, Hook nur online-vs-Filiale.",
+        "quellen": "DHL Group PM „Deutsche Post AG passt Paketpreise für Privatkunden zum 1. Januar 2027 moderat an“ https://group.dhl.com/de/presse/pressemitteilungen/2026/deutsche-post-ag-passt-paketpreise-fuer-privatkunden-zum-1-januar-2027-moderat-an.html ; Deutsche Post „Das ändert sich 2027“ https://www.deutschepost.de/2027",
+        "hooks": [
+          "Im Laden zahlst du ab Januar 60 Cent mehr fürs Paket.",
+          "Online ein Paket frankieren spart dir ab Januar 60 Cent.",
+          "Gleiches Paket: Im Laden zahlst du ab Januar 60 Cent mehr."
+        ],
+        "hook": "Online ein Paket frankieren spart dir ab Januar 60 Cent.",
+        "bitte": "speichern: „Speicher das, bevor du im Januar das nächste Paket aufgibst“",
+        "loop": "Also, frankier dein Paket online und:",
+        "teilmoment": "Jeder verschickt Pakete, Spar-Trick sofort anwendbar",
+        "spannung": "Waage mit Paket, zwei Preisschilder Laden 6,79 / online 6,19, Packstation 5,99; Stempel „−60 ct“"
+      },
+      "17:30": {
+        "serie": "mythos",
+        "folge": 14,
+        "saeule": "C",
+        "thema": "Beim Kochen verfliegt der Alkohol komplett – Mythos oder Fakt?",
+        "anlass": "Glühwein, Punsch, Rumtopf, Weihnachtsbäckerei und Soßen in der Adventszeit",
+        "titelidee": "Mythos oder Fakt? #14: Verfliegt Alkohol beim Kochen komplett?",
+        "kernfakt": "MYTHOS. US-Landwirtschaftsministerium-Studie (Augustin u. a., J Am Diet Assoc 1992): nach 15 Minuten Köcheln blieben etwa 40 % des Alkohols im Essen, nach 2,5 Stunden noch rund 5 %; flambiert blieben etwa 75 %. Zahlen vor Skript in der Quelle prüfen. Nur Faktenaussage, keine Gesundheits- oder Fahrtüchtigkeits-Ratschläge außer „Rest bleibt drin“.",
+        "quellen": "Augustin, Ficker, Jeffery u. a., „Alcohol retention in food preparation“, J Am Diet Assoc 92(4), 1992 https://pubmed.ncbi.nlm.nih.gov/1556354/ ; Utopia „Kochen mit Alkohol: Verdampft er wirklich komplett?“ https://utopia.de/ratgeber/kochen-mit-alkohol-verdampft-er-wirklich-komplett/",
+        "hooks": [
+          "Beim Kochen verfliegt der Alkohol komplett. Mythos oder Fakt?",
+          "Dein Punsch kocht 15 Minuten? 40 Prozent Alkohol bleiben.",
+          "Wetten, dein gekochter Punsch hat noch Alkohol?"
+        ],
+        "hook": "Dein Punsch kocht 15 Minuten? 40 Prozent Alkohol bleiben.",
+        "bitte": "kommentar: „Schreib, was du an Weihnachten mit Alkohol kochst“",
+        "loop": "Also: Mythos oder …",
+        "teilmoment": "Eltern/Köche streiten darüber („Der verkocht doch!“)",
+        "spannung": "Topf mit Dampf, Balken 100 % → 40 % nach 15 Min → 5 % nach 2,5 h; Stempel MYTHOS"
+      },
+      "20:00": {
+        "serie": "test",
+        "folge": 13,
+        "saeule": "B",
+        "thema": "Lichterketten-Test: Welche Linie ist länger? (Müller-Lyer-Täuschung)",
+        "anlass": "Adventszeit – Lichterketten und Fensterdeko werden aufgehängt",
+        "titelidee": "Mach den Test #13: Wetten, du hältst die falsche Lichterkette für länger?",
+        "kernfakt": "Zwei gleich lange Lichterketten, eine mit nach außen, eine mit nach innen zeigenden Pfeilspitzen (Müller-Lyer-Täuschung, Franz Carl Müller-Lyer 1889). Die Kette mit den Pfeilen nach außen wirkt länger, beide sind exakt gleich lang. Die Täuschung bleibt auch bestehen, wenn man es weiß. Auflösung: Lineal/Markierungen legen sich über beide.",
+        "quellen": "Müller-Lyer, F. C. (1889), Archiv für Anatomie und Physiologie – vor Skript prüfen; Überblick Spektrum Lexikon der Psychologie „Müller-Lyer-Täuschung“ – URL vor Skript prüfen",
+        "hooks": [
+          "Wetten, du hältst die falsche Lichterkette für länger?",
+          "Welche dieser 2 Lichterketten ist länger? Du hast unrecht.",
+          "Diese 2 Lichterketten sind gleich lang – glaub es nicht."
+        ],
+        "hook": "Welche dieser 2 Lichterketten ist länger? Du hast unrecht.",
+        "bitte": "kommentar: „Schreib, welche Kette du länger fandest – oben oder unten“",
+        "loop": "Also, noch mal vergleichen:",
+        "teilmoment": "Auflösung ist verblüffend, zum Nachmessen am eigenen Bildschirm",
+        "spannung": "Zwei Lichterketten, Timer 3 s, Linien legen sich über beide – gleich lang"
+      }
+    },
+    {
+      "datum": "2026-12-10",
+      "11:30": {
+        "serie": "kleingedruckt",
+        "folge": 15,
+        "saeule": "A",
+        "thema": "Das ändert sich 2027: Riester wird vom Altersvorsorgedepot abgelöst – 540 € Zulage",
+        "anlass": "Reihe „Das ändert sich 2027“; Altersvorsorgedepot startet am 1.1.2027 (Bundesrat 8.5.2026)",
+        "titelidee": "Kleingedruckt #15: Du zahlst 150 Euro ein – der Staat legt 540 Euro im Jahr drauf",
+        "kernfakt": "Altersvorsorgedepot ersetzt im Neugeschäft ab 1.1.2027 die Riester-Rente (Bundesrat 8.5.2026; bestehende Verträge laufen weiter). Beispiel Förderung: 1.800 €/Jahr (150 €/Monat) Eigenbeitrag → 540 € Grundzulage im Jahr; je Kind mit Kindergeld +300 €/Jahr (Familie mit 2 Kindern bis 1.140 €); volle Kinderzulage ab 25 € Eigenbeitrag/Monat. Kleingedrucktes/Trick: Kosten und Gebühren des Anbieters vergleichen, Produkte kommen erst im Lauf 2026/27 – nicht blind abschließen. Keine Anlageberatung, keine Anbieter nennen.",
+        "quellen": "Finanztip „AV-Depot endgültig beschlossen“ https://www.finanztip.de/daily/av-depot-endgueltig-beschlossen/ ; test.de Altersvorsorgedepot https://test.de/altersvorsorgedepot ; inside-digital „Was sich 2027 ändert“ https://www.inside-digital.de/was-sich-2027-aendert-neue-gesetze-und-regeln-ab-januar (Zulagen vor Skript in Primärquelle prüfen)",
+        "hooks": [
+          "Du zahlst 150 Euro ein, der Staat legt 540 drauf.",
+          "Riester ist ab Januar Geschichte – das kommt jetzt.",
+          "Ab 1. Januar bekommst du bis 540 Euro vom Staat."
+        ],
+        "hook": "Du zahlst 150 Euro ein, der Staat legt 540 drauf.",
+        "bitte": "teilen: „Schick das jemandem, der noch nichts für die Rente tut“",
+        "loop": "Also, vergleich die Gebühren, bevor du unterschreibst und:",
+        "teilmoment": "Rente + Staatsgeld = sehr teilbar, Eltern/Azubis",
+        "spannung": "Sparschwein 150 €/Monat, Staat wirft 540 € dazu, Kalender 1.1., Stempel „Gebühren prüfen“"
+      },
+      "17:30": {
+        "serie": "mythos",
+        "folge": 15,
+        "saeule": "C",
+        "thema": "Weißer Belag auf Schokolade ist Schimmel – Mythos oder Fakt?",
+        "anlass": "Nikolaus-Schokolade und Adventskalender liegen im Regal; Schoko-Reste vom 6.12.",
+        "titelidee": "Mythos oder Fakt? #15: Ist der weiße Belag auf Schokolade Schimmel?",
+        "kernfakt": "MYTHOS. Der weiße Belag ist Fettreif (Fett aus der Schokolade oder aus Füllung wie Marzipan wandert an die Oberfläche und kristallisiert) oder Zuckerreif (Feuchtigkeit löst Zucker, der an der Oberfläche auskristallisiert, typisch bei Kühlschrank-Lagerung). Fraunhofer-IVV-Expertin Isabell Rothkopf: „Mit Schimmel haben diese Beläge nichts zu tun“, hässlich, aber harmlos; Fettreif heißt nicht, dass die Schokolade alt ist; wichtigster Grund für Reklamationen im Handel. Geschmack/Mundgefühl kann leiden. Nur wenn es flaumig/grün/Flecken mit Geruch ist, ist es kein Reif (nur wenn Quelle das hergibt).",
+        "quellen": "wissenschaft.de „Was hat es mit dem weißen Schoko-Belag auf sich?“ https://wissenschaft.de/artikel/was-hat-es-mit-dem-weissen-schoko-belag-auf-sich ; Öko-Test „Weißer Belag auf Schokolade“ https://www.oekotest.de/essen-trinken/weisser-belag-auf-schokolade-warum-es-sich-nicht-um-schimmel-handelt_14115_1.html",
+        "hooks": [
+          "Weißer Belag auf Schokolade? Das ist Schimmel. Mythos oder Fakt?",
+          "Weißer Belag auf deiner Schokolade: Wirf sie nicht weg.",
+          "Wetten, dein weißer Schoko-Belag ist kein Schimmel?"
+        ],
+        "hook": "Wetten, dein weißer Schoko-Belag ist kein Schimmel?",
+        "bitte": "kommentar: „Schreib, ob du die Schokolade trotzdem gegessen hättest“",
+        "loop": "Also: Mythos oder …",
+        "teilmoment": "Jeder hat schon mal weiße Schokolade im Schrank gefunden",
+        "spannung": "Schoko-Nikolaus mit weißem Belag, Lupe, Stempel MYTHOS; Fett kristallisiert"
+      },
+      "20:00": {
+        "serie": "test",
+        "folge": 14,
+        "saeule": "B",
+        "thema": "Rentier-Test: Zähl die Geschenke – und siehst du das Rentier?",
+        "anlass": "Adventszeit – Geschenke zählen als Aufmerksamkeits-Test (eigene Version, kein Gorilla-Video)",
+        "titelidee": "Mach den Test #14: Wetten, du übersiehst das Rentier?",
+        "kernfakt": "Aufmerksamkeitstest: Zähle, wie oft die Geschenke den Besitzer wechseln. Währenddessen läuft ein Rentier durchs Bild. Bei Simons & Chabris (Perception, 1999) bemerkte etwa die Hälfte der Teilnehmer den Gorilla nicht, der durch das Basketball-Video lief („Unaufmerksamkeitsblindheit“). Eigenes Motiv, eigener Ablauf – nicht das Original nachbauen. Auflösung: Rentier + erneutes Abspielen. Zahl vor Skript in der Studie prüfen.",
+        "quellen": "Simons & Chabris, „Gorillas in our midst“, Perception 28(9), 1999 https://doi.org/10.1068/p281059",
+        "hooks": [
+          "Wetten, du übersiehst das Rentier in diesem Video?",
+          "Zähl die Geschenke – du verpasst etwas.",
+          "Die Hälfte übersieht das Rentier in diesem Video."
+        ],
+        "hook": "Wetten, du übersiehst das Rentier in diesem Video?",
+        "bitte": "kommentar: „Schreib, wie viele Geschenke du gezählt hast“",
+        "loop": "Also, zähl noch mal mit:",
+        "teilmoment": "Auflösung zeigt, dass man selbst blind war – Freunden zeigen",
+        "spannung": "Geschenke wandern von Hand zu Hand, Zähler, Rentier läuft durch; Wiederholung mit Kreis ums Rentier"
+      }
+    },
+    {
+      "datum": "2026-12-11",
+      "11:30": {
+        "serie": "kleingedruckt",
+        "folge": 16,
+        "saeule": "A",
+        "thema": "Gas wird teurer? Dann darfst du kündigen – bis zum Tag der Erhöhung",
+        "anlass": "Reihe „Das ändert sich 2027“; Gas wird vielerorts zum 1.1.2027 teurer; Ankündigung muss mindestens 6 Wochen vorher kommen (Grundversorgung)",
+        "titelidee": "Kleingedruckt #16: Preiserhöhung vom Gasanbieter? Du darfst sofort kündigen",
+        "kernfakt": "Bei Preiserhöhung durch Strom-/Gasanbieter besteht in der Regel ein Sonderkündigungsrecht. Ankündigung: Grundversorgung 6 Wochen vorher per Brief + öffentliche Bekanntmachung, Sonderverträge meist mindestens 1 Monat vorher (Verbraucherzentrale). Kündigung muss bis zu dem Tag beim Anbieter eingehen, an dem die Erhöhung wirksam wird (Erhöhung zum 1.1. → Kündigung bis 31.12.). Selbst kündigen, nicht den neuen Anbieter beauftragen. Bonus kann verloren gehen. Mitteilung muss Anlass, Umfang, alte/neue Preise und Hinweis auf Kündigungsrecht enthalten (§ 41 EnWG), bloße Hinterlegung im Kundenportal genügt nicht. Keine Anbieter nennen, keine Tarif-Empfehlung.",
+        "quellen": "Verbraucherzentrale „Preiserhöhungen bei Strom und Gas – was ist erlaubt?“ https://www.verbraucherzentrale.de/wissen/energie/probleme-mit-vertraegen-und-rechnungen/preiserhoehungen-bei-strom-und-gas-was-ist-erlaubt-13201 ; § 41 EnWG https://www.gesetze-im-internet.de/enwg_2005/__41.html ; inside-digital „Was sich 2027 ändert“ (Gas teurer ab Januar)",
+        "hooks": [
+          "Brief vom Gasanbieter? Bis 31. Dezember darfst du kündigen.",
+          "Dein Gasanbieter erhöht den Preis? Dann darfst du gehen.",
+          "Gas wird teurer: Bis 31. Dezember kündigst du ohne Frist."
+        ],
+        "hook": "Gas wird teurer: Bis 31. Dezember kündigst du ohne Frist.",
+        "bitte": "speichern: „Speicher das, falls dein Gasanbieter die Preise erhöht“",
+        "loop": "Also, check deinen Briefkasten und:",
+        "teilmoment": "Jeder Mieter mit Gasvertrag, sofort anwendbar, Geld sparen",
+        "spannung": "Brief mit „ab 1.1. teurer“, Stempel „Kündigung bis 31.12.“, Kalender-Countdown"
+      },
+      "17:30": {
+        "serie": "mythos",
+        "folge": 16,
+        "saeule": "C",
+        "thema": "Handy über Nacht laden zerstört den Akku – Mythos oder Fakt?",
+        "anlass": "Handy-Käufe vor Weihnachten – neues Handy, erste Fragen zum Akku",
+        "titelidee": "Mythos oder Fakt? #16: Schadet Laden über Nacht dem Handy-Akku?",
+        "kernfakt": "HALB WAHR. Moderne Handys stoppen die Ladung bei 100 % (Ladeelektronik); Akkus altern trotzdem schneller bei Hitze und bei dauerhaft vollem Ladestand (Battery University: Lithium-Ionen-Zellen sind bei hoher Ladespannung und Wärme gestresst). Viele Handys haben „optimiertes Laden“ (Ladung bis 80 %, Rest kurz vor dem Aufstehen). Nur belegte Aussagen; keine Prozentzahlen ohne Quelle. Quelle vor Skript prüfen.",
+        "quellen": "Battery University BU-808 „How to Prolong Lithium-based Batteries“ https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries ; Stiftung Warentest zum Handy-Akku – URL vor Skript prüfen",
+        "hooks": [
+          "Du lädst dein Handy über Nacht? Das macht den Akku kaputt. Mythos oder Fakt?",
+          "Wetten, über Nacht laden schadet deinem Akku nur halb?",
+          "Handy über Nacht laden: Mythos oder Fakt?"
+        ],
+        "hook": "Wetten, über Nacht laden schadet deinem Akku nur halb?",
+        "bitte": "kommentar: „Schreib, ob dein Handy nachts am Kabel hängt“",
+        "loop": "Also: Mythos oder …",
+        "teilmoment": "Jeder lädt nachts, jeder hat Meinung",
+        "spannung": "Handy am Kabel, Akku-Anzeige 100 %, Stempel HALB WAHR; Hitze-Symbol"
+      },
+      "20:00": {
+        "serie": "test",
+        "folge": 15,
+        "saeule": "B",
+        "thema": "Plätzchen-Glas-Test: Wie viele Plätzchen sind im Glas? (Weisheit der Vielen)",
+        "anlass": "Adventszeit – Plätzchen im Glas schätzen; Galtons Ochsen-Schätzung (Nature 1907)",
+        "titelidee": "Mach den Test #15: Wetten, du schätzt falsch – aber alle zusammen richtig?",
+        "kernfakt": "Schätz-Test: Glas mit Plätzchen 5 Sekunden zeigen, Zuschauer schätzen. Francis Galton (Nature 1907, „Vox Populi“): Auf einem Viehmarkt schätzten rund 800 Leute das Gewicht eines Ochsen; der Mittelwert lag mit 1.197 Pfund fast genau am wahren Gewicht von 1.198 Pfund (Zahlen vor Skript in der Quelle prüfen). Einzelne lagen weit daneben, die Gruppe fast exakt. Kommentare als Mini-Experiment nennen: Mittelwert der Kommentare ausrechnen (nur ankündigen, wenn Lukas das machen will).",
+        "quellen": "Galton, F. „Vox Populi“, Nature 75, 450–451 (1907) https://doi.org/10.1038/075450a0",
+        "hooks": [
+          "Wetten, du schätzt falsch – aber alle zusammen richtig?",
+          "Schätz diese Plätzchen in 5 Sekunden – du liegst falsch.",
+          "Deine Schätzung ist falsch. Die aller zusammen nicht."
+        ],
+        "hook": "Schätz diese Plätzchen in 5 Sekunden – du liegst falsch.",
+        "bitte": "kommentar: „Schreib deine Schätzung – wie viele Plätzchen sind im Glas?“",
+        "loop": "Also, schätz noch mal:",
+        "teilmoment": "Zahl in den Kommentaren mit Freunden vergleichen",
+        "spannung": "Glas 5 s sichtbar, Countdown, Auflösung mit Zahl; Galton-Ochse als kurze Erklärung"
+      }
+    },
+    {
+      "datum": "2026-12-12",
+      "11:30": {
+        "serie": "kleingedruckt",
+        "folge": 17,
+        "saeule": "A",
+        "thema": "Geschenk online bestellt? Du darfst bis in den Januar zurückschicken",
+        "anlass": "Weihnachts-Bestellungen laufen; Widerruf läuft ab Erhalt der Ware (14 Tage), nicht ab Bestelldatum",
+        "titelidee": "Kleingedruckt #17: Online bestellt – du kannst bis in den Januar zurückschicken",
+        "kernfakt": "Online-Käufe kannst du innerhalb von 14 Tagen widerrufen; die Frist beginnt mit Erhalt der Ware (nicht mit der Bestellung). Beispiel: Lieferung am 23.12. → Widerruf bis 6.1. Rücksendekosten trägt oft der Käufer (wenn der Händler vorher informiert hat). Im Laden gibt es dieses Recht nicht (siehe Kleingedruckt #5). Trick: Widerruf per E-Mail/Formular schriftlich erklären, Versand-Nachweis aufheben. Händler-Weihnachtsfristen (verlängerte Rückgabe) sind Kulanz – nur nennen, wenn Quelle. § 355, § 356 BGB, Verbraucherzentrale/EVZ vor Skript prüfen.",
+        "quellen": "Verbraucherzentrale „Geschenke umtauschen: Das sind Ihre Rechte“ https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/geschenke-umtauschen-das-sind-ihre-rechte-10498 ; EVZ „Widerrufsrecht beim Online-Einkauf“ https://www.evz.de/de/verbraucherthemen/einkaufen-im-internet/widerruf-beim-onlinekauf/ ; § 355 BGB https://www.gesetze-im-internet.de/bgb/__355.html",
+        "hooks": [
+          "Online bestellt? Bis in den Januar kannst du zurückschicken.",
+          "Geschenk online gekauft: 14 Tage ab Lieferung, nicht ab Kauf.",
+          "Bestellt am 12. Dezember? Dein Widerruf läuft bis Januar."
+        ],
+        "hook": "Online bestellt? Bis in den Januar kannst du zurückschicken.",
+        "bitte": "speichern: „Speicher das für die Rücksende-Zeit nach Weihnachten“",
+        "loop": "Also, heb die Versandbestätigung auf und:",
+        "teilmoment": "Alle bestellen jetzt Geschenke, Nutzen sofort",
+        "spannung": "Kalender Lieferung 23.12. → Frist 6.1., Paket-Rückläufer, Stempel „14 Tage ab Erhalt“"
+      },
+      "17:30": {
+        "serie": "mythos",
+        "folge": 17,
+        "saeule": "C",
+        "thema": "Sternschnuppen sind fallende Sterne – Mythos oder Fakt?",
+        "anlass": "Geminiden-Maximum in der Nacht 13./14.12.2026 (bis 150 pro Stunde, weitgehend mondfrei)",
+        "titelidee": "Mythos oder Fakt? #17: Ist eine Sternschnuppe ein fallender Stern?",
+        "kernfakt": "MYTHOS. Sternschnuppen sind winzige Staub- oder Gesteinskörnchen, die in rund 100 km Höhe verglühen, kein Stern. Geminiden: Maximum 13./14.12.2026, theoretisch bis 150/Stunde, unter dunklem Landhimmel etwa 60–100/Stunde; Quelle ist der Asteroid Phaethon (kein Komet); Radiant im Sternbild Zwillinge, früh am Abend schon hoch. Höhen-/Größen-Angabe vor Skript bei NASA/ESA prüfen.",
+        "quellen": "Sterngucker „Geminiden 2026“ https://www.sterngucker.de/sternschnuppen/geminiden/ ; zdfheute „Geminiden-Höhepunkt steht bevor“ https://www.zdfheute.de/panorama/sternschnuppen-geminiden-wochenende-hoehepunkt-100.html ; NASA Meteor FAQ – URL vor Skript prüfen",
+        "hooks": [
+          "Sternschnuppen sind fallende Sterne. Mythos oder Fakt?",
+          "Heute Nacht fallen bis zu 150 Sterne. Mythos oder Fakt?",
+          "Wetten, eine Sternschnuppe ist kleiner als dein Fingernagel?"
+        ],
+        "hook": "Wetten, eine Sternschnuppe ist kleiner als dein Fingernagel?",
+        "bitte": "kommentar: „Schreib, was du dir gewünscht hast“",
+        "loop": "Also: Mythos oder …",
+        "teilmoment": "Perfekt zum Verschicken: „Schau heute Nacht nach oben“",
+        "spannung": "Sternenhimmel, Strich leuchtet, Zoom auf Sandkorn; Stempel MYTHOS; Datum 13./14.12."
+      },
+      "20:00": {
+        "serie": "test",
+        "folge": 16,
+        "saeule": "B",
+        "thema": "Merk-Test: Wie viele Zahlen merkst du dir? (7 plus/minus 2)",
+        "anlass": "Adventszeit – Wunschzettel/Zahlen merken als Mitmach-Test (Miller 1956)",
+        "titelidee": "Mach den Test #16: Wetten, du merkst dir nur sieben Zahlen?",
+        "kernfakt": "Gedächtnisspanne-Test: Zahlenreihe 3 Sekunden zeigen, dann wegblenden, nachsprechen. George A. Miller (Psychological Review, 1956): Menschen behalten im Kurzzeitgedächtnis ungefähr 7 ± 2 Einheiten; spätere Forschung (Cowan 2001) sieht eher rund 4 „Chunks“ – Vorsicht, ob im Skript Miller oder Cowan genannt wird. Trick: Zahlen in Gruppen merken (Chunking, z. B. Telefonnummer in Blöcken).",
+        "quellen": "Miller, G. A. (1956), Psychological Review 63(2) https://doi.org/10.1037/h0043158 ; Cowan, N. (2001), Behavioral and Brain Sciences 24(1) – vor Skript prüfen",
+        "hooks": [
+          "Wetten, du merkst dir nur sieben Zahlen?",
+          "Merk dir diese Zahlen in 3 Sekunden – du schaffst nur sieben.",
+          "Nur wenige merken sich diese 9 Zahlen."
+        ],
+        "hook": "Wetten, du merkst dir nur sieben Zahlen?",
+        "bitte": "kommentar: „Schreib, wie viele Zahlen du dir gemerkt hast“",
+        "loop": "Also, noch mal merken:",
+        "teilmoment": "Zahl gegen Freunde vergleichen",
+        "spannung": "Zahlenreihe wächst von 5 bis 9, Countdown, Wegblenden, Auflösung; Chunk-Trick"
+      }
+    },
+    {
+      "datum": "2026-12-13",
+      "11:30": {
+        "serie": "kleingedruckt",
+        "folge": 18,
+        "saeule": "A",
+        "thema": "Das ändert sich 2027: Sozialversicherung steigt – ab Januar zahlst du bis 6.375 € Monatsgehalt Beiträge",
+        "anlass": "Reihe „Das ändert sich 2027“; Rechengrößen 2027: Kabinett 12.10., Bundesrat 20.11.2026",
+        "titelidee": "Kleingedruckt #18: Ab Januar zahlst du bei hohem Gehalt mehr Beiträge",
+        "kernfakt": "Ab 1.1.2027: Beitragsbemessungsgrenze Kranken-/Pflegeversicherung 6.375 €/Monat (2026: 5.812,50 €), Rentenversicherung 8.850 €/Monat (2026: 8.450 €), Versicherungspflichtgrenze 7.012,50 € (2026: 6.450 €). Heißt: Wer über der alten Grenze verdient, zahlt auf mehr Gehalt Beiträge → weniger Netto. Wer darunter bleibt, merkt es nicht. Rechenbeispiel im Skript nur mit belegten Werten, keine Steuer-/Anlageberatung. Zielgruppe bewusst nennen (Berufseinsteiger mit gutem Gehalt, Eltern).",
+        "quellen": "Bundesregierung „Beitragsbemessungsgrenzen 2027“ https://www.bundesregierung.de/breg-de/aktuelles/beitragsbemessungsgrenzen-2027-2454638 ; DRV Rheinland PM https://www.deutsche-rentenversicherung.de/Rheinland/DE/Presse/Pressemitteilungen/2026/26-10-09-beitragsgrenzen",
+        "hooks": [
+          "Ab Januar zahlst du bis 6.375 Euro Gehalt Beiträge.",
+          "Bei 6.000 Euro Gehalt wird dein Netto ab Januar kleiner.",
+          "Dein Netto sinkt ab Januar – wenn du über 5.812 Euro verdienst."
+        ],
+        "hook": "Ab Januar zahlst du bis 6.375 Euro Gehalt Beiträge.",
+        "bitte": "teilen: „Schick das jemandem, der gut verdient“",
+        "loop": "Also, check deine Gehaltsabrechnung im Januar und:",
+        "teilmoment": "Gut verdienende Freunde/Eltern wollen das wissen",
+        "spannung": "Gehaltsabrechnung mit Grenzbalken 5.812,50 → 6.375, Kalender 1.1.; Stempel „weniger Netto“"
+      },
+      "17:30": {
+        "serie": "mythos",
+        "folge": 18,
+        "saeule": "C",
+        "thema": "Der kürzeste Tag hat den frühesten Sonnenuntergang – Mythos oder Fakt?",
+        "anlass": "Früheste Sonnenuntergänge des Jahres um den 12./13.12.; Wintersonnenwende am 21.12.",
+        "titelidee": "Mythos oder Fakt? #18: Ist am kürzesten Tag auch der früheste Sonnenuntergang?",
+        "kernfakt": "MYTHOS. In Mitteleuropa ist der früheste Sonnenuntergang rund am 12. Dezember, der späteste Sonnenaufgang rund am 31. Dezember – der kürzeste Tag (Wintersonnenwende) ist erst am 21. Dezember (TU Wien). Grund: Die Sonne läuft nicht wie eine perfekt gleichmäßige Uhr; Neigung der Erdachse (23,5°) und leicht elliptische Bahn erzeugen die Zeitgleichung (wahre Sonnenzeit läuft bis etwa eine Viertelstunde vor oder nach der Uhrzeit). Genaues Datum für 2026 vor Skript mit Sonnenstand-Tabelle prüfen.",
+        "quellen": "TU Wien „Der kürzeste Tag des Jahres“ https://www.tuwien.at/alle-news/news/der-kuerzeste-tag-des-jahres ; SRF Meteo „Frühester Sonnenuntergang“ https://www.srf.ch/meteo/meteo-stories/fruehester-sonnenuntergang-am-abend-ist-das-groebste-schon-ueberstanden",
+        "hooks": [
+          "Wetten, der kürzeste Tag hat nicht den frühesten Abend? Mythos oder Fakt?",
+          "Am 21. Dezember geht die Sonne am frühesten unter. Mythos oder Fakt?",
+          "Seit dem 12. Dezember wird es abends wieder länger hell."
+        ],
+        "hook": "Wetten, der kürzeste Tag hat nicht den frühesten Abend? Mythos oder Fakt?",
+        "bitte": "kommentar: „Schreib, wann bei dir heute die Sonne untergeht“",
+        "loop": "Also: Mythos oder …",
+        "teilmoment": "„Es wird schon wieder heller!“ – Jeder schickt es in die Familiengruppe",
+        "spannung": "Sonne sinkt, Kalender 12.12. / 21.12. / 31.12.; Stempel MYTHOS; Uhr mit Zeitgleichung"
+      },
+      "20:00": {
+        "serie": "test",
+        "folge": 17,
+        "saeule": "B",
+        "thema": "Zuckerstangen-Test: Sind diese Linien parallel? (Zöllner-Täuschung)",
+        "anlass": "3. Advent (13.12.) – Zuckerstangen als Optik-Test",
+        "titelidee": "Mach den Test #17: Wetten, diese Zuckerstangen sind schief?",
+        "kernfakt": "Zwei gleich verlaufende, exakt parallele Zuckerstangen mit schrägen Streifen (Zöllner-Täuschung, Friedrich Zöllner 1860): Sie wirken schief und laufen scheinbar auseinander. Auflösung: Gitternetz/Lineal legt sich darüber – sie sind parallel. Entdeckt 1860 von Johann Karl Friedrich Zöllner (Quelle vor Skript prüfen).",
+        "quellen": "Zöllner, J. K. F. (1860), Annalen der Physik und Chemie – vor Skript prüfen; Spektrum Lexikon der Psychologie „Zöllner-Täuschung“ – URL vor Skript prüfen",
+        "hooks": [
+          "Wetten, diese Zuckerstangen sind gar nicht parallel?",
+          "Sind diese 2 Zuckerstangen schief? Du liegst falsch.",
+          "Diese Zuckerstangen sind parallel – glaub es nicht."
+        ],
+        "hook": "Sind diese 2 Zuckerstangen schief? Du liegst falsch.",
+        "bitte": "kommentar: „Schreib, ob du sie schief gesehen hast“",
+        "loop": "Also, noch mal prüfen:",
+        "teilmoment": "Auflösung mit Lineal ist verblüffend",
+        "spannung": "Zwei Zuckerstangen, Streifen schräg, Timer 3 s, Linie legt sich darüber – parallel"
       }
     }
   ],
