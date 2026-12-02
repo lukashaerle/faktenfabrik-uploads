@@ -1,0 +1,39 @@
+{
+ "datum": "2026-12-02",
+ "videos": [
+  {
+   "kanal": "faktenfabrik",
+   "slot": "11:30",
+   "serie": "kleingedruckt",
+   "folge": 7,
+   "thema": "Kleingedruckt #7: Mindestlohn 2027 – ab 1.1.2027 14,60 € statt 13,90 € brutto pro Stunde (+70 Cent, bei 43 Std./Monat rund 30 €), gilt auch für Minijobs, Ausnahmen z. B. Azubis; bei festem Monatslohn selbst nachrechnen (Brutto ÷ Stunden, Differenz steht dir zu); Minijob-Grenze 603 → 633 € (Bundesregierung, ETL)",
+   "titel": "Kleingedruckt #7: Dein Lohn von 13,90 Euro ist ab Januar illegal",
+   "caption": "Kleingedruckt #7: Dein Lohn von 13,90 Euro ist ab Januar illegal.\nMindestlohn 2027: ab 1.1. mindestens 14,60 € brutto pro Stunde – auch im Minijob (Ausnahmen z. B. Azubis). Minijob-Grenze steigt auf 633 €. Trick: Brutto ÷ Stunden rechnen.\nQuellen: Bundesregierung (Mindestlohn-FAQ), ETL „Mindestlohn und Minijobs 2027“\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n#faktenfabrik #kleingedruckt #mindestlohn #minijob #wissen",
+   "quellen_antwort": "Quelle: Bundesregierung – Mindestlohn steigt 2027 auf 14,60 €, Minijob-Grenze 633 € https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2391010 (Ausnahmen u. a. Azubis; keine Rechtsberatung)",
+   "laenge": 37.0,
+   "hook": "Dein Lohn von 13,90 Euro ist ab Januar illegal.",
+   "hook_punkte": 95,
+   "originalitaet": "geprüft: Mindestlohn/Minijob nicht in themen_log; kein bekanntes Creator-Video zu diesem Hook gefunden; eigener Dreh (Falle fester Monatslohn + Brutto÷Stunden-Rechnung), unbelegte Planbehauptung „viele Abrechnungen laufen mit altem Lohn weiter“ bewusst weggelassen",
+   "draft_id": "5f26f0b0-d529-4e15-b799-ec0516fea5a5",
+   "ig_upload_id": "db525dd7-d486-433c-aa65-fa11f018c75c",
+   "video": "2026-12-02/1130_IG.mp4",
+   "vorschau": "2026-12-02/1130_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-02",
+    "slot": "11:30",
+    "thema": "Kleingedruckt #7: Mindestlohn 2027 – ab 1.1.2027 14,60 € statt 13,90 € brutto pro Stunde (+70 Cent, bei 43 Std./Monat rund 30 €), gilt auch für Minijobs, Ausnahmen z. B. Azubis; bei festem Monatslohn selbst nachrechnen (Brutto ÷ Stunden, Differenz steht dir zu); Minijob-Grenze 603 → 633 € (Bundesregierung, ETL)",
+    "titel": "Kleingedruckt #7: Dein Lohn von 13,90 Euro ist ab Januar illegal",
+    "format": "standard",
+    "look": "stil_a",
+    "stil": "v3",
+    "saeule": "A",
+    "serie": "kleingedruckt",
+    "folge": 7,
+    "vorspann": false,
+    "hook_formel": "zahl",
+    "laenge": 37.0
+   },
+   "status": "bereit"
+  }
+ ]
+}
