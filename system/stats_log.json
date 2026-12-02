@@ -1147,6 +1147,201 @@
      }
     }
    ]
+  },
+  {
+   "datum": "2026-12-02",
+   "stand": "21:10 Berlin (Tagesreview; TikTok Apify clockworks/tiktok-profile-scraper 15 Videos; Instagram Apify apify/instagram-reel-scraper 15 Reels, ohne Follower/Wegwisch-Quote; YouTube Apify grow_media/youtube-channel-video-scraper 10 Shorts + vidIQ user_channels; Gratisguthaben; 20:00-Slot jünger als 3 h)",
+   "kanaele": {
+    "tiktok": {
+     "follower": 31,
+     "herzen_gesamt": 588,
+     "videos": 48,
+     "aufrufe_letzte15": 15543,
+     "likes_letzte15": 142,
+     "kommentare_letzte15": 4,
+     "shares_letzte15": 35,
+     "quelle": "Apify clockworks/tiktok-profile-scraper",
+     "hinweis": "inkl. Huss-Video vom 20.11. mit 12.600 Aufrufen; ohne dieses Video ca. 2.943"
+    },
+    "youtube": {
+     "abonnenten": 63,
+     "aufrufe_gesamt": 42654,
+     "videos": 48,
+     "aufrufe_letzte10_shorts": 4601,
+     "likes_letzte10_shorts": 52,
+     "quelle": "vidIQ user_channels + Apify grow_media"
+    },
+    "instagram": {
+     "aufrufe_letzte15": 3761,
+     "likes_letzte15": 34,
+     "kommentare_letzte15": 2,
+     "hinweis": "Follower nicht abrufbar (Reel-Scraper liefert sie nicht)",
+     "quelle": "Apify apify/instagram-reel-scraper"
+    }
+   },
+   "videos": [
+    {
+     "slot": "11:30",
+     "thema": "Kleingedruckt #7: Dein Lohn von 13,90 Euro ist ab Januar illegal",
+     "format": "standard",
+     "look": "stil_a",
+     "stil": "v3",
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "serie": "kleingedruckt",
+     "folge": 7,
+     "vorspann": false,
+     "laenge": 37.0,
+     "tiktok": {
+      "id": "7714652062696459559",
+      "aufrufe": 229,
+      "likes": 4,
+      "kommentare": 0,
+      "shares": 1
+     },
+     "instagram": {
+      "shortcode": "DgcWJJHAlvd",
+      "aufrufe": 716,
+      "likes": 11,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "F3wwc4LZDls",
+      "aufrufe": 506,
+      "likes": 4,
+      "kommentare": 0
+     }
+    },
+    {
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #7: Wetten, dein Weihnachtsmann war schon 1902 rot?",
+     "format": "standard",
+     "look": "stil_a",
+     "stil": "v3",
+     "saeule": "C",
+     "hook_formel": "wette",
+     "serie": "mythos",
+     "folge": 7,
+     "vorspann": false,
+     "laenge": 38.3,
+     "tiktok": {
+      "id": "7714744847382383911",
+      "aufrufe": 201,
+      "likes": 8,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dgc_Wm4O2Ba",
+      "aufrufe": 136,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "fByoMiOfwAE",
+      "aufrufe": 10,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "hinweis": "YouTube-Zahl noch nicht belastbar (Vortag: 55 → 499 Aufrufe)"
+    },
+    {
+     "slot": "20:00",
+     "thema": "Mach den Test #6: Glühwein plus Tasse: 6 Euro. Du rechnest falsch.",
+     "format": "standard",
+     "look": "stil_a",
+     "stil": "v3",
+     "saeule": "B",
+     "hook_formel": "falsch",
+     "serie": "test",
+     "folge": 6,
+     "vorspann": false,
+     "laenge": 37.7,
+     "tiktok": {
+      "id": "7714784227987868967",
+      "aufrufe": 98,
+      "likes": 2,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgdQgELAB-o",
+      "aufrufe": 19,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "y2RR_5XsoIA",
+      "aufrufe": 3,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "hinweis": "jünger als 3 h – nicht gewertet"
+    },
+    {
+     "datum": "2026-12-01",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #6 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 227,
+      "likes": 5,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "aufrufe": 155,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "youtube": {
+      "aufrufe": 418,
+      "likes": 4,
+      "kommentare": 0
+     }
+    },
+    {
+     "datum": "2026-12-01",
+     "slot": "17:30",
+     "thema": "Mythos #6 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 214,
+      "likes": 9,
+      "kommentare": 1,
+      "shares": 2
+     },
+     "instagram": {
+      "aufrufe": 169,
+      "likes": 2,
+      "kommentare": 0
+     },
+     "youtube": {
+      "aufrufe": 499,
+      "likes": 4,
+      "kommentare": 0
+     }
+    },
+    {
+     "datum": "2026-12-01",
+     "slot": "20:00",
+     "thema": "Test #5 Hermann-Gitter (Nachstand)",
+     "tiktok": {
+      "aufrufe": 209,
+      "likes": 4,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "aufrufe": 540,
+      "likes": 4,
+      "kommentare": 2
+     },
+     "youtube": {
+      "aufrufe": 401,
+      "likes": 3,
+      "kommentare": 0
+     }
+    }
+   ]
   }
  ]
 }
