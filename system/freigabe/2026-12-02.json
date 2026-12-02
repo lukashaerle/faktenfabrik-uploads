@@ -69,6 +69,40 @@
     "laenge": 38.3
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "20:00",
+   "serie": "test",
+   "folge": 6,
+   "thema": "Mach den Test #6: Glühwein-Pfand-Rechentest – Glühwein + Tassenpfand = 6 €, Glühwein kostet 5 € mehr als das Pfand; Bauchgefühl 1 € ist falsch (dann 6 € + 1 € = 7 €), richtig 50 Cent (5,50 € + 0,50 € = 6 €); Weihnachtsmarkt-Version der Schläger-und-Ball-Aufgabe aus dem Cognitive Reflection Test (Frederick, J Econ Perspect 2005); Preise = Rechenbeispiel",
+   "titel": "Mach den Test #6: Glühwein plus Tasse: 6 Euro. Du rechnest falsch.",
+   "caption": "Mach den Test #6: Glühwein plus Tasse: 6 Euro. Du rechnest falsch.\nGlühwein und Tassenpfand kosten zusammen 6 €, der Glühwein 5 € mehr als das Pfand – wie hoch ist das Pfand? Rechne mit, bevor die Lösung kommt.\nQuelle: S. Frederick, „Cognitive Reflection and Decision Making“, Journal of Economic Perspectives 19(4), 2005 (Schläger-und-Ball-Aufgabe). Preise sind ein Rechenbeispiel.\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n#faktenfabrik #machdentest #kopfrechnen #weihnachtsmarkt #wissen",
+   "quellen_antwort": "Quelle: Shane Frederick (2005), „Cognitive Reflection and Decision Making“, Journal of Economic Perspectives 19(4) – Original mit Schläger und Ball: https://www.aeaweb.org/articles?id=10.1257/089533005775196732 (Preise im Video sind ein Rechenbeispiel)",
+   "laenge": 37.7,
+   "hook": "Glühwein plus Tasse: sechs Euro. Du rechnest falsch.",
+   "hook_punkte": 100,
+   "originalitaet": "geprüft: Kopfrechen-Falle #1 (1000+40…) ist ein anderes Rätsel, Schläger-und-Ball/CRT nicht in themen_log; das Original-Rätsel ist im Netz verbreitet (Brainteaser-Artikel), kein Creator-Video übernommen – eigene Weihnachtsmarkt-Version mit Glühwein/Tassenpfand, eigener Hook, eigene Probe 6+1=7 und Gegenprobe",
+   "draft_id": "38ea9b0e-c9ec-4bed-96b4-043f682727f8",
+   "ig_upload_id": "7f417e3c-1037-42b3-8dd5-393091689d03",
+   "video": "2026-12-02/2000_IG.mp4",
+   "vorschau": "2026-12-02/2000_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-02",
+    "slot": "20:00",
+    "thema": "Mach den Test #6: Glühwein-Pfand-Rechentest – Glühwein + Tassenpfand = 6 €, Glühwein kostet 5 € mehr als das Pfand; Bauchgefühl 1 € ist falsch (dann 6 € + 1 € = 7 €), richtig 50 Cent (5,50 € + 0,50 € = 6 €); Weihnachtsmarkt-Version der Schläger-und-Ball-Aufgabe aus dem Cognitive Reflection Test (Frederick, J Econ Perspect 2005); Preise = Rechenbeispiel",
+    "titel": "Mach den Test #6: Glühwein plus Tasse: 6 Euro. Du rechnest falsch.",
+    "format": "standard",
+    "look": "stil_a",
+    "stil": "v3",
+    "saeule": "B",
+    "serie": "test",
+    "folge": 6,
+    "vorspann": false,
+    "hook_formel": "falsch",
+    "laenge": 37.7
+   },
+   "status": "bereit"
   }
  ]
 }
