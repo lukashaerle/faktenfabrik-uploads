@@ -34,6 +34,41 @@
     "laenge": 37.0
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "17:30",
+   "serie": "mythos",
+   "folge": 7,
+   "thema": "Mythos oder Fakt? #7: Hat erst die Cola-Werbung den Weihnachtsmann rot gemacht? – MYTHOS. Werbung mit Sundblom-Bildern ab 1931 (bis 1964), aber schon am 3.12.1902 trug er auf dem Titelbild des US-Magazins Puck Rot mit weißem Pelz (Library of Congress), 29 Jahre vorher; Thomas Nast zeichnete ihn im 19. Jh. rot-weiß; der Konzern sagt selbst: nicht erfunden (Coca-Cola FAQ, t-online)",
+   "urteil": "MYTHOS",
+   "titel": "Mythos oder Fakt? #7: Wetten, dein Weihnachtsmann war schon 1902 rot?",
+   "caption": "Mythos oder Fakt? #7: Wetten, dein Weihnachtsmann war schon 1902 rot?\nHat erst die Cola-Werbung den Weihnachtsmann rot gemacht? Nein: Die Werbung startete 1931 – rote Weihnachtsmänner gab es schon vorher.\nQuellen: US-Magazin Puck, Titelbild 3.12.1902 (Library of Congress); Coca-Cola FAQ; t-online\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n#faktenfabrik #mythosoderfakt #weihnachtsmann #weihnachten #wissen",
+   "quellen_antwort": "Quelle: Puck-Titelbild vom 3.12.1902 (Weihnachtsmann in Rot mit weißem Pelz), Library of Congress: https://www.loc.gov/item/2011649408/ – die Werbung mit Sundbloms Bildern startete erst 1931 (Coca-Cola FAQ: https://www.coca-cola.com/at/de/about-us/faq/hat-coca-cola-den-weihnachtsmann-erfunden)",
+   "laenge": 38.3,
+   "hook": "Wetten, dein Weihnachtsmann war schon 1902 rot?",
+   "hook_punkte": 100,
+   "originalitaet": "geprüft: Weihnachtsmann/Cola nicht in themen_log; Thema in Faktenchecks verbreitet, kein konkretes Creator-Video übernommen – eigener Dreh mit Puck-Cover 1902 (selbst im LoC-Digitalisat geprüft) und „29 Jahre vor der Werbung“, eigener Hook (Wette) und Aufbau",
+   "draft_id": "5705ba2d-6749-401f-8d67-4aa488827a67",
+   "ig_upload_id": "b7539cdc-95e4-46a4-8e58-384a707a4487",
+   "video": "2026-12-02/1730_IG.mp4",
+   "vorschau": "2026-12-02/1730_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-02",
+    "slot": "17:30",
+    "thema": "Mythos oder Fakt? #7: Hat erst die Cola-Werbung den Weihnachtsmann rot gemacht? – MYTHOS. Werbung mit Sundblom-Bildern ab 1931 (bis 1964), aber schon am 3.12.1902 trug er auf dem Titelbild des US-Magazins Puck Rot mit weißem Pelz (Library of Congress), 29 Jahre vorher; Thomas Nast zeichnete ihn im 19. Jh. rot-weiß; der Konzern sagt selbst: nicht erfunden (Coca-Cola FAQ, t-online)",
+    "titel": "Mythos oder Fakt? #7: Wetten, dein Weihnachtsmann war schon 1902 rot?",
+    "format": "standard",
+    "look": "stil_a",
+    "stil": "v3",
+    "saeule": "C",
+    "serie": "mythos",
+    "folge": 7,
+    "vorspann": false,
+    "hook_formel": "wette",
+    "laenge": 38.3
+   },
+   "status": "bereit"
   }
  ]
 }
