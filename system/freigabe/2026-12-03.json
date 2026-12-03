@@ -69,6 +69,40 @@
     "laenge": 37.3
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "20:00",
+   "serie": "test",
+   "folge": 7,
+   "thema": "Mach den Test #7: Plätzchen-Gedächtnistest – 10 Back-Wörter (Mehl, Zucker, Butter, Teig, Ofen, Zimt, Ausstecher, Backblech, Vanille, Streusel), danach Frage „Kam Plätzchen vor?“ – stand nie auf der Liste; Deese-Roediger-McDermott-Effekt: nie gezeigtes Wort wird ähnlich oft wiedererkannt wie echte Wörter (Roediger & McDermott, JEP:LMC 1995); Gehirn speichert das Thema und ergänzt das passende Wort; eigene Liste = vereinfachte Demo",
+   "titel": "Mach den Test #7: Merk dir 10 Wörter – dein Gedächtnis lügt dich an.",
+   "caption": "Mach den Test #7: Merk dir 10 Wörter – dein Gedächtnis lügt dich an.\nPlätzchen-Gedächtnistest zur Backzeit: Lies 10 Wörter und sag ehrlich, ob „Plätzchen“ dabei war.\nQuelle: H. L. Roediger & K. B. McDermott, „Creating False Memories“, Journal of Experimental Psychology: Learning, Memory, and Cognition 21(4), 1995. Wortliste im Video selbst erstellt, vereinfachte Demo – kein standardisierter Test.\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n#faktenfabrik #machdentest #gedächtnis #psychologie #wissen",
+   "quellen_antwort": "Quelle: Roediger & McDermott (1995), „Creating False Memories: Remembering Words Not Presented in Lists“, J. Exp. Psychol.: Learning, Memory, and Cognition 21(4), 803–814 – https://doi.org/10.1037/0278-7393.21.4.803 (das nie gezeigte Wort wurde ähnlich oft wiedererkannt wie echte Wörter; unsere Liste ist eine vereinfachte Demo)",
+   "laenge": 38.6,
+   "hook": "Merk dir 10 Wörter – dein Gedächtnis lügt dich an.",
+   "hook_punkte": 95,
+   "originalitaet": "geprüft: falsche Erinnerung/DRM-Wortliste nicht in themen_log (bisherige Tests: Kopfrechnen, Wichtel, Hermann-Gitter, Glühwein-Pfand); DRM-Demos mit der englischen „sleep“-Liste sind im Netz verbreitet, kein Creator-Video übernommen – eigene deutsche Plätzchen-Liste zur Backzeit, eigener Hook, eigener Aufbau (RSVP-Wortfolge + JA/NEIN-Frage)",
+   "draft_id": "672075d4-3f79-417d-b78b-faeb0c72ae9c",
+   "ig_upload_id": "92a61e85-23f6-4fc7-9bb8-f25e5d4de465",
+   "video": "2026-12-03/2000_IG.mp4",
+   "vorschau": "2026-12-03/2000_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-03",
+    "slot": "20:00",
+    "thema": "Mach den Test #7: Plätzchen-Gedächtnistest – 10 Back-Wörter (Mehl, Zucker, Butter, Teig, Ofen, Zimt, Ausstecher, Backblech, Vanille, Streusel), danach Frage „Kam Plätzchen vor?“ – stand nie auf der Liste; Deese-Roediger-McDermott-Effekt: nie gezeigtes Wort wird ähnlich oft wiedererkannt wie echte Wörter (Roediger & McDermott, JEP:LMC 1995); Gehirn speichert das Thema und ergänzt das passende Wort; eigene Liste = vereinfachte Demo",
+    "titel": "Mach den Test #7: Merk dir 10 Wörter – dein Gedächtnis lügt dich an.",
+    "format": "standard",
+    "look": "stil_a",
+    "stil": "v3",
+    "saeule": "B",
+    "serie": "test",
+    "folge": 7,
+    "vorspann": false,
+    "hook_formel": "befehl",
+    "laenge": 38.6
+   },
+   "status": "bereit"
   }
  ]
 }

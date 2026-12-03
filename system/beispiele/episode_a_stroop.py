@@ -43,8 +43,7 @@ def start_szene(c, s, tt):
     z = 1.0 + 0.05 * (eio(clamp(tt / 0.8)) if tt >= 0 else eio(clamp(-tt / 1.2)))
     c.save(); c.translate(470, 900); c.scale(z, z); c.translate(-470, -900)
     vier_karten(c, tt + 3)
-    c.restore()
-    B.ende(c, s)
+    B.ende(c, s)                # ende() nimmt das save() oben zurück – KEIN eigenes restore() (sonst 4K-Startbild verkleinert)
     B.hook(c, ['WETTEN, DU', 'SCHAFFST ES NICHT?'], k=1.0, y=430, size=100, akzent='NICHT')
 
 
