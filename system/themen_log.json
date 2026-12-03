@@ -688,5 +688,23 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7715115931671842081",
   "youtube_url": "https://youtube.com/shorts/r-IDMD0cA_0",
   "instagram_url": "https://www.instagram.com/reel/DgfkLxQP7_k/"
+ },
+ {
+  "datum": "2026-12-03",
+  "slot": "20:00",
+  "thema": "Mach den Test #7: Plätzchen-Gedächtnistest – 10 Back-Wörter (Mehl, Zucker, Butter, Teig, Ofen, Zimt, Ausstecher, Backblech, Vanille, Streusel), danach Frage „Kam Plätzchen vor?“ – stand nie auf der Liste; Deese-Roediger-McDermott-Effekt: nie gezeigtes Wort wird ähnlich oft wiedererkannt wie echte Wörter (Roediger & McDermott, JEP:LMC 1995); Gehirn speichert das Thema und ergänzt das passende Wort; eigene Liste = vereinfachte Demo",
+  "titel": "Mach den Test #7: Merk dir 10 Wörter – dein Gedächtnis lügt dich an.",
+  "format": "standard",
+  "look": "stil_a",
+  "stil": "v3",
+  "saeule": "B",
+  "serie": "test",
+  "folge": 7,
+  "vorspann": false,
+  "hook_formel": "befehl",
+  "laenge": 38.6,
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7715155149513100583",
+  "youtube_url": "https://youtube.com/shorts/Lov1usmUnCw",
+  "instagram_url": "https://www.instagram.com/reel/Dgf1RKPByjD/"
  }
 ]
