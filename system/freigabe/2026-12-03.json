@@ -1,0 +1,39 @@
+{
+ "datum": "2026-12-03",
+ "videos": [
+  {
+   "kanal": "faktenfabrik",
+   "slot": "11:30",
+   "serie": "kleingedruckt",
+   "folge": 8,
+   "thema": "Kleingedruckt #8: Tankrabatt endet an Silvester – Energiesteuer auf Benzin/Diesel seit 1.10.2026 um 14 ct/l gesenkt (mit MwSt. ca. 17 ct), endet 31.12.2026 ohne Verlängerung; geplanter Spritpreisdeckel ab Januar noch nicht vom Bundestag beschlossen (Kabinett 02.12.); ob es 17 ct teurer wird, entscheidet der Markt; Trick: seit 1.4.2026 Preiserhöhung nur um 12 Uhr, kurz davor am günstigsten (Bundesregierung, zdfheute, ADAC)",
+   "titel": "Kleingedruckt #8: Dein Tankrabatt von 17 Cent endet in 4 Wochen",
+   "caption": "Kleingedruckt #8: Dein Tankrabatt von 17 Cent endet in 4 Wochen.\nTankrabatt 2026: Energiesteuer auf Benzin und Diesel seit 1.10. um 14 ct/l gesenkt (mit MwSt. ca. 17 ct) – am 31.12. ist Schluss. Der geplante Preisdeckel ist noch nicht beschlossen. Trick: Preise steigen nur um 12 Uhr, kurz davor ist es am billigsten (ADAC).\nQuellen: Bundesregierung (FAQ Spritpreise), zdfheute 02.12.2026, ADAC\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n#faktenfabrik #kleingedruckt #tankrabatt #spritpreise #wissen",
+   "quellen_antwort": "Quelle: Bundesregierung – Energiesteuer auf Benzin/Diesel bis Ende 2026 um 14 ct/l gesenkt (mit MwSt. ca. 17 ct) https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/entlastung-spritpreise-2453192 · 12-Uhr-Regel: ADAC https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/tipps-zum-tanken/spritpreise-tagesverlauf/",
+   "laenge": 35.5,
+   "hook": "Dein Tankrabatt von 17 Cent endet in 4 Wochen.",
+   "hook_punkte": 95,
+   "originalitaet": "geprüft: Tankrabatt/Spritpreise nicht in themen_log; nur News-Artikel, kein bekanntes Creator-Video zu Hook/Dreh gefunden; eigener Blickwinkel (Rabatt-Ende + 12-Uhr-Regel als Trick), Preisanstieg ausdrücklich nicht versprochen",
+   "draft_id": "e3b7bf45-8752-4c19-9415-c923d972aa52",
+   "ig_upload_id": "275724dc-f498-48b5-9c4a-e61fa7f22f1a",
+   "video": "2026-12-03/1130_IG.mp4",
+   "vorschau": "2026-12-03/1130_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-03",
+    "slot": "11:30",
+    "thema": "Kleingedruckt #8: Tankrabatt endet an Silvester – Energiesteuer auf Benzin/Diesel seit 1.10.2026 um 14 ct/l gesenkt (mit MwSt. ca. 17 ct), endet 31.12.2026 ohne Verlängerung; geplanter Spritpreisdeckel ab Januar noch nicht vom Bundestag beschlossen (Kabinett 02.12.); ob es 17 ct teurer wird, entscheidet der Markt; Trick: seit 1.4.2026 Preiserhöhung nur um 12 Uhr, kurz davor am günstigsten (Bundesregierung, zdfheute, ADAC)",
+    "titel": "Kleingedruckt #8: Dein Tankrabatt von 17 Cent endet in 4 Wochen",
+    "format": "standard",
+    "look": "stil_a",
+    "stil": "v3",
+    "saeule": "A",
+    "serie": "kleingedruckt",
+    "folge": 8,
+    "vorspann": false,
+    "hook_formel": "frist",
+    "laenge": 35.5
+   },
+   "status": "bereit"
+  }
+ ]
+}
