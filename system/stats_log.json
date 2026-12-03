@@ -971,7 +971,7 @@
   },
   {
    "datum": "2026-12-01",
-   "stand": "21:05 Berlin (Tagesreview; TikTok Apify clockworks/tiktok-profile-scraper 15 Videos; Instagram Apify apify/instagram-reel-scraper 14 Reels, ohne Follower/Wegwisch-Quote; YouTube Apify grow_media/youtube-channel-video-scraper 10 Shorts + vidIQ user_channels; Gratisguthaben; 20:00-Slot jünger als 3 h)",
+   "stand": "21:05 Berlin (Tagesreview; TikTok Apify clockworks/tiktok-profile-scraper 15 Videos; Instagram Apify apify/instagram-reel-scraper 15 Reels, ohne Follower/Wegwisch-Quote; YouTube Apify grow_media/youtube-channel-video-scraper 10 Shorts + vidIQ user_channels; Gratisguthaben; 20:00-Slot jünger als 3 h)",
    "kanaele": {
     "tiktok": {
      "follower": 31,
@@ -1338,6 +1338,201 @@
      "youtube": {
       "aufrufe": 401,
       "likes": 3,
+      "kommentare": 0
+     }
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-03",
+   "stand": "22:05 Berlin (Tagesreview; TikTok Apify clockworks/tiktok-profile-scraper 15 Videos; Instagram Apify apify/instagram-reel-scraper 15 Reels, ohne Follower/Wegwisch-Quote; YouTube Apify grow_media/youtube-channel-video-scraper 10 Shorts + vidIQ user_channels; Gratisguthaben; 20:00-Slot jünger als 3 h)",
+   "kanaele": {
+    "tiktok": {
+     "follower": 31,
+     "herzen_gesamt": 613,
+     "videos": 51,
+     "aufrufe_letzte15": 15697,
+     "likes_letzte15": 152,
+     "kommentare_letzte15": 4,
+     "shares_letzte15": 35,
+     "quelle": "Apify clockworks/tiktok-profile-scraper",
+     "hinweis": "inkl. Huss-Video vom 20.11. mit 12.600 Aufrufen; ohne dieses Video ca. 3097"
+    },
+    "youtube": {
+     "abonnenten": 63,
+     "aufrufe_gesamt": 45091,
+     "videos": 51,
+     "aufrufe_letzte10_shorts": 4161,
+     "likes_letzte10_shorts": 51,
+     "quelle": "vidIQ user_channels + Apify grow_media"
+    },
+    "instagram": {
+     "aufrufe_letzte15": 5036,
+     "likes_letzte15": 36,
+     "kommentare_letzte15": 2,
+     "hinweis": "Follower nicht abrufbar (Reel-Scraper liefert sie nicht)",
+     "quelle": "Apify apify/instagram-reel-scraper"
+    }
+   },
+   "videos": [
+    {
+     "slot": "11:30",
+     "thema": "Kleingedruckt #8: Dein Tankrabatt von 17 Cent endet in 4 Wochen",
+     "format": "standard",
+     "look": "stil_a",
+     "stil": "v3",
+     "saeule": "A",
+     "hook_formel": "frist",
+     "serie": "kleingedruckt",
+     "folge": 8,
+     "vorspann": false,
+     "laenge": 35.5,
+     "tiktok": {
+      "id": "7715023134847454503",
+      "aufrufe": 326,
+      "likes": 12,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dge67UeN93k",
+      "aufrufe": 139,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "NmJErX_V1nY",
+      "aufrufe": 121,
+      "likes": 4,
+      "kommentare": 0
+     }
+    },
+    {
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #8: Ab 2027 ist dein Bargeld verboten.",
+     "format": "standard",
+     "look": "stil_a",
+     "stil": "v3",
+     "saeule": "C",
+     "hook_formel": "falsch",
+     "serie": "mythos",
+     "folge": 8,
+     "vorspann": false,
+     "laenge": 37.3,
+     "tiktok": {
+      "id": "7715115931671842081",
+      "aufrufe": 260,
+      "likes": 4,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgfkLxQP7_k",
+      "aufrufe": 166,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "r-IDMD0cA_0",
+      "aufrufe": 25,
+      "likes": 3,
+      "kommentare": 0
+     },
+     "hinweis": "YouTube-Zahl noch nicht belastbar (Vortag-Muster: Start niedrig)"
+    },
+    {
+     "slot": "20:00",
+     "thema": "Mach den Test #7: Merk dir 10 Wörter – dein Gedächtnis lügt dich an.",
+     "format": "standard",
+     "look": "stil_a",
+     "stil": "v3",
+     "saeule": "B",
+     "hook_formel": "befehl",
+     "serie": "test",
+     "folge": 7,
+     "vorspann": false,
+     "laenge": 38.6,
+     "tiktok": {
+      "id": "7715155149513100583",
+      "aufrufe": 50,
+      "likes": 1,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dgf1RKPByjD",
+      "aufrufe": 115,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "Lov1usmUnCw",
+      "aufrufe": 1,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "hinweis": "jünger als 3 h – nicht gewertet"
+    },
+    {
+     "datum": "2026-12-02",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #7 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 233,
+      "likes": 4,
+      "kommentare": 0,
+      "shares": 1
+     },
+     "instagram": {
+      "aufrufe": 2414,
+      "likes": 19,
+      "kommentare": 0
+     },
+     "youtube": {
+      "aufrufe": 997,
+      "likes": 7,
+      "kommentare": 0
+     }
+    },
+    {
+     "datum": "2026-12-02",
+     "slot": "17:30",
+     "thema": "Mythos #7 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 213,
+      "likes": 8,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "aufrufe": 182,
+      "likes": 2,
+      "kommentare": 0
+     },
+     "youtube": {
+      "aufrufe": 14,
+      "likes": 1,
+      "kommentare": 0
+     }
+    },
+    {
+     "datum": "2026-12-02",
+     "slot": "20:00",
+     "thema": "Test #6 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 243,
+      "likes": 10,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "aufrufe": 188,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "youtube": {
+      "aufrufe": 912,
+      "likes": 15,
       "kommentare": 0
      }
     }
