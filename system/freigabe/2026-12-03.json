@@ -34,6 +34,41 @@
     "laenge": 35.5
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "17:30",
+   "serie": "mythos",
+   "folge": 8,
+   "thema": "Mythos oder Fakt? #8: Ab 2027 ist Bargeld verboten? – MYTHOS. Scheine bleiben gesetzliches Zahlungsmittel; ab 10.07.2027 dürfen Händler/Dienstleister Barzahlungen nur bis 10.000 € annehmen (EU-Geldwäscheverordnung 2024/1624, Art. 80 Abs. 1), darüber Karte/Überweisung; gilt nicht zwischen Privatpersonen (Art. 80 Abs. 4, z. B. Gebrauchtwagen privat); Bargeld zu Hause ohne Obergrenze erlaubt (t-online, ZDFheute-Faktencheck)",
+   "urteil": "MYTHOS",
+   "titel": "Mythos oder Fakt? #8: Ab 2027 ist dein Bargeld verboten.",
+   "caption": "Mythos oder Fakt? #8: Ab 2027 ist dein Bargeld verboten.\nBargeldobergrenze ab 10. Juli 2027: Bei Händlern und Firmen darfst du höchstens 10.000 € bar zahlen. Zwischen Privatleuten gilt sie nicht, und Bargeld zu Hause bleibt ohne Obergrenze erlaubt.\nQuellen: EU-Geldwäscheverordnung (EU) 2024/1624 Art. 80, t-online, ZDFheute-Faktencheck\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n#faktenfabrik #mythosoderfakt #bargeld #bargeldobergrenze #wissen",
+   "quellen_antwort": "Quelle: EU-Geldwäscheverordnung (EU) 2024/1624, Art. 80 – ab 10.07.2027 Barzahlung bei Händlern/Dienstleistern nur bis 10.000 €, gilt nicht zwischen Privatpersonen https://eur-lex.europa.eu/eli/reg/2024/1624/oj · Besitz unbegrenzt erlaubt: https://www.t-online.de/finanzen/ratgeber/verbraucher/verbrauchertipps/id_100727280/bargeld-das-aendert-sich-beim-bezahlen-ab-2027.html",
+   "laenge": 37.3,
+   "hook": "Ab 2027 ist dein Bargeld verboten.",
+   "hook_punkte": 100,
+   "originalitaet": "geprüft: Bargeld/Obergrenze nicht in themen_log; zum Thema nur Faktenchecks (ZDFheute, Mimikama, Correctiv) und News, kein bekanntes Creator-Video mit diesem Hook/Dreh; eigener Blickwinkel (Kettennachricht → MYTHOS → was wirklich gilt), Urteil klar MYTHOS statt geplantem HALB WAHR",
+   "draft_id": "bf375928-23fe-4323-b7bc-6239be01e723",
+   "ig_upload_id": "a84e9263-635d-476b-85a8-a5a3958205a8",
+   "video": "2026-12-03/1730_IG.mp4",
+   "vorschau": "2026-12-03/1730_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-03",
+    "slot": "17:30",
+    "thema": "Mythos oder Fakt? #8: Ab 2027 ist Bargeld verboten? – MYTHOS. Scheine bleiben gesetzliches Zahlungsmittel; ab 10.07.2027 dürfen Händler/Dienstleister Barzahlungen nur bis 10.000 € annehmen (EU-Geldwäscheverordnung 2024/1624, Art. 80 Abs. 1), darüber Karte/Überweisung; gilt nicht zwischen Privatpersonen (Art. 80 Abs. 4, z. B. Gebrauchtwagen privat); Bargeld zu Hause ohne Obergrenze erlaubt (t-online, ZDFheute-Faktencheck)",
+    "titel": "Mythos oder Fakt? #8: Ab 2027 ist dein Bargeld verboten.",
+    "format": "standard",
+    "look": "stil_a",
+    "stil": "v3",
+    "saeule": "C",
+    "serie": "mythos",
+    "folge": 8,
+    "vorspann": false,
+    "hook_formel": "falsch",
+    "laenge": 37.3
+   },
+   "status": "bereit"
   }
  ]
 }
