@@ -34,6 +34,41 @@
     "laenge": 35.4
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "17:30",
+   "serie": "mythos",
+   "folge": 9,
+   "thema": "Mythos oder Fakt? #9: Ziehen Weibchen den Weihnachtsschlitten? – FAKT (mit Haken). Große Rentier-Bullen werfen ihr Geweih nach der Brunft ab Ende Oktober ab (ADF&G; Männchen allgemein im frühen Winter, Smithsonian Zoo), trächtige Weibchen behalten es bis zur Kalbung Ende Mai/Anfang Juni; Rentiere einzige Hirschart mit Geweih bei beiden Geschlechtern; Haken: junge (bis April) und kastrierte Männchen behalten es auch länger (ADF&G, PBS NOVA), in Russland wird rund die Hälfte der Männchen kastriert (Live Science 2011)",
+   "urteil": "FAKT",
+   "titel": "Mythos oder Fakt? #9: Im Dezember hat dein Rentier-Männchen kein Geweih mehr.",
+   "caption": "Mythos oder Fakt? #9: Im Dezember hat dein Rentier-Männchen kein Geweih mehr.\nZiehen also Weibchen den Weihnachtsschlitten? Große Rentier-Bullen werfen ihr Geweih ab Ende Oktober ab, trächtige Weibchen tragen es bis Mai oder Juni.\nQuellen: Alaska Dept. of Fish and Game, Smithsonian's National Zoo, PBS NOVA\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n#faktenfabrik #mythosoderfakt #rentiere #tierfakten #wissen",
+   "quellen_antwort": "Quelle: Alaska Department of Fish and Game – große Bullen werfen das Geweih ab Ende Oktober ab, trächtige Kühe behalten es bis zur Kalbung (Mai/Juni) https://www.adfg.alaska.gov/index.cfm?adfg=caribou.main · kastrierte Männchen behalten es länger: https://www.pbs.org/wgbh/nova/nature/reindeer.html",
+   "laenge": 36.2,
+   "hook": "Im Dezember hat dein Rentier-Männchen kein Geweih mehr.",
+   "hook_punkte": 95,
+   "originalitaet": "geprüft: Rentiere/Geweih nicht in themen_log; „Santas Rentiere sind Weibchen“ ist bekannte Trivia (Britannica, Snopes, Upworthy, wetter.de) – eigener Blickwinkel: Hook über das Männchen im Dezember, Geweih-Monatsleiste als Beleg, Haken mit jungen/kastrierten Männchen und Russland-Zahl, eigener Aufbau; keine Film-Rentiere",
+   "draft_id": "f0889440-16db-415a-b950-b15f720224a3",
+   "ig_upload_id": "3c017570-e94c-4464-9e62-47105297da49",
+   "video": "2026-12-04/1730_IG.mp4",
+   "vorschau": "2026-12-04/1730_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-04",
+    "slot": "17:30",
+    "thema": "Mythos oder Fakt? #9: Ziehen Weibchen den Weihnachtsschlitten? – FAKT (mit Haken). Große Rentier-Bullen werfen ihr Geweih nach der Brunft ab Ende Oktober ab (ADF&G; Männchen allgemein im frühen Winter, Smithsonian Zoo), trächtige Weibchen behalten es bis zur Kalbung Ende Mai/Anfang Juni; Rentiere einzige Hirschart mit Geweih bei beiden Geschlechtern; Haken: junge (bis April) und kastrierte Männchen behalten es auch länger (ADF&G, PBS NOVA), in Russland wird rund die Hälfte der Männchen kastriert (Live Science 2011)",
+    "titel": "Mythos oder Fakt? #9: Im Dezember hat dein Rentier-Männchen kein Geweih mehr.",
+    "format": "standard",
+    "look": "stil_a",
+    "stil": "v3",
+    "saeule": "C",
+    "serie": "mythos",
+    "folge": 9,
+    "vorspann": false,
+    "hook_formel": "zahl",
+    "laenge": 36.2
+   },
+   "status": "bereit"
   }
  ]
 }
