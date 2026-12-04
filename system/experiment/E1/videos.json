@@ -1,0 +1,2880 @@
+{
+ "experiment_id": "E1",
+ "start": "2026-12-05",
+ "videos": [
+  {
+   "experiment_id": "E1",
+   "video_id": "E1-T1-A",
+   "topic_block_id": "T1",
+   "format": "A",
+   "format_name": "Mitmach-Challenge",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "scheduled_at_local": "2026-12-05T11:30:00+01:00",
+   "claim": "Der Vermieter muss die Betriebskostenabrechnung spätestens zwölf Monate nach Ende des Abrechnungszeitraums mitteilen; danach ist eine Nachforderung ausgeschlossen, außer er hat die Verspätung nicht zu vertreten.",
+   "scope": "Nur Wohnraummiete mit Vorauszahlungen. Der Stichtag hängt vom eigenen Abrechnungszeitraum ab. Ausnahme: Vermieter hat die Verspätung nicht zu vertreten. „Guthaben bleibt“ ist eine Schlussfolgerung aus dem Wortlaut (ausgeschlossen ist nur die Nachforderung). Keine Einzelfallberatung.",
+   "valid_from": "geltendes Recht; für das Abrechnungsjahr 2025 (Kalenderjahr) endet die Frist am 31.12.2026",
+   "sources": [
+    {
+     "publisher": "Bundesamt für Justiz – Gesetze im Internet",
+     "titel": "BGB § 556 Vereinbarungen über Betriebskosten",
+     "url": "https://www.gesetze-im-internet.de/bgb/__556.html",
+     "locator": "Abs. 3 Satz 2, 3, 5 und 6",
+     "id": "S1",
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "hook": {
+    "spoken": "Prüf deine Nebenkosten: Ein Datum entscheidet, ob du zahlst.",
+    "on_screen": "DEIN STICHTAG?",
+    "score": 95
+   },
+   "title": "Nebenkosten: Dieses Datum entscheidet, ob du nachzahlst",
+   "caption_core": "Ende des Abrechnungszeitraums plus zwölf Monate: Bis dahin muss die Abrechnung bei dir sein (§ 556 Abs. 3 BGB). Gilt für Wohnraum mit Vorauszahlungen; Ausnahme, wenn der Vermieter die Verspätung nicht zu vertreten hat.",
+   "hashtags": "#faktenfabrik #nebenkosten #miete #mietrecht",
+   "script_de": [
+    "Prüf deine Nebenkosten: Ein Datum entscheidet, ob du zahlst.",
+    "Such die letzte Abrechnung. Welcher Zeitraum steht oben?",
+    "Ist es das Kalenderjahr, endet er am einunddreißigsten Dezember.",
+    "Ab diesem Enddatum hat dein Vermieter genau zwölf Monate Zeit.",
+    "Die Abrechnung für zweitausendfünfundzwanzig muss dich also bis Silvester erreichen.",
+    "Kommt sie später, musst du in der Regel nichts nachzahlen.",
+    "Ein Guthaben steht dir trotzdem zu.",
+    "Schreib in die Kommentare: Ist deine Abrechnung schon da?",
+    "Und bevor im Januar ein Brief kommt:"
+   ],
+   "word_count": 78,
+   "char_count": 512,
+   "est_duration_s": 32.8,
+   "test_window": {
+    "after_line": 2,
+    "seconds": 2.5
+   },
+   "visual_beats": [
+    {
+     "line": 1,
+     "anchor": "Prüf",
+     "action": "Abrechnungsblatt fliegt ein, Zeile „Zeitraum“ leuchtet gelb"
+    },
+    {
+     "line": 2,
+     "anchor": "Such",
+     "action": "Lupe fährt auf „01.01.–31.12.“, Countdown-Ring startet"
+    },
+    {
+     "line": 3,
+     "anchor": "Ist",
+     "action": "Kalenderblatt 31.12. klappt um"
+    },
+    {
+     "line": 4,
+     "anchor": "Ab",
+     "action": "Zeitleiste: 12 Monatskästchen füllen sich"
+    },
+    {
+     "line": 5,
+     "anchor": "Die",
+     "action": "Stempel „31.12.2026“ knallt auf die Leiste"
+    },
+    {
+     "line": 6,
+     "anchor": "Kommt",
+     "action": "Brief landet hinter der Linie, Betrag wird durchgestrichen"
+    },
+    {
+     "line": 7,
+     "anchor": "Ein",
+     "action": "grüner Betrag bleibt stehen, Haken"
+    },
+    {
+     "line": 8,
+     "anchor": "Schreib",
+     "action": "zwei Ergebnis-Karten „SCHON DA“ und „NOCH NICHT“"
+    },
+    {
+     "line": 9,
+     "anchor": "Und",
+     "action": "Briefkasten, Blatt fliegt zurück ins Startbild"
+    }
+   ],
+   "cta": "kommentar",
+   "template": "beispiele/episode_a_stroop.py",
+   "disclosure": {
+    "tiktok": "KI-generiert-Schalter an",
+    "youtube": "veränderte oder synthetische Inhalte: ja",
+    "instagram": "KI-Label an",
+    "caption_line": "Dieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code)."
+   },
+   "rights": {
+    "music_track": "Chill Wave",
+    "music_creator": "Kevin MacLeod (incompetech.com)",
+    "music_license": "CC BY 4.0",
+    "music_attribution": "Musik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "mix_version": "stil_a_v1 (studio.audio)",
+    "platform_scope": "TikTok, Instagram, YouTube (eigene Masterdatei)",
+    "sfx": "selbst erzeugt (pipeline.sfx_sounds)",
+    "third_party_assets": "keine"
+   },
+   "approval": {
+    "script": "offen",
+    "video": "offen"
+   },
+   "qa_flags": []
+  },
+  {
+   "experiment_id": "E1",
+   "video_id": "E1-T3-B",
+   "topic_block_id": "T3",
+   "format": "B",
+   "format_name": "Beweis",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "scheduled_at_local": "2026-12-05T17:30:00+01:00",
+   "claim": "Stufe 3 am Thermostat entspricht etwa 20 °C, eine Stufe macht ungefähr 4 Grad aus; voll aufdrehen heizt nicht schneller; jedes Grad weniger spart etwa 6 Prozent Heizenergie.",
+   "scope": "Die Stufenwerte sind Richtwerte und hängen vom Ventil ab. 6 Prozent ist eine Faustregel. Bei Abwesenheit nennt das Umweltbundesamt 15 °C für wenige Tage, die Verbraucherzentrale Hamburg rät bei längerer Abwesenheit, nicht unter 16 °C zu gehen. Die 6 Prozent und „voll aufdrehen heizt nicht schneller“ stehen bei der Verbraucherzentrale Hamburg; das Umweltbundesamt nennt keinen Prozentwert je Grad. Die Werte für Stufe 4 und 5 und „etwa ein Viertel“ sind aus „Stufe 3 ≈ 20 °C“ und „ca. 4 Grad je Stufe“ gerechnet.",
+   "valid_from": "Richtwerte, Stand November 2026",
+   "sources": [
+    {
+     "publisher": "Umweltbundesamt",
+     "titel": "Richtig heizen (zuletzt aktualisiert 04.11.2026)",
+     "url": "https://www.umweltbundesamt.de/themen/richtig-heizen",
+     "locator": "Wohnbereich möglichst nicht über 20 °C; mittlere Stufe (meist 3) etwa 20 °C; Ventil drosselt die Wärmezufuhr; Abwesenheit 18 °C (Stunden) und 15 °C (wenige Tage); zu wenig heizen erhöht die Schimmelgefahr. Kein Prozentwert je Grad.",
+     "id": "S4",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "Verbraucherzentrale Hamburg",
+     "titel": "Gas und Fernwärme: So senken Sie Ihre Heizkosten (Stand 06.11.2026)",
+     "url": "https://www.vzhh.de/print/pdf/node/988",
+     "locator": "Stufe 3 etwa 20 °C, je Stufe ca. 4 Grad; voll aufdrehen heizt nicht schneller; 1 Grad weniger etwa 6 Prozent; bei längerer Abwesenheit nicht kälter als 16 °C",
+     "id": "S5",
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "hook": {
+    "spoken": "Stufe fünf heizt nicht schneller – sie kostet dich nur mehr.",
+    "on_screen": "STUFE 5 = SCHNELLER?",
+    "score": 95
+   },
+   "title": "Heizung auf 5 heizt nicht schneller – der Beweis",
+   "caption_core": "Ein Thermostat regelt die Zieltemperatur, nicht die Geschwindigkeit: Stufe 3 sind etwa 20 Grad, jede Stufe rund 4 Grad. Jedes Grad mehr kostet etwa 6 Prozent Heizenergie.",
+   "hashtags": "#faktenfabrik #heizen #heizkosten #thermostat",
+   "script_de": [
+    "Stufe fünf heizt nicht schneller – sie kostet dich nur mehr.",
+    "Der Beweis: Ein Thermostat ist ein Regler, kein Gaspedal.",
+    "Er hält eine Temperatur und drosselt, sobald sie erreicht ist.",
+    "Stufe drei heißt rund zwanzig Grad.",
+    "Jede Stufe mehr bedeutet etwa vier Grad dazu.",
+    "Stufe fünf steht also rechnerisch für etwa achtundzwanzig Grad.",
+    "Schneller warm wird der Raum dadurch nicht, sagt die Verbraucherzentrale.",
+    "Und jedes Grad mehr kostet rund sechs Prozent Heizenergie.",
+    "Schick das dem, der bei euch immer auf fünf dreht.",
+    "Und sag dazu:"
+   ],
+   "word_count": 84,
+   "char_count": 516,
+   "est_duration_s": 32.6,
+   "test_window": null,
+   "visual_beats": [
+    {
+     "line": 1,
+     "anchor": "Stufe",
+     "action": "Thermostatkopf dreht auf 5, Euro-Münzen steigen auf"
+    },
+    {
+     "line": 2,
+     "anchor": "Der",
+     "action": "Gaspedal wird durchgestrichen, Regler-Symbol"
+    },
+    {
+     "line": 3,
+     "anchor": "Er",
+     "action": "Schnitt durchs Ventil, Stift drosselt den Zufluss"
+    },
+    {
+     "line": 4,
+     "anchor": "Stufe",
+     "action": "Skala: 3 = 20 °C rastet ein"
+    },
+    {
+     "line": 5,
+     "anchor": "Jede",
+     "action": "Skala wächst: 4 = 24 °C, 5 = 28 °C"
+    },
+    {
+     "line": 6,
+     "anchor": "Stufe",
+     "action": "Feld „5 = 28 °C“ färbt sich rot"
+    },
+    {
+     "line": 7,
+     "anchor": "Schneller",
+     "action": "zwei Heizkörper nebeneinander, Stufe 3 und 5, Stoppuhr läuft gleich schnell"
+    },
+    {
+     "line": 8,
+     "anchor": "Und",
+     "action": "Zähler plus 6 % je Grad"
+    },
+    {
+     "line": 9,
+     "anchor": "Schick",
+     "action": "Handy mit Teilen-Pfeil, Hand am Thermostat"
+    },
+    {
+     "line": 10,
+     "anchor": "Und",
+     "action": "Sprechblase, Thermostat dreht zurück"
+    }
+   ],
+   "cta": "teilen",
+   "template": "beispiele/episode_a_goldfisch.py",
+   "disclosure": {
+    "tiktok": "KI-generiert-Schalter an",
+    "youtube": "veränderte oder synthetische Inhalte: ja",
+    "instagram": "KI-Label an",
+    "caption_line": "Dieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code)."
+   },
+   "rights": {
+    "music_track": "Chill Wave",
+    "music_creator": "Kevin MacLeod (incompetech.com)",
+    "music_license": "CC BY 4.0",
+    "music_attribution": "Musik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "mix_version": "stil_a_v1 (studio.audio)",
+    "platform_scope": "TikTok, Instagram, YouTube (eigene Masterdatei)",
+    "sfx": "selbst erzeugt (pipeline.sfx_sounds)",
+    "third_party_assets": "keine"
+   },
+   "approval": {
+    "script": "offen",
+    "video": "offen"
+   },
+   "qa_flags": []
+  },
+  {
+   "experiment_id": "E1",
+   "video_id": "E1-T5-C",
+   "topic_block_id": "T5",
+   "format": "C",
+   "format_name": "Alltagsentscheidung",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "scheduled_at_local": "2026-12-05T20:00:00+01:00",
+   "claim": "Ladung darf nach hinten bis 1,50 m hinausragen (auf Strecken bis 100 km bis 3 m); ragt sie mehr als 1 m über die Rückstrahler hinaus, braucht sie eine hellrote Fahne von mindestens 30 x 30 cm.",
+   "scope": "Gemessen wird ab den Rückstrahlern. Statt der Fahne sind auch ein gleich großes Schild oder ein Zylinder erlaubt. Bei Dunkelheit zusätzlich rote Leuchte und Rückstrahler. Sichern muss man den Baum immer. Der Betrag 25 Euro steht in ADAC-Mitteilungen vom 09.12.2021 und vom 05.12.2025; der amtliche Bußgeldkatalog selbst wurde nicht geöffnet. „Dunkelheit“ steht für „wenn nötig (§ 17 Abs. 1 StVO)“.",
+   "valid_from": "geltendes Recht",
+   "sources": [
+    {
+     "publisher": "Bundesamt für Justiz – Gesetze im Internet",
+     "titel": "Straßenverkehrs-Ordnung § 22 Ladung",
+     "url": "https://www.gesetze-im-internet.de/stvo_2013/__22.html",
+     "locator": "Abs. 3 (nach vorn), Abs. 4 Satz 1, 3, 4 und 5 (nach hinten, Kennzeichnung)",
+     "id": "S16",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "ADAC Nordrhein (Pressemitteilung 05.12.2025)",
+     "titel": "So kommt der Weihnachtsbaum sicher nach Hause: ADAC Nordrhein gibt Tipps zum Transport",
+     "url": "https://presse.adac.de/regionalclubs/nordrhein-westfalen/weihnachtsbaum-sicher-nach-hause-adac-nordrhein-gibt-tipps-zum-transport.html",
+     "locator": "25 Euro bei fehlender Kennzeichnung des Überstands; 60 Euro und ein Punkt bei fehlender Ladungssicherung",
+     "id": "S21",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "ADAC Nordbayern (Pressemitteilung 09.12.2021)",
+     "titel": "Weihnachtsbaumtransport: So kommt die Tanne unfallfrei heim",
+     "url": "https://presse.adac.de/regionalclubs/nordbayern/weihnachtsbaumtransport-so-kommt-die-tanne-unfallfrei-heim.html",
+     "locator": "Bußgelder: 25 € fehlende Kennzeichnung, 35 € unzureichende Sicherung",
+     "id": "S17",
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "hook": {
+    "spoken": "Dein Baum ragt über einen Meter raus? Ohne Fahne zahlst du.",
+    "on_screen": "MEHR ALS 1 METER?",
+    "score": 78
+   },
+   "title": "Tannenbaum ragt aus dem Auto: Fahne ja oder nein?",
+   "caption_core": "Mehr als 1 Meter Überstand nach hinten: hellrote Fahne, mindestens 30 x 30 cm (§ 22 StVO). Höchstens 1,50 m, auf Strecken bis 100 km bis 3 m. Im Dunkeln zusätzlich rote Leuchte und Rückstrahler.",
+   "hashtags": "#faktenfabrik #weihnachtsbaum #auto #stvo",
+   "script_de": [
+    "Dein Baum ragt über einen Meter raus? Ohne Fahne zahlst du.",
+    "Die Lage: Die Spitze schaut hinten aus dem Kofferraum.",
+    "Wenn sie höchstens einen Meter übersteht: keine Fahne nötig.",
+    "Wenn es mehr als ein Meter ist: Eine hellrote Fahne muss dran.",
+    "Mindestens dreißig mal dreißig Zentimeter.",
+    "Ohne Fahne: fünfundzwanzig Euro.",
+    "Wenn es dunkel ist: dazu eine rote Leuchte und ein Rückstrahler.",
+    "Und mehr als eineinhalb Meter gehen nur auf Strecken bis hundert Kilometer.",
+    "Speicher dir das vor dem Baumkauf.",
+    "Denn an der Verkaufsstelle fragst du dich wieder:"
+   ],
+   "word_count": 87,
+   "char_count": 531,
+   "est_duration_s": 33.8,
+   "test_window": null,
+   "visual_beats": [
+    {
+     "line": 1,
+     "anchor": "Dein",
+     "action": "Auto von der Seite, Baumspitze ragt hinten raus, Maßband"
+    },
+    {
+     "line": 2,
+     "anchor": "Die",
+     "action": "Kofferraumklappe offen, Gurt"
+    },
+    {
+     "line": 3,
+     "anchor": "Wenn",
+     "action": "Maßband bis 1 m grün, Haken"
+    },
+    {
+     "line": 4,
+     "anchor": "Wenn",
+     "action": "Maßband über 1 m rot, Fahne klappt auf"
+    },
+    {
+     "line": 5,
+     "anchor": "Mindestens",
+     "action": "Fahne mit Maßpfeilen 30 x 30"
+    },
+    {
+     "line": 6,
+     "anchor": "Ohne",
+     "action": "Zettel „25 €“"
+    },
+    {
+     "line": 7,
+     "anchor": "Wenn",
+     "action": "Bild wird dunkel, rote Leuchte geht an"
+    },
+    {
+     "line": 8,
+     "anchor": "Und",
+     "action": "Maßband 1,50 m, Streckenleiste „bis 100 km: bis 3 m“"
+    },
+    {
+     "line": 9,
+     "anchor": "Speicher",
+     "action": "Lesezeichen über dem Maßband"
+    },
+    {
+     "line": 10,
+     "anchor": "Denn",
+     "action": "Baumverkauf, zurück zum Auto"
+    }
+   ],
+   "cta": "speichern",
+   "template": "beispiele/episode_a_gutschein.py",
+   "disclosure": {
+    "tiktok": "KI-generiert-Schalter an",
+    "youtube": "veränderte oder synthetische Inhalte: ja",
+    "instagram": "KI-Label an",
+    "caption_line": "Dieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code)."
+   },
+   "rights": {
+    "music_track": "Chill Wave",
+    "music_creator": "Kevin MacLeod (incompetech.com)",
+    "music_license": "CC BY 4.0",
+    "music_attribution": "Musik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "mix_version": "stil_a_v1 (studio.audio)",
+    "platform_scope": "TikTok, Instagram, YouTube (eigene Masterdatei)",
+    "sfx": "selbst erzeugt (pipeline.sfx_sounds)",
+    "third_party_assets": "keine"
+   },
+   "approval": {
+    "script": "offen",
+    "video": "offen"
+   },
+   "qa_flags": []
+  },
+  {
+   "experiment_id": "E1",
+   "video_id": "E1-T4-B",
+   "topic_block_id": "T4",
+   "format": "B",
+   "format_name": "Beweis",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "scheduled_at_local": "2026-12-06T11:30:00+01:00",
+   "claim": "„Mindestens haltbar bis“ ist ein Qualitätsdatum, kein Wegwerfdatum. „Zu verbrauchen bis“ ist eine echte Grenze: Danach gilt das Lebensmittel als nicht sicher.",
+   "scope": "Das Mindesthaltbarkeitsdatum gilt nur ungeöffnet und bei richtiger Lagerung. Nach dem Verbrauchsdatum nicht mehr essen. Kein Gesundheitsrat für den Einzelfall.",
+   "valid_from": "geltendes EU-Recht (seit 13.12.2014)",
+   "sources": [
+    {
+     "publisher": "EU (Text über gesetze.legal geöffnet)",
+     "titel": "Verordnung (EU) Nr. 1169/2011, Artikel 24",
+     "url": "https://gesetze.legal/eu/vo_eu_2011_1169/24",
+     "locator": "Art. 24 Abs. 1 (Verbrauchsdatum, „gilt als nicht sicher“)",
+     "id": "S7",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "Verbraucherzentrale",
+     "titel": "Mindesthaltbarkeitsdatum (MHD) ist nicht gleich Verbrauchsdatum (Stand 01.12.2026)",
+     "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/mindesthaltbarkeitsdatum-mhd-ist-nicht-gleich-verbrauchsdatum-13452",
+     "locator": "Geruch, Geschmack, Nährwert bis zum MHD; Verkauf nach Ablauf erlaubt; Verbrauchsdatum bei Hackfleisch, frischem Fisch, vorgeschnittenen Salaten; Warnzeichen; MHD gilt nur ungeöffnet",
+     "id": "S8",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "Bundesministerium für Landwirtschaft, Ernährung und Heimat – Zu gut für die Tonne",
+     "titel": "Flyer „Tipps zum Mindesthaltbarkeitsdatum“ (Stand 11/2025)",
+     "url": "https://www.zugutfuerdietonne.de/fileadmin/zgfdt/inhalt/Service/Materialdatein/25_BMEL_0097_ZGFDT-2025_MHD-Flyer_105x210_barrierefrei_WEB_final.pdf",
+     "locator": "„Das MHD ist ein Qualitäts- und kein Wegwerfdatum“; Hersteller garantiert Geschmack, Geruch, Aussehen, Nährwert; nach Verbrauchsdatum nicht mehr verzehren",
+     "id": "S9",
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "hook": {
+    "spoken": "Nur ein Datum auf deinem Essen heißt wirklich: wegwerfen.",
+    "on_screen": "2 DATEN – 1 ZÄHLT",
+    "score": 95
+   },
+   "title": "Abgelaufen? Nur ein Datum heißt wirklich wegwerfen",
+   "caption_core": "„Mindestens haltbar bis“ ist ein Qualitätsdatum: danach prüfen. „Zu verbrauchen bis“ ist eine Grenze: Danach gilt die Ware laut EU-Verordnung 1169/2011 als nicht sicher.",
+   "hashtags": "#faktenfabrik #mhd #lebensmittel #küche",
+   "script_de": [
+    "Nur ein Datum auf deinem Essen heißt wirklich: wegwerfen.",
+    "Datum eins: mindestens haltbar bis.",
+    "Bis dahin garantiert der Hersteller Geschmack, Geruch und Aussehen.",
+    "Das Ernährungsministerium nennt es: Qualitätsdatum, kein Wegwerfdatum.",
+    "Abgelaufene Ware darf der Handel sogar weiter verkaufen.",
+    "Datum zwei: zu verbrauchen bis. Es steht auf Hackfleisch und frischem Fisch.",
+    "Nach diesem Tag gilt das Lebensmittel laut Verordnung als nicht sicher.",
+    "Also: mindestens haltbar – prüfen. Zu verbrauchen bis – weg damit.",
+    "Schick das jemandem, der alles am Stichtag wegwirft.",
+    "Und beim nächsten Blick in den Kühlschrank:"
+   ],
+   "word_count": 85,
+   "char_count": 593,
+   "est_duration_s": 33.0,
+   "test_window": null,
+   "visual_beats": [
+    {
+     "line": 1,
+     "anchor": "Nur",
+     "action": "Joghurtbecher und Hackfleisch-Schale, zwei Datums-Etiketten"
+    },
+    {
+     "line": 2,
+     "anchor": "Datum",
+     "action": "Etikett 1 groß, Wortlaut wird getippt"
+    },
+    {
+     "line": 3,
+     "anchor": "Bis",
+     "action": "drei Symbole Zunge, Nase, Auge mit Haken"
+    },
+    {
+     "line": 4,
+     "anchor": "Das",
+     "action": "Beweis-Karte Ministerium, Zeile gelb markiert"
+    },
+    {
+     "line": 5,
+     "anchor": "Abgelaufene",
+     "action": "Regal mit Preisschild „reduziert“"
+    },
+    {
+     "line": 6,
+     "anchor": "Datum",
+     "action": "Etikett 2 groß, Schale und Fisch"
+    },
+    {
+     "line": 7,
+     "anchor": "Nach",
+     "action": "Beweis-Karte „EU 1169/2011 Art. 24“, Stempel rot"
+    },
+    {
+     "line": 8,
+     "anchor": "Also:",
+     "action": "zwei Spalten: Lupe links, Tonne rechts"
+    },
+    {
+     "line": 9,
+     "anchor": "Schick",
+     "action": "Handy mit Teilen-Pfeil, Mülleimer mit Fragezeichen"
+    },
+    {
+     "line": 10,
+     "anchor": "Und",
+     "action": "Kühlschranktür geht auf, zurück zu den Etiketten"
+    }
+   ],
+   "cta": "teilen",
+   "template": "beispiele/episode_a_goldfisch.py",
+   "disclosure": {
+    "tiktok": "KI-generiert-Schalter an",
+    "youtube": "veränderte oder synthetische Inhalte: ja",
+    "instagram": "KI-Label an",
+    "caption_line": "Dieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code)."
+   },
+   "rights": {
+    "music_track": "Chill Wave",
+    "music_creator": "Kevin MacLeod (incompetech.com)",
+    "music_license": "CC BY 4.0",
+    "music_attribution": "Musik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "mix_version": "stil_a_v1 (studio.audio)",
+    "platform_scope": "TikTok, Instagram, YouTube (eigene Masterdatei)",
+    "sfx": "selbst erzeugt (pipeline.sfx_sounds)",
+    "third_party_assets": "keine"
+   },
+   "approval": {
+    "script": "offen",
+    "video": "offen"
+   },
+   "qa_flags": []
+  },
+  {
+   "experiment_id": "E1",
+   "video_id": "E1-T6-C",
+   "topic_block_id": "T6",
+   "format": "C",
+   "format_name": "Alltagsentscheidung",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "scheduled_at_local": "2026-12-06T17:30:00+01:00",
+   "claim": "Niemand außer der ausgebenden Behörde ist verpflichtet, bei einer Zahlung mehr als 50 Münzen anzunehmen; die Bundesbank muss Münzen in unbegrenzter Zahl annehmen oder umtauschen.",
+   "scope": "Die Regel sagt nur etwas über mehr als 50 Münzen. Ob ein Laden Bargeld überhaupt annehmen muss, ist eine andere Frage. Die Bundesbank wechselt kleine Mengen sofort, größere gegen Quittung. Ob das Wechseln nichts kostet, steht auf den geöffneten Seiten nicht ausdrücklich: nicht behaupten.",
+   "valid_from": "geltendes EU-Recht (Verordnung (EG) Nr. 974/98, Art. 11) und Münzgesetz § 3",
+   "sources": [
+    {
+     "publisher": "Deutsche Bundesbank",
+     "titel": "Rechtliche Rahmenbedingungen des Münzwesens",
+     "url": "https://www.bundesbank.de/de/aufgaben/bargeld/euro-muenzen/rechtliche-rahmenbedingungen-des-muenzwesens-599848",
+     "locator": "Art. 11 VO (EG) Nr. 974/98 (50 Umlaufmünzen); § 3 Abs. 1 und 2 Münzgesetz",
+     "id": "S10",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "Deutsche Bundesbank",
+     "titel": "Dienstleistungsangebot für andere als Bargeldgeschäftspartner (Jedermann)",
+     "url": "https://www.bundesbank.de/de/aufgaben/bargeld/dienstleistungsangebot/fuer-andere-jedermann-",
+     "locator": "Umwechslung von Münzen in Banknoten „in kleinen Mengen“; größere Mengen gegen vorläufige Quittung; keine Angabe zu Gebühren",
+     "id": "S12",
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "hook": {
+    "spoken": "Zahlst du mit Münzen? Über fünfzig darf die Kasse ablehnen.",
+    "on_screen": "ÜBER 50 MÜNZEN?",
+    "score": 95
+   },
+   "title": "Mit Kleingeld zahlen: Ab wann darf die Kasse ablehnen?",
+   "caption_core": "Mehr als 50 Münzen bei einer Zahlung muss niemand annehmen (Art. 11 Verordnung (EG) Nr. 974/98). Die Bundesbank nimmt Münzen in unbegrenzter Zahl; ihre Filialen wechseln kleine Mengen direkt.",
+   "hashtags": "#faktenfabrik #bargeld #kleingeld #geld",
+   "script_de": [
+    "Zahlst du mit Münzen? Über fünfzig darf die Kasse ablehnen.",
+    "Die Lage: Dein Glas mit Münzen ist voll.",
+    "Wenn du höchstens fünfzig Münzen hinlegst: Die Regel greift nicht.",
+    "Wenn es mehr sind: Niemand muss sie annehmen, egal bei welchem Betrag.",
+    "Das steht in der Euro-Verordnung der EU.",
+    "Dann lieber zur Bundesbank: Sie muss Münzen in jeder Menge annehmen.",
+    "Ihre Filialen wechseln kleine Mengen direkt in Scheine.",
+    "Größere Mengen nimmt sie gegen Quittung an und zählt später.",
+    "Speicher dir die Zahl fünfzig.",
+    "Denn beim nächsten vollen Glas gilt wieder:"
+   ],
+   "word_count": 89,
+   "char_count": 531,
+   "est_duration_s": 34.5,
+   "test_window": null,
+   "visual_beats": [
+    {
+     "line": 1,
+     "anchor": "Zahlst",
+     "action": "Münzglas kippt auf Kassenband, Zähler läuft"
+    },
+    {
+     "line": 2,
+     "anchor": "Die",
+     "action": "volles Glas, Münzen bis zum Rand"
+    },
+    {
+     "line": 3,
+     "anchor": "Wenn",
+     "action": "Weiche links, Zähler stoppt bei 50, grün"
+    },
+    {
+     "line": 4,
+     "anchor": "Wenn",
+     "action": "Weiche rechts, Zähler 51 rot, Hand hebt sich"
+    },
+    {
+     "line": 5,
+     "anchor": "Das",
+     "action": "Beweis-Karte „VO (EG) 974/98, Art. 11“"
+    },
+    {
+     "line": 6,
+     "anchor": "Dann",
+     "action": "Gebäude-Symbol, Münzen fließen hinein"
+    },
+    {
+     "line": 7,
+     "anchor": "Ihre",
+     "action": "Münzstapel wird zu Schein"
+    },
+    {
+     "line": 8,
+     "anchor": "Größere",
+     "action": "Quittung wird gestempelt, Zählmaschine läuft"
+    },
+    {
+     "line": 9,
+     "anchor": "Speicher",
+     "action": "Lesezeichen, große „50“"
+    },
+    {
+     "line": 10,
+     "anchor": "Denn",
+     "action": "Glas füllt sich erneut, zurück zur Kasse"
+    }
+   ],
+   "cta": "speichern",
+   "template": "beispiele/episode_a_gutschein.py",
+   "disclosure": {
+    "tiktok": "KI-generiert-Schalter an",
+    "youtube": "veränderte oder synthetische Inhalte: ja",
+    "instagram": "KI-Label an",
+    "caption_line": "Dieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code)."
+   },
+   "rights": {
+    "music_track": "Chill Wave",
+    "music_creator": "Kevin MacLeod (incompetech.com)",
+    "music_license": "CC BY 4.0",
+    "music_attribution": "Musik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "mix_version": "stil_a_v1 (studio.audio)",
+    "platform_scope": "TikTok, Instagram, YouTube (eigene Masterdatei)",
+    "sfx": "selbst erzeugt (pipeline.sfx_sounds)",
+    "third_party_assets": "keine"
+   },
+   "approval": {
+    "script": "offen",
+    "video": "offen"
+   },
+   "qa_flags": []
+  },
+  {
+   "experiment_id": "E1",
+   "video_id": "E1-T2-A",
+   "topic_block_id": "T2",
+   "format": "A",
+   "format_name": "Mitmach-Challenge",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "scheduled_at_local": "2026-12-06T20:00:00+01:00",
+   "claim": "Kartenführerscheine mit Ausstellungsjahr 2002 bis 2004 müssen bis 19.01.2027 umgetauscht sein; das Ausstellungsdatum steht in Feld 4a.",
+   "scope": "Vor 1953 Geborene: Frist 19.01.2033, unabhängig vom Ausstellungsjahr. Karten von 1999 bis 2001: Frist 19.01.2026 ist schon vorbei. Die Fahrerlaubnis selbst bleibt unverändert. Gebühr „rund 25 Euro“ und Verwarnungsgeld 10 Euro laut Bundesregierung. Feld 4b ist laut Anlage 8 FeV das Ablaufdatum; Karten ab 19.01.2013 gelten 15 Jahre. Nach Fristablauf verliert der alte Führerschein seine Gültigkeit (§ 24a Abs. 2 FeV). Stammt der alte Führerschein von einer anderen Behörde, ist eine Karteikartenabschrift nötig.",
+   "valid_from": "geltendes Recht; nächster Stichtag 19.01.2027",
+   "sources": [
+    {
+     "publisher": "Bundesamt für Justiz – Gesetze im Internet",
+     "titel": "Fahrerlaubnis-Verordnung, Anlage 8e (zu § 24a Abs. 2 Satz 1)",
+     "url": "https://www.gesetze-im-internet.de/fev_2010/anlage_8e.html",
+     "locator": "Tabelle II (Ausstellungsjahr) und Sternchen-Anmerkung",
+     "id": "S2",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "Bundesregierung",
+     "titel": "Diese Führerscheine müssen umgetauscht werden (FAQ, Stand 21.09.2026)",
+     "url": "https://www.bundesregierung.de/breg-de/aktuelles/faq-fuehrerschein-umtausch-1842574",
+     "locator": "Fristen, Feld 4a, Unterlagen (Ausweis, Foto, Führerschein, ggf. Karteikartenabschrift), rund 25 Euro, 10 Euro Verwarnungsgeld, keine Prüfung, früh Termin buchen, neue Karte 15 Jahre gültig",
+     "id": "S3",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "Bundesamt für Justiz – Gesetze im Internet",
+     "titel": "Fahrerlaubnis-Verordnung, Anlage 8 (Muster des Führerscheins)",
+     "url": "https://www.gesetze-im-internet.de/fev_2010/anlage_8.html",
+     "locator": "Felder 4a (Ausstellungsdatum), 4b (Datum des Ablaufs der Gültigkeit), 4c (Ausstellungsbehörde)",
+     "id": "S18",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "Bundesamt für Justiz – Gesetze im Internet",
+     "titel": "Fahrerlaubnis-Verordnung § 24a Gültigkeit von Führerscheinen",
+     "url": "https://www.gesetze-im-internet.de/fev_2010/__24a.html",
+     "locator": "Abs. 1 (ab 19.01.2013 ausgestellte Führerscheine: 15 Jahre), Abs. 2 (Umtausch nach Anlage 8e; nach Fristablauf verliert der Führerschein seine Gültigkeit)",
+     "id": "S19",
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "hook": {
+    "spoken": "Hol deinen Führerschein raus – in Feld vier a läuft eine Frist.",
+    "on_screen": "FELD 4a?",
+    "score": 78
+   },
+   "title": "Führerschein: Schau in Feld 4a – hier läuft eine Frist",
+   "caption_core": "Kartenführerscheine von 2002 bis 2004 müssen bis 19.01.2027 getauscht sein, 2005 bis 2007 bis 19.01.2028. Das Jahr steht in Feld 4a. Vor 1953 Geborene haben Zeit bis 2033.",
+   "hashtags": "#faktenfabrik #führerschein #frist2027 #auto",
+   "script_de": [
+    "Hol deinen Führerschein raus – in Feld vier a läuft eine Frist.",
+    "Feld vier a steht vorn: das Ausstellungsdatum. Welches Jahr steht bei dir?",
+    "Zwischen zweitausendzwei und zweitausendvier? Dann musst du bis zum neunzehnten Januar umtauschen.",
+    "Zweitausendfünf bis zweitausendsieben? Dann hast du ein Jahr länger.",
+    "Deine Fahrerlaubnis bleibt. Getauscht wird nur die Karte, für rund fünfundzwanzig Euro.",
+    "Wer die Frist verpasst, riskiert zehn Euro Verwarnungsgeld.",
+    "Schreib dein Jahr in die Kommentare.",
+    "Und falls du gerade nicht nachgeschaut hast:"
+   ],
+   "word_count": 77,
+   "char_count": 529,
+   "est_duration_s": 32.4,
+   "test_window": {
+    "after_line": 2,
+    "seconds": 2.5
+   },
+   "visual_beats": [
+    {
+     "line": 1,
+     "anchor": "Hol",
+     "action": "gezeichnete Führerscheinkarte dreht sich, Feld 4a leuchtet"
+    },
+    {
+     "line": 2,
+     "anchor": "Feld",
+     "action": "Lupe auf 4a, Jahreszahl als „????“, Countdown-Ring"
+    },
+    {
+     "line": 3,
+     "anchor": "Zwischen",
+     "action": "Ergebnis-Karte „2002–2004: 19.01.2027“, Stempel"
+    },
+    {
+     "line": 4,
+     "anchor": "Zweitausendfünf",
+     "action": "zweite Karte „2005–2007: 19.01.2028“"
+    },
+    {
+     "line": 5,
+     "anchor": "Deine",
+     "action": "alte Karte wandert in neue Karte, Preisschild 25 €"
+    },
+    {
+     "line": 6,
+     "anchor": "Wer",
+     "action": "Zettel „10 €“ klemmt hinter der Karte"
+    },
+    {
+     "line": 7,
+     "anchor": "Schreib",
+     "action": "Leiste mit allen Jahren 1999 bis 2012 und ihren Fristen"
+    },
+    {
+     "line": 8,
+     "anchor": "Und",
+     "action": "Karte dreht sich zurück ins Startbild"
+    }
+   ],
+   "cta": "kommentar",
+   "template": "beispiele/episode_a_stroop.py",
+   "disclosure": {
+    "tiktok": "KI-generiert-Schalter an",
+    "youtube": "veränderte oder synthetische Inhalte: ja",
+    "instagram": "KI-Label an",
+    "caption_line": "Dieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code)."
+   },
+   "rights": {
+    "music_track": "Chill Wave",
+    "music_creator": "Kevin MacLeod (incompetech.com)",
+    "music_license": "CC BY 4.0",
+    "music_attribution": "Musik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "mix_version": "stil_a_v1 (studio.audio)",
+    "platform_scope": "TikTok, Instagram, YouTube (eigene Masterdatei)",
+    "sfx": "selbst erzeugt (pipeline.sfx_sounds)",
+    "third_party_assets": "keine"
+   },
+   "approval": {
+    "script": "offen",
+    "video": "offen"
+   },
+   "qa_flags": []
+  },
+  {
+   "experiment_id": "E1",
+   "video_id": "E1-T7-C",
+   "topic_block_id": "T7",
+   "format": "C",
+   "format_name": "Alltagsentscheidung",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "scheduled_at_local": "2026-12-07T11:30:00+01:00",
+   "claim": "Deutsche müssen ab 16 einen gültigen Ausweis besitzen und ihn auf Verlangen einer berechtigten Behörde vorlegen; eine Pflicht, ihn bei sich zu tragen, steht nicht im Gesetz. Ein gültiger Reisepass erfüllt die Pflicht ebenfalls.",
+   "scope": "3.000 Euro ist der gesetzliche Höchstbetrag, nicht die übliche Höhe. In einzelnen Branchen (z. B. Bau, Gastronomie) müssen Beschäftigte bei der Arbeit ein Ausweispapier mitführen (§ 2a SchwarzArbG). Wer den Ausweis auf Verlangen nicht oder nicht rechtzeitig vorlegt, handelt ordnungswidrig (§ 32 Abs. 1 Nr. 2 PAuswG). Gilt für Deutsche ab 16.",
+   "valid_from": "geltendes Recht",
+   "sources": [
+    {
+     "publisher": "Bundesamt für Justiz – Gesetze im Internet",
+     "titel": "Personalausweisgesetz § 1 Ausweispflicht; Ausweisrecht",
+     "url": "https://www.gesetze-im-internet.de/pauswg/__1.html",
+     "locator": "Abs. 1 Satz 1 und 2, Abs. 2 Satz 3",
+     "id": "S14",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "Bundesamt für Justiz – Gesetze im Internet",
+     "titel": "Personalausweisgesetz § 32 Bußgeldvorschriften",
+     "url": "https://www.gesetze-im-internet.de/pauswg/__32.html",
+     "locator": "Abs. 1 Nr. 1 (kein Ausweis) und Nr. 2 (nicht oder nicht rechtzeitig vorgelegt), Abs. 3 (Höchstbetrag 3.000 €)",
+     "id": "S15",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "Bundesamt für Justiz – Gesetze im Internet",
+     "titel": "Schwarzarbeitsbekämpfungsgesetz § 2a Mitführungs- und Vorlagepflicht von Ausweispapieren",
+     "url": "https://www.gesetze-im-internet.de/schwarzarbg_2004/__2a.html",
+     "locator": "Abs. 1 (Branchenliste, Mitführen und Vorlage beim Zoll)",
+     "id": "S20",
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "hook": {
+    "spoken": "Dein Ausweis ist abgelaufen? Dann droht dir ein Bußgeld.",
+    "on_screen": "ABGELAUFEN?",
+    "score": 85
+   },
+   "title": "Ausweis abgelaufen: Was du jetzt tun musst",
+   "caption_core": "Ab 16 musst du einen gültigen Ausweis besitzen (§ 1 Personalausweisgesetz); ein gültiger Reisepass reicht auch. Ohne gültigen Ausweis droht ein Bußgeld, der Höchstbetrag liegt bei 3.000 Euro (§ 32).",
+   "hashtags": "#faktenfabrik #personalausweis #recht #alltag",
+   "script_de": [
+    "Dein Ausweis ist abgelaufen? Dann droht dir ein Bußgeld.",
+    "Die Lage: Auf deinem Personalausweis steht ein Datum von gestern.",
+    "Wenn du keinen gültigen Reisepass hast: Beantrag sofort einen neuen.",
+    "Denn ab sechzehn musst du einen gültigen Ausweis besitzen.",
+    "Wer keinen hat, begeht eine Ordnungswidrigkeit.",
+    "Dreitausend Euro sind der gesetzliche Höchstbetrag – die Behörde entscheidet.",
+    "Wenn dein Reisepass noch gilt: Die Pflicht ist erfüllt.",
+    "Und dabeihaben musst du den Ausweis laut Gesetz nicht.",
+    "Speicher dir das und prüf dein Datum.",
+    "Denn die Frage stellt sich alle paar Jahre:"
+   ],
+   "word_count": 86,
+   "char_count": 560,
+   "est_duration_s": 33.4,
+   "test_window": null,
+   "visual_beats": [
+    {
+     "line": 1,
+     "anchor": "Dein",
+     "action": "gezeichneter Ausweis, Feld „gültig bis“ rot, Bußgeld-Zettel"
+    },
+    {
+     "line": 2,
+     "anchor": "Die",
+     "action": "Datum rot, Kalenderblatt"
+    },
+    {
+     "line": 3,
+     "anchor": "Wenn",
+     "action": "Weiche links rot, Antrags-Symbol"
+    },
+    {
+     "line": 4,
+     "anchor": "Denn",
+     "action": "Beweis-Karte „PAuswG § 1“, „16“"
+    },
+    {
+     "line": 5,
+     "anchor": "Wer",
+     "action": "Stempel „§ 32“"
+    },
+    {
+     "line": 6,
+     "anchor": "Dreitausend",
+     "action": "Skala 0 bis 3.000 €, Zeiger pendelt"
+    },
+    {
+     "line": 7,
+     "anchor": "Wenn",
+     "action": "Weiche rechts grün, Reisepass mit Haken"
+    },
+    {
+     "line": 8,
+     "anchor": "Und",
+     "action": "Ausweis bleibt in der Schublade, Haken"
+    },
+    {
+     "line": 9,
+     "anchor": "Speicher",
+     "action": "Lesezeichen über beiden Wegen"
+    },
+    {
+     "line": 10,
+     "anchor": "Denn",
+     "action": "Jahreszahlen laufen, zurück zum Ausweis"
+    }
+   ],
+   "cta": "speichern",
+   "template": "beispiele/episode_a_gutschein.py",
+   "disclosure": {
+    "tiktok": "KI-generiert-Schalter an",
+    "youtube": "veränderte oder synthetische Inhalte: ja",
+    "instagram": "KI-Label an",
+    "caption_line": "Dieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code)."
+   },
+   "rights": {
+    "music_track": "Chill Wave",
+    "music_creator": "Kevin MacLeod (incompetech.com)",
+    "music_license": "CC BY 4.0",
+    "music_attribution": "Musik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "mix_version": "stil_a_v1 (studio.audio)",
+    "platform_scope": "TikTok, Instagram, YouTube (eigene Masterdatei)",
+    "sfx": "selbst erzeugt (pipeline.sfx_sounds)",
+    "third_party_assets": "keine"
+   },
+   "approval": {
+    "script": "offen",
+    "video": "offen"
+   },
+   "qa_flags": []
+  },
+  {
+   "experiment_id": "E1",
+   "video_id": "E1-T3-A",
+   "topic_block_id": "T3",
+   "format": "A",
+   "format_name": "Mitmach-Challenge",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "scheduled_at_local": "2026-12-07T17:30:00+01:00",
+   "claim": "Stufe 3 am Thermostat entspricht etwa 20 °C, eine Stufe macht ungefähr 4 Grad aus; voll aufdrehen heizt nicht schneller; jedes Grad weniger spart etwa 6 Prozent Heizenergie.",
+   "scope": "Die Stufenwerte sind Richtwerte und hängen vom Ventil ab. 6 Prozent ist eine Faustregel. Bei Abwesenheit nennt das Umweltbundesamt 15 °C für wenige Tage, die Verbraucherzentrale Hamburg rät bei längerer Abwesenheit, nicht unter 16 °C zu gehen. Die 6 Prozent und „voll aufdrehen heizt nicht schneller“ stehen bei der Verbraucherzentrale Hamburg; das Umweltbundesamt nennt keinen Prozentwert je Grad. Die Werte für Stufe 4 und 5 und „etwa ein Viertel“ sind aus „Stufe 3 ≈ 20 °C“ und „ca. 4 Grad je Stufe“ gerechnet.",
+   "valid_from": "Richtwerte, Stand November 2026",
+   "sources": [
+    {
+     "publisher": "Umweltbundesamt",
+     "titel": "Richtig heizen (zuletzt aktualisiert 04.11.2026)",
+     "url": "https://www.umweltbundesamt.de/themen/richtig-heizen",
+     "locator": "Wohnbereich möglichst nicht über 20 °C; mittlere Stufe (meist 3) etwa 20 °C; Ventil drosselt die Wärmezufuhr; Abwesenheit 18 °C (Stunden) und 15 °C (wenige Tage); zu wenig heizen erhöht die Schimmelgefahr. Kein Prozentwert je Grad.",
+     "id": "S4",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "Verbraucherzentrale Hamburg",
+     "titel": "Gas und Fernwärme: So senken Sie Ihre Heizkosten (Stand 06.11.2026)",
+     "url": "https://www.vzhh.de/print/pdf/node/988",
+     "locator": "Stufe 3 etwa 20 °C, je Stufe ca. 4 Grad; voll aufdrehen heizt nicht schneller; 1 Grad weniger etwa 6 Prozent; bei längerer Abwesenheit nicht kälter als 16 °C",
+     "id": "S5",
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "hook": {
+    "spoken": "Schau auf deine Heizung: Eine Zahl kostet dich Geld.",
+    "on_screen": "DEINE ZAHL?",
+    "score": 95
+   },
+   "title": "Schau auf deine Heizung: Was deine Zahl bedeutet",
+   "caption_core": "Stufe 3 sind etwa 20 Grad, jede Stufe rund 4 Grad mehr oder weniger. Jedes Grad weniger spart etwa 6 Prozent Heizenergie. Richtwerte, je nach Ventil.",
+   "hashtags": "#faktenfabrik #heizen #heizkosten #thermostat",
+   "script_de": [
+    "Schau auf deine Heizung: Eine Zahl kostet dich Geld.",
+    "Am Thermostat stehen die Zahlen eins bis fünf.",
+    "Welche ist bei dir gerade eingestellt?",
+    "Drei bedeutet rund zwanzig Grad.",
+    "Jede Stufe sind etwa vier Grad: Vier heißt also vierundzwanzig, fünf achtundzwanzig.",
+    "Und jedes Grad mehr kostet rund sechs Prozent Heizenergie.",
+    "Von vier zurück auf drei sparst du also etwa ein Viertel.",
+    "Im Wohnzimmer reichen laut Umweltbundesamt zwanzig Grad.",
+    "Schreib deine Zahl in die Kommentare.",
+    "Und bevor du weiterscrollst:"
+   ],
+   "word_count": 77,
+   "char_count": 488,
+   "est_duration_s": 32.4,
+   "test_window": {
+    "after_line": 3,
+    "seconds": 2.5
+   },
+   "visual_beats": [
+    {
+     "line": 1,
+     "anchor": "Schau",
+     "action": "Thermostatkopf groß, Zahlen 1 bis 5 drehen vorbei"
+    },
+    {
+     "line": 2,
+     "anchor": "Am",
+     "action": "Zahlen leuchten nacheinander auf"
+    },
+    {
+     "line": 3,
+     "anchor": "Welche",
+     "action": "Zeiger wandert, „?“, Countdown-Ring"
+    },
+    {
+     "line": 4,
+     "anchor": "Drei",
+     "action": "Ergebnis-Karte „3 = 20 °C“"
+    },
+    {
+     "line": 5,
+     "anchor": "Jede",
+     "action": "Karten „4 = 24 °C“ und „5 = 28 °C“ klappen auf"
+    },
+    {
+     "line": 6,
+     "anchor": "Und",
+     "action": "Zähler plus 6 % je Grad"
+    },
+    {
+     "line": 7,
+     "anchor": "Von",
+     "action": "Zeiger von 4 auf 3, Balken schrumpft um ein Viertel"
+    },
+    {
+     "line": 8,
+     "anchor": "Im",
+     "action": "Wohnzimmer-Symbol, 20 °C, Haken"
+    },
+    {
+     "line": 9,
+     "anchor": "Schreib",
+     "action": "fünf Karten 1 bis 5 mit Temperaturen als Leiste"
+    },
+    {
+     "line": 10,
+     "anchor": "Und",
+     "action": "Thermostat dreht zurück ins Startbild"
+    }
+   ],
+   "cta": "kommentar",
+   "template": "beispiele/episode_a_stroop.py",
+   "disclosure": {
+    "tiktok": "KI-generiert-Schalter an",
+    "youtube": "veränderte oder synthetische Inhalte: ja",
+    "instagram": "KI-Label an",
+    "caption_line": "Dieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code)."
+   },
+   "rights": {
+    "music_track": "Chill Wave",
+    "music_creator": "Kevin MacLeod (incompetech.com)",
+    "music_license": "CC BY 4.0",
+    "music_attribution": "Musik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "mix_version": "stil_a_v1 (studio.audio)",
+    "platform_scope": "TikTok, Instagram, YouTube (eigene Masterdatei)",
+    "sfx": "selbst erzeugt (pipeline.sfx_sounds)",
+    "third_party_assets": "keine"
+   },
+   "approval": {
+    "script": "offen",
+    "video": "offen"
+   },
+   "qa_flags": []
+  },
+  {
+   "experiment_id": "E1",
+   "video_id": "E1-T5-B",
+   "topic_block_id": "T5",
+   "format": "B",
+   "format_name": "Beweis",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "scheduled_at_local": "2026-12-07T20:00:00+01:00",
+   "claim": "Ladung darf nach hinten bis 1,50 m hinausragen (auf Strecken bis 100 km bis 3 m); ragt sie mehr als 1 m über die Rückstrahler hinaus, braucht sie eine hellrote Fahne von mindestens 30 x 30 cm.",
+   "scope": "Gemessen wird ab den Rückstrahlern. Statt der Fahne sind auch ein gleich großes Schild oder ein Zylinder erlaubt. Bei Dunkelheit zusätzlich rote Leuchte und Rückstrahler. Sichern muss man den Baum immer. Der Betrag 25 Euro steht in ADAC-Mitteilungen vom 09.12.2021 und vom 05.12.2025; der amtliche Bußgeldkatalog selbst wurde nicht geöffnet. „Dunkelheit“ steht für „wenn nötig (§ 17 Abs. 1 StVO)“.",
+   "valid_from": "geltendes Recht",
+   "sources": [
+    {
+     "publisher": "Bundesamt für Justiz – Gesetze im Internet",
+     "titel": "Straßenverkehrs-Ordnung § 22 Ladung",
+     "url": "https://www.gesetze-im-internet.de/stvo_2013/__22.html",
+     "locator": "Abs. 3 (nach vorn), Abs. 4 Satz 1, 3, 4 und 5 (nach hinten, Kennzeichnung)",
+     "id": "S16",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "ADAC Nordrhein (Pressemitteilung 05.12.2025)",
+     "titel": "So kommt der Weihnachtsbaum sicher nach Hause: ADAC Nordrhein gibt Tipps zum Transport",
+     "url": "https://presse.adac.de/regionalclubs/nordrhein-westfalen/weihnachtsbaum-sicher-nach-hause-adac-nordrhein-gibt-tipps-zum-transport.html",
+     "locator": "25 Euro bei fehlender Kennzeichnung des Überstands; 60 Euro und ein Punkt bei fehlender Ladungssicherung",
+     "id": "S21",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "ADAC Nordbayern (Pressemitteilung 09.12.2021)",
+     "titel": "Weihnachtsbaumtransport: So kommt die Tanne unfallfrei heim",
+     "url": "https://presse.adac.de/regionalclubs/nordbayern/weihnachtsbaumtransport-so-kommt-die-tanne-unfallfrei-heim.html",
+     "locator": "Bußgelder: 25 € fehlende Kennzeichnung, 35 € unzureichende Sicherung",
+     "id": "S17",
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "hook": {
+    "spoken": "Zwei Zahlen entscheiden, ob dein Tannenbaum-Transport Geld kostet.",
+    "on_screen": "1 m · 1,50 m",
+    "score": 95
+   },
+   "title": "Tannenbaum im Auto: Zwei Zahlen aus der StVO",
+   "caption_core": "§ 22 StVO: Ladung darf hinten bis 1,50 m überstehen (bis 100 km Strecke bis 3 m). Ab mehr als 1 m über die Rückstrahler hinaus braucht sie eine hellrote Fahne, 30 x 30 cm.",
+   "hashtags": "#faktenfabrik #weihnachtsbaum #auto #stvo",
+   "script_de": [
+    "Zwei Zahlen entscheiden, ob dein Tannenbaum-Transport Geld kostet.",
+    "Sie stehen in der Straßenverkehrs-Ordnung, Paragraf zweiundzwanzig.",
+    "Zahl eins: ein Meter.",
+    "Ragt die Ladung weiter über die Rückstrahler hinaus, muss eine hellrote Fahne dran.",
+    "Mindestens dreißig mal dreißig Zentimeter. Fehlt sie: fünfundzwanzig Euro.",
+    "Zahl zwei: ein Meter fünfzig.",
+    "Weiter darf der Baum nicht rausschauen – außer auf Strecken bis hundert Kilometer.",
+    "Nach vorn darf er beim Auto gar nicht überstehen.",
+    "Schick das dem, der bei euch den Baum holt.",
+    "Und gib ihm mit auf den Weg:"
+   ],
+   "word_count": 85,
+   "char_count": 542,
+   "est_duration_s": 33.0,
+   "test_window": null,
+   "visual_beats": [
+    {
+     "line": 1,
+     "anchor": "Zwei",
+     "action": "Auto mit Baum, zwei leere Zahlenfelder"
+    },
+    {
+     "line": 2,
+     "anchor": "Sie",
+     "action": "Beweis-Karte „§ 22 StVO“"
+    },
+    {
+     "line": 3,
+     "anchor": "Zahl",
+     "action": "Feld 1 füllt sich „1 m“, Maßband"
+    },
+    {
+     "line": 4,
+     "anchor": "Ragt",
+     "action": "Satz markiert, Rückstrahler blinkt, Fahne erscheint"
+    },
+    {
+     "line": 5,
+     "anchor": "Mindestens",
+     "action": "Fahne 30 x 30, Zettel „25 €“"
+    },
+    {
+     "line": 6,
+     "anchor": "Zahl",
+     "action": "Feld 2 füllt sich „1,50 m“"
+    },
+    {
+     "line": 7,
+     "anchor": "Weiter",
+     "action": "Maßband rot ab 1,50 m, Zusatz „bis 100 km: 3 m“"
+    },
+    {
+     "line": 8,
+     "anchor": "Nach",
+     "action": "Baum vorn über Motorhaube, durchgestrichen"
+    },
+    {
+     "line": 9,
+     "anchor": "Schick",
+     "action": "Handy mit Teilen-Pfeil, Autoschlüssel"
+    },
+    {
+     "line": 10,
+     "anchor": "Und",
+     "action": "Auto fährt los, zurück zu den Zahlenfeldern"
+    }
+   ],
+   "cta": "teilen",
+   "template": "beispiele/episode_a_goldfisch.py",
+   "disclosure": {
+    "tiktok": "KI-generiert-Schalter an",
+    "youtube": "veränderte oder synthetische Inhalte: ja",
+    "instagram": "KI-Label an",
+    "caption_line": "Dieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code)."
+   },
+   "rights": {
+    "music_track": "Chill Wave",
+    "music_creator": "Kevin MacLeod (incompetech.com)",
+    "music_license": "CC BY 4.0",
+    "music_attribution": "Musik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "mix_version": "stil_a_v1 (studio.audio)",
+    "platform_scope": "TikTok, Instagram, YouTube (eigene Masterdatei)",
+    "sfx": "selbst erzeugt (pipeline.sfx_sounds)",
+    "third_party_assets": "keine"
+   },
+   "approval": {
+    "script": "offen",
+    "video": "offen"
+   },
+   "qa_flags": []
+  },
+  {
+   "experiment_id": "E1",
+   "video_id": "E1-T4-A",
+   "topic_block_id": "T4",
+   "format": "A",
+   "format_name": "Mitmach-Challenge",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "scheduled_at_local": "2026-12-08T11:30:00+01:00",
+   "claim": "„Mindestens haltbar bis“ ist ein Qualitätsdatum, kein Wegwerfdatum. „Zu verbrauchen bis“ ist eine echte Grenze: Danach gilt das Lebensmittel als nicht sicher.",
+   "scope": "Das Mindesthaltbarkeitsdatum gilt nur ungeöffnet und bei richtiger Lagerung. Nach dem Verbrauchsdatum nicht mehr essen. Kein Gesundheitsrat für den Einzelfall.",
+   "valid_from": "geltendes EU-Recht (seit 13.12.2014)",
+   "sources": [
+    {
+     "publisher": "EU (Text über gesetze.legal geöffnet)",
+     "titel": "Verordnung (EU) Nr. 1169/2011, Artikel 24",
+     "url": "https://gesetze.legal/eu/vo_eu_2011_1169/24",
+     "locator": "Art. 24 Abs. 1 (Verbrauchsdatum, „gilt als nicht sicher“)",
+     "id": "S7",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "Verbraucherzentrale",
+     "titel": "Mindesthaltbarkeitsdatum (MHD) ist nicht gleich Verbrauchsdatum (Stand 01.12.2026)",
+     "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/mindesthaltbarkeitsdatum-mhd-ist-nicht-gleich-verbrauchsdatum-13452",
+     "locator": "Geruch, Geschmack, Nährwert bis zum MHD; Verkauf nach Ablauf erlaubt; Verbrauchsdatum bei Hackfleisch, frischem Fisch, vorgeschnittenen Salaten; Warnzeichen; MHD gilt nur ungeöffnet",
+     "id": "S8",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "Bundesministerium für Landwirtschaft, Ernährung und Heimat – Zu gut für die Tonne",
+     "titel": "Flyer „Tipps zum Mindesthaltbarkeitsdatum“ (Stand 11/2025)",
+     "url": "https://www.zugutfuerdietonne.de/fileadmin/zgfdt/inhalt/Service/Materialdatein/25_BMEL_0097_ZGFDT-2025_MHD-Flyer_105x210_barrierefrei_WEB_final.pdf",
+     "locator": "„Das MHD ist ein Qualitäts- und kein Wegwerfdatum“; Hersteller garantiert Geschmack, Geruch, Aussehen, Nährwert; nach Verbrauchsdatum nicht mehr verzehren",
+     "id": "S9",
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "hook": {
+    "spoken": "Nimm eine Packung aus dem Kühlschrank: Darfst du das noch essen?",
+    "on_screen": "NOCH ESSBAR?",
+    "score": 88
+   },
+   "title": "Kühlschrank-Test: Welches Datum steht auf deiner Packung?",
+   "caption_core": "Steht „mindestens haltbar bis“ drauf: nach dem Datum anschauen, riechen, probieren. Steht „zu verbrauchen bis“ drauf: danach nicht mehr essen. Das Mindesthaltbarkeitsdatum gilt nur ungeöffnet.",
+   "hashtags": "#faktenfabrik #mhd #lebensmittel #küche",
+   "script_de": [
+    "Nimm eine Packung aus dem Kühlschrank: Darfst du das noch essen?",
+    "Such das Datum. Lies die zwei, drei Wörter davor.",
+    "Steht da: mindestens haltbar bis? Dann ist das kein Wegwerfdatum.",
+    "Danach gilt: anschauen, riechen, probieren.",
+    "Steht da: zu verbrauchen bis? Dann ist es eine echte Grenze.",
+    "Nach diesem Tag gilt die Ware laut EU-Verordnung als nicht sicher.",
+    "Typisch dafür: Hackfleisch, frischer Fisch, vorgeschnittener Salat.",
+    "Schreib in die Kommentare, was auf deiner Packung stand.",
+    "Und beim nächsten Griff ins Fach:"
+   ],
+   "word_count": 80,
+   "char_count": 503,
+   "est_duration_s": 33.6,
+   "test_window": {
+    "after_line": 2,
+    "seconds": 2.5
+   },
+   "visual_beats": [
+    {
+     "line": 1,
+     "anchor": "Nimm",
+     "action": "Kühlschrank geht auf, Packung springt in die Hand"
+    },
+    {
+     "line": 2,
+     "anchor": "Such",
+     "action": "Lupe auf Etikett, Wörter als „… … bis“, Countdown-Ring"
+    },
+    {
+     "line": 3,
+     "anchor": "Steht",
+     "action": "Ergebnis-Karte 1 grün"
+    },
+    {
+     "line": 4,
+     "anchor": "Danach",
+     "action": "Auge, Nase, Löffel nacheinander"
+    },
+    {
+     "line": 5,
+     "anchor": "Steht",
+     "action": "Ergebnis-Karte 2 rot"
+    },
+    {
+     "line": 6,
+     "anchor": "Nach",
+     "action": "Beweis-Karte „Art. 24“, Stempel"
+    },
+    {
+     "line": 7,
+     "anchor": "Typisch",
+     "action": "drei Schalen reihen sich auf"
+    },
+    {
+     "line": 8,
+     "anchor": "Schreib",
+     "action": "beide Ergebnis-Karten nebeneinander"
+    },
+    {
+     "line": 9,
+     "anchor": "Und",
+     "action": "Hand greift erneut in den Kühlschrank"
+    }
+   ],
+   "cta": "kommentar",
+   "template": "beispiele/episode_a_stroop.py",
+   "disclosure": {
+    "tiktok": "KI-generiert-Schalter an",
+    "youtube": "veränderte oder synthetische Inhalte: ja",
+    "instagram": "KI-Label an",
+    "caption_line": "Dieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code)."
+   },
+   "rights": {
+    "music_track": "Chill Wave",
+    "music_creator": "Kevin MacLeod (incompetech.com)",
+    "music_license": "CC BY 4.0",
+    "music_attribution": "Musik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "mix_version": "stil_a_v1 (studio.audio)",
+    "platform_scope": "TikTok, Instagram, YouTube (eigene Masterdatei)",
+    "sfx": "selbst erzeugt (pipeline.sfx_sounds)",
+    "third_party_assets": "keine"
+   },
+   "approval": {
+    "script": "offen",
+    "video": "offen"
+   },
+   "qa_flags": []
+  },
+  {
+   "experiment_id": "E1",
+   "video_id": "E1-T6-B",
+   "topic_block_id": "T6",
+   "format": "B",
+   "format_name": "Beweis",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "scheduled_at_local": "2026-12-08T17:30:00+01:00",
+   "claim": "Niemand außer der ausgebenden Behörde ist verpflichtet, bei einer Zahlung mehr als 50 Münzen anzunehmen; die Bundesbank muss Münzen in unbegrenzter Zahl annehmen oder umtauschen.",
+   "scope": "Die Regel sagt nur etwas über mehr als 50 Münzen. Ob ein Laden Bargeld überhaupt annehmen muss, ist eine andere Frage. Die Bundesbank wechselt kleine Mengen sofort, größere gegen Quittung. Ob das Wechseln nichts kostet, steht auf den geöffneten Seiten nicht ausdrücklich: nicht behaupten.",
+   "valid_from": "geltendes EU-Recht (Verordnung (EG) Nr. 974/98, Art. 11) und Münzgesetz § 3",
+   "sources": [
+    {
+     "publisher": "Deutsche Bundesbank",
+     "titel": "Rechtliche Rahmenbedingungen des Münzwesens",
+     "url": "https://www.bundesbank.de/de/aufgaben/bargeld/euro-muenzen/rechtliche-rahmenbedingungen-des-muenzwesens-599848",
+     "locator": "Art. 11 VO (EG) Nr. 974/98 (50 Umlaufmünzen); § 3 Abs. 1 und 2 Münzgesetz",
+     "id": "S10",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "Deutsche Bundesbank",
+     "titel": "Dienstleistungsangebot für andere als Bargeldgeschäftspartner (Jedermann)",
+     "url": "https://www.bundesbank.de/de/aufgaben/bargeld/dienstleistungsangebot/fuer-andere-jedermann-",
+     "locator": "Umwechslung von Münzen in Banknoten „in kleinen Mengen“; größere Mengen gegen vorläufige Quittung; keine Angabe zu Gebühren",
+     "id": "S12",
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "hook": {
+    "spoken": "Fünfzig Münzen – mehr muss keine Kasse von dir annehmen.",
+    "on_screen": "MAX. 50 MÜNZEN",
+    "score": 95
+   },
+   "title": "50 Münzen: Mehr muss keine Kasse annehmen – der Beleg",
+   "caption_core": "Art. 11 der Euro-Verordnung (EG) Nr. 974/98: Niemand außer der ausgebenden Behörde muss mehr als 50 Münzen bei einer Zahlung annehmen. Es zählt die Stückzahl, nicht der Betrag.",
+   "hashtags": "#faktenfabrik #bargeld #kleingeld #geld",
+   "script_de": [
+    "Fünfzig Münzen – mehr muss keine Kasse von dir annehmen.",
+    "Kein Scherz der Kassiererin. Das ist EU-Recht.",
+    "Der Beleg: die Euro-Verordnung von neunzehnhundertachtundneunzig, Artikel elf.",
+    "Dort steht: Niemand ist verpflichtet, mehr als fünfzig Münzen pro Zahlung anzunehmen.",
+    "Es zählt die Anzahl, nicht der Betrag.",
+    "Schon bei einundfünfzig Ein-Cent-Stücken darf die Kasse Nein sagen.",
+    "Eine Ausnahme nennt das deutsche Münzgesetz: die Bundesbank.",
+    "Sie muss Münzen in jeder Menge annehmen oder umtauschen.",
+    "Schick das jemandem mit einem vollen Sparschwein.",
+    "Und nenn ihm gleich die Regel:"
+   ],
+   "word_count": 86,
+   "char_count": 565,
+   "est_duration_s": 33.4,
+   "test_window": null,
+   "visual_beats": [
+    {
+     "line": 1,
+     "anchor": "Fünfzig",
+     "action": "Münzen stapeln sich, Zähler stoppt hart bei 50"
+    },
+    {
+     "line": 2,
+     "anchor": "Kein",
+     "action": "Kassen-Symbol, EU-Sternenkranz als Skizze"
+    },
+    {
+     "line": 3,
+     "anchor": "Der",
+     "action": "Beweis-Karte „VO (EG) Nr. 974/98, Art. 11“"
+    },
+    {
+     "line": 4,
+     "anchor": "Dort",
+     "action": "Satz gelb markiert, „fünfzig“ groß"
+    },
+    {
+     "line": 5,
+     "anchor": "Es",
+     "action": "Waage: Stückzahl schlägt Eurobetrag"
+    },
+    {
+     "line": 6,
+     "anchor": "Schon",
+     "action": "51 Cent-Münzen, Summe „0,51 €“, rotes Kreuz"
+    },
+    {
+     "line": 7,
+     "anchor": "Eine",
+     "action": "zweite Karte „Münzgesetz § 3“"
+    },
+    {
+     "line": 8,
+     "anchor": "Sie",
+     "action": "Münzen fließen ins Gebäude, Schein kommt heraus"
+    },
+    {
+     "line": 9,
+     "anchor": "Schick",
+     "action": "Handy mit Teilen-Pfeil, Sparschwein"
+    },
+    {
+     "line": 10,
+     "anchor": "Und",
+     "action": "Sparschwein wackelt, zurück zum Zähler"
+    }
+   ],
+   "cta": "teilen",
+   "template": "beispiele/episode_a_goldfisch.py",
+   "disclosure": {
+    "tiktok": "KI-generiert-Schalter an",
+    "youtube": "veränderte oder synthetische Inhalte: ja",
+    "instagram": "KI-Label an",
+    "caption_line": "Dieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code)."
+   },
+   "rights": {
+    "music_track": "Chill Wave",
+    "music_creator": "Kevin MacLeod (incompetech.com)",
+    "music_license": "CC BY 4.0",
+    "music_attribution": "Musik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "mix_version": "stil_a_v1 (studio.audio)",
+    "platform_scope": "TikTok, Instagram, YouTube (eigene Masterdatei)",
+    "sfx": "selbst erzeugt (pipeline.sfx_sounds)",
+    "third_party_assets": "keine"
+   },
+   "approval": {
+    "script": "offen",
+    "video": "offen"
+   },
+   "qa_flags": []
+  },
+  {
+   "experiment_id": "E1",
+   "video_id": "E1-T1-C",
+   "topic_block_id": "T1",
+   "format": "C",
+   "format_name": "Alltagsentscheidung",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "scheduled_at_local": "2026-12-08T20:00:00+01:00",
+   "claim": "Der Vermieter muss die Betriebskostenabrechnung spätestens zwölf Monate nach Ende des Abrechnungszeitraums mitteilen; danach ist eine Nachforderung ausgeschlossen, außer er hat die Verspätung nicht zu vertreten.",
+   "scope": "Nur Wohnraummiete mit Vorauszahlungen. Der Stichtag hängt vom eigenen Abrechnungszeitraum ab. Ausnahme: Vermieter hat die Verspätung nicht zu vertreten. „Guthaben bleibt“ ist eine Schlussfolgerung aus dem Wortlaut (ausgeschlossen ist nur die Nachforderung). Keine Einzelfallberatung.",
+   "valid_from": "geltendes Recht; für das Abrechnungsjahr 2025 (Kalenderjahr) endet die Frist am 31.12.2026",
+   "sources": [
+    {
+     "publisher": "Bundesamt für Justiz – Gesetze im Internet",
+     "titel": "BGB § 556 Vereinbarungen über Betriebskosten",
+     "url": "https://www.gesetze-im-internet.de/bgb/__556.html",
+     "locator": "Abs. 3 Satz 2, 3, 5 und 6",
+     "id": "S1",
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "hook": {
+    "spoken": "Nachzahlung im Januar? Zahl nicht, bevor du ein Datum prüfst.",
+    "on_screen": "ZAHLEN ODER NICHT?",
+    "score": 95
+   },
+   "title": "Nebenkosten-Nachzahlung im Januar: zahlen oder nicht?",
+   "caption_core": "Kam die Abrechnung für 2025 bis 31.12.2026 an: prüfen, Einwände binnen zwölf Monaten. Kam sie später: Nachforderung in der Regel ausgeschlossen (§ 556 Abs. 3 BGB). Gilt, wenn das Abrechnungsjahr das Kalenderjahr ist.",
+   "hashtags": "#faktenfabrik #nebenkosten #miete #mietrecht",
+   "script_de": [
+    "Nachzahlung im Januar? Zahl nicht, bevor du ein Datum prüfst.",
+    "Die Lage: Der Vermieter will Geld für das Jahr zweitausendfünfundzwanzig.",
+    "Schau, wann die Abrechnung bei dir angekommen ist.",
+    "Fall eins: bis Silvester. Dann prüfst du sie ganz normal.",
+    "Für Einwände hast du zwölf Monate ab Zugang.",
+    "Fall zwei: erst nach Silvester. Dann ist die Nachforderung in der Regel ausgeschlossen.",
+    "Zahl nicht vorschnell. Weis schriftlich auf die Frist hin.",
+    "Das gilt, wenn dein Abrechnungsjahr das Kalenderjahr ist.",
+    "Speicher dir das für den Januar.",
+    "Denn die Frage kommt jedes Jahr:"
+   ],
+   "word_count": 88,
+   "char_count": 551,
+   "est_duration_s": 34.1,
+   "test_window": null,
+   "visual_beats": [
+    {
+     "line": 1,
+     "anchor": "Nachzahlung",
+     "action": "Brief mit Betrag, Hand stoppt vor dem Überweisen"
+    },
+    {
+     "line": 2,
+     "anchor": "Die",
+     "action": "Abrechnung „2025“ groß, Betrag pulsiert"
+    },
+    {
+     "line": 3,
+     "anchor": "Schau,",
+     "action": "Eingangsstempel mit Datum erscheint"
+    },
+    {
+     "line": 4,
+     "anchor": "Fall",
+     "action": "Weiche links „bis 31.12.“, Lupe"
+    },
+    {
+     "line": 5,
+     "anchor": "Für",
+     "action": "Zähler 12 läuft unter dem linken Weg"
+    },
+    {
+     "line": 6,
+     "anchor": "Fall",
+     "action": "Weiche rechts „nach 31.12.“, Betrag durchgestrichen"
+    },
+    {
+     "line": 7,
+     "anchor": "Zahl",
+     "action": "Stift schreibt kurzen Brief, „§ 556“ erscheint"
+    },
+    {
+     "line": 8,
+     "anchor": "Das",
+     "action": "Kalenderblatt Januar bis Dezember, Haken"
+    },
+    {
+     "line": 9,
+     "anchor": "Speicher",
+     "action": "Lesezeichen klappt über die zwei Wege"
+    },
+    {
+     "line": 10,
+     "anchor": "Denn",
+     "action": "Jahreszahlen laufen, zurück zum Brief"
+    }
+   ],
+   "cta": "speichern",
+   "template": "beispiele/episode_a_gutschein.py",
+   "disclosure": {
+    "tiktok": "KI-generiert-Schalter an",
+    "youtube": "veränderte oder synthetische Inhalte: ja",
+    "instagram": "KI-Label an",
+    "caption_line": "Dieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code)."
+   },
+   "rights": {
+    "music_track": "Chill Wave",
+    "music_creator": "Kevin MacLeod (incompetech.com)",
+    "music_license": "CC BY 4.0",
+    "music_attribution": "Musik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "mix_version": "stil_a_v1 (studio.audio)",
+    "platform_scope": "TikTok, Instagram, YouTube (eigene Masterdatei)",
+    "sfx": "selbst erzeugt (pipeline.sfx_sounds)",
+    "third_party_assets": "keine"
+   },
+   "approval": {
+    "script": "offen",
+    "video": "offen"
+   },
+   "qa_flags": []
+  },
+  {
+   "experiment_id": "E1",
+   "video_id": "E1-T7-B",
+   "topic_block_id": "T7",
+   "format": "B",
+   "format_name": "Beweis",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "scheduled_at_local": "2026-12-09T11:30:00+01:00",
+   "claim": "Deutsche müssen ab 16 einen gültigen Ausweis besitzen und ihn auf Verlangen einer berechtigten Behörde vorlegen; eine Pflicht, ihn bei sich zu tragen, steht nicht im Gesetz. Ein gültiger Reisepass erfüllt die Pflicht ebenfalls.",
+   "scope": "3.000 Euro ist der gesetzliche Höchstbetrag, nicht die übliche Höhe. In einzelnen Branchen (z. B. Bau, Gastronomie) müssen Beschäftigte bei der Arbeit ein Ausweispapier mitführen (§ 2a SchwarzArbG). Wer den Ausweis auf Verlangen nicht oder nicht rechtzeitig vorlegt, handelt ordnungswidrig (§ 32 Abs. 1 Nr. 2 PAuswG). Gilt für Deutsche ab 16.",
+   "valid_from": "geltendes Recht",
+   "sources": [
+    {
+     "publisher": "Bundesamt für Justiz – Gesetze im Internet",
+     "titel": "Personalausweisgesetz § 1 Ausweispflicht; Ausweisrecht",
+     "url": "https://www.gesetze-im-internet.de/pauswg/__1.html",
+     "locator": "Abs. 1 Satz 1 und 2, Abs. 2 Satz 3",
+     "id": "S14",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "Bundesamt für Justiz – Gesetze im Internet",
+     "titel": "Personalausweisgesetz § 32 Bußgeldvorschriften",
+     "url": "https://www.gesetze-im-internet.de/pauswg/__32.html",
+     "locator": "Abs. 1 Nr. 1 (kein Ausweis) und Nr. 2 (nicht oder nicht rechtzeitig vorgelegt), Abs. 3 (Höchstbetrag 3.000 €)",
+     "id": "S15",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "Bundesamt für Justiz – Gesetze im Internet",
+     "titel": "Schwarzarbeitsbekämpfungsgesetz § 2a Mitführungs- und Vorlagepflicht von Ausweispapieren",
+     "url": "https://www.gesetze-im-internet.de/schwarzarbg_2004/__2a.html",
+     "locator": "Abs. 1 (Branchenliste, Mitführen und Vorlage beim Zoll)",
+     "id": "S20",
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "hook": {
+    "spoken": "Du musst deinen Ausweis nicht dabeihaben – nur besitzen.",
+    "on_screen": "DABEIHABEN? NEIN.",
+    "score": 80
+   },
+   "title": "Ausweis immer dabeihaben? Das steht wirklich im Gesetz",
+   "caption_core": "§ 1 Personalausweisgesetz verlangt, einen gültigen Ausweis zu besitzen und auf Verlangen vorzulegen. Von Mitführen steht dort nichts. Ausnahme bei der Arbeit: In Branchen wie Bau oder Gastronomie müssen Beschäftigte ein Ausweispapier mitführen (§ 2a Schwarzarbeitsbekämpfungsgesetz).",
+   "hashtags": "#faktenfabrik #personalausweis #recht #alltag",
+   "script_de": [
+    "Du musst deinen Ausweis nicht dabeihaben – nur besitzen.",
+    "Muss er wirklich immer in der Tasche stecken?",
+    "Der Beleg steht im Personalausweisgesetz, Paragraf eins.",
+    "Dort steht: Ab sechzehn musst du einen gültigen Ausweis besitzen.",
+    "Und ihn vorlegen, wenn eine berechtigte Behörde es verlangt.",
+    "Vom ständigen Mitführen steht dort nichts.",
+    "Ein gültiger Reisepass erfüllt die Pflicht übrigens auch.",
+    "Aber Achtung: Wer ihn auf Verlangen nicht rechtzeitig vorlegt, riskiert ein Bußgeld.",
+    "Schick das jemandem, der dir das nicht glaubt.",
+    "Und für alle Zweifler noch einmal:"
+   ],
+   "word_count": 82,
+   "char_count": 545,
+   "est_duration_s": 31.8,
+   "test_window": null,
+   "visual_beats": [
+    {
+     "line": 1,
+     "anchor": "Du",
+     "action": "Ausweis in der Hosentasche, wandert in die Schublade"
+    },
+    {
+     "line": 2,
+     "anchor": "Muss",
+     "action": "Sprechblase „immer dabei?“"
+    },
+    {
+     "line": 3,
+     "anchor": "Der",
+     "action": "Beweis-Karte „PAuswG § 1“"
+    },
+    {
+     "line": 4,
+     "anchor": "Dort",
+     "action": "„besitzen“ gelb markiert"
+    },
+    {
+     "line": 5,
+     "anchor": "Und",
+     "action": "„vorlegen“ markiert, Behörden-Symbol"
+    },
+    {
+     "line": 6,
+     "anchor": "Vom",
+     "action": "Lupe sucht im Text, findet nichts, „0 Treffer“"
+    },
+    {
+     "line": 7,
+     "anchor": "Ein",
+     "action": "Reisepass neben Ausweis, Gleichheitszeichen"
+    },
+    {
+     "line": 8,
+     "anchor": "Aber",
+     "action": "Behörden-Symbol, Uhr, Stempel „§ 32“"
+    },
+    {
+     "line": 9,
+     "anchor": "Schick",
+     "action": "Handy mit Teilen-Pfeil"
+    },
+    {
+     "line": 10,
+     "anchor": "Und",
+     "action": "Beweis-Karte dreht sich, zurück zur Schublade"
+    }
+   ],
+   "cta": "teilen",
+   "template": "beispiele/episode_a_goldfisch.py",
+   "disclosure": {
+    "tiktok": "KI-generiert-Schalter an",
+    "youtube": "veränderte oder synthetische Inhalte: ja",
+    "instagram": "KI-Label an",
+    "caption_line": "Dieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code)."
+   },
+   "rights": {
+    "music_track": "Chill Wave",
+    "music_creator": "Kevin MacLeod (incompetech.com)",
+    "music_license": "CC BY 4.0",
+    "music_attribution": "Musik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "mix_version": "stil_a_v1 (studio.audio)",
+    "platform_scope": "TikTok, Instagram, YouTube (eigene Masterdatei)",
+    "sfx": "selbst erzeugt (pipeline.sfx_sounds)",
+    "third_party_assets": "keine"
+   },
+   "approval": {
+    "script": "offen",
+    "video": "offen"
+   },
+   "qa_flags": []
+  },
+  {
+   "experiment_id": "E1",
+   "video_id": "E1-T2-C",
+   "topic_block_id": "T2",
+   "format": "C",
+   "format_name": "Alltagsentscheidung",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "scheduled_at_local": "2026-12-09T17:30:00+01:00",
+   "claim": "Kartenführerscheine mit Ausstellungsjahr 2002 bis 2004 müssen bis 19.01.2027 umgetauscht sein; das Ausstellungsdatum steht in Feld 4a.",
+   "scope": "Vor 1953 Geborene: Frist 19.01.2033, unabhängig vom Ausstellungsjahr. Karten von 1999 bis 2001: Frist 19.01.2026 ist schon vorbei. Die Fahrerlaubnis selbst bleibt unverändert. Gebühr „rund 25 Euro“ und Verwarnungsgeld 10 Euro laut Bundesregierung. Feld 4b ist laut Anlage 8 FeV das Ablaufdatum; Karten ab 19.01.2013 gelten 15 Jahre. Nach Fristablauf verliert der alte Führerschein seine Gültigkeit (§ 24a Abs. 2 FeV). Stammt der alte Führerschein von einer anderen Behörde, ist eine Karteikartenabschrift nötig.",
+   "valid_from": "geltendes Recht; nächster Stichtag 19.01.2027",
+   "sources": [
+    {
+     "publisher": "Bundesamt für Justiz – Gesetze im Internet",
+     "titel": "Fahrerlaubnis-Verordnung, Anlage 8e (zu § 24a Abs. 2 Satz 1)",
+     "url": "https://www.gesetze-im-internet.de/fev_2010/anlage_8e.html",
+     "locator": "Tabelle II (Ausstellungsjahr) und Sternchen-Anmerkung",
+     "id": "S2",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "Bundesregierung",
+     "titel": "Diese Führerscheine müssen umgetauscht werden (FAQ, Stand 21.09.2026)",
+     "url": "https://www.bundesregierung.de/breg-de/aktuelles/faq-fuehrerschein-umtausch-1842574",
+     "locator": "Fristen, Feld 4a, Unterlagen (Ausweis, Foto, Führerschein, ggf. Karteikartenabschrift), rund 25 Euro, 10 Euro Verwarnungsgeld, keine Prüfung, früh Termin buchen, neue Karte 15 Jahre gültig",
+     "id": "S3",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "Bundesamt für Justiz – Gesetze im Internet",
+     "titel": "Fahrerlaubnis-Verordnung, Anlage 8 (Muster des Führerscheins)",
+     "url": "https://www.gesetze-im-internet.de/fev_2010/anlage_8.html",
+     "locator": "Felder 4a (Ausstellungsdatum), 4b (Datum des Ablaufs der Gültigkeit), 4c (Ausstellungsbehörde)",
+     "id": "S18",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "Bundesamt für Justiz – Gesetze im Internet",
+     "titel": "Fahrerlaubnis-Verordnung § 24a Gültigkeit von Führerscheinen",
+     "url": "https://www.gesetze-im-internet.de/fev_2010/__24a.html",
+     "locator": "Abs. 1 (ab 19.01.2013 ausgestellte Führerscheine: 15 Jahre), Abs. 2 (Umtausch nach Anlage 8e; nach Fristablauf verliert der Führerschein seine Gültigkeit)",
+     "id": "S19",
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "hook": {
+    "spoken": "Musst du deinen Führerschein jetzt tauschen? Ein Feld sagt es dir.",
+    "on_screen": "JETZT TAUSCHEN?",
+    "score": 88
+   },
+   "title": "Führerschein jetzt tauschen oder warten? Drei Regeln",
+   "caption_core": "Feld 4a zeigt das Ausstellungsjahr: 2002 bis 2004 bis 19.01.2027 tauschen, 2005 bis 2007 bis 19.01.2028. Mitbringen: Ausweis, biometrisches Foto, alter Führerschein; rund 25 Euro. Stammt der alte Führerschein von einer anderen Behörde, kommt eine Karteikartenabschrift dazu.",
+   "hashtags": "#faktenfabrik #führerschein #frist2027 #auto",
+   "script_de": [
+    "Musst du deinen Führerschein jetzt tauschen? Ein Feld sagt es dir.",
+    "Schau vorn auf Feld vier a: das Ausstellungsjahr.",
+    "Wenn dort zweitausendzwei bis zweitausendvier steht: jetzt handeln.",
+    "Deine Frist endet am neunzehnten Januar – buch früh einen Termin.",
+    "Wenn dort zweitausendfünf bis zweitausendsieben steht: Du hast Zeit bis Januar zweitausendachtundzwanzig.",
+    "Karte ab zweitausenddreizehn? Das Ablaufdatum steht in Feld vier b.",
+    "Mitbringen: Ausweis, biometrisches Foto, alter Führerschein.",
+    "Kosten: rund fünfundzwanzig Euro.",
+    "Speicher dir die drei Regeln.",
+    "Denn die Frage kommt wieder:"
+   ],
+   "word_count": 79,
+   "char_count": 569,
+   "est_duration_s": 30.7,
+   "test_window": null,
+   "visual_beats": [
+    {
+     "line": 1,
+     "anchor": "Musst",
+     "action": "Karte in der Mitte, Weiche „JETZT“ und „SPÄTER“"
+    },
+    {
+     "line": 2,
+     "anchor": "Schau",
+     "action": "Lupe auf 4a"
+    },
+    {
+     "line": 3,
+     "anchor": "Wenn",
+     "action": "Weg links leuchtet rot „2002–2004“"
+    },
+    {
+     "line": 4,
+     "anchor": "Deine",
+     "action": "Kalender 19.01., Termin-Symbol"
+    },
+    {
+     "line": 5,
+     "anchor": "Wenn",
+     "action": "Weg Mitte gelb „2005–2007: 2028“"
+    },
+    {
+     "line": 6,
+     "anchor": "Karte",
+     "action": "Weg rechts grün, Feld 4b leuchtet"
+    },
+    {
+     "line": 7,
+     "anchor": "Mitbringen:",
+     "action": "Checkliste, drei Haken nacheinander"
+    },
+    {
+     "line": 8,
+     "anchor": "Kosten:",
+     "action": "Preisschild 25 €"
+    },
+    {
+     "line": 9,
+     "anchor": "Speicher",
+     "action": "Lesezeichen klappt über die drei Wege"
+    },
+    {
+     "line": 10,
+     "anchor": "Denn",
+     "action": "Jahreszahlen 2027, 2028, 2029 laufen durch"
+    }
+   ],
+   "cta": "speichern",
+   "template": "beispiele/episode_a_gutschein.py",
+   "disclosure": {
+    "tiktok": "KI-generiert-Schalter an",
+    "youtube": "veränderte oder synthetische Inhalte: ja",
+    "instagram": "KI-Label an",
+    "caption_line": "Dieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code)."
+   },
+   "rights": {
+    "music_track": "Chill Wave",
+    "music_creator": "Kevin MacLeod (incompetech.com)",
+    "music_license": "CC BY 4.0",
+    "music_attribution": "Musik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "mix_version": "stil_a_v1 (studio.audio)",
+    "platform_scope": "TikTok, Instagram, YouTube (eigene Masterdatei)",
+    "sfx": "selbst erzeugt (pipeline.sfx_sounds)",
+    "third_party_assets": "keine"
+   },
+   "approval": {
+    "script": "offen",
+    "video": "offen"
+   },
+   "qa_flags": []
+  },
+  {
+   "experiment_id": "E1",
+   "video_id": "E1-T5-A",
+   "topic_block_id": "T5",
+   "format": "A",
+   "format_name": "Mitmach-Challenge",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "scheduled_at_local": "2026-12-09T20:00:00+01:00",
+   "claim": "Ladung darf nach hinten bis 1,50 m hinausragen (auf Strecken bis 100 km bis 3 m); ragt sie mehr als 1 m über die Rückstrahler hinaus, braucht sie eine hellrote Fahne von mindestens 30 x 30 cm.",
+   "scope": "Gemessen wird ab den Rückstrahlern. Statt der Fahne sind auch ein gleich großes Schild oder ein Zylinder erlaubt. Bei Dunkelheit zusätzlich rote Leuchte und Rückstrahler. Sichern muss man den Baum immer. Der Betrag 25 Euro steht in ADAC-Mitteilungen vom 09.12.2021 und vom 05.12.2025; der amtliche Bußgeldkatalog selbst wurde nicht geöffnet. „Dunkelheit“ steht für „wenn nötig (§ 17 Abs. 1 StVO)“.",
+   "valid_from": "geltendes Recht",
+   "sources": [
+    {
+     "publisher": "Bundesamt für Justiz – Gesetze im Internet",
+     "titel": "Straßenverkehrs-Ordnung § 22 Ladung",
+     "url": "https://www.gesetze-im-internet.de/stvo_2013/__22.html",
+     "locator": "Abs. 3 (nach vorn), Abs. 4 Satz 1, 3, 4 und 5 (nach hinten, Kennzeichnung)",
+     "id": "S16",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "ADAC Nordrhein (Pressemitteilung 05.12.2025)",
+     "titel": "So kommt der Weihnachtsbaum sicher nach Hause: ADAC Nordrhein gibt Tipps zum Transport",
+     "url": "https://presse.adac.de/regionalclubs/nordrhein-westfalen/weihnachtsbaum-sicher-nach-hause-adac-nordrhein-gibt-tipps-zum-transport.html",
+     "locator": "25 Euro bei fehlender Kennzeichnung des Überstands; 60 Euro und ein Punkt bei fehlender Ladungssicherung",
+     "id": "S21",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "ADAC Nordbayern (Pressemitteilung 09.12.2021)",
+     "titel": "Weihnachtsbaumtransport: So kommt die Tanne unfallfrei heim",
+     "url": "https://presse.adac.de/regionalclubs/nordbayern/weihnachtsbaumtransport-so-kommt-die-tanne-unfallfrei-heim.html",
+     "locator": "Bußgelder: 25 € fehlende Kennzeichnung, 35 € unzureichende Sicherung",
+     "id": "S17",
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "hook": {
+    "spoken": "Drei Tannenbäume im Auto: Erkennst du, welcher Geld kostet?",
+    "on_screen": "WELCHER KOSTET 25 €?",
+    "score": 95
+   },
+   "title": "Drei Tannenbäume im Auto: Welcher braucht eine Fahne?",
+   "caption_core": "Bis 1 Meter Überstand keine Fahne, darüber hellrote Fahne (30 x 30 cm), mehr als 1,50 m nur auf Strecken bis 100 km (§ 22 StVO).",
+   "hashtags": "#faktenfabrik #weihnachtsbaum #auto #stvo",
+   "script_de": [
+    "Drei Tannenbäume im Auto: Erkennst du, welcher Geld kostet?",
+    "Baum eins ragt achtzig Zentimeter raus. Baum zwei: ein Meter zwanzig.",
+    "Baum drei: ein Meter achtzig. Wer braucht eine Fahne?",
+    "Baum eins ist in Ordnung: Bis ein Meter geht es ohne Fahne.",
+    "Baum zwei braucht eine hellrote Fahne – sonst fünfundzwanzig Euro.",
+    "Baum drei geht nur auf Strecken bis hundert Kilometer – und nur mit Fahne.",
+    "Schreib in die Kommentare: Wie viele hattest du richtig?",
+    "Und bevor du deinen Baum holst:"
+   ],
+   "word_count": 78,
+   "char_count": 467,
+   "est_duration_s": 33.3,
+   "test_window": {
+    "after_line": 3,
+    "seconds": 3.0
+   },
+   "visual_beats": [
+    {
+     "line": 1,
+     "anchor": "Drei",
+     "action": "drei Autos untereinander, Bäume ragen verschieden weit raus"
+    },
+    {
+     "line": 2,
+     "anchor": "Baum",
+     "action": "Maßpfeile 0,80 m und 1,20 m erscheinen"
+    },
+    {
+     "line": 3,
+     "anchor": "Baum",
+     "action": "Maßpfeil 1,80 m, drei „?“, Countdown-Ring"
+    },
+    {
+     "line": 4,
+     "anchor": "Baum",
+     "action": "Auto 1 grüner Haken"
+    },
+    {
+     "line": 5,
+     "anchor": "Baum",
+     "action": "Auto 2: Fahne klappt auf, Zettel „25 €“"
+    },
+    {
+     "line": 6,
+     "anchor": "Baum",
+     "action": "Auto 3: Fahne und Streckenleiste „bis 100 km“"
+    },
+    {
+     "line": 7,
+     "anchor": "Schreib",
+     "action": "Ergebnis-Karten „0“, „1“, „2“, „3“"
+    },
+    {
+     "line": 8,
+     "anchor": "Und",
+     "action": "drei Autos fahren ab, zurück ins Startbild"
+    }
+   ],
+   "cta": "kommentar",
+   "template": "beispiele/episode_a_stroop.py",
+   "disclosure": {
+    "tiktok": "KI-generiert-Schalter an",
+    "youtube": "veränderte oder synthetische Inhalte: ja",
+    "instagram": "KI-Label an",
+    "caption_line": "Dieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code)."
+   },
+   "rights": {
+    "music_track": "Chill Wave",
+    "music_creator": "Kevin MacLeod (incompetech.com)",
+    "music_license": "CC BY 4.0",
+    "music_attribution": "Musik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "mix_version": "stil_a_v1 (studio.audio)",
+    "platform_scope": "TikTok, Instagram, YouTube (eigene Masterdatei)",
+    "sfx": "selbst erzeugt (pipeline.sfx_sounds)",
+    "third_party_assets": "keine"
+   },
+   "approval": {
+    "script": "offen",
+    "video": "offen"
+   },
+   "qa_flags": []
+  },
+  {
+   "experiment_id": "E1",
+   "video_id": "E1-T3-C",
+   "topic_block_id": "T3",
+   "format": "C",
+   "format_name": "Alltagsentscheidung",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "scheduled_at_local": "2026-12-10T11:30:00+01:00",
+   "claim": "Stufe 3 am Thermostat entspricht etwa 20 °C, eine Stufe macht ungefähr 4 Grad aus; voll aufdrehen heizt nicht schneller; jedes Grad weniger spart etwa 6 Prozent Heizenergie.",
+   "scope": "Die Stufenwerte sind Richtwerte und hängen vom Ventil ab. 6 Prozent ist eine Faustregel. Bei Abwesenheit nennt das Umweltbundesamt 15 °C für wenige Tage, die Verbraucherzentrale Hamburg rät bei längerer Abwesenheit, nicht unter 16 °C zu gehen. Die 6 Prozent und „voll aufdrehen heizt nicht schneller“ stehen bei der Verbraucherzentrale Hamburg; das Umweltbundesamt nennt keinen Prozentwert je Grad. Die Werte für Stufe 4 und 5 und „etwa ein Viertel“ sind aus „Stufe 3 ≈ 20 °C“ und „ca. 4 Grad je Stufe“ gerechnet.",
+   "valid_from": "Richtwerte, Stand November 2026",
+   "sources": [
+    {
+     "publisher": "Umweltbundesamt",
+     "titel": "Richtig heizen (zuletzt aktualisiert 04.11.2026)",
+     "url": "https://www.umweltbundesamt.de/themen/richtig-heizen",
+     "locator": "Wohnbereich möglichst nicht über 20 °C; mittlere Stufe (meist 3) etwa 20 °C; Ventil drosselt die Wärmezufuhr; Abwesenheit 18 °C (Stunden) und 15 °C (wenige Tage); zu wenig heizen erhöht die Schimmelgefahr. Kein Prozentwert je Grad.",
+     "id": "S4",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "Verbraucherzentrale Hamburg",
+     "titel": "Gas und Fernwärme: So senken Sie Ihre Heizkosten (Stand 06.11.2026)",
+     "url": "https://www.vzhh.de/print/pdf/node/988",
+     "locator": "Stufe 3 etwa 20 °C, je Stufe ca. 4 Grad; voll aufdrehen heizt nicht schneller; 1 Grad weniger etwa 6 Prozent; bei längerer Abwesenheit nicht kälter als 16 °C",
+     "id": "S5",
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "hook": {
+    "spoken": "Du fährst zwei Tage weg: Heizung aus? Besser nicht ganz.",
+    "on_screen": "AUS ODER RUNTER?",
+    "score": 95
+   },
+   "title": "Ein paar Tage weg: Heizung aus oder runter?",
+   "caption_core": "Umweltbundesamt: einige Stunden weg oder nachts etwa 18 Grad, wenige Tage weg etwa 15 Grad; zu wenig heizen erhöht die Schimmelgefahr. Die Verbraucherzentrale Hamburg rät bei längerer Abwesenheit, nicht unter 16 Grad zu gehen.",
+   "hashtags": "#faktenfabrik #heizen #heizkosten #thermostat",
+   "script_de": [
+    "Du fährst zwei Tage weg: Heizung aus? Besser nicht ganz.",
+    "Hier ist die Regel vom Umweltbundesamt.",
+    "Wenn du nur ein paar Stunden weg bist: runter auf achtzehn Grad.",
+    "Das liegt zwischen Stufe zwei und drei.",
+    "Wenn du ein paar Tage weg bist: runter auf etwa fünfzehn Grad.",
+    "Das ist knapp unter Stufe zwei.",
+    "Ganz aus ist keine gute Idee: In ausgekühlten Räumen droht Schimmel.",
+    "Und laut Verbraucherzentrale spart jedes Grad weniger rund sechs Prozent Heizenergie.",
+    "Speicher dir die zwei Zahlen: achtzehn und fünfzehn.",
+    "Und beim nächsten Kofferpacken gilt wieder:"
+   ],
+   "word_count": 89,
+   "char_count": 539,
+   "est_duration_s": 34.5,
+   "test_window": null,
+   "visual_beats": [
+    {
+     "line": 1,
+     "anchor": "Du",
+     "action": "Koffer an der Tür, Hand am Thermostat zögert"
+    },
+    {
+     "line": 2,
+     "anchor": "Hier",
+     "action": "Beweis-Karte „Umweltbundesamt“"
+    },
+    {
+     "line": 3,
+     "anchor": "Wenn",
+     "action": "Weiche links „Stunden: 18 °C“"
+    },
+    {
+     "line": 4,
+     "anchor": "Das",
+     "action": "Zeiger zwischen 2 und 3"
+    },
+    {
+     "line": 5,
+     "anchor": "Wenn",
+     "action": "Weiche rechts „Tage: 15 °C“"
+    },
+    {
+     "line": 6,
+     "anchor": "Das",
+     "action": "Zeiger knapp unter 2"
+    },
+    {
+     "line": 7,
+     "anchor": "Ganz",
+     "action": "Thermostat auf Stern, Wand bekommt graue Flecken"
+    },
+    {
+     "line": 8,
+     "anchor": "Und",
+     "action": "Zähler minus 6 % je Grad"
+    },
+    {
+     "line": 9,
+     "anchor": "Speicher",
+     "action": "Lesezeichen, „18“ und „15“ groß"
+    },
+    {
+     "line": 10,
+     "anchor": "Und",
+     "action": "Koffer klappt zu, zurück zur Tür"
+    }
+   ],
+   "cta": "speichern",
+   "template": "beispiele/episode_a_gutschein.py",
+   "disclosure": {
+    "tiktok": "KI-generiert-Schalter an",
+    "youtube": "veränderte oder synthetische Inhalte: ja",
+    "instagram": "KI-Label an",
+    "caption_line": "Dieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code)."
+   },
+   "rights": {
+    "music_track": "Chill Wave",
+    "music_creator": "Kevin MacLeod (incompetech.com)",
+    "music_license": "CC BY 4.0",
+    "music_attribution": "Musik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "mix_version": "stil_a_v1 (studio.audio)",
+    "platform_scope": "TikTok, Instagram, YouTube (eigene Masterdatei)",
+    "sfx": "selbst erzeugt (pipeline.sfx_sounds)",
+    "third_party_assets": "keine"
+   },
+   "approval": {
+    "script": "offen",
+    "video": "offen"
+   },
+   "qa_flags": []
+  },
+  {
+   "experiment_id": "E1",
+   "video_id": "E1-T6-A",
+   "topic_block_id": "T6",
+   "format": "A",
+   "format_name": "Mitmach-Challenge",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "scheduled_at_local": "2026-12-10T17:30:00+01:00",
+   "claim": "Niemand außer der ausgebenden Behörde ist verpflichtet, bei einer Zahlung mehr als 50 Münzen anzunehmen; die Bundesbank muss Münzen in unbegrenzter Zahl annehmen oder umtauschen.",
+   "scope": "Die Regel sagt nur etwas über mehr als 50 Münzen. Ob ein Laden Bargeld überhaupt annehmen muss, ist eine andere Frage. Die Bundesbank wechselt kleine Mengen sofort, größere gegen Quittung. Ob das Wechseln nichts kostet, steht auf den geöffneten Seiten nicht ausdrücklich: nicht behaupten.",
+   "valid_from": "geltendes EU-Recht (Verordnung (EG) Nr. 974/98, Art. 11) und Münzgesetz § 3",
+   "sources": [
+    {
+     "publisher": "Deutsche Bundesbank",
+     "titel": "Rechtliche Rahmenbedingungen des Münzwesens",
+     "url": "https://www.bundesbank.de/de/aufgaben/bargeld/euro-muenzen/rechtliche-rahmenbedingungen-des-muenzwesens-599848",
+     "locator": "Art. 11 VO (EG) Nr. 974/98 (50 Umlaufmünzen); § 3 Abs. 1 und 2 Münzgesetz",
+     "id": "S10",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "Deutsche Bundesbank",
+     "titel": "Dienstleistungsangebot für andere als Bargeldgeschäftspartner (Jedermann)",
+     "url": "https://www.bundesbank.de/de/aufgaben/bargeld/dienstleistungsangebot/fuer-andere-jedermann-",
+     "locator": "Umwechslung von Münzen in Banknoten „in kleinen Mengen“; größere Mengen gegen vorläufige Quittung; keine Angabe zu Gebühren",
+     "id": "S12",
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "hook": {
+    "spoken": "Zähl die Münzen in deinem Geldbeutel: Mehr als fünfzig?",
+    "on_screen": "ZÄHL NACH!",
+    "score": 95
+   },
+   "title": "Zähl dein Kleingeld: Wo liegt die Grenze an der Kasse?",
+   "caption_core": "Die Grenze liegt bei 50 Münzen pro Zahlung: Mehr muss niemand annehmen (Art. 11 Verordnung (EG) Nr. 974/98). Die Bundesbank nimmt Münzen in unbegrenzter Zahl.",
+   "hashtags": "#faktenfabrik #bargeld #kleingeld #geld",
+   "script_de": [
+    "Zähl die Münzen in deinem Geldbeutel: Mehr als fünfzig?",
+    "Dann rate: Bei wie vielen Münzen liegt die Grenze an der Kasse?",
+    "Zwanzig, fünfzig oder hundert?",
+    "Die Antwort: fünfzig.",
+    "Mehr Münzen muss bei einer Zahlung niemand annehmen.",
+    "Es zählt die Anzahl, nicht der Betrag – das regelt die EU.",
+    "Einundfünfzig Ein-Cent-Stücke darf die Kasse also ablehnen.",
+    "Der Rest? Die Bundesbank nimmt Münzen in jeder Menge.",
+    "Schreib in die Kommentare: Wie viele Münzen hast du gezählt?",
+    "Und falls du noch nicht gezählt hast:"
+   ],
+   "word_count": 82,
+   "char_count": 488,
+   "est_duration_s": 34.3,
+   "test_window": {
+    "after_line": 3,
+    "seconds": 2.5
+   },
+   "visual_beats": [
+    {
+     "line": 1,
+     "anchor": "Zähl",
+     "action": "Geldbeutel klappt auf, Münzen rollen heraus, Zähler"
+    },
+    {
+     "line": 2,
+     "anchor": "Dann",
+     "action": "Kasse, Schranke senkt sich, „?“"
+    },
+    {
+     "line": 3,
+     "anchor": "Zwanzig,",
+     "action": "drei Antwort-Karten, Countdown-Ring"
+    },
+    {
+     "line": 4,
+     "anchor": "Die",
+     "action": "Karte „50“ springt nach vorn, Blitz"
+    },
+    {
+     "line": 5,
+     "anchor": "Mehr",
+     "action": "Schranke fällt bei Münze 51"
+    },
+    {
+     "line": 6,
+     "anchor": "Es",
+     "action": "Beweis-Karte „VO (EG) 974/98, Art. 11“"
+    },
+    {
+     "line": 7,
+     "anchor": "Einundfünfzig",
+     "action": "51 Cent-Münzen, „0,51 €“, rotes Kreuz"
+    },
+    {
+     "line": 8,
+     "anchor": "Der",
+     "action": "Münzen fließen ins Gebäude-Symbol"
+    },
+    {
+     "line": 9,
+     "anchor": "Schreib",
+     "action": "Zähler mit „??“"
+    },
+    {
+     "line": 10,
+     "anchor": "Und",
+     "action": "Geldbeutel klappt wieder auf"
+    }
+   ],
+   "cta": "kommentar",
+   "template": "beispiele/episode_a_stroop.py",
+   "disclosure": {
+    "tiktok": "KI-generiert-Schalter an",
+    "youtube": "veränderte oder synthetische Inhalte: ja",
+    "instagram": "KI-Label an",
+    "caption_line": "Dieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code)."
+   },
+   "rights": {
+    "music_track": "Chill Wave",
+    "music_creator": "Kevin MacLeod (incompetech.com)",
+    "music_license": "CC BY 4.0",
+    "music_attribution": "Musik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "mix_version": "stil_a_v1 (studio.audio)",
+    "platform_scope": "TikTok, Instagram, YouTube (eigene Masterdatei)",
+    "sfx": "selbst erzeugt (pipeline.sfx_sounds)",
+    "third_party_assets": "keine"
+   },
+   "approval": {
+    "script": "offen",
+    "video": "offen"
+   },
+   "qa_flags": []
+  },
+  {
+   "experiment_id": "E1",
+   "video_id": "E1-T1-B",
+   "topic_block_id": "T1",
+   "format": "B",
+   "format_name": "Beweis",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "scheduled_at_local": "2026-12-10T20:00:00+01:00",
+   "claim": "Der Vermieter muss die Betriebskostenabrechnung spätestens zwölf Monate nach Ende des Abrechnungszeitraums mitteilen; danach ist eine Nachforderung ausgeschlossen, außer er hat die Verspätung nicht zu vertreten.",
+   "scope": "Nur Wohnraummiete mit Vorauszahlungen. Der Stichtag hängt vom eigenen Abrechnungszeitraum ab. Ausnahme: Vermieter hat die Verspätung nicht zu vertreten. „Guthaben bleibt“ ist eine Schlussfolgerung aus dem Wortlaut (ausgeschlossen ist nur die Nachforderung). Keine Einzelfallberatung.",
+   "valid_from": "geltendes Recht; für das Abrechnungsjahr 2025 (Kalenderjahr) endet die Frist am 31.12.2026",
+   "sources": [
+    {
+     "publisher": "Bundesamt für Justiz – Gesetze im Internet",
+     "titel": "BGB § 556 Vereinbarungen über Betriebskosten",
+     "url": "https://www.gesetze-im-internet.de/bgb/__556.html",
+     "locator": "Abs. 3 Satz 2, 3, 5 und 6",
+     "id": "S1",
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "hook": {
+    "spoken": "Kommt die Abrechnung nach Silvester, ist deine Nachzahlung weg.",
+    "on_screen": "FRIST: 31.12.",
+    "score": 85
+   },
+   "title": "Nachzahlung weg? Was nach Silvester im Mietrecht gilt",
+   "caption_core": "Zwölf Monate nach Ende des Abrechnungszeitraums ist Schluss: Danach kann der Vermieter keine Nachzahlung mehr verlangen, außer er hat die Verspätung nicht zu vertreten (§ 556 Abs. 3 BGB).",
+   "hashtags": "#faktenfabrik #nebenkosten #miete #mietrecht",
+   "script_de": [
+    "Kommt die Abrechnung nach Silvester, ist deine Nachzahlung weg.",
+    "Klingt zu schön? Schau ins Gesetz.",
+    "Paragraf fünfhundertsechsundfünfzig im Bürgerlichen Gesetzbuch, Absatz drei.",
+    "Dort steht: Der Vermieter hat zwölf Monate für die Abrechnung.",
+    "Gezählt wird ab dem Ende des Abrechnungszeitraums.",
+    "Endete der an Silvester zweitausendfünfundzwanzig, ist diesen Silvester Schluss.",
+    "Danach ist eine Nachforderung ausgeschlossen – ein Guthaben bleibt dir.",
+    "Ausnahme: Der Vermieter kann nichts für die Verspätung.",
+    "Schick das jemandem, der zur Miete wohnt.",
+    "Und merk dir für den Januar:"
+   ],
+   "word_count": 78,
+   "char_count": 560,
+   "est_duration_s": 30.3,
+   "test_window": null,
+   "visual_beats": [
+    {
+     "line": 1,
+     "anchor": "Kommt",
+     "action": "Brief mit Betrag, rote Linie „31.12.“, Betrag zerfällt"
+    },
+    {
+     "line": 2,
+     "anchor": "Klingt",
+     "action": "Beweis-Karte „BGB“ dreht sich ins Bild"
+    },
+    {
+     "line": 3,
+     "anchor": "Paragraf",
+     "action": "Kopfzeile „§ 556 Abs. 3 BGB“ wird getippt"
+    },
+    {
+     "line": 4,
+     "anchor": "Dort",
+     "action": "Satz 2 wird gelb markiert, Zähler 12"
+    },
+    {
+     "line": 5,
+     "anchor": "Gezählt",
+     "action": "Zeitleiste, Startpunkt „Ende Zeitraum“ blinkt"
+    },
+    {
+     "line": 6,
+     "anchor": "Endete",
+     "action": "Leiste 31.12.2025 bis 31.12.2026, Stempel"
+    },
+    {
+     "line": 7,
+     "anchor": "Danach",
+     "action": "Satz 3 markiert; rot durchgestrichen, grün bleibt"
+    },
+    {
+     "line": 8,
+     "anchor": "Ausnahme:",
+     "action": "kleine Karte „Ausnahme“ schiebt sich daneben"
+    },
+    {
+     "line": 9,
+     "anchor": "Schick",
+     "action": "Handy mit Teilen-Pfeil, Karte fliegt hinein"
+    },
+    {
+     "line": 10,
+     "anchor": "Und",
+     "action": "Kalender Januar, zurück zum Brief"
+    }
+   ],
+   "cta": "teilen",
+   "template": "beispiele/episode_a_goldfisch.py",
+   "disclosure": {
+    "tiktok": "KI-generiert-Schalter an",
+    "youtube": "veränderte oder synthetische Inhalte: ja",
+    "instagram": "KI-Label an",
+    "caption_line": "Dieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code)."
+   },
+   "rights": {
+    "music_track": "Chill Wave",
+    "music_creator": "Kevin MacLeod (incompetech.com)",
+    "music_license": "CC BY 4.0",
+    "music_attribution": "Musik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "mix_version": "stil_a_v1 (studio.audio)",
+    "platform_scope": "TikTok, Instagram, YouTube (eigene Masterdatei)",
+    "sfx": "selbst erzeugt (pipeline.sfx_sounds)",
+    "third_party_assets": "keine"
+   },
+   "approval": {
+    "script": "offen",
+    "video": "offen"
+   },
+   "qa_flags": []
+  },
+  {
+   "experiment_id": "E1",
+   "video_id": "E1-T7-A",
+   "topic_block_id": "T7",
+   "format": "A",
+   "format_name": "Mitmach-Challenge",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "scheduled_at_local": "2026-12-11T11:30:00+01:00",
+   "claim": "Deutsche müssen ab 16 einen gültigen Ausweis besitzen und ihn auf Verlangen einer berechtigten Behörde vorlegen; eine Pflicht, ihn bei sich zu tragen, steht nicht im Gesetz. Ein gültiger Reisepass erfüllt die Pflicht ebenfalls.",
+   "scope": "3.000 Euro ist der gesetzliche Höchstbetrag, nicht die übliche Höhe. In einzelnen Branchen (z. B. Bau, Gastronomie) müssen Beschäftigte bei der Arbeit ein Ausweispapier mitführen (§ 2a SchwarzArbG). Wer den Ausweis auf Verlangen nicht oder nicht rechtzeitig vorlegt, handelt ordnungswidrig (§ 32 Abs. 1 Nr. 2 PAuswG). Gilt für Deutsche ab 16.",
+   "valid_from": "geltendes Recht",
+   "sources": [
+    {
+     "publisher": "Bundesamt für Justiz – Gesetze im Internet",
+     "titel": "Personalausweisgesetz § 1 Ausweispflicht; Ausweisrecht",
+     "url": "https://www.gesetze-im-internet.de/pauswg/__1.html",
+     "locator": "Abs. 1 Satz 1 und 2, Abs. 2 Satz 3",
+     "id": "S14",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "Bundesamt für Justiz – Gesetze im Internet",
+     "titel": "Personalausweisgesetz § 32 Bußgeldvorschriften",
+     "url": "https://www.gesetze-im-internet.de/pauswg/__32.html",
+     "locator": "Abs. 1 Nr. 1 (kein Ausweis) und Nr. 2 (nicht oder nicht rechtzeitig vorgelegt), Abs. 3 (Höchstbetrag 3.000 €)",
+     "id": "S15",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "Bundesamt für Justiz – Gesetze im Internet",
+     "titel": "Schwarzarbeitsbekämpfungsgesetz § 2a Mitführungs- und Vorlagepflicht von Ausweispapieren",
+     "url": "https://www.gesetze-im-internet.de/schwarzarbg_2004/__2a.html",
+     "locator": "Abs. 1 (Branchenliste, Mitführen und Vorlage beim Zoll)",
+     "id": "S20",
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "hook": {
+    "spoken": "Wetten, du kennst das Ablaufdatum deines Ausweises nicht?",
+    "on_screen": "GÜLTIG BIS …?",
+    "score": 80
+   },
+   "title": "Wetten, du kennst das Ablaufdatum deines Ausweises nicht?",
+   "caption_core": "Ab 16 musst du einen gültigen Ausweis besitzen; ein gültiger Reisepass reicht auch (§ 1 Personalausweisgesetz). Der Höchstbetrag fürs Bußgeld liegt bei 3.000 Euro (§ 32).",
+   "hashtags": "#faktenfabrik #personalausweis #recht #alltag",
+   "script_de": [
+    "Wetten, du kennst das Ablaufdatum deines Ausweises nicht?",
+    "Sag es laut: Monat und Jahr.",
+    "Jetzt hol ihn raus: Feld gültig bis.",
+    "Richtig gelegen – oder daneben?",
+    "Ab sechzehn musst du einen gültigen Ausweis besitzen.",
+    "Abgelaufen und kein gültiger Reisepass? Das ist eine Ordnungswidrigkeit.",
+    "Die Obergrenze fürs Bußgeld: dreitausend Euro.",
+    "Läuft er bald ab? Dann kümmere dich rechtzeitig um einen neuen.",
+    "Schreib in die Kommentare: richtig geraten oder daneben?",
+    "Und frag gleich den Nächsten:"
+   ],
+   "word_count": 72,
+   "char_count": 471,
+   "est_duration_s": 31.0,
+   "test_window": {
+    "after_line": 3,
+    "seconds": 3.0
+   },
+   "visual_beats": [
+    {
+     "line": 1,
+     "anchor": "Wetten,",
+     "action": "Ausweis verdeckt, Feld „gültig bis“ als „??.??.????“"
+    },
+    {
+     "line": 2,
+     "anchor": "Sag",
+     "action": "Sprechblase mit leerem Datum"
+    },
+    {
+     "line": 3,
+     "anchor": "Jetzt",
+     "action": "Ausweis dreht sich um, Feld leuchtet, Countdown-Ring"
+    },
+    {
+     "line": 4,
+     "anchor": "Richtig",
+     "action": "zwei Ergebnis-Karten „RICHTIG“ und „DANEBEN“"
+    },
+    {
+     "line": 5,
+     "anchor": "Ab",
+     "action": "Beweis-Karte „PAuswG § 1“"
+    },
+    {
+     "line": 6,
+     "anchor": "Abgelaufen",
+     "action": "Datum rot, Stempel „§ 32“"
+    },
+    {
+     "line": 7,
+     "anchor": "Die",
+     "action": "Skala bis 3.000 €"
+    },
+    {
+     "line": 8,
+     "anchor": "Läuft",
+     "action": "Kalender, Antrags-Symbol vor dem Ablaufdatum"
+    },
+    {
+     "line": 9,
+     "anchor": "Schreib",
+     "action": "beide Ergebnis-Karten"
+    },
+    {
+     "line": 10,
+     "anchor": "Und",
+     "action": "Ausweis wird weitergereicht, zurück ins Startbild"
+    }
+   ],
+   "cta": "kommentar",
+   "template": "beispiele/episode_a_stroop.py",
+   "disclosure": {
+    "tiktok": "KI-generiert-Schalter an",
+    "youtube": "veränderte oder synthetische Inhalte: ja",
+    "instagram": "KI-Label an",
+    "caption_line": "Dieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code)."
+   },
+   "rights": {
+    "music_track": "Chill Wave",
+    "music_creator": "Kevin MacLeod (incompetech.com)",
+    "music_license": "CC BY 4.0",
+    "music_attribution": "Musik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "mix_version": "stil_a_v1 (studio.audio)",
+    "platform_scope": "TikTok, Instagram, YouTube (eigene Masterdatei)",
+    "sfx": "selbst erzeugt (pipeline.sfx_sounds)",
+    "third_party_assets": "keine"
+   },
+   "approval": {
+    "script": "offen",
+    "video": "offen"
+   },
+   "qa_flags": []
+  },
+  {
+   "experiment_id": "E1",
+   "video_id": "E1-T2-B",
+   "topic_block_id": "T2",
+   "format": "B",
+   "format_name": "Beweis",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "scheduled_at_local": "2026-12-11T17:30:00+01:00",
+   "claim": "Kartenführerscheine mit Ausstellungsjahr 2002 bis 2004 müssen bis 19.01.2027 umgetauscht sein; das Ausstellungsdatum steht in Feld 4a.",
+   "scope": "Vor 1953 Geborene: Frist 19.01.2033, unabhängig vom Ausstellungsjahr. Karten von 1999 bis 2001: Frist 19.01.2026 ist schon vorbei. Die Fahrerlaubnis selbst bleibt unverändert. Gebühr „rund 25 Euro“ und Verwarnungsgeld 10 Euro laut Bundesregierung. Feld 4b ist laut Anlage 8 FeV das Ablaufdatum; Karten ab 19.01.2013 gelten 15 Jahre. Nach Fristablauf verliert der alte Führerschein seine Gültigkeit (§ 24a Abs. 2 FeV). Stammt der alte Führerschein von einer anderen Behörde, ist eine Karteikartenabschrift nötig.",
+   "valid_from": "geltendes Recht; nächster Stichtag 19.01.2027",
+   "sources": [
+    {
+     "publisher": "Bundesamt für Justiz – Gesetze im Internet",
+     "titel": "Fahrerlaubnis-Verordnung, Anlage 8e (zu § 24a Abs. 2 Satz 1)",
+     "url": "https://www.gesetze-im-internet.de/fev_2010/anlage_8e.html",
+     "locator": "Tabelle II (Ausstellungsjahr) und Sternchen-Anmerkung",
+     "id": "S2",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "Bundesregierung",
+     "titel": "Diese Führerscheine müssen umgetauscht werden (FAQ, Stand 21.09.2026)",
+     "url": "https://www.bundesregierung.de/breg-de/aktuelles/faq-fuehrerschein-umtausch-1842574",
+     "locator": "Fristen, Feld 4a, Unterlagen (Ausweis, Foto, Führerschein, ggf. Karteikartenabschrift), rund 25 Euro, 10 Euro Verwarnungsgeld, keine Prüfung, früh Termin buchen, neue Karte 15 Jahre gültig",
+     "id": "S3",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "Bundesamt für Justiz – Gesetze im Internet",
+     "titel": "Fahrerlaubnis-Verordnung, Anlage 8 (Muster des Führerscheins)",
+     "url": "https://www.gesetze-im-internet.de/fev_2010/anlage_8.html",
+     "locator": "Felder 4a (Ausstellungsdatum), 4b (Datum des Ablaufs der Gültigkeit), 4c (Ausstellungsbehörde)",
+     "id": "S18",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "Bundesamt für Justiz – Gesetze im Internet",
+     "titel": "Fahrerlaubnis-Verordnung § 24a Gültigkeit von Führerscheinen",
+     "url": "https://www.gesetze-im-internet.de/fev_2010/__24a.html",
+     "locator": "Abs. 1 (ab 19.01.2013 ausgestellte Führerscheine: 15 Jahre), Abs. 2 (Umtausch nach Anlage 8e; nach Fristablauf verliert der Führerschein seine Gültigkeit)",
+     "id": "S19",
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "hook": {
+    "spoken": "Dein Führerschein gilt vielleicht nur bis zum neunzehnten Januar.",
+    "on_screen": "GÜLTIG BIS 19.01.?",
+    "score": 85
+   },
+   "title": "Läuft dein Führerschein am 19. Januar ab? Der Beleg",
+   "caption_core": "Fahrerlaubnis-Verordnung, Anlage 8e: Führerscheine mit Ausstellungsjahr 2002 bis 2004 sind bis 19.01.2027 umzutauschen. Die Fahrerlaubnis bleibt, nur das Dokument wird erneuert.",
+   "hashtags": "#faktenfabrik #führerschein #frist2027 #auto",
+   "script_de": [
+    "Dein Führerschein gilt vielleicht nur bis zum neunzehnten Januar.",
+    "Stimmt das wirklich? Der Beleg steht in der Fahrerlaubnis-Verordnung.",
+    "Anlage acht e listet alle Fristen nach Ausstellungsjahr.",
+    "Für Karten aus zweitausendzwei bis zweitausendvier steht dort: neunzehnter Januar.",
+    "Das Jahr findest du vorn in Feld vier a.",
+    "Wichtig: Getauscht wird nur das Dokument – deine Fahrerlaubnis bleibt.",
+    "Keine Prüfung, kein Test. Du brauchst Foto, Ausweis und rund fünfundzwanzig Euro.",
+    "Wer zu spät tauscht, riskiert zehn Euro Verwarnungsgeld.",
+    "Schick das deinen Eltern oder Großeltern.",
+    "Und frag sie gleich:"
+   ],
+   "word_count": 85,
+   "char_count": 580,
+   "est_duration_s": 33.0,
+   "test_window": null,
+   "visual_beats": [
+    {
+     "line": 1,
+     "anchor": "Dein",
+     "action": "Führerscheinkarte, darüber tickt das Datum 19.01."
+    },
+    {
+     "line": 2,
+     "anchor": "Stimmt",
+     "action": "Beweis-Karte „FeV“ fährt ein"
+    },
+    {
+     "line": 3,
+     "anchor": "Anlage",
+     "action": "Tabelle baut sich Zeile für Zeile auf"
+    },
+    {
+     "line": 4,
+     "anchor": "Für",
+     "action": "Zeile „2002 bis 2004 – 19. Januar 2027“ gelb markiert"
+    },
+    {
+     "line": 5,
+     "anchor": "Das",
+     "action": "Karte neben der Tabelle, Linie von 4a zur Zeile"
+    },
+    {
+     "line": 6,
+     "anchor": "Wichtig:",
+     "action": "Karte wird ersetzt, Symbol „Fahrerlaubnis“ bleibt stehen"
+    },
+    {
+     "line": 7,
+     "anchor": "Keine",
+     "action": "drei Symbole reihen sich: Foto, Ausweis, 25 €"
+    },
+    {
+     "line": 8,
+     "anchor": "Wer",
+     "action": "Zettel „10 €“"
+    },
+    {
+     "line": 9,
+     "anchor": "Schick",
+     "action": "Handy mit Teilen-Pfeil, zwei Kontakt-Kreise"
+    },
+    {
+     "line": 10,
+     "anchor": "Und",
+     "action": "Sprechblase, zurück zur Karte"
+    }
+   ],
+   "cta": "teilen",
+   "template": "beispiele/episode_a_goldfisch.py",
+   "disclosure": {
+    "tiktok": "KI-generiert-Schalter an",
+    "youtube": "veränderte oder synthetische Inhalte: ja",
+    "instagram": "KI-Label an",
+    "caption_line": "Dieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code)."
+   },
+   "rights": {
+    "music_track": "Chill Wave",
+    "music_creator": "Kevin MacLeod (incompetech.com)",
+    "music_license": "CC BY 4.0",
+    "music_attribution": "Musik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "mix_version": "stil_a_v1 (studio.audio)",
+    "platform_scope": "TikTok, Instagram, YouTube (eigene Masterdatei)",
+    "sfx": "selbst erzeugt (pipeline.sfx_sounds)",
+    "third_party_assets": "keine"
+   },
+   "approval": {
+    "script": "offen",
+    "video": "offen"
+   },
+   "qa_flags": []
+  },
+  {
+   "experiment_id": "E1",
+   "video_id": "E1-T4-C",
+   "topic_block_id": "T4",
+   "format": "C",
+   "format_name": "Alltagsentscheidung",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "scheduled_at_local": "2026-12-11T20:00:00+01:00",
+   "claim": "„Mindestens haltbar bis“ ist ein Qualitätsdatum, kein Wegwerfdatum. „Zu verbrauchen bis“ ist eine echte Grenze: Danach gilt das Lebensmittel als nicht sicher.",
+   "scope": "Das Mindesthaltbarkeitsdatum gilt nur ungeöffnet und bei richtiger Lagerung. Nach dem Verbrauchsdatum nicht mehr essen. Kein Gesundheitsrat für den Einzelfall.",
+   "valid_from": "geltendes EU-Recht (seit 13.12.2014)",
+   "sources": [
+    {
+     "publisher": "EU (Text über gesetze.legal geöffnet)",
+     "titel": "Verordnung (EU) Nr. 1169/2011, Artikel 24",
+     "url": "https://gesetze.legal/eu/vo_eu_2011_1169/24",
+     "locator": "Art. 24 Abs. 1 (Verbrauchsdatum, „gilt als nicht sicher“)",
+     "id": "S7",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "Verbraucherzentrale",
+     "titel": "Mindesthaltbarkeitsdatum (MHD) ist nicht gleich Verbrauchsdatum (Stand 01.12.2026)",
+     "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/mindesthaltbarkeitsdatum-mhd-ist-nicht-gleich-verbrauchsdatum-13452",
+     "locator": "Geruch, Geschmack, Nährwert bis zum MHD; Verkauf nach Ablauf erlaubt; Verbrauchsdatum bei Hackfleisch, frischem Fisch, vorgeschnittenen Salaten; Warnzeichen; MHD gilt nur ungeöffnet",
+     "id": "S8",
+     "checked_at": "2026-12-04"
+    },
+    {
+     "publisher": "Bundesministerium für Landwirtschaft, Ernährung und Heimat – Zu gut für die Tonne",
+     "titel": "Flyer „Tipps zum Mindesthaltbarkeitsdatum“ (Stand 11/2025)",
+     "url": "https://www.zugutfuerdietonne.de/fileadmin/zgfdt/inhalt/Service/Materialdatein/25_BMEL_0097_ZGFDT-2025_MHD-Flyer_105x210_barrierefrei_WEB_final.pdf",
+     "locator": "„Das MHD ist ein Qualitäts- und kein Wegwerfdatum“; Hersteller garantiert Geschmack, Geruch, Aussehen, Nährwert; nach Verbrauchsdatum nicht mehr verzehren",
+     "id": "S9",
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "hook": {
+    "spoken": "Essen oder weg? Zwei Wörter auf deiner Packung entscheiden.",
+    "on_screen": "ESSEN ODER WEG?",
+    "score": 95
+   },
+   "title": "Datum abgelaufen: essen oder wegwerfen? Die Regel",
+   "caption_core": "„Mindestens haltbar bis“ abgelaufen: prüfen (Schimmel, unangenehmer Geruch, säuerlicher Geschmack oder Prickeln auf der Zunge sind Warnzeichen). „Zu verbrauchen bis“ abgelaufen: nicht mehr essen.",
+   "hashtags": "#faktenfabrik #mhd #lebensmittel #küche",
+   "script_de": [
+    "Essen oder weg? Zwei Wörter auf deiner Packung entscheiden.",
+    "Die Lage: Das Datum war gestern.",
+    "Wenn dort mindestens haltbar bis steht: nicht wegwerfen.",
+    "Drei Schritte: anschauen, riechen, probieren.",
+    "Schimmel, unangenehmer Geruch oder Prickeln auf der Zunge: Dann weg.",
+    "Wenn dort zu verbrauchen bis steht: nicht mehr essen.",
+    "Das gilt für Hackfleisch, frischen Fisch und vorgeschnittenen Salat.",
+    "Laut EU-Verordnung gilt solche Ware nach dem Tag als nicht sicher.",
+    "Speicher dir die zwei Regeln: mindestens – prüfen, verbrauchen – weg.",
+    "Denn morgen stehst du wieder vor dem Kühlschrank:"
+   ],
+   "word_count": 85,
+   "char_count": 565,
+   "est_duration_s": 33.0,
+   "test_window": null,
+   "visual_beats": [
+    {
+     "line": 1,
+     "anchor": "Essen",
+     "action": "Joghurtbecher über dem Mülleimer, Hand stoppt"
+    },
+    {
+     "line": 2,
+     "anchor": "Die",
+     "action": "Etikett mit gestrigem Datum, Kalenderblatt"
+    },
+    {
+     "line": 3,
+     "anchor": "Wenn",
+     "action": "Weiche links grün"
+    },
+    {
+     "line": 4,
+     "anchor": "Drei",
+     "action": "Auge, Nase, Löffel"
+    },
+    {
+     "line": 5,
+     "anchor": "Schimmel,",
+     "action": "drei Warnzeichen, Tonne klappt auf"
+    },
+    {
+     "line": 6,
+     "anchor": "Wenn",
+     "action": "Weiche rechts rot"
+    },
+    {
+     "line": 7,
+     "anchor": "Das",
+     "action": "drei Schalen"
+    },
+    {
+     "line": 8,
+     "anchor": "Laut",
+     "action": "Beweis-Karte „Art. 24“"
+    },
+    {
+     "line": 9,
+     "anchor": "Speicher",
+     "action": "Lesezeichen über zwei Spalten"
+    },
+    {
+     "line": 10,
+     "anchor": "Denn",
+     "action": "Kühlschranktür, zurück zum Becher"
+    }
+   ],
+   "cta": "speichern",
+   "template": "beispiele/episode_a_gutschein.py",
+   "disclosure": {
+    "tiktok": "KI-generiert-Schalter an",
+    "youtube": "veränderte oder synthetische Inhalte: ja",
+    "instagram": "KI-Label an",
+    "caption_line": "Dieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code)."
+   },
+   "rights": {
+    "music_track": "Chill Wave",
+    "music_creator": "Kevin MacLeod (incompetech.com)",
+    "music_license": "CC BY 4.0",
+    "music_attribution": "Musik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "mix_version": "stil_a_v1 (studio.audio)",
+    "platform_scope": "TikTok, Instagram, YouTube (eigene Masterdatei)",
+    "sfx": "selbst erzeugt (pipeline.sfx_sounds)",
+    "third_party_assets": "keine"
+   },
+   "approval": {
+    "script": "offen",
+    "video": "offen"
+   },
+   "qa_flags": []
+  }
+ ]
+}
