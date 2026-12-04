@@ -68,7 +68,7 @@ und Chip, Musik „Chill Wave“, Töne, Freigabe. **Nur das Bild wird anders ge
 ## 4. Zeitbudget (Nachtlauf)
 
 - Bauen und Ansehen: höchstens 2 Stunden. Sieht eine Einstellung nach 2 Versuchen nicht gut aus: einfacher machen (weniger Teile, ruhigere Kamera).
-- Rendern: 60 fps, ca. 2 s pro Bild. Spätestens um 05:00 starten.
+- Rendern: 60 fps, ca. 2 s pro Bild. Spätestens um 05:00 starten (die Nachtläufe beginnen um 00:13, 00:43 und 01:13).
 - Ist das Video bis 07:00 nicht fertig: Freigabe-Eintrag mit `"status": "fehler"` und Grund, Meldung in #fehler (siehe Lauf-Auftrag).
 
 ## 5. Bausteine
