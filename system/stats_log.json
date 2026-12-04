@@ -1537,6 +1537,197 @@
      }
     }
    ]
+  },
+  {
+   "datum": "2026-12-04",
+   "stand": "21:05 Berlin (Tagesreview; Apify TikTok 15 Videos, Instagram 15 Reels, YouTube 10 Shorts + vidIQ user_channels; Gratisguthaben; 20:00-Slot jünger als 3 h)",
+   "kanaele": {
+    "tiktok": {
+     "follower": 31,
+     "herzen_gesamt": 647,
+     "videos": 54,
+     "aufrufe_letzte15": 16781,
+     "likes_letzte15": 173,
+     "kommentare_letzte15": 5,
+     "shares_letzte15": 38,
+     "quelle": "Apify clockworks/tiktok-profile-scraper",
+     "hinweis": "inkl. Huss-Video vom 20.11. mit 12.600 Aufrufen"
+    },
+    "youtube": {
+     "abonnenten": 66,
+     "aufrufe_gesamt": 48493,
+     "videos": 54,
+     "aufrufe_letzte10_shorts": 6531,
+     "likes_letzte10_shorts": 84,
+     "kommentare_letzte10_shorts": 4,
+     "quelle": "vidIQ user_channels + Apify grow_media"
+    },
+    "instagram": {
+     "aufrufe_letzte15": 5789,
+     "likes_letzte15": 44,
+     "kommentare_letzte15": 2,
+     "hinweis": "Follower nicht abrufbar (Reel-Scraper liefert sie nicht)",
+     "quelle": "Apify apify/instagram-reel-scraper"
+    }
+   },
+   "videos": [
+    {
+     "slot": "11:30",
+     "thema": "Kleingedruckt #9: Handwerker bar bezahlt? Dann sind deine 20 Prozent weg.",
+     "saeule": "A",
+     "hook_formel": "falsch",
+     "serie": "kleingedruckt",
+     "folge": 9,
+     "laenge": 35.4,
+     "format": "standard",
+     "look": "stil_a",
+     "stil": "v3",
+     "vorspann": false,
+     "tiktok": {
+      "id": "7715394237008776487",
+      "aufrufe": 187,
+      "likes": 3,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DghfrMxMNXB",
+      "aufrufe": 144,
+      "likes": 3,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "cRW3HJ3LNXw",
+      "aufrufe": 265,
+      "likes": 2,
+      "kommentare": 0
+     }
+    },
+    {
+     "slot": "17:30",
+     "thema": "Heizung auf 5 heizt nicht schneller – der Beweis",
+     "experiment_id": "E1",
+     "video_id": "E1-T3-B",
+     "experiment_format": "B",
+     "format": "standard",
+     "look": "stil_a",
+     "stil": "v3",
+     "vorspann": false,
+     "tiktok": {
+      "id": "7715487043173780769",
+      "aufrufe": 169,
+      "likes": 9,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgiI22VT3mq",
+      "aufrufe": 138,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "4fQgyUuyTXk",
+      "aufrufe": 359,
+      "likes": 4,
+      "kommentare": 1
+     }
+    },
+    {
+     "slot": "20:00",
+     "thema": "Tannenbaum auf dem Autodach/aus dem Kofferraum – Fahne ab 1 m Überstand",
+     "experiment_id": "E1",
+     "video_id": "E1-T5-C",
+     "experiment_format": "C",
+     "hinweis": "jünger als 3 h – nicht gewertet",
+     "format": "standard",
+     "look": "stil_a",
+     "stil": "v3",
+     "vorspann": false,
+     "tiktok": {
+      "id": "7715526065401154855",
+      "aufrufe": 66,
+      "likes": 1,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgiaKRMzKFA",
+      "aufrufe": 141,
+      "likes": 2,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "4UhVo-Egw1g",
+      "aufrufe": 1,
+      "likes": 0,
+      "kommentare": 0
+     }
+    },
+    {
+     "datum": "2026-12-03",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #8 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 685,
+      "likes": 23,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "aufrufe": 151,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "youtube": {
+      "aufrufe": 919,
+      "likes": 6,
+      "kommentare": 1
+     }
+    },
+    {
+     "datum": "2026-12-03",
+     "slot": "17:30",
+     "thema": "Mythos #8 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 623,
+      "likes": 9,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "aufrufe": 664,
+      "likes": 5,
+      "kommentare": 0
+     },
+     "youtube": {
+      "aufrufe": 1112,
+      "likes": 21,
+      "kommentare": 0
+     }
+    },
+    {
+     "datum": "2026-12-03",
+     "slot": "20:00",
+     "thema": "Test #7 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 651,
+      "likes": 6,
+      "kommentare": 1,
+      "shares": 2
+     },
+     "instagram": {
+      "aufrufe": 410,
+      "likes": 4,
+      "kommentare": 0
+     },
+     "youtube": {
+      "aufrufe": 935,
+      "likes": 15,
+      "kommentare": 2
+     }
+    }
+   ]
   }
  ]
 }
