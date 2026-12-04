@@ -69,6 +69,40 @@
     "laenge": 36.2
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "20:00",
+   "serie": "test",
+   "folge": 8,
+   "thema": "Mach den Test #8: Nachbild-Weihnachtsbaum – pinker (magenta) Baum mit gelbem Punkt ca. 10 s fixieren, dann auf eine weiße Fläche schauen: grünes Nachbild. Magenta reizt vor allem die Zapfen für Rot und Blau, die ermüden; auf Weiß antworten die Grün-Zapfen relativ stärker (Science Buddies; Gegenfarbentheorie nach Hering, Spektrum; Illusions Index Univ. Glasgow). Längeres Starren = deutlicheres Nachbild (Quellen empfehlen 30 s; im Video ca. 10 s)",
+   "titel": "Mach den Test #8: Wetten, du siehst in zehn Sekunden einen grünen Baum?",
+   "caption": "Mach den Test #8: Wetten, du siehst in zehn Sekunden einen grünen Baum?\nNachbild-Test zum Advent: 10 Sekunden auf den gelben Punkt im pinken Baum starren, dann aufs Weiß schauen. Die Zapfen für Rot und Blau ermüden – übrig bleibt Grün.\nQuellen: Spektrum Lexikon der Biologie (Gegenfarbentheorie), Science Buddies „Afterimages“, Illusions Index (Univ. Glasgow)\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n#faktenfabrik #machdentest #optischetäuschung #psychologie #wissen",
+   "quellen_antwort": "Quelle: Science Buddies – nach Magenta erscheint auf Weiß ein grünes Nachbild, weil die beanspruchten Zapfen ermüden https://www.sciencebuddies.org/stem-activities/afterimages-illusions · Gegenfarben nach Hering: https://www.spektrum.de/lexikon/biologie/gegenfarbentheorie/26922",
+   "laenge": 36.7,
+   "hook": "Wetten, du siehst in zehn Sekunden einen grünen Baum?",
+   "hook_punkte": 95,
+   "originalitaet": "geprüft: Nachbild/Gegenfarben nicht in themen_log; Nachbild-Illusionen (Flagge, Punkte) sind bekannte Klassiker im Netz – eigener Blickwinkel: eigener pinker Advents-Baum mit blauem Stern, Testrunde mit Ring-Zeitleiste in zwei Sprechpausen, Zapfen-Balken als Erklärung, eigener Hook",
+   "draft_id": "b41e4db9-1155-446c-b13c-9cb1201c22b1",
+   "ig_upload_id": "205d05f0-87d9-42c9-ad99-5df72cd3589d",
+   "video": "2026-12-04/2000_IG.mp4",
+   "vorschau": "2026-12-04/2000_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-04",
+    "slot": "20:00",
+    "thema": "Mach den Test #8: Nachbild-Weihnachtsbaum – pinker (magenta) Baum mit gelbem Punkt ca. 10 s fixieren, dann auf eine weiße Fläche schauen: grünes Nachbild. Magenta reizt vor allem die Zapfen für Rot und Blau, die ermüden; auf Weiß antworten die Grün-Zapfen relativ stärker (Science Buddies; Gegenfarbentheorie nach Hering, Spektrum; Illusions Index Univ. Glasgow). Längeres Starren = deutlicheres Nachbild (Quellen empfehlen 30 s; im Video ca. 10 s)",
+    "titel": "Mach den Test #8: Wetten, du siehst in zehn Sekunden einen grünen Baum?",
+    "format": "standard",
+    "look": "stil_a",
+    "stil": "v3",
+    "saeule": "B",
+    "serie": "test",
+    "folge": 8,
+    "vorspann": false,
+    "hook_formel": "wette",
+    "laenge": 36.7
+   },
+   "status": "bereit"
   }
  ]
 }
