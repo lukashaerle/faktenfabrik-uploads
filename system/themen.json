@@ -1,760 +1,761 @@
 {
- "woche": "2026-11-30 bis 2026-12-13",
- "hinweis": "Erstellt am 29.11.2026 vom Wochenauftrag (Sicherheitsnetz hatte keine Tage dieser Woche belegt). Drei Reihen laut WORKFLOW.md „SERIEN“: 11:30 Kleingedruckt (Säule A), 17:30 Mythos oder Fakt? (Säule C), 20:00 Mach den Test (Säule B). Dezember-Reihe „Das ändert sich 2027“: Porto (1.12.), Mindestlohn (2.12.), Tankrabatt + Bargeld (3.12.), Handwerkerbonus (4.12.), Handy-Akku (5.12.), Frist Steuererklärung 2022 (6.12.). Hooks per hookcheck.py (Gewinner ≥ 70), ohne gesprochenen Vorspann (Lukas 28.11.). Angaben mit „vor Skript prüfen“ im Lauf gegenchecken. Originalitäts-Check gegen themen_log.json und themen.json gemacht; Coca-Cola-Weihnachtsmann ist bei anderen Creatorn verbreitet → eigener Zahlen-Blickwinkel (1902). Keine Reserve-Themen verwendet (Dune-Kängururatte/Geminiden passen in die Woche danach). 02.12.2026: 7 Tage vom Sicherheitsnetz ergänzt (07.–13.12.; Vorrat war 4 Tage bis 06.12.). Reserve: Dune-Kängururatte (07.12.) und Geminiden (12.12., als Mythos „Sternschnuppe = fallender Stern“) verwendet. Quellen mit „vor Skript prüfen“ im Lauf gegenchecken.",
- "tage": [
-  {
-   "datum": "2026-11-30",
-   "11:30": {
-    "serie": "kleingedruckt",
-    "folge": 5,
-    "saeule": "A",
-    "thema": "Umtausch-Falle: Im Laden hast du kein Recht auf Umtausch",
-    "anlass": "Cyber Monday (30.11.) und Start der Geschenke-Käufe im Advent",
-    "titelidee": "Kleingedruckt #5: Online 14 Tage, im Laden null – die Umtausch-Falle",
-    "kernfakt": "Mangelfreie Ware im Laden muss der Händler nicht zurücknehmen – Umtausch ist dort reine Kulanz. Online gilt dagegen ein gesetzliches Widerrufsrecht von 14 Tagen ab Erhalt der Ware (§ 355 BGB). Trick: Umtausch beim Kauf auf den Kassenbon schreiben lassen, sonst entscheidet der Laden.",
-    "quellen": "Verbraucherzentrale https://www.verbraucherzentrale.de/kundenrechte/geschenke-umtauschen-das-sind-ihre-rechte-10498 ; VZ Hamburg https://www.vzhh.de/themen/einkauf-reise-freizeit/umtausch/umtausch-rueckgabe-welche-rechte-habe-ich ; Bundesregierung https://www.bundesregierung.de/breg-de/aktuelles/weihnachtsgeschenke-richtig-umtauschen-451220",
-    "hooks": [
-     "Im Laden hast du null Recht auf Umtausch.",
-     "Online 14 Tage zurück, im Laden – nichts.",
-     "Lass dir den Umtausch auf den Bon schreiben – sonst weg."
-    ],
-    "hook": "Im Laden hast du null Recht auf Umtausch.",
-    "bitte": "teilen: „Schick das jemandem, der gerade Geschenke kauft“",
-    "loop": "Also, bevor du im Laden bezahlst:",
-    "teilmoment": "Fast jeder glaubt an ein Umtauschrecht im Laden – das Video räumt das in 30 s ab",
-    "spannung": "Kontrast-Bild: Paket (14 Tage-Stempel) gegen Ladentüte (Stempel „KULANZ“); Auflösung mit dem Bon-Trick"
-   },
-   "17:30": {
-    "serie": "mythos",
-    "folge": 5,
-    "saeule": "C",
-    "thema": "Glühwein wärmt dich auf – Mythos oder Fakt?",
-    "anlass": "Weihnachtsmärkte haben geöffnet (seit Ende November), erste Frostnächte",
-    "titelidee": "Mythos oder Fakt? #5: Wärmt Glühwein wirklich?",
-    "kernfakt": "MYTHOS. Alkohol weitet die Blutgefäße in der Haut – das fühlt sich warm an. Dadurch gibt der Körper aber mehr Wärme nach außen ab, die Körperkerntemperatur sinkt. Das Warm-Gefühl täuscht also; bei großer Kälte erhöht Alkohol sogar das Risiko auszukühlen. Keine Trink-Ratschläge, nur Mechanismus.",
-    "quellen": "Pharmazeutische Zeitung (Wintermythen) https://www.pharmazeutische-zeitung.de/fuenf-wintermythen-im-faktencheck-160931/seite/2/ ; Pharmazeutische Zeitung (Kälte-Mythen) https://www.pharmazeutische-zeitung.de/kaelte-mythen-im-faktencheck-144723/seite/2/ ; Primärquelle zur Vasodilatation vor dem Skript ergänzen (z. B. Übersichtsarbeit Alkohol und Thermoregulation)",
-    "hooks": [
-     "Ein Glühwein, und dein Körper verliert mehr Wärme.",
-     "Zwei Glühwein wärmen dich auf. Mythos oder Fakt?",
-     "Du trinkst Glühwein gegen Kälte? Das machst du falsch."
-    ],
-    "hook": "Ein Glühwein, und dein Körper verliert mehr Wärme.",
-    "bitte": "kommentar: „Schreib, ob du das geglaubt hast – Mythos oder Fakt?“",
-    "loop": "Also: Mythos oder …",
-    "teilmoment": "Der Satz „Trink was, dann wird dir warm“ fällt auf jedem Weihnachtsmarkt – perfekt zum Weiterschicken",
-    "spannung": "Wärmebild-Idee: Haut wird „rot/warm“, Kern-Thermometer fällt; Stempel MYTHOS bei 40 %"
-   },
-   "20:00": {
-    "serie": "test",
-    "folge": 4,
-    "saeule": "B",
-    "thema": "Wichtel-Test: Wie oft zieht sich jemand selbst?",
-    "anlass": "Wichtel-Auslosungen in Büros, Klassen und Freundeskreisen Anfang Dezember",
-    "titelidee": "Mach den Test #4: Wie wahrscheinlich müsst ihr beim Wichteln neu losen?",
-    "kernfakt": "Bei einer zufälligen Wichtel-Auslosung mit 6 Leuten zieht in rund 63 % der Fälle mindestens einer seinen eigenen Namen (265 von 720 Reihenfolgen sind „sauber“ = 36,8 %). Ab etwa 6 Leuten bleibt der Wert fast konstant bei 1 − 1/e ≈ 63 % – egal ob 6 oder 600. (Mathematik der Permutationen ohne Fixpunkt, „Derangements“.)",
-    "quellen": "Wolfram MathWorld „Derangement“ https://mathworld.wolfram.com/Derangement.html ; OEIS A000166 https://oeis.org/A000166 (selbst nachrechnen, kein Creator-Video zum Wichtel-Dreh gefunden)",
-    "hooks": [
-     "Ihr seid 6 beim Wichteln? Du musst wahrscheinlich neu losen.",
-     "Wetten, beim Wichteln zieht sich gleich jemand selbst?",
-     "Schätz: Wie oft muss eure Wichtelrunde neu losen? 6 Leute."
-    ],
-    "hook": "Ihr seid 6 beim Wichteln? Du musst wahrscheinlich neu losen.",
-    "bitte": "kommentar: „Schreib deine Schätzung in die Kommentare – bevor die Auflösung kommt“",
-    "loop": "Also, noch mal ziehen:",
-    "teilmoment": "Jede Wichtelgruppe kennt das „Ich hab mich selbst!“ – jetzt mit Zahl",
-    "spannung": "Test im Bild: 6 Zettel, Timer 3-2-1 für die Schätzung (10 / 30 / 63 %), dann Auflösung mit Balken"
-   }
-  },
-  {
-   "datum": "2026-12-01",
-   "11:30": {
-    "serie": "kleingedruckt",
-    "folge": 6,
-    "saeule": "A",
-    "thema": "Das ändert sich 2027: Briefporto steigt auf 1,15 €",
-    "anlass": "Reihe „Das ändert sich 2027“ (Dezember); Deutsche Post erhöht zum 1.1.2027 – Weihnachtskarten-Zeit",
-    "titelidee": "Kleingedruckt #6: Ab Januar kostet dein Brief 20 Cent mehr",
-    "kernfakt": "Ab 1.1.2027: Standardbrief und Postkarte 1,15 € statt 0,95 € (+21 %), Kompaktbrief 1,25 € statt 1,10 € (Deutsche Post, vorbehaltlich Genehmigung der Bundesnetzagentur – vor dem Skript prüfen). Trick: Weihnachtskarten noch 2026 verschicken; alte 95-Cent-Marken bleiben gültig, dann mit 20-Cent-Ergänzungsmarke (vor Skript bei deutschepost.de/aenderungen2027 bestätigen).",
-    "quellen": "Deutsche Post/DHL Pressemitteilung 20.10.2026 https://group.dhl.com/de/presse/pressemitteilungen/2026/deutsche-post-ag-passt-briefporto-und-produkte-zum-ersten-januar-2027-an.html ; Bundesnetzagentur https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261012_Post.html ; Deutsche Post https://www.deutschepost.de/de/a/aenderungen2027.html",
-    "hooks": [
-     "Ab Januar kostet dein Brief zwanzig Cent mehr.",
-     "Diese Briefmarke ist ab 1. Januar zu wenig.",
-     "Kauf jetzt keine Briefmarken auf Vorrat, bevor du das weißt."
-    ],
-    "hook": "Ab Januar kostet dein Brief zwanzig Cent mehr.",
-    "bitte": "teilen: „Schick das jemandem, der noch Weihnachtskarten schreibt“",
-    "loop": "Und bevor du die Karten einwirfst:",
-    "teilmoment": "Weihnachtskarten-Zeit + Preissprung = nützlich für Eltern/Großeltern",
-    "spannung": "Briefmarke 0,95 „wächst“ zu 1,15; Ergänzungsmarke klebt sich daneben"
-   },
-   "17:30": {
-    "serie": "mythos",
-    "folge": 6,
-    "saeule": "C",
-    "thema": "Gekipptes Fenster lüftet besser als Stoßlüften – Mythos oder Fakt?",
-    "anlass": "Heizsaison, kalte Dezembertage – Lüften und Heizkosten sind Thema",
-    "titelidee": "Mythos oder Fakt? #6: Fenster kippen statt Stoßlüften?",
-    "kernfakt": "MYTHOS. Ein dauerhaft gekipptes Fenster tauscht nur wenig Luft aus, kühlt aber Wände und Fensterlaibung aus – das kostet Heizenergie und fördert Schimmel. Besser: mehrmals täglich 5–10 Minuten Stoß- oder Querlüften mit abgedrehter Heizung. co2online nennt bis zu rund 200 € Mehrkosten pro Jahr für ein ständig gekipptes Fenster (Zahl vor Skript prüfen).",
-    "quellen": "Verbraucherzentrale „Heizen und Lüften“ https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizen-und-lueften-so-gehts-richtig-10426 ; co2online https://www.co2online.de/energie-sparen/heizenergie-sparen/lueften-lueftungsanlagen-fenster/fenster-und-lueftungstechnik-ratgeber",
-    "hooks": [
-     "Du lüftest im Winter falsch, wenn du kippst.",
-     "Gekippt lüftet besser als 5 Minuten auf. Mythos oder Fakt?",
-     "Dein Fenster ist 1 Stunde gekippt? Du heizt die Straße mit."
-    ],
-    "hook": "Du lüftest im Winter falsch, wenn du kippst.",
-    "bitte": "kommentar: „Team Kippen oder Team Stoßlüften? Schreib’s in die Kommentare“",
-    "loop": "Also: Kippen oder …",
-    "teilmoment": "Klassischer WG-/Familienstreit ums Fenster – jeder hat eine Meinung",
-    "spannung": "Split-Screen: Kippfenster (kalte Wand, Schimmel-Fleck) vs. weit offen 5 min (Luft komplett getauscht); Stempel MYTHOS"
-   },
-   "20:00": {
-    "serie": "test",
-    "folge": 5,
-    "saeule": "B",
-    "thema": "Adventskalender-Test: Punkte, die gar nicht da sind (Hermann-Gitter)",
-    "anlass": "1. Dezember – erstes Türchen",
-    "titelidee": "Mach den Test #5: Zähl die Punkte in diesem Adventskalender",
-    "kernfakt": "Im Hermann-Gitter (schwarze Felder, weiße Linien) erscheinen an den Kreuzungen graue Flecken – aber nie an der Kreuzung, auf die du direkt schaust. Erklärung: In der Netzhaut-Mitte (Fovea) sind die rezeptiven Felder kleiner; klassisch über laterale Hemmung erklärt, neuere Forschung sieht auch Verarbeitung im Gehirn. Als Adventskalender mit 24 Türchen gestaltet.",
-    "quellen": "Michael Bach, Uni-Augenklinik Freiburg „Hermann Grid“ https://michaelbach.de/ot/lum-herGrid/ ; Schiller & Carvajal, Trends in Cognitive Sciences 2015 (Hermann-Gitter neu erklärt) – vor Skript Primärquelle öffnen",
-    "hooks": [
-     "Wetten, du siehst in 5 Sekunden Punkte, die fehlen?",
-     "Zähl die grauen Punkte im Kalender – du schaffst es nie.",
-     "Schau 5 Sekunden auf Türchen 1, dann zähl."
-    ],
-    "hook": "Wetten, du siehst in 5 Sekunden Punkte, die fehlen?",
-    "bitte": "kommentar: „Schreib, wie viele Punkte du gezählt hast“",
-    "loop": "Also, noch mal zählen:",
-    "teilmoment": "Mitmach-Täuschung zum 1. Advent-Türchen – Leute schicken sie sich zum Ausprobieren",
-    "spannung": "Gitter füllt den Bildschirm, Timer 5 s; Auflösung: Zoom zeigt, dass alle Kreuzungen weiß sind"
-   }
-  },
-  {
-   "datum": "2026-12-02",
-   "11:30": {
-    "serie": "kleingedruckt",
-    "folge": 7,
-    "saeule": "A",
-    "thema": "Das ändert sich 2027: Mindestlohn 14,60 € – prüf deine Januar-Abrechnung",
-    "anlass": "Reihe „Das ändert sich 2027“; Mindestlohn steigt am 1.1.2027",
-    "titelidee": "Kleingedruckt #7: Ab Januar musst du mindestens 14,60 € bekommen",
-    "kernfakt": "Ab 1.1.2027 steigt der gesetzliche Mindestlohn von 13,90 € auf 14,60 € brutto pro Stunde; die Minijob-Grenze steigt mit, von 603 € auf 633 € im Monat. Falle: Viele Abrechnungen im Januar laufen mit dem alten Stundenlohn weiter. Trick: Januar-Abrechnung nehmen, Brutto ÷ Stunden rechnen – unter 14,60 € = nachfordern. Minijobber: gleiche Stunden, mehr Lohn – oder bei 633 € weniger Stunden.",
-    "quellen": "Verbraucherzentrale NRW „Das ändert sich 2027“ https://www.verbraucherzentrale.nrw/aenderungen2027 ; Bundesregierung / Mindestlohnkommission (Beschluss 2025) – vor Skript Primärquelle verlinken",
-    "hooks": [
-     "Ab Januar musst du mindestens 14,60 Euro bekommen.",
-     "Dein Stundenlohn unter 14,60 Euro? Ab Januar verboten.",
-     "Rechne im Januar deinen Lohn nach – sonst fehlt Geld."
-    ],
-    "hook": "Ab Januar musst du mindestens 14,60 Euro bekommen.",
-    "bitte": "teilen: „Schick das jemandem mit Minijob oder Nebenjob“",
-    "loop": "Also nimm im Januar deine Abrechnung und:",
-    "teilmoment": "Betrifft Azubis, Studis, Minijobber – genau die Zielgruppe 16–35",
-    "spannung": "Rechen-Animation Brutto ÷ Stunden; Preisschild 13,90 springt auf 14,60"
-   },
-   "17:30": {
-    "serie": "mythos",
-    "folge": 7,
-    "saeule": "C",
-    "thema": "Coca-Cola hat den roten Weihnachtsmann erfunden – Mythos oder Fakt?",
-    "anlass": "Advent, Weihnachtswerbung startet überall",
-    "titelidee": "Mythos oder Fakt? #7: Ist der Weihnachtsmann nur wegen Cola rot?",
-    "kernfakt": "MYTHOS. Rote Weihnachtsmänner gab es schon Jahrzehnte vorher – z. B. auf Titelbildern des US-Magazins Puck (1902) und in Zeichnungen von Thomas Nast (19. Jh.). Coca-Cola ließ ihn ab 1931 von Haddon Sundblom malen und machte genau dieses Bild weltweit berühmt. Eigener Blickwinkel: Zahl „29 Jahre vor der Werbung“ statt allgemeiner Mythos-Erklärung (das Thema ist bei anderen Creatorn verbreitet – Hook und Aufbau eigenständig halten). Keine Logos.",
-    "quellen": "Coca-Cola FAQ (Konzern selbst: nicht erfunden) https://www.coca-cola.com/ch/de/about-us/faq/hat-coca-cola-den-weihnachtsmann-erfunden ; t-online Faktencheck https://www.t-online.de/leben/familie/id_51631640/hat-coca-cola-den-weihnachtsmann-erfunden-.html ; Library of Congress (Puck-Cover 1902) – vor Skript Digitalisat suchen",
-    "hooks": [
-     "Der Weihnachtsmann ist erst seit 1931 rot. Mythos oder Fakt?",
-     "Du glaubst, Cola machte ihn rot? Falsch – schon 1902.",
-     "Wetten, du weißt nicht, seit wann der Weihnachtsmann rot ist?"
-    ],
-    "hook": "Du glaubst, Cola machte ihn rot? Falsch – schon 1902.",
-    "bitte": "kommentar: „Hättest du’s gewusst? Schreib Mythos oder Fakt“",
-    "loop": "Also: Mythos oder …",
-    "teilmoment": "Klassiker-Streit am Familientisch, Zahlen zum Mitreden",
-    "spannung": "Zeitstrahl 1860 – 1902 – 1931 mit rotem Mantel; Stempel MYTHOS"
-   },
-   "20:00": {
-    "serie": "test",
-    "folge": 6,
-    "saeule": "B",
-    "thema": "Glühwein-Pfand-Rechentest",
-    "anlass": "Weihnachtsmarkt-Saison: Glühwein mit Tassenpfand",
-    "titelidee": "Mach den Test #6: Rechnest du das Glühwein-Pfand richtig?",
-    "kernfakt": "Aufgabe (eigene Weihnachtsmarkt-Version des Cognitive Reflection Test): Glühwein und Tassenpfand kosten zusammen 6 €. Der Glühwein kostet 5 € mehr als das Pfand. Wie hoch ist das Pfand? Bauchgefühl: 1 € – richtig: 50 Cent (5,50 + 0,50 = 6). In Fredericks Original (Schläger und Ball) lag selbst an Elite-Unis ein großer Teil falsch. Preise sind erkennbares Rechenbeispiel, kein echter Marktpreis.",
-    "quellen": "Frederick, „Cognitive Reflection and Decision Making“, Journal of Economic Perspectives 19(4), 2005 https://www.aeaweb.org/articles?id=10.1257/089533005775196732",
-    "hooks": [
-     "Wetten, du rechnest das Glühwein-Pfand falsch?",
-     "Rechne mit: Glühwein plus Tasse kostet 6 Euro.",
-     "Nur wenige rechnen dieses Pfand in 5 Sekunden richtig."
-    ],
-    "hook": "Wetten, du rechnest das Glühwein-Pfand falsch?",
-    "bitte": "kommentar: „Schreib dein Ergebnis in die Kommentare – ehrlich!“",
-    "loop": "Also, noch mal von vorn:",
-    "teilmoment": "Rätsel zum Weiterschicken an Freunde vor dem Weihnachtsmarkt-Besuch",
-    "spannung": "Aufgabe groß auf der Tafel, Timer 5 s, dann „1 €?“ durchgestrichen → 50 ct"
-   }
-  },
-  {
-   "datum": "2026-12-03",
-   "11:30": {
-    "serie": "kleingedruckt",
-    "folge": 8,
-    "saeule": "A",
-    "thema": "Das ändert sich 2027: Tankrabatt endet an Silvester",
-    "anlass": "Reihe „Das ändert sich 2027“; Tankrabatt läuft am 31.12.2026 aus, Verlängerung laut Wirtschaftsministerium ausgeschlossen",
-    "titelidee": "Kleingedruckt #8: Ab 1. Januar fehlen dir 17 Cent pro Liter",
-    "kernfakt": "Seit 1.10.2026 ist die Energiesteuer auf Benzin und Diesel um 14 Cent pro Liter gesenkt, mit Mehrwertsteuer rund 17 Cent. Der Rabatt endet am 31.12.2026. Ob die Preise an der Säule um genau 17 Cent steigen, hängt vom Markt ab – Hook nur „Rabatt weg“, keinen fixen Preis versprechen. Trick: im Dezember Preise per App vergleichen und eher abends tanken (ADAC). Geplanter „Spritpreisdeckel“ ist nur Entwurf (vor Skript Stand prüfen).",
-    "quellen": "Bundesregierung FAQ Tankrabatt https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/entlastung-spritpreise-2453192 ; inside-digital https://www.inside-digital.de/news/spritpreise-so-teuer-werden-diesel-und-benzin-ab-januar-2027 ; ADAC Tank-Tipps https://www.adac.de",
-    "hooks": [
-     "Ab 1. Januar fehlen dir 17 Cent pro Liter.",
-     "Dein Tankrabatt ist an Silvester weg – 17 Cent.",
-     "Dein Tankrabatt von 17 Cent endet in 4 Wochen."
-    ],
-    "hook": "Dein Tankrabatt von 17 Cent endet in 4 Wochen.",
-    "bitte": "teilen: „Schick das jemandem, der viel Auto fährt“",
-    "loop": "Also, bevor das Jahr endet:",
-    "teilmoment": "Pendler, Fahranfänger, Familien – jeder mit Auto betroffen",
-    "spannung": "Zapfsäule mit Rabatt-Aufkleber, der an Silvester abfällt; Kalenderblatt 31.12."
-   },
-   "17:30": {
-    "serie": "mythos",
-    "folge": 8,
-    "saeule": "C",
-    "thema": "Ab 2027 wird Bargeld auf 10.000 € begrenzt – Mythos oder Fakt?",
-    "anlass": "Reihe „Das ändert sich 2027“; EU-Bargeldobergrenze gilt ab 10.7.2027, viele Falschmeldungen „Bargeld wird abgeschafft“",
-    "titelidee": "Mythos oder Fakt? #8: Wird dein Bargeld 2027 begrenzt?",
-    "kernfakt": "HALB WAHR. Ab 10.7.2027 gilt EU-weit: Barzahlungen über 10.000 € bei Händlern und Unternehmen sind verboten; bei bestimmten Händlern Identitätsprüfung schon ab 3.000 €. Zwischen Privatpersonen gilt die Grenze nicht, Bargeld wird nicht abgeschafft, Sparen zu Hause bleibt erlaubt. Ohne Politik-Wertung.",
-    "quellen": "Verbraucherzentrale NRW „Das ändert sich 2027“ https://www.verbraucherzentrale.nrw/aenderungen2027 ; EU-Geldwäscheverordnung (EU) 2024/1624, Art. 80 https://eur-lex.europa.eu/eli/reg/2024/1624/oj",
-    "hooks": [
-     "Ab Juli 2027 darfst du nur 10.000 Euro bar zahlen.",
-     "Bargeld wird 2027 abgeschafft? Das ist nur halb wahr.",
-     "Ab 2027 ist dein Bargeld begrenzt. Mythos oder Fakt?"
-    ],
-    "hook": "Ab Juli 2027 darfst du nur 10.000 Euro bar zahlen.",
-    "bitte": "kommentar: „Schreib: Hättest du auf Mythos oder Fakt getippt?“",
-    "loop": "Also: Mythos oder …",
-    "teilmoment": "Räumt mit WhatsApp-Gerüchten auf – Leute schicken es an Eltern",
-    "spannung": "Geldbündel 10.000 € an der Ladenkasse (Stopp) vs. Privatverkauf (erlaubt); Stempel HALB WAHR"
-   },
-   "20:00": {
-    "serie": "test",
-    "folge": 7,
-    "saeule": "B",
-    "thema": "Plätzchen-Gedächtnistest: Dein Gehirn erfindet ein Wort",
-    "anlass": "Advent – Plätzchen-Backzeit",
-    "titelidee": "Mach den Test #7: Merk dir diese 10 Wörter",
-    "kernfakt": "Liste: Mehl, Zucker, Butter, Teig, Ofen, Zimt, Ausstecher, Backblech, Vanille, Streusel. Frage danach: Kam „Plätzchen“ vor? Viele sagen ja – obwohl es fehlte. Deese-Roediger-McDermott-Effekt: Das Gehirn speichert das Thema mit und „erinnert“ das passende Wort; in Roediger & McDermotts Versuchen wurde das nie gezeigte Wort ähnlich oft wiedererkannt wie echte Wörter.",
-    "quellen": "Roediger & McDermott, Journal of Experimental Psychology: Learning, Memory, and Cognition 21(4), 1995 https://doi.org/10.1037/0278-7393.21.4.803",
-    "hooks": [
-     "Wetten, du erinnerst dich gleich an ein Wort, das nie kam?",
-     "Merk dir 10 Wörter – dein Gedächtnis lügt dich an.",
-     "Lies diese 10 Wörter, eins davon erfindest du."
-    ],
-    "hook": "Merk dir 10 Wörter – dein Gedächtnis lügt dich an.",
-    "bitte": "kommentar: „Schreib, ob du ‚Plätzchen‘ gesehen hast – ehrlich!“",
-    "loop": "Also, noch mal lesen:",
-    "teilmoment": "Funktioniert bei fast jedem – man will es sofort an Freunden testen",
-    "spannung": "Wörter erscheinen nacheinander je 1 s auf der Test-Tafel, dann Frage mit Timer, Auflösung: Liste ohne „Plätzchen“"
-   }
-  },
-  {
-   "datum": "2026-12-04",
-   "11:30": {
-    "serie": "kleingedruckt",
-    "folge": 9,
-    "saeule": "A",
-    "thema": "Das ändert sich 2027: Steuerbonus für Handwerker sinkt – auch Mieter betroffen",
-    "anlass": "Reihe „Das ändert sich 2027“; Handwerkerbonus sinkt ab 1.1.2027, Nebenkostenabrechnungen kommen",
-    "titelidee": "Kleingedruckt #9: In deiner Nebenkostenabrechnung steckt Steuergeld",
-    "kernfakt": "Handwerkerleistungen: Bisher 20 % der Arbeitskosten von der Steuer abziehbar, höchstens 1.200 € im Jahr; ab 2027 nur noch 15 %, höchstens 900 € (laut VZ NRW – Gesetzesstand vor Skript prüfen). Auch Mieter können Anteile aus der Nebenkostenabrechnung angeben (z. B. Hausmeister, Treppenhausreinigung, Wartung – § 35a EStG). Trick: Handwerkerrechnung per Überweisung noch 2026 zahlen; Nebenkostenabrechnung in die Steuererklärung.",
-    "quellen": "Verbraucherzentrale NRW „Das ändert sich 2027“ https://www.verbraucherzentrale.nrw/aenderungen2027 ; § 35a EStG https://www.gesetze-im-internet.de/estg/__35a.html ; Verbraucherzentrale zu haushaltsnahen Dienstleistungen (vor Skript verlinken)",
-    "hooks": [
-     "Ab Januar gibt’s für Handwerker nur noch 15 Prozent.",
-     "In deiner Nebenkostenabrechnung stecken Euro fürs Finanzamt.",
-     "Zahl den Handwerker vor Silvester, sonst sparst du weniger."
-    ],
-    "hook": "Zahl den Handwerker vor Silvester, sonst sparst du weniger.",
-    "bitte": "speichern: „Speicher dir das für deine Steuererklärung“",
-    "loop": "Also, bevor die Rechnung liegen bleibt:",
-    "teilmoment": "Mieter wissen meist nicht, dass sie Nebenkosten absetzen können",
-    "spannung": "Rechnung mit Stempel 20 % → 15 %; Nebenkostenabrechnung mit Lupe auf „Hausmeister“"
-   },
-   "17:30": {
-    "experiment": {
-     "id": "E1",
-     "video_id": "E1-T3-B",
-     "format": "B",
-     "format_name": "Beweis",
-     "datei": "system/experiment/E1/videos.json",
-     "chip": "beweis"
+  "woche": "2026-11-30 bis 2026-12-13",
+  "hinweis": "Erstellt am 29.11.2026 vom Wochenauftrag (Sicherheitsnetz hatte keine Tage dieser Woche belegt). Drei Reihen laut WORKFLOW.md „SERIEN“: 11:30 Kleingedruckt (Säule A), 17:30 Mythos oder Fakt? (Säule C), 20:00 Mach den Test (Säule B). Dezember-Reihe „Das ändert sich 2027“: Porto (1.12.), Mindestlohn (2.12.), Tankrabatt + Bargeld (3.12.), Handwerkerbonus (4.12.), Handy-Akku (5.12.), Frist Steuererklärung 2022 (6.12.). Hooks per hookcheck.py (Gewinner ≥ 70), ohne gesprochenen Vorspann (Lukas 28.11.). Angaben mit „vor Skript prüfen“ im Lauf gegenchecken. Originalitäts-Check gegen themen_log.json und themen.json gemacht; Coca-Cola-Weihnachtsmann ist bei anderen Creatorn verbreitet → eigener Zahlen-Blickwinkel (1902). Keine Reserve-Themen verwendet (Dune-Kängururatte/Geminiden passen in die Woche danach). 02.12.2026: 7 Tage vom Sicherheitsnetz ergänzt (07.–13.12.; Vorrat war 4 Tage bis 06.12.). Reserve: Dune-Kängururatte (07.12.) und Geminiden (12.12., als Mythos „Sternschnuppe = fallender Stern“) verwendet. Quellen mit „vor Skript prüfen“ im Lauf gegenchecken.",
+  "tage": [
+    {
+      "datum": "2026-11-30",
+      "11:30": {
+        "serie": "kleingedruckt",
+        "folge": 5,
+        "saeule": "A",
+        "thema": "Umtausch-Falle: Im Laden hast du kein Recht auf Umtausch",
+        "anlass": "Cyber Monday (30.11.) und Start der Geschenke-Käufe im Advent",
+        "titelidee": "Kleingedruckt #5: Online 14 Tage, im Laden null – die Umtausch-Falle",
+        "kernfakt": "Mangelfreie Ware im Laden muss der Händler nicht zurücknehmen – Umtausch ist dort reine Kulanz. Online gilt dagegen ein gesetzliches Widerrufsrecht von 14 Tagen ab Erhalt der Ware (§ 355 BGB). Trick: Umtausch beim Kauf auf den Kassenbon schreiben lassen, sonst entscheidet der Laden.",
+        "quellen": "Verbraucherzentrale https://www.verbraucherzentrale.de/kundenrechte/geschenke-umtauschen-das-sind-ihre-rechte-10498 ; VZ Hamburg https://www.vzhh.de/themen/einkauf-reise-freizeit/umtausch/umtausch-rueckgabe-welche-rechte-habe-ich ; Bundesregierung https://www.bundesregierung.de/breg-de/aktuelles/weihnachtsgeschenke-richtig-umtauschen-451220",
+        "hooks": [
+          "Im Laden hast du null Recht auf Umtausch.",
+          "Online 14 Tage zurück, im Laden – nichts.",
+          "Lass dir den Umtausch auf den Bon schreiben – sonst weg."
+        ],
+        "hook": "Im Laden hast du null Recht auf Umtausch.",
+        "bitte": "teilen: „Schick das jemandem, der gerade Geschenke kauft“",
+        "loop": "Also, bevor du im Laden bezahlst:",
+        "teilmoment": "Fast jeder glaubt an ein Umtauschrecht im Laden – das Video räumt das in 30 s ab",
+        "spannung": "Kontrast-Bild: Paket (14 Tage-Stempel) gegen Ladentüte (Stempel „KULANZ“); Auflösung mit dem Bon-Trick"
+      },
+      "17:30": {
+        "serie": "mythos",
+        "folge": 5,
+        "saeule": "C",
+        "thema": "Glühwein wärmt dich auf – Mythos oder Fakt?",
+        "anlass": "Weihnachtsmärkte haben geöffnet (seit Ende November), erste Frostnächte",
+        "titelidee": "Mythos oder Fakt? #5: Wärmt Glühwein wirklich?",
+        "kernfakt": "MYTHOS. Alkohol weitet die Blutgefäße in der Haut – das fühlt sich warm an. Dadurch gibt der Körper aber mehr Wärme nach außen ab, die Körperkerntemperatur sinkt. Das Warm-Gefühl täuscht also; bei großer Kälte erhöht Alkohol sogar das Risiko auszukühlen. Keine Trink-Ratschläge, nur Mechanismus.",
+        "quellen": "Pharmazeutische Zeitung (Wintermythen) https://www.pharmazeutische-zeitung.de/fuenf-wintermythen-im-faktencheck-160931/seite/2/ ; Pharmazeutische Zeitung (Kälte-Mythen) https://www.pharmazeutische-zeitung.de/kaelte-mythen-im-faktencheck-144723/seite/2/ ; Primärquelle zur Vasodilatation vor dem Skript ergänzen (z. B. Übersichtsarbeit Alkohol und Thermoregulation)",
+        "hooks": [
+          "Ein Glühwein, und dein Körper verliert mehr Wärme.",
+          "Zwei Glühwein wärmen dich auf. Mythos oder Fakt?",
+          "Du trinkst Glühwein gegen Kälte? Das machst du falsch."
+        ],
+        "hook": "Ein Glühwein, und dein Körper verliert mehr Wärme.",
+        "bitte": "kommentar: „Schreib, ob du das geglaubt hast – Mythos oder Fakt?“",
+        "loop": "Also: Mythos oder …",
+        "teilmoment": "Der Satz „Trink was, dann wird dir warm“ fällt auf jedem Weihnachtsmarkt – perfekt zum Weiterschicken",
+        "spannung": "Wärmebild-Idee: Haut wird „rot/warm“, Kern-Thermometer fällt; Stempel MYTHOS bei 40 %"
+      },
+      "20:00": {
+        "serie": "test",
+        "folge": 4,
+        "saeule": "B",
+        "thema": "Wichtel-Test: Wie oft zieht sich jemand selbst?",
+        "anlass": "Wichtel-Auslosungen in Büros, Klassen und Freundeskreisen Anfang Dezember",
+        "titelidee": "Mach den Test #4: Wie wahrscheinlich müsst ihr beim Wichteln neu losen?",
+        "kernfakt": "Bei einer zufälligen Wichtel-Auslosung mit 6 Leuten zieht in rund 63 % der Fälle mindestens einer seinen eigenen Namen (265 von 720 Reihenfolgen sind „sauber“ = 36,8 %). Ab etwa 6 Leuten bleibt der Wert fast konstant bei 1 − 1/e ≈ 63 % – egal ob 6 oder 600. (Mathematik der Permutationen ohne Fixpunkt, „Derangements“.)",
+        "quellen": "Wolfram MathWorld „Derangement“ https://mathworld.wolfram.com/Derangement.html ; OEIS A000166 https://oeis.org/A000166 (selbst nachrechnen, kein Creator-Video zum Wichtel-Dreh gefunden)",
+        "hooks": [
+          "Ihr seid 6 beim Wichteln? Du musst wahrscheinlich neu losen.",
+          "Wetten, beim Wichteln zieht sich gleich jemand selbst?",
+          "Schätz: Wie oft muss eure Wichtelrunde neu losen? 6 Leute."
+        ],
+        "hook": "Ihr seid 6 beim Wichteln? Du musst wahrscheinlich neu losen.",
+        "bitte": "kommentar: „Schreib deine Schätzung in die Kommentare – bevor die Auflösung kommt“",
+        "loop": "Also, noch mal ziehen:",
+        "teilmoment": "Jede Wichtelgruppe kennt das „Ich hab mich selbst!“ – jetzt mit Zahl",
+        "spannung": "Test im Bild: 6 Zettel, Timer 3-2-1 für die Schätzung (10 / 30 / 63 %), dann Auflösung mit Balken"
+      }
     },
-    "serie": "beweis",
-    "thema": "Heizung auf 5 heizt nicht schneller – der Beweis",
-    "hook": "Stufe fünf heizt nicht schneller – sie kostet dich nur mehr.",
-    "titelidee": "Heizung auf 5 heizt nicht schneller – der Beweis",
-    "zentrale": true
-   },
-   "20:00": {
-    "experiment": {
-     "id": "E1",
-     "video_id": "E1-T5-C",
-     "format": "C",
-     "format_name": "Alltagsentscheidung",
-     "datei": "system/experiment/E1/videos.json",
-     "chip": "wenn–dann"
+    {
+      "datum": "2026-12-01",
+      "11:30": {
+        "serie": "kleingedruckt",
+        "folge": 6,
+        "saeule": "A",
+        "thema": "Das ändert sich 2027: Briefporto steigt auf 1,15 €",
+        "anlass": "Reihe „Das ändert sich 2027“ (Dezember); Deutsche Post erhöht zum 1.1.2027 – Weihnachtskarten-Zeit",
+        "titelidee": "Kleingedruckt #6: Ab Januar kostet dein Brief 20 Cent mehr",
+        "kernfakt": "Ab 1.1.2027: Standardbrief und Postkarte 1,15 € statt 0,95 € (+21 %), Kompaktbrief 1,25 € statt 1,10 € (Deutsche Post, vorbehaltlich Genehmigung der Bundesnetzagentur – vor dem Skript prüfen). Trick: Weihnachtskarten noch 2026 verschicken; alte 95-Cent-Marken bleiben gültig, dann mit 20-Cent-Ergänzungsmarke (vor Skript bei deutschepost.de/aenderungen2027 bestätigen).",
+        "quellen": "Deutsche Post/DHL Pressemitteilung 20.10.2026 https://group.dhl.com/de/presse/pressemitteilungen/2026/deutsche-post-ag-passt-briefporto-und-produkte-zum-ersten-januar-2027-an.html ; Bundesnetzagentur https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261012_Post.html ; Deutsche Post https://www.deutschepost.de/de/a/aenderungen2027.html",
+        "hooks": [
+          "Ab Januar kostet dein Brief zwanzig Cent mehr.",
+          "Diese Briefmarke ist ab 1. Januar zu wenig.",
+          "Kauf jetzt keine Briefmarken auf Vorrat, bevor du das weißt."
+        ],
+        "hook": "Ab Januar kostet dein Brief zwanzig Cent mehr.",
+        "bitte": "teilen: „Schick das jemandem, der noch Weihnachtskarten schreibt“",
+        "loop": "Und bevor du die Karten einwirfst:",
+        "teilmoment": "Weihnachtskarten-Zeit + Preissprung = nützlich für Eltern/Großeltern",
+        "spannung": "Briefmarke 0,95 „wächst“ zu 1,15; Ergänzungsmarke klebt sich daneben"
+      },
+      "17:30": {
+        "serie": "mythos",
+        "folge": 6,
+        "saeule": "C",
+        "thema": "Gekipptes Fenster lüftet besser als Stoßlüften – Mythos oder Fakt?",
+        "anlass": "Heizsaison, kalte Dezembertage – Lüften und Heizkosten sind Thema",
+        "titelidee": "Mythos oder Fakt? #6: Fenster kippen statt Stoßlüften?",
+        "kernfakt": "MYTHOS. Ein dauerhaft gekipptes Fenster tauscht nur wenig Luft aus, kühlt aber Wände und Fensterlaibung aus – das kostet Heizenergie und fördert Schimmel. Besser: mehrmals täglich 5–10 Minuten Stoß- oder Querlüften mit abgedrehter Heizung. co2online nennt bis zu rund 200 € Mehrkosten pro Jahr für ein ständig gekipptes Fenster (Zahl vor Skript prüfen).",
+        "quellen": "Verbraucherzentrale „Heizen und Lüften“ https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizen-und-lueften-so-gehts-richtig-10426 ; co2online https://www.co2online.de/energie-sparen/heizenergie-sparen/lueften-lueftungsanlagen-fenster/fenster-und-lueftungstechnik-ratgeber",
+        "hooks": [
+          "Du lüftest im Winter falsch, wenn du kippst.",
+          "Gekippt lüftet besser als 5 Minuten auf. Mythos oder Fakt?",
+          "Dein Fenster ist 1 Stunde gekippt? Du heizt die Straße mit."
+        ],
+        "hook": "Du lüftest im Winter falsch, wenn du kippst.",
+        "bitte": "kommentar: „Team Kippen oder Team Stoßlüften? Schreib’s in die Kommentare“",
+        "loop": "Also: Kippen oder …",
+        "teilmoment": "Klassischer WG-/Familienstreit ums Fenster – jeder hat eine Meinung",
+        "spannung": "Split-Screen: Kippfenster (kalte Wand, Schimmel-Fleck) vs. weit offen 5 min (Luft komplett getauscht); Stempel MYTHOS"
+      },
+      "20:00": {
+        "serie": "test",
+        "folge": 5,
+        "saeule": "B",
+        "thema": "Adventskalender-Test: Punkte, die gar nicht da sind (Hermann-Gitter)",
+        "anlass": "1. Dezember – erstes Türchen",
+        "titelidee": "Mach den Test #5: Zähl die Punkte in diesem Adventskalender",
+        "kernfakt": "Im Hermann-Gitter (schwarze Felder, weiße Linien) erscheinen an den Kreuzungen graue Flecken – aber nie an der Kreuzung, auf die du direkt schaust. Erklärung: In der Netzhaut-Mitte (Fovea) sind die rezeptiven Felder kleiner; klassisch über laterale Hemmung erklärt, neuere Forschung sieht auch Verarbeitung im Gehirn. Als Adventskalender mit 24 Türchen gestaltet.",
+        "quellen": "Michael Bach, Uni-Augenklinik Freiburg „Hermann Grid“ https://michaelbach.de/ot/lum-herGrid/ ; Schiller & Carvajal, Trends in Cognitive Sciences 2015 (Hermann-Gitter neu erklärt) – vor Skript Primärquelle öffnen",
+        "hooks": [
+          "Wetten, du siehst in 5 Sekunden Punkte, die fehlen?",
+          "Zähl die grauen Punkte im Kalender – du schaffst es nie.",
+          "Schau 5 Sekunden auf Türchen 1, dann zähl."
+        ],
+        "hook": "Wetten, du siehst in 5 Sekunden Punkte, die fehlen?",
+        "bitte": "kommentar: „Schreib, wie viele Punkte du gezählt hast“",
+        "loop": "Also, noch mal zählen:",
+        "teilmoment": "Mitmach-Täuschung zum 1. Advent-Türchen – Leute schicken sie sich zum Ausprobieren",
+        "spannung": "Gitter füllt den Bildschirm, Timer 5 s; Auflösung: Zoom zeigt, dass alle Kreuzungen weiß sind"
+      }
     },
-    "serie": "wenn–dann",
-    "thema": "Tannenbaum ragt aus dem Auto: Fahne ja oder nein?",
-    "hook": "Dein Baum ragt über einen Meter raus? Ohne Fahne zahlst du.",
-    "titelidee": "Tannenbaum ragt aus dem Auto: Fahne ja oder nein?",
-    "zentrale": true
-   }
-  },
-  {
-   "datum": "2026-12-05",
-   "11:30": {
-    "experiment": {
-     "id": "E1",
-     "video_id": "E1-T4-B",
-     "format": "B",
-     "format_name": "Beweis",
-     "datei": "system/experiment/E1/videos.json",
-     "chip": "beweis"
+    {
+      "datum": "2026-12-02",
+      "11:30": {
+        "serie": "kleingedruckt",
+        "folge": 7,
+        "saeule": "A",
+        "thema": "Das ändert sich 2027: Mindestlohn 14,60 € – prüf deine Januar-Abrechnung",
+        "anlass": "Reihe „Das ändert sich 2027“; Mindestlohn steigt am 1.1.2027",
+        "titelidee": "Kleingedruckt #7: Ab Januar musst du mindestens 14,60 € bekommen",
+        "kernfakt": "Ab 1.1.2027 steigt der gesetzliche Mindestlohn von 13,90 € auf 14,60 € brutto pro Stunde; die Minijob-Grenze steigt mit, von 603 € auf 633 € im Monat. Falle: Viele Abrechnungen im Januar laufen mit dem alten Stundenlohn weiter. Trick: Januar-Abrechnung nehmen, Brutto ÷ Stunden rechnen – unter 14,60 € = nachfordern. Minijobber: gleiche Stunden, mehr Lohn – oder bei 633 € weniger Stunden.",
+        "quellen": "Verbraucherzentrale NRW „Das ändert sich 2027“ https://www.verbraucherzentrale.nrw/aenderungen2027 ; Bundesregierung / Mindestlohnkommission (Beschluss 2025) – vor Skript Primärquelle verlinken",
+        "hooks": [
+          "Ab Januar musst du mindestens 14,60 Euro bekommen.",
+          "Dein Stundenlohn unter 14,60 Euro? Ab Januar verboten.",
+          "Rechne im Januar deinen Lohn nach – sonst fehlt Geld."
+        ],
+        "hook": "Ab Januar musst du mindestens 14,60 Euro bekommen.",
+        "bitte": "teilen: „Schick das jemandem mit Minijob oder Nebenjob“",
+        "loop": "Also nimm im Januar deine Abrechnung und:",
+        "teilmoment": "Betrifft Azubis, Studis, Minijobber – genau die Zielgruppe 16–35",
+        "spannung": "Rechen-Animation Brutto ÷ Stunden; Preisschild 13,90 springt auf 14,60"
+      },
+      "17:30": {
+        "serie": "mythos",
+        "folge": 7,
+        "saeule": "C",
+        "thema": "Coca-Cola hat den roten Weihnachtsmann erfunden – Mythos oder Fakt?",
+        "anlass": "Advent, Weihnachtswerbung startet überall",
+        "titelidee": "Mythos oder Fakt? #7: Ist der Weihnachtsmann nur wegen Cola rot?",
+        "kernfakt": "MYTHOS. Rote Weihnachtsmänner gab es schon Jahrzehnte vorher – z. B. auf Titelbildern des US-Magazins Puck (1902) und in Zeichnungen von Thomas Nast (19. Jh.). Coca-Cola ließ ihn ab 1931 von Haddon Sundblom malen und machte genau dieses Bild weltweit berühmt. Eigener Blickwinkel: Zahl „29 Jahre vor der Werbung“ statt allgemeiner Mythos-Erklärung (das Thema ist bei anderen Creatorn verbreitet – Hook und Aufbau eigenständig halten). Keine Logos.",
+        "quellen": "Coca-Cola FAQ (Konzern selbst: nicht erfunden) https://www.coca-cola.com/ch/de/about-us/faq/hat-coca-cola-den-weihnachtsmann-erfunden ; t-online Faktencheck https://www.t-online.de/leben/familie/id_51631640/hat-coca-cola-den-weihnachtsmann-erfunden-.html ; Library of Congress (Puck-Cover 1902) – vor Skript Digitalisat suchen",
+        "hooks": [
+          "Der Weihnachtsmann ist erst seit 1931 rot. Mythos oder Fakt?",
+          "Du glaubst, Cola machte ihn rot? Falsch – schon 1902.",
+          "Wetten, du weißt nicht, seit wann der Weihnachtsmann rot ist?"
+        ],
+        "hook": "Du glaubst, Cola machte ihn rot? Falsch – schon 1902.",
+        "bitte": "kommentar: „Hättest du’s gewusst? Schreib Mythos oder Fakt“",
+        "loop": "Also: Mythos oder …",
+        "teilmoment": "Klassiker-Streit am Familientisch, Zahlen zum Mitreden",
+        "spannung": "Zeitstrahl 1860 – 1902 – 1931 mit rotem Mantel; Stempel MYTHOS"
+      },
+      "20:00": {
+        "serie": "test",
+        "folge": 6,
+        "saeule": "B",
+        "thema": "Glühwein-Pfand-Rechentest",
+        "anlass": "Weihnachtsmarkt-Saison: Glühwein mit Tassenpfand",
+        "titelidee": "Mach den Test #6: Rechnest du das Glühwein-Pfand richtig?",
+        "kernfakt": "Aufgabe (eigene Weihnachtsmarkt-Version des Cognitive Reflection Test): Glühwein und Tassenpfand kosten zusammen 6 €. Der Glühwein kostet 5 € mehr als das Pfand. Wie hoch ist das Pfand? Bauchgefühl: 1 € – richtig: 50 Cent (5,50 + 0,50 = 6). In Fredericks Original (Schläger und Ball) lag selbst an Elite-Unis ein großer Teil falsch. Preise sind erkennbares Rechenbeispiel, kein echter Marktpreis.",
+        "quellen": "Frederick, „Cognitive Reflection and Decision Making“, Journal of Economic Perspectives 19(4), 2005 https://www.aeaweb.org/articles?id=10.1257/089533005775196732",
+        "hooks": [
+          "Wetten, du rechnest das Glühwein-Pfand falsch?",
+          "Rechne mit: Glühwein plus Tasse kostet 6 Euro.",
+          "Nur wenige rechnen dieses Pfand in 5 Sekunden richtig."
+        ],
+        "hook": "Wetten, du rechnest das Glühwein-Pfand falsch?",
+        "bitte": "kommentar: „Schreib dein Ergebnis in die Kommentare – ehrlich!“",
+        "loop": "Also, noch mal von vorn:",
+        "teilmoment": "Rätsel zum Weiterschicken an Freunde vor dem Weihnachtsmarkt-Besuch",
+        "spannung": "Aufgabe groß auf der Tafel, Timer 5 s, dann „1 €?“ durchgestrichen → 50 ct"
+      }
     },
-    "serie": "beweis",
-    "thema": "Abgelaufen? Nur ein Datum heißt wirklich wegwerfen",
-    "hook": "Nur ein Datum auf deinem Essen heißt wirklich: wegwerfen.",
-    "titelidee": "Abgelaufen? Nur ein Datum heißt wirklich wegwerfen"
-   },
-   "17:30": {
-    "experiment": {
-     "id": "E1",
-     "video_id": "E1-T6-C",
-     "format": "C",
-     "format_name": "Alltagsentscheidung",
-     "datei": "system/experiment/E1/videos.json",
-     "chip": "wenn–dann"
+    {
+      "datum": "2026-12-03",
+      "11:30": {
+        "serie": "kleingedruckt",
+        "folge": 8,
+        "saeule": "A",
+        "thema": "Das ändert sich 2027: Tankrabatt endet an Silvester",
+        "anlass": "Reihe „Das ändert sich 2027“; Tankrabatt läuft am 31.12.2026 aus, Verlängerung laut Wirtschaftsministerium ausgeschlossen",
+        "titelidee": "Kleingedruckt #8: Ab 1. Januar fehlen dir 17 Cent pro Liter",
+        "kernfakt": "Seit 1.10.2026 ist die Energiesteuer auf Benzin und Diesel um 14 Cent pro Liter gesenkt, mit Mehrwertsteuer rund 17 Cent. Der Rabatt endet am 31.12.2026. Ob die Preise an der Säule um genau 17 Cent steigen, hängt vom Markt ab – Hook nur „Rabatt weg“, keinen fixen Preis versprechen. Trick: im Dezember Preise per App vergleichen und eher abends tanken (ADAC). Geplanter „Spritpreisdeckel“ ist nur Entwurf (vor Skript Stand prüfen).",
+        "quellen": "Bundesregierung FAQ Tankrabatt https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/entlastung-spritpreise-2453192 ; inside-digital https://www.inside-digital.de/news/spritpreise-so-teuer-werden-diesel-und-benzin-ab-januar-2027 ; ADAC Tank-Tipps https://www.adac.de",
+        "hooks": [
+          "Ab 1. Januar fehlen dir 17 Cent pro Liter.",
+          "Dein Tankrabatt ist an Silvester weg – 17 Cent.",
+          "Dein Tankrabatt von 17 Cent endet in 4 Wochen."
+        ],
+        "hook": "Dein Tankrabatt von 17 Cent endet in 4 Wochen.",
+        "bitte": "teilen: „Schick das jemandem, der viel Auto fährt“",
+        "loop": "Also, bevor das Jahr endet:",
+        "teilmoment": "Pendler, Fahranfänger, Familien – jeder mit Auto betroffen",
+        "spannung": "Zapfsäule mit Rabatt-Aufkleber, der an Silvester abfällt; Kalenderblatt 31.12."
+      },
+      "17:30": {
+        "serie": "mythos",
+        "folge": 8,
+        "saeule": "C",
+        "thema": "Ab 2027 wird Bargeld auf 10.000 € begrenzt – Mythos oder Fakt?",
+        "anlass": "Reihe „Das ändert sich 2027“; EU-Bargeldobergrenze gilt ab 10.7.2027, viele Falschmeldungen „Bargeld wird abgeschafft“",
+        "titelidee": "Mythos oder Fakt? #8: Wird dein Bargeld 2027 begrenzt?",
+        "kernfakt": "HALB WAHR. Ab 10.7.2027 gilt EU-weit: Barzahlungen über 10.000 € bei Händlern und Unternehmen sind verboten; bei bestimmten Händlern Identitätsprüfung schon ab 3.000 €. Zwischen Privatpersonen gilt die Grenze nicht, Bargeld wird nicht abgeschafft, Sparen zu Hause bleibt erlaubt. Ohne Politik-Wertung.",
+        "quellen": "Verbraucherzentrale NRW „Das ändert sich 2027“ https://www.verbraucherzentrale.nrw/aenderungen2027 ; EU-Geldwäscheverordnung (EU) 2024/1624, Art. 80 https://eur-lex.europa.eu/eli/reg/2024/1624/oj",
+        "hooks": [
+          "Ab Juli 2027 darfst du nur 10.000 Euro bar zahlen.",
+          "Bargeld wird 2027 abgeschafft? Das ist nur halb wahr.",
+          "Ab 2027 ist dein Bargeld begrenzt. Mythos oder Fakt?"
+        ],
+        "hook": "Ab Juli 2027 darfst du nur 10.000 Euro bar zahlen.",
+        "bitte": "kommentar: „Schreib: Hättest du auf Mythos oder Fakt getippt?“",
+        "loop": "Also: Mythos oder …",
+        "teilmoment": "Räumt mit WhatsApp-Gerüchten auf – Leute schicken es an Eltern",
+        "spannung": "Geldbündel 10.000 € an der Ladenkasse (Stopp) vs. Privatverkauf (erlaubt); Stempel HALB WAHR"
+      },
+      "20:00": {
+        "serie": "test",
+        "folge": 7,
+        "saeule": "B",
+        "thema": "Plätzchen-Gedächtnistest: Dein Gehirn erfindet ein Wort",
+        "anlass": "Advent – Plätzchen-Backzeit",
+        "titelidee": "Mach den Test #7: Merk dir diese 10 Wörter",
+        "kernfakt": "Liste: Mehl, Zucker, Butter, Teig, Ofen, Zimt, Ausstecher, Backblech, Vanille, Streusel. Frage danach: Kam „Plätzchen“ vor? Viele sagen ja – obwohl es fehlte. Deese-Roediger-McDermott-Effekt: Das Gehirn speichert das Thema mit und „erinnert“ das passende Wort; in Roediger & McDermotts Versuchen wurde das nie gezeigte Wort ähnlich oft wiedererkannt wie echte Wörter.",
+        "quellen": "Roediger & McDermott, Journal of Experimental Psychology: Learning, Memory, and Cognition 21(4), 1995 https://doi.org/10.1037/0278-7393.21.4.803",
+        "hooks": [
+          "Wetten, du erinnerst dich gleich an ein Wort, das nie kam?",
+          "Merk dir 10 Wörter – dein Gedächtnis lügt dich an.",
+          "Lies diese 10 Wörter, eins davon erfindest du."
+        ],
+        "hook": "Merk dir 10 Wörter – dein Gedächtnis lügt dich an.",
+        "bitte": "kommentar: „Schreib, ob du ‚Plätzchen‘ gesehen hast – ehrlich!“",
+        "loop": "Also, noch mal lesen:",
+        "teilmoment": "Funktioniert bei fast jedem – man will es sofort an Freunden testen",
+        "spannung": "Wörter erscheinen nacheinander je 1 s auf der Test-Tafel, dann Frage mit Timer, Auflösung: Liste ohne „Plätzchen“"
+      }
     },
-    "serie": "wenn–dann",
-    "thema": "Mit Kleingeld zahlen: Ab wann darf die Kasse ablehnen?",
-    "hook": "Zahlst du mit Münzen? Über fünfzig darf die Kasse ablehnen.",
-    "titelidee": "Mit Kleingeld zahlen: Ab wann darf die Kasse ablehnen?"
-   },
-   "20:00": {
-    "experiment": {
-     "id": "E1",
-     "video_id": "E1-T2-A",
-     "format": "A",
-     "format_name": "Mitmach-Challenge",
-     "datei": "system/experiment/E1/videos.json",
-     "chip": "test"
+    {
+      "datum": "2026-12-04",
+      "11:30": {
+        "serie": "kleingedruckt",
+        "folge": 9,
+        "saeule": "A",
+        "thema": "Das ändert sich 2027: Steuerbonus für Handwerker sinkt – auch Mieter betroffen",
+        "anlass": "Reihe „Das ändert sich 2027“; Handwerkerbonus sinkt ab 1.1.2027, Nebenkostenabrechnungen kommen",
+        "titelidee": "Kleingedruckt #9: In deiner Nebenkostenabrechnung steckt Steuergeld",
+        "kernfakt": "Handwerkerleistungen: Bisher 20 % der Arbeitskosten von der Steuer abziehbar, höchstens 1.200 € im Jahr; ab 2027 nur noch 15 %, höchstens 900 € (laut VZ NRW – Gesetzesstand vor Skript prüfen). Auch Mieter können Anteile aus der Nebenkostenabrechnung angeben (z. B. Hausmeister, Treppenhausreinigung, Wartung – § 35a EStG). Trick: Handwerkerrechnung per Überweisung noch 2026 zahlen; Nebenkostenabrechnung in die Steuererklärung.",
+        "quellen": "Verbraucherzentrale NRW „Das ändert sich 2027“ https://www.verbraucherzentrale.nrw/aenderungen2027 ; § 35a EStG https://www.gesetze-im-internet.de/estg/__35a.html ; Verbraucherzentrale zu haushaltsnahen Dienstleistungen (vor Skript verlinken)",
+        "hooks": [
+          "Ab Januar gibt’s für Handwerker nur noch 15 Prozent.",
+          "In deiner Nebenkostenabrechnung stecken Euro fürs Finanzamt.",
+          "Zahl den Handwerker vor Silvester, sonst sparst du weniger."
+        ],
+        "hook": "Zahl den Handwerker vor Silvester, sonst sparst du weniger.",
+        "bitte": "speichern: „Speicher dir das für deine Steuererklärung“",
+        "loop": "Also, bevor die Rechnung liegen bleibt:",
+        "teilmoment": "Mieter wissen meist nicht, dass sie Nebenkosten absetzen können",
+        "spannung": "Rechnung mit Stempel 20 % → 15 %; Nebenkostenabrechnung mit Lupe auf „Hausmeister“"
+      },
+      "17:30": {
+        "experiment": {
+          "id": "E1",
+          "video_id": "E1-T3-B",
+          "format": "B",
+          "format_name": "Beweis",
+          "datei": "system/experiment/E1/videos.json",
+          "chip": "beweis"
+        },
+        "serie": "beweis",
+        "thema": "Heizung auf 5 heizt nicht schneller – der Beweis",
+        "hook": "Stufe fünf heizt nicht schneller – sie kostet dich nur mehr.",
+        "titelidee": "Heizung auf 5 heizt nicht schneller – der Beweis",
+        "zentrale": true
+      },
+      "20:00": {
+        "experiment": {
+          "id": "E1",
+          "video_id": "E1-T5-C",
+          "format": "C",
+          "format_name": "Alltagsentscheidung",
+          "datei": "system/experiment/E1/videos.json",
+          "chip": "wenn–dann"
+        },
+        "serie": "wenn–dann",
+        "thema": "Tannenbaum ragt aus dem Auto: Fahne ja oder nein?",
+        "hook": "Dein Baum ragt über einen Meter raus? Ohne Fahne zahlst du.",
+        "titelidee": "Tannenbaum ragt aus dem Auto: Fahne ja oder nein?",
+        "zentrale": true
+      }
     },
-    "serie": "test",
-    "thema": "Führerschein: Schau in Feld 4a – hier läuft eine Frist",
-    "hook": "Hol deinen Führerschein raus – in Feld vier a läuft eine Frist.",
-    "titelidee": "Führerschein: Schau in Feld 4a – hier läuft eine Frist"
-   }
-  },
-  {
-   "datum": "2026-12-06",
-   "11:30": {
-    "experiment": {
-     "id": "E1",
-     "video_id": "E1-T7-C",
-     "format": "C",
-     "format_name": "Alltagsentscheidung",
-     "datei": "system/experiment/E1/videos.json",
-     "chip": "wenn–dann"
+    {
+      "datum": "2026-12-05",
+      "11:30": {
+        "experiment": {
+          "id": "E1",
+          "video_id": "E1-T4-B",
+          "format": "B",
+          "format_name": "Beweis",
+          "datei": "system/experiment/E1/videos.json",
+          "chip": "beweis"
+        },
+        "serie": "beweis",
+        "thema": "Abgelaufen? Nur ein Datum heißt wirklich wegwerfen",
+        "hook": "Nur ein Datum auf deinem Essen heißt wirklich: wegwerfen.",
+        "titelidee": "Abgelaufen? Nur ein Datum heißt wirklich wegwerfen",
+        "zentrale": true
+      },
+      "17:30": {
+        "experiment": {
+          "id": "E1",
+          "video_id": "E1-T6-C",
+          "format": "C",
+          "format_name": "Alltagsentscheidung",
+          "datei": "system/experiment/E1/videos.json",
+          "chip": "wenn–dann"
+        },
+        "serie": "wenn–dann",
+        "thema": "Mit Kleingeld zahlen: Ab wann darf die Kasse ablehnen?",
+        "hook": "Zahlst du mit Münzen? Über fünfzig darf die Kasse ablehnen.",
+        "titelidee": "Mit Kleingeld zahlen: Ab wann darf die Kasse ablehnen?"
+      },
+      "20:00": {
+        "experiment": {
+          "id": "E1",
+          "video_id": "E1-T2-A",
+          "format": "A",
+          "format_name": "Mitmach-Challenge",
+          "datei": "system/experiment/E1/videos.json",
+          "chip": "test"
+        },
+        "serie": "test",
+        "thema": "Führerschein: Schau in Feld 4a – hier läuft eine Frist",
+        "hook": "Hol deinen Führerschein raus – in Feld vier a läuft eine Frist.",
+        "titelidee": "Führerschein: Schau in Feld 4a – hier läuft eine Frist"
+      }
     },
-    "serie": "wenn–dann",
-    "thema": "Ausweis abgelaufen: Was du jetzt tun musst",
-    "hook": "Dein Ausweis ist abgelaufen? Dann droht dir ein Bußgeld.",
-    "titelidee": "Ausweis abgelaufen: Was du jetzt tun musst"
-   },
-   "17:30": {
-    "experiment": {
-     "id": "E1",
-     "video_id": "E1-T3-A",
-     "format": "A",
-     "format_name": "Mitmach-Challenge",
-     "datei": "system/experiment/E1/videos.json",
-     "chip": "test"
+    {
+      "datum": "2026-12-06",
+      "11:30": {
+        "experiment": {
+          "id": "E1",
+          "video_id": "E1-T7-C",
+          "format": "C",
+          "format_name": "Alltagsentscheidung",
+          "datei": "system/experiment/E1/videos.json",
+          "chip": "wenn–dann"
+        },
+        "serie": "wenn–dann",
+        "thema": "Ausweis abgelaufen: Was du jetzt tun musst",
+        "hook": "Dein Ausweis ist abgelaufen? Dann droht dir ein Bußgeld.",
+        "titelidee": "Ausweis abgelaufen: Was du jetzt tun musst"
+      },
+      "17:30": {
+        "experiment": {
+          "id": "E1",
+          "video_id": "E1-T3-A",
+          "format": "A",
+          "format_name": "Mitmach-Challenge",
+          "datei": "system/experiment/E1/videos.json",
+          "chip": "test"
+        },
+        "serie": "test",
+        "thema": "Schau auf deine Heizung: Was deine Zahl bedeutet",
+        "hook": "Schau auf deine Heizung: Eine Zahl kostet dich Geld.",
+        "titelidee": "Schau auf deine Heizung: Was deine Zahl bedeutet"
+      },
+      "20:00": {
+        "experiment": {
+          "id": "E1",
+          "video_id": "E1-T5-B",
+          "format": "B",
+          "format_name": "Beweis",
+          "datei": "system/experiment/E1/videos.json",
+          "chip": "beweis"
+        },
+        "serie": "beweis",
+        "thema": "Tannenbaum im Auto: Zwei Zahlen aus der StVO",
+        "hook": "Zwei Zahlen entscheiden, ob dein Tannenbaum-Transport Geld kostet.",
+        "titelidee": "Tannenbaum im Auto: Zwei Zahlen aus der StVO"
+      }
     },
-    "serie": "test",
-    "thema": "Schau auf deine Heizung: Was deine Zahl bedeutet",
-    "hook": "Schau auf deine Heizung: Eine Zahl kostet dich Geld.",
-    "titelidee": "Schau auf deine Heizung: Was deine Zahl bedeutet"
-   },
-   "20:00": {
-    "experiment": {
-     "id": "E1",
-     "video_id": "E1-T5-B",
-     "format": "B",
-     "format_name": "Beweis",
-     "datei": "system/experiment/E1/videos.json",
-     "chip": "beweis"
+    {
+      "datum": "2026-12-07",
+      "11:30": {
+        "experiment": {
+          "id": "E1",
+          "video_id": "E1-T4-A",
+          "format": "A",
+          "format_name": "Mitmach-Challenge",
+          "datei": "system/experiment/E1/videos.json",
+          "chip": "test"
+        },
+        "serie": "test",
+        "thema": "Kühlschrank-Test: Welches Datum steht auf deiner Packung?",
+        "hook": "Nimm eine Packung aus dem Kühlschrank: Darfst du das noch essen?",
+        "titelidee": "Kühlschrank-Test: Welches Datum steht auf deiner Packung?"
+      },
+      "17:30": {
+        "experiment": {
+          "id": "E1",
+          "video_id": "E1-T6-B",
+          "format": "B",
+          "format_name": "Beweis",
+          "datei": "system/experiment/E1/videos.json",
+          "chip": "beweis"
+        },
+        "serie": "beweis",
+        "thema": "50 Münzen: Mehr muss keine Kasse annehmen – der Beleg",
+        "hook": "Fünfzig Münzen – mehr muss keine Kasse von dir annehmen.",
+        "titelidee": "50 Münzen: Mehr muss keine Kasse annehmen – der Beleg"
+      },
+      "20:00": {
+        "experiment": {
+          "id": "E1",
+          "video_id": "E1-T1-C",
+          "format": "C",
+          "format_name": "Alltagsentscheidung",
+          "datei": "system/experiment/E1/videos.json",
+          "chip": "wenn–dann"
+        },
+        "serie": "wenn–dann",
+        "thema": "Nebenkosten-Nachzahlung im Januar: zahlen oder nicht?",
+        "hook": "Nachzahlung im Januar? Zahl nicht, bevor du ein Datum prüfst.",
+        "titelidee": "Nebenkosten-Nachzahlung im Januar: zahlen oder nicht?"
+      }
     },
-    "serie": "beweis",
-    "thema": "Tannenbaum im Auto: Zwei Zahlen aus der StVO",
-    "hook": "Zwei Zahlen entscheiden, ob dein Tannenbaum-Transport Geld kostet.",
-    "titelidee": "Tannenbaum im Auto: Zwei Zahlen aus der StVO"
-   }
-  },
-  {
-   "datum": "2026-12-07",
-   "11:30": {
-    "experiment": {
-     "id": "E1",
-     "video_id": "E1-T4-A",
-     "format": "A",
-     "format_name": "Mitmach-Challenge",
-     "datei": "system/experiment/E1/videos.json",
-     "chip": "test"
+    {
+      "datum": "2026-12-08",
+      "11:30": {
+        "experiment": {
+          "id": "E1",
+          "video_id": "E1-T7-B",
+          "format": "B",
+          "format_name": "Beweis",
+          "datei": "system/experiment/E1/videos.json",
+          "chip": "beweis"
+        },
+        "serie": "beweis",
+        "thema": "Ausweis immer dabeihaben? Das steht wirklich im Gesetz",
+        "hook": "Du musst deinen Ausweis nicht dabeihaben – nur besitzen.",
+        "titelidee": "Ausweis immer dabeihaben? Das steht wirklich im Gesetz"
+      },
+      "17:30": {
+        "experiment": {
+          "id": "E1",
+          "video_id": "E1-T2-C",
+          "format": "C",
+          "format_name": "Alltagsentscheidung",
+          "datei": "system/experiment/E1/videos.json",
+          "chip": "wenn–dann"
+        },
+        "serie": "wenn–dann",
+        "thema": "Führerschein jetzt tauschen oder warten? Drei Regeln",
+        "hook": "Musst du deinen Führerschein jetzt tauschen? Ein Feld sagt es dir.",
+        "titelidee": "Führerschein jetzt tauschen oder warten? Drei Regeln"
+      },
+      "20:00": {
+        "experiment": {
+          "id": "E1",
+          "video_id": "E1-T5-A",
+          "format": "A",
+          "format_name": "Mitmach-Challenge",
+          "datei": "system/experiment/E1/videos.json",
+          "chip": "test"
+        },
+        "serie": "test",
+        "thema": "Drei Tannenbäume im Auto: Welcher braucht eine Fahne?",
+        "hook": "Drei Tannenbäume im Auto: Erkennst du, welcher Geld kostet?",
+        "titelidee": "Drei Tannenbäume im Auto: Welcher braucht eine Fahne?"
+      }
     },
-    "serie": "test",
-    "thema": "Kühlschrank-Test: Welches Datum steht auf deiner Packung?",
-    "hook": "Nimm eine Packung aus dem Kühlschrank: Darfst du das noch essen?",
-    "titelidee": "Kühlschrank-Test: Welches Datum steht auf deiner Packung?"
-   },
-   "17:30": {
-    "experiment": {
-     "id": "E1",
-     "video_id": "E1-T6-B",
-     "format": "B",
-     "format_name": "Beweis",
-     "datei": "system/experiment/E1/videos.json",
-     "chip": "beweis"
+    {
+      "datum": "2026-12-09",
+      "11:30": {
+        "experiment": {
+          "id": "E1",
+          "video_id": "E1-T3-C",
+          "format": "C",
+          "format_name": "Alltagsentscheidung",
+          "datei": "system/experiment/E1/videos.json",
+          "chip": "wenn–dann"
+        },
+        "serie": "wenn–dann",
+        "thema": "Ein paar Tage weg: Heizung aus oder runter?",
+        "hook": "Du fährst zwei Tage weg: Heizung aus? Besser nicht ganz.",
+        "titelidee": "Ein paar Tage weg: Heizung aus oder runter?"
+      },
+      "17:30": {
+        "experiment": {
+          "id": "E1",
+          "video_id": "E1-T6-A",
+          "format": "A",
+          "format_name": "Mitmach-Challenge",
+          "datei": "system/experiment/E1/videos.json",
+          "chip": "test"
+        },
+        "serie": "test",
+        "thema": "Zähl dein Kleingeld: Wo liegt die Grenze an der Kasse?",
+        "hook": "Zähl die Münzen in deinem Geldbeutel: Mehr als fünfzig?",
+        "titelidee": "Zähl dein Kleingeld: Wo liegt die Grenze an der Kasse?"
+      },
+      "20:00": {
+        "experiment": {
+          "id": "E1",
+          "video_id": "E1-T1-B",
+          "format": "B",
+          "format_name": "Beweis",
+          "datei": "system/experiment/E1/videos.json",
+          "chip": "beweis"
+        },
+        "serie": "beweis",
+        "thema": "Nachzahlung weg? Was nach Silvester im Mietrecht gilt",
+        "hook": "Kommt die Abrechnung nach Silvester, ist deine Nachzahlung weg.",
+        "titelidee": "Nachzahlung weg? Was nach Silvester im Mietrecht gilt"
+      }
     },
-    "serie": "beweis",
-    "thema": "50 Münzen: Mehr muss keine Kasse annehmen – der Beleg",
-    "hook": "Fünfzig Münzen – mehr muss keine Kasse von dir annehmen.",
-    "titelidee": "50 Münzen: Mehr muss keine Kasse annehmen – der Beleg"
-   },
-   "20:00": {
-    "experiment": {
-     "id": "E1",
-     "video_id": "E1-T1-C",
-     "format": "C",
-     "format_name": "Alltagsentscheidung",
-     "datei": "system/experiment/E1/videos.json",
-     "chip": "wenn–dann"
+    {
+      "datum": "2026-12-10",
+      "11:30": {
+        "experiment": {
+          "id": "E1",
+          "video_id": "E1-T7-A",
+          "format": "A",
+          "format_name": "Mitmach-Challenge",
+          "datei": "system/experiment/E1/videos.json",
+          "chip": "test"
+        },
+        "serie": "test",
+        "thema": "Wetten, du kennst das Ablaufdatum deines Ausweises nicht?",
+        "hook": "Wetten, du kennst das Ablaufdatum deines Ausweises nicht?",
+        "titelidee": "Wetten, du kennst das Ablaufdatum deines Ausweises nicht?"
+      },
+      "17:30": {
+        "experiment": {
+          "id": "E1",
+          "video_id": "E1-T2-B",
+          "format": "B",
+          "format_name": "Beweis",
+          "datei": "system/experiment/E1/videos.json",
+          "chip": "beweis"
+        },
+        "serie": "beweis",
+        "thema": "Läuft dein Führerschein am 19. Januar ab? Der Beleg",
+        "hook": "Dein Führerschein gilt vielleicht nur bis zum neunzehnten Januar.",
+        "titelidee": "Läuft dein Führerschein am 19. Januar ab? Der Beleg"
+      },
+      "20:00": {
+        "experiment": {
+          "id": "E1",
+          "video_id": "E1-T4-C",
+          "format": "C",
+          "format_name": "Alltagsentscheidung",
+          "datei": "system/experiment/E1/videos.json",
+          "chip": "wenn–dann"
+        },
+        "serie": "wenn–dann",
+        "thema": "Datum abgelaufen: essen oder wegwerfen? Die Regel",
+        "hook": "Essen oder weg? Zwei Wörter auf deiner Packung entscheiden.",
+        "titelidee": "Datum abgelaufen: essen oder wegwerfen? Die Regel"
+      }
     },
-    "serie": "wenn–dann",
-    "thema": "Nebenkosten-Nachzahlung im Januar: zahlen oder nicht?",
-    "hook": "Nachzahlung im Januar? Zahl nicht, bevor du ein Datum prüfst.",
-    "titelidee": "Nebenkosten-Nachzahlung im Januar: zahlen oder nicht?"
-   }
-  },
-  {
-   "datum": "2026-12-08",
-   "11:30": {
-    "experiment": {
-     "id": "E1",
-     "video_id": "E1-T7-B",
-     "format": "B",
-     "format_name": "Beweis",
-     "datei": "system/experiment/E1/videos.json",
-     "chip": "beweis"
+    {
+      "datum": "2026-12-11",
+      "11:30": {
+        "experiment": {
+          "id": "E1",
+          "video_id": "E1-T1-A",
+          "format": "A",
+          "format_name": "Mitmach-Challenge",
+          "datei": "system/experiment/E1/videos.json",
+          "chip": "test"
+        },
+        "serie": "test",
+        "thema": "Nebenkosten: Dieses Datum entscheidet, ob du nachzahlst",
+        "hook": "Prüf deine Nebenkosten: Ein Datum entscheidet, ob du zahlst.",
+        "titelidee": "Nebenkosten: Dieses Datum entscheidet, ob du nachzahlst"
+      },
+      "17:30": {
+        "serie": "mythos",
+        "folge": 16,
+        "saeule": "C",
+        "thema": "Handy über Nacht laden zerstört den Akku – Mythos oder Fakt?",
+        "anlass": "Handy-Käufe vor Weihnachten – neues Handy, erste Fragen zum Akku",
+        "titelidee": "Mythos oder Fakt? #16: Schadet Laden über Nacht dem Handy-Akku?",
+        "kernfakt": "HALB WAHR. Moderne Handys stoppen die Ladung bei 100 % (Ladeelektronik); Akkus altern trotzdem schneller bei Hitze und bei dauerhaft vollem Ladestand (Battery University: Lithium-Ionen-Zellen sind bei hoher Ladespannung und Wärme gestresst). Viele Handys haben „optimiertes Laden“ (Ladung bis 80 %, Rest kurz vor dem Aufstehen). Nur belegte Aussagen; keine Prozentzahlen ohne Quelle. Quelle vor Skript prüfen.",
+        "quellen": "Battery University BU-808 „How to Prolong Lithium-based Batteries“ https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries ; Stiftung Warentest zum Handy-Akku – URL vor Skript prüfen",
+        "hooks": [
+          "Du lädst dein Handy über Nacht? Das macht den Akku kaputt. Mythos oder Fakt?",
+          "Wetten, über Nacht laden schadet deinem Akku nur halb?",
+          "Handy über Nacht laden: Mythos oder Fakt?"
+        ],
+        "hook": "Wetten, über Nacht laden schadet deinem Akku nur halb?",
+        "bitte": "kommentar: „Schreib, ob dein Handy nachts am Kabel hängt“",
+        "loop": "Also: Mythos oder …",
+        "teilmoment": "Jeder lädt nachts, jeder hat Meinung",
+        "spannung": "Handy am Kabel, Akku-Anzeige 100 %, Stempel HALB WAHR; Hitze-Symbol"
+      },
+      "20:00": {
+        "serie": "test",
+        "folge": 15,
+        "saeule": "B",
+        "thema": "Plätzchen-Glas-Test: Wie viele Plätzchen sind im Glas? (Weisheit der Vielen)",
+        "anlass": "Adventszeit – Plätzchen im Glas schätzen; Galtons Ochsen-Schätzung (Nature 1907)",
+        "titelidee": "Mach den Test #15: Wetten, du schätzt falsch – aber alle zusammen richtig?",
+        "kernfakt": "Schätz-Test: Glas mit Plätzchen 5 Sekunden zeigen, Zuschauer schätzen. Francis Galton (Nature 1907, „Vox Populi“): Auf einem Viehmarkt schätzten rund 800 Leute das Gewicht eines Ochsen; der Mittelwert lag mit 1.197 Pfund fast genau am wahren Gewicht von 1.198 Pfund (Zahlen vor Skript in der Quelle prüfen). Einzelne lagen weit daneben, die Gruppe fast exakt. Kommentare als Mini-Experiment nennen: Mittelwert der Kommentare ausrechnen (nur ankündigen, wenn Lukas das machen will).",
+        "quellen": "Galton, F. „Vox Populi“, Nature 75, 450–451 (1907) https://doi.org/10.1038/075450a0",
+        "hooks": [
+          "Wetten, du schätzt falsch – aber alle zusammen richtig?",
+          "Schätz diese Plätzchen in 5 Sekunden – du liegst falsch.",
+          "Deine Schätzung ist falsch. Die aller zusammen nicht."
+        ],
+        "hook": "Schätz diese Plätzchen in 5 Sekunden – du liegst falsch.",
+        "bitte": "kommentar: „Schreib deine Schätzung – wie viele Plätzchen sind im Glas?“",
+        "loop": "Also, schätz noch mal:",
+        "teilmoment": "Zahl in den Kommentaren mit Freunden vergleichen",
+        "spannung": "Glas 5 s sichtbar, Countdown, Auflösung mit Zahl; Galton-Ochse als kurze Erklärung"
+      }
     },
-    "serie": "beweis",
-    "thema": "Ausweis immer dabeihaben? Das steht wirklich im Gesetz",
-    "hook": "Du musst deinen Ausweis nicht dabeihaben – nur besitzen.",
-    "titelidee": "Ausweis immer dabeihaben? Das steht wirklich im Gesetz"
-   },
-   "17:30": {
-    "experiment": {
-     "id": "E1",
-     "video_id": "E1-T2-C",
-     "format": "C",
-     "format_name": "Alltagsentscheidung",
-     "datei": "system/experiment/E1/videos.json",
-     "chip": "wenn–dann"
+    {
+      "datum": "2026-12-12",
+      "11:30": {
+        "serie": "kleingedruckt",
+        "folge": 17,
+        "saeule": "A",
+        "thema": "Geschenk online bestellt? Du darfst bis in den Januar zurückschicken",
+        "anlass": "Weihnachts-Bestellungen laufen; Widerruf läuft ab Erhalt der Ware (14 Tage), nicht ab Bestelldatum",
+        "titelidee": "Kleingedruckt #17: Online bestellt – du kannst bis in den Januar zurückschicken",
+        "kernfakt": "Online-Käufe kannst du innerhalb von 14 Tagen widerrufen; die Frist beginnt mit Erhalt der Ware (nicht mit der Bestellung). Beispiel: Lieferung am 23.12. → Widerruf bis 6.1. Rücksendekosten trägt oft der Käufer (wenn der Händler vorher informiert hat). Im Laden gibt es dieses Recht nicht (siehe Kleingedruckt #5). Trick: Widerruf per E-Mail/Formular schriftlich erklären, Versand-Nachweis aufheben. Händler-Weihnachtsfristen (verlängerte Rückgabe) sind Kulanz – nur nennen, wenn Quelle. § 355, § 356 BGB, Verbraucherzentrale/EVZ vor Skript prüfen.",
+        "quellen": "Verbraucherzentrale „Geschenke umtauschen: Das sind Ihre Rechte“ https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/geschenke-umtauschen-das-sind-ihre-rechte-10498 ; EVZ „Widerrufsrecht beim Online-Einkauf“ https://www.evz.de/de/verbraucherthemen/einkaufen-im-internet/widerruf-beim-onlinekauf/ ; § 355 BGB https://www.gesetze-im-internet.de/bgb/__355.html",
+        "hooks": [
+          "Online bestellt? Bis in den Januar kannst du zurückschicken.",
+          "Geschenk online gekauft: 14 Tage ab Lieferung, nicht ab Kauf.",
+          "Bestellt am 12. Dezember? Dein Widerruf läuft bis Januar."
+        ],
+        "hook": "Online bestellt? Bis in den Januar kannst du zurückschicken.",
+        "bitte": "speichern: „Speicher das für die Rücksende-Zeit nach Weihnachten“",
+        "loop": "Also, heb die Versandbestätigung auf und:",
+        "teilmoment": "Alle bestellen jetzt Geschenke, Nutzen sofort",
+        "spannung": "Kalender Lieferung 23.12. → Frist 6.1., Paket-Rückläufer, Stempel „14 Tage ab Erhalt“"
+      },
+      "17:30": {
+        "serie": "mythos",
+        "folge": 10,
+        "thema": "Goldfisch-Gedächtnis: 3 Sekunden? – Mythos oder Fakt?",
+        "fertig": {
+          "branch": "fertig-2026-12-05-1730",
+          "video": "FAKTENFABRIK_Goldfisch.mp4",
+          "ig": "FAKTENFABRIK_Goldfisch_IG.mp4",
+          "thumb": "thumb.png",
+          "texte": "texte.json"
+        },
+        "hinweis": "Von der Zentrale am 30.11. fertig gebaut (Stil A, vorhandene Aufnahme, keine Credits). Lauf baut NICHT neu, sondern übernimmt das Video – siehe WORKFLOW „ZUERST PRÜFEN“."
+      },
+      "20:00": {
+        "serie": "test",
+        "folge": 16,
+        "saeule": "B",
+        "thema": "Merk-Test: Wie viele Zahlen merkst du dir? (7 plus/minus 2)",
+        "anlass": "Adventszeit – Wunschzettel/Zahlen merken als Mitmach-Test (Miller 1956)",
+        "titelidee": "Mach den Test #16: Wetten, du merkst dir nur sieben Zahlen?",
+        "kernfakt": "Gedächtnisspanne-Test: Zahlenreihe 3 Sekunden zeigen, dann wegblenden, nachsprechen. George A. Miller (Psychological Review, 1956): Menschen behalten im Kurzzeitgedächtnis ungefähr 7 ± 2 Einheiten; spätere Forschung (Cowan 2001) sieht eher rund 4 „Chunks“ – Vorsicht, ob im Skript Miller oder Cowan genannt wird. Trick: Zahlen in Gruppen merken (Chunking, z. B. Telefonnummer in Blöcken).",
+        "quellen": "Miller, G. A. (1956), Psychological Review 63(2) https://doi.org/10.1037/h0043158 ; Cowan, N. (2001), Behavioral and Brain Sciences 24(1) – vor Skript prüfen",
+        "hooks": [
+          "Wetten, du merkst dir nur sieben Zahlen?",
+          "Merk dir diese Zahlen in 3 Sekunden – du schaffst nur sieben.",
+          "Nur wenige merken sich diese 9 Zahlen."
+        ],
+        "hook": "Wetten, du merkst dir nur sieben Zahlen?",
+        "bitte": "kommentar: „Schreib, wie viele Zahlen du dir gemerkt hast“",
+        "loop": "Also, noch mal merken:",
+        "teilmoment": "Zahl gegen Freunde vergleichen",
+        "spannung": "Zahlenreihe wächst von 5 bis 9, Countdown, Wegblenden, Auflösung; Chunk-Trick"
+      }
     },
-    "serie": "wenn–dann",
-    "thema": "Führerschein jetzt tauschen oder warten? Drei Regeln",
-    "hook": "Musst du deinen Führerschein jetzt tauschen? Ein Feld sagt es dir.",
-    "titelidee": "Führerschein jetzt tauschen oder warten? Drei Regeln"
-   },
-   "20:00": {
-    "experiment": {
-     "id": "E1",
-     "video_id": "E1-T5-A",
-     "format": "A",
-     "format_name": "Mitmach-Challenge",
-     "datei": "system/experiment/E1/videos.json",
-     "chip": "test"
-    },
-    "serie": "test",
-    "thema": "Drei Tannenbäume im Auto: Welcher braucht eine Fahne?",
-    "hook": "Drei Tannenbäume im Auto: Erkennst du, welcher Geld kostet?",
-    "titelidee": "Drei Tannenbäume im Auto: Welcher braucht eine Fahne?"
-   }
-  },
-  {
-   "datum": "2026-12-09",
-   "11:30": {
-    "experiment": {
-     "id": "E1",
-     "video_id": "E1-T3-C",
-     "format": "C",
-     "format_name": "Alltagsentscheidung",
-     "datei": "system/experiment/E1/videos.json",
-     "chip": "wenn–dann"
-    },
-    "serie": "wenn–dann",
-    "thema": "Ein paar Tage weg: Heizung aus oder runter?",
-    "hook": "Du fährst zwei Tage weg: Heizung aus? Besser nicht ganz.",
-    "titelidee": "Ein paar Tage weg: Heizung aus oder runter?"
-   },
-   "17:30": {
-    "experiment": {
-     "id": "E1",
-     "video_id": "E1-T6-A",
-     "format": "A",
-     "format_name": "Mitmach-Challenge",
-     "datei": "system/experiment/E1/videos.json",
-     "chip": "test"
-    },
-    "serie": "test",
-    "thema": "Zähl dein Kleingeld: Wo liegt die Grenze an der Kasse?",
-    "hook": "Zähl die Münzen in deinem Geldbeutel: Mehr als fünfzig?",
-    "titelidee": "Zähl dein Kleingeld: Wo liegt die Grenze an der Kasse?"
-   },
-   "20:00": {
-    "experiment": {
-     "id": "E1",
-     "video_id": "E1-T1-B",
-     "format": "B",
-     "format_name": "Beweis",
-     "datei": "system/experiment/E1/videos.json",
-     "chip": "beweis"
-    },
-    "serie": "beweis",
-    "thema": "Nachzahlung weg? Was nach Silvester im Mietrecht gilt",
-    "hook": "Kommt die Abrechnung nach Silvester, ist deine Nachzahlung weg.",
-    "titelidee": "Nachzahlung weg? Was nach Silvester im Mietrecht gilt"
-   }
-  },
-  {
-   "datum": "2026-12-10",
-   "11:30": {
-    "experiment": {
-     "id": "E1",
-     "video_id": "E1-T7-A",
-     "format": "A",
-     "format_name": "Mitmach-Challenge",
-     "datei": "system/experiment/E1/videos.json",
-     "chip": "test"
-    },
-    "serie": "test",
-    "thema": "Wetten, du kennst das Ablaufdatum deines Ausweises nicht?",
-    "hook": "Wetten, du kennst das Ablaufdatum deines Ausweises nicht?",
-    "titelidee": "Wetten, du kennst das Ablaufdatum deines Ausweises nicht?"
-   },
-   "17:30": {
-    "experiment": {
-     "id": "E1",
-     "video_id": "E1-T2-B",
-     "format": "B",
-     "format_name": "Beweis",
-     "datei": "system/experiment/E1/videos.json",
-     "chip": "beweis"
-    },
-    "serie": "beweis",
-    "thema": "Läuft dein Führerschein am 19. Januar ab? Der Beleg",
-    "hook": "Dein Führerschein gilt vielleicht nur bis zum neunzehnten Januar.",
-    "titelidee": "Läuft dein Führerschein am 19. Januar ab? Der Beleg"
-   },
-   "20:00": {
-    "experiment": {
-     "id": "E1",
-     "video_id": "E1-T4-C",
-     "format": "C",
-     "format_name": "Alltagsentscheidung",
-     "datei": "system/experiment/E1/videos.json",
-     "chip": "wenn–dann"
-    },
-    "serie": "wenn–dann",
-    "thema": "Datum abgelaufen: essen oder wegwerfen? Die Regel",
-    "hook": "Essen oder weg? Zwei Wörter auf deiner Packung entscheiden.",
-    "titelidee": "Datum abgelaufen: essen oder wegwerfen? Die Regel"
-   }
-  },
-  {
-   "datum": "2026-12-11",
-   "11:30": {
-    "experiment": {
-     "id": "E1",
-     "video_id": "E1-T1-A",
-     "format": "A",
-     "format_name": "Mitmach-Challenge",
-     "datei": "system/experiment/E1/videos.json",
-     "chip": "test"
-    },
-    "serie": "test",
-    "thema": "Nebenkosten: Dieses Datum entscheidet, ob du nachzahlst",
-    "hook": "Prüf deine Nebenkosten: Ein Datum entscheidet, ob du zahlst.",
-    "titelidee": "Nebenkosten: Dieses Datum entscheidet, ob du nachzahlst"
-   },
-   "17:30": {
-    "serie": "mythos",
-    "folge": 16,
-    "saeule": "C",
-    "thema": "Handy über Nacht laden zerstört den Akku – Mythos oder Fakt?",
-    "anlass": "Handy-Käufe vor Weihnachten – neues Handy, erste Fragen zum Akku",
-    "titelidee": "Mythos oder Fakt? #16: Schadet Laden über Nacht dem Handy-Akku?",
-    "kernfakt": "HALB WAHR. Moderne Handys stoppen die Ladung bei 100 % (Ladeelektronik); Akkus altern trotzdem schneller bei Hitze und bei dauerhaft vollem Ladestand (Battery University: Lithium-Ionen-Zellen sind bei hoher Ladespannung und Wärme gestresst). Viele Handys haben „optimiertes Laden“ (Ladung bis 80 %, Rest kurz vor dem Aufstehen). Nur belegte Aussagen; keine Prozentzahlen ohne Quelle. Quelle vor Skript prüfen.",
-    "quellen": "Battery University BU-808 „How to Prolong Lithium-based Batteries“ https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries ; Stiftung Warentest zum Handy-Akku – URL vor Skript prüfen",
-    "hooks": [
-     "Du lädst dein Handy über Nacht? Das macht den Akku kaputt. Mythos oder Fakt?",
-     "Wetten, über Nacht laden schadet deinem Akku nur halb?",
-     "Handy über Nacht laden: Mythos oder Fakt?"
-    ],
-    "hook": "Wetten, über Nacht laden schadet deinem Akku nur halb?",
-    "bitte": "kommentar: „Schreib, ob dein Handy nachts am Kabel hängt“",
-    "loop": "Also: Mythos oder …",
-    "teilmoment": "Jeder lädt nachts, jeder hat Meinung",
-    "spannung": "Handy am Kabel, Akku-Anzeige 100 %, Stempel HALB WAHR; Hitze-Symbol"
-   },
-   "20:00": {
-    "serie": "test",
-    "folge": 15,
-    "saeule": "B",
-    "thema": "Plätzchen-Glas-Test: Wie viele Plätzchen sind im Glas? (Weisheit der Vielen)",
-    "anlass": "Adventszeit – Plätzchen im Glas schätzen; Galtons Ochsen-Schätzung (Nature 1907)",
-    "titelidee": "Mach den Test #15: Wetten, du schätzt falsch – aber alle zusammen richtig?",
-    "kernfakt": "Schätz-Test: Glas mit Plätzchen 5 Sekunden zeigen, Zuschauer schätzen. Francis Galton (Nature 1907, „Vox Populi“): Auf einem Viehmarkt schätzten rund 800 Leute das Gewicht eines Ochsen; der Mittelwert lag mit 1.197 Pfund fast genau am wahren Gewicht von 1.198 Pfund (Zahlen vor Skript in der Quelle prüfen). Einzelne lagen weit daneben, die Gruppe fast exakt. Kommentare als Mini-Experiment nennen: Mittelwert der Kommentare ausrechnen (nur ankündigen, wenn Lukas das machen will).",
-    "quellen": "Galton, F. „Vox Populi“, Nature 75, 450–451 (1907) https://doi.org/10.1038/075450a0",
-    "hooks": [
-     "Wetten, du schätzt falsch – aber alle zusammen richtig?",
-     "Schätz diese Plätzchen in 5 Sekunden – du liegst falsch.",
-     "Deine Schätzung ist falsch. Die aller zusammen nicht."
-    ],
-    "hook": "Schätz diese Plätzchen in 5 Sekunden – du liegst falsch.",
-    "bitte": "kommentar: „Schreib deine Schätzung – wie viele Plätzchen sind im Glas?“",
-    "loop": "Also, schätz noch mal:",
-    "teilmoment": "Zahl in den Kommentaren mit Freunden vergleichen",
-    "spannung": "Glas 5 s sichtbar, Countdown, Auflösung mit Zahl; Galton-Ochse als kurze Erklärung"
-   }
-  },
-  {
-   "datum": "2026-12-12",
-   "11:30": {
-    "serie": "kleingedruckt",
-    "folge": 17,
-    "saeule": "A",
-    "thema": "Geschenk online bestellt? Du darfst bis in den Januar zurückschicken",
-    "anlass": "Weihnachts-Bestellungen laufen; Widerruf läuft ab Erhalt der Ware (14 Tage), nicht ab Bestelldatum",
-    "titelidee": "Kleingedruckt #17: Online bestellt – du kannst bis in den Januar zurückschicken",
-    "kernfakt": "Online-Käufe kannst du innerhalb von 14 Tagen widerrufen; die Frist beginnt mit Erhalt der Ware (nicht mit der Bestellung). Beispiel: Lieferung am 23.12. → Widerruf bis 6.1. Rücksendekosten trägt oft der Käufer (wenn der Händler vorher informiert hat). Im Laden gibt es dieses Recht nicht (siehe Kleingedruckt #5). Trick: Widerruf per E-Mail/Formular schriftlich erklären, Versand-Nachweis aufheben. Händler-Weihnachtsfristen (verlängerte Rückgabe) sind Kulanz – nur nennen, wenn Quelle. § 355, § 356 BGB, Verbraucherzentrale/EVZ vor Skript prüfen.",
-    "quellen": "Verbraucherzentrale „Geschenke umtauschen: Das sind Ihre Rechte“ https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/geschenke-umtauschen-das-sind-ihre-rechte-10498 ; EVZ „Widerrufsrecht beim Online-Einkauf“ https://www.evz.de/de/verbraucherthemen/einkaufen-im-internet/widerruf-beim-onlinekauf/ ; § 355 BGB https://www.gesetze-im-internet.de/bgb/__355.html",
-    "hooks": [
-     "Online bestellt? Bis in den Januar kannst du zurückschicken.",
-     "Geschenk online gekauft: 14 Tage ab Lieferung, nicht ab Kauf.",
-     "Bestellt am 12. Dezember? Dein Widerruf läuft bis Januar."
-    ],
-    "hook": "Online bestellt? Bis in den Januar kannst du zurückschicken.",
-    "bitte": "speichern: „Speicher das für die Rücksende-Zeit nach Weihnachten“",
-    "loop": "Also, heb die Versandbestätigung auf und:",
-    "teilmoment": "Alle bestellen jetzt Geschenke, Nutzen sofort",
-    "spannung": "Kalender Lieferung 23.12. → Frist 6.1., Paket-Rückläufer, Stempel „14 Tage ab Erhalt“"
-   },
-   "17:30": {
-    "serie": "mythos",
-    "folge": 10,
-    "thema": "Goldfisch-Gedächtnis: 3 Sekunden? – Mythos oder Fakt?",
-    "fertig": {
-     "branch": "fertig-2026-12-05-1730",
-     "video": "FAKTENFABRIK_Goldfisch.mp4",
-     "ig": "FAKTENFABRIK_Goldfisch_IG.mp4",
-     "thumb": "thumb.png",
-     "texte": "texte.json"
-    },
-    "hinweis": "Von der Zentrale am 30.11. fertig gebaut (Stil A, vorhandene Aufnahme, keine Credits). Lauf baut NICHT neu, sondern übernimmt das Video – siehe WORKFLOW „ZUERST PRÜFEN“."
-   },
-   "20:00": {
-    "serie": "test",
-    "folge": 16,
-    "saeule": "B",
-    "thema": "Merk-Test: Wie viele Zahlen merkst du dir? (7 plus/minus 2)",
-    "anlass": "Adventszeit – Wunschzettel/Zahlen merken als Mitmach-Test (Miller 1956)",
-    "titelidee": "Mach den Test #16: Wetten, du merkst dir nur sieben Zahlen?",
-    "kernfakt": "Gedächtnisspanne-Test: Zahlenreihe 3 Sekunden zeigen, dann wegblenden, nachsprechen. George A. Miller (Psychological Review, 1956): Menschen behalten im Kurzzeitgedächtnis ungefähr 7 ± 2 Einheiten; spätere Forschung (Cowan 2001) sieht eher rund 4 „Chunks“ – Vorsicht, ob im Skript Miller oder Cowan genannt wird. Trick: Zahlen in Gruppen merken (Chunking, z. B. Telefonnummer in Blöcken).",
-    "quellen": "Miller, G. A. (1956), Psychological Review 63(2) https://doi.org/10.1037/h0043158 ; Cowan, N. (2001), Behavioral and Brain Sciences 24(1) – vor Skript prüfen",
-    "hooks": [
-     "Wetten, du merkst dir nur sieben Zahlen?",
-     "Merk dir diese Zahlen in 3 Sekunden – du schaffst nur sieben.",
-     "Nur wenige merken sich diese 9 Zahlen."
-    ],
-    "hook": "Wetten, du merkst dir nur sieben Zahlen?",
-    "bitte": "kommentar: „Schreib, wie viele Zahlen du dir gemerkt hast“",
-    "loop": "Also, noch mal merken:",
-    "teilmoment": "Zahl gegen Freunde vergleichen",
-    "spannung": "Zahlenreihe wächst von 5 bis 9, Countdown, Wegblenden, Auflösung; Chunk-Trick"
-   }
-  },
-  {
-   "datum": "2026-12-13",
-   "11:30": {
-    "serie": "kleingedruckt",
-    "folge": 18,
-    "saeule": "A",
-    "thema": "Das ändert sich 2027: Sozialversicherung steigt – ab Januar zahlst du bis 6.375 € Monatsgehalt Beiträge",
-    "anlass": "Reihe „Das ändert sich 2027“; Rechengrößen 2027: Kabinett 12.10., Bundesrat 20.11.2026",
-    "titelidee": "Kleingedruckt #18: Ab Januar zahlst du bei hohem Gehalt mehr Beiträge",
-    "kernfakt": "Ab 1.1.2027: Beitragsbemessungsgrenze Kranken-/Pflegeversicherung 6.375 €/Monat (2026: 5.812,50 €), Rentenversicherung 8.850 €/Monat (2026: 8.450 €), Versicherungspflichtgrenze 7.012,50 € (2026: 6.450 €). Heißt: Wer über der alten Grenze verdient, zahlt auf mehr Gehalt Beiträge → weniger Netto. Wer darunter bleibt, merkt es nicht. Rechenbeispiel im Skript nur mit belegten Werten, keine Steuer-/Anlageberatung. Zielgruppe bewusst nennen (Berufseinsteiger mit gutem Gehalt, Eltern).",
-    "quellen": "Bundesregierung „Beitragsbemessungsgrenzen 2027“ https://www.bundesregierung.de/breg-de/aktuelles/beitragsbemessungsgrenzen-2027-2454638 ; DRV Rheinland PM https://www.deutsche-rentenversicherung.de/Rheinland/DE/Presse/Pressemitteilungen/2026/26-10-09-beitragsgrenzen",
-    "hooks": [
-     "Ab Januar zahlst du bis 6.375 Euro Gehalt Beiträge.",
-     "Bei 6.000 Euro Gehalt wird dein Netto ab Januar kleiner.",
-     "Dein Netto sinkt ab Januar – wenn du über 5.812 Euro verdienst."
-    ],
-    "hook": "Ab Januar zahlst du bis 6.375 Euro Gehalt Beiträge.",
-    "bitte": "teilen: „Schick das jemandem, der gut verdient“",
-    "loop": "Also, check deine Gehaltsabrechnung im Januar und:",
-    "teilmoment": "Gut verdienende Freunde/Eltern wollen das wissen",
-    "spannung": "Gehaltsabrechnung mit Grenzbalken 5.812,50 → 6.375, Kalender 1.1.; Stempel „weniger Netto“"
-   },
-   "17:30": {
-    "serie": "mythos",
-    "folge": 18,
-    "saeule": "C",
-    "thema": "Der kürzeste Tag hat den frühesten Sonnenuntergang – Mythos oder Fakt?",
-    "anlass": "Früheste Sonnenuntergänge des Jahres um den 12./13.12.; Wintersonnenwende am 21.12.",
-    "titelidee": "Mythos oder Fakt? #18: Ist am kürzesten Tag auch der früheste Sonnenuntergang?",
-    "kernfakt": "MYTHOS. In Mitteleuropa ist der früheste Sonnenuntergang rund am 12. Dezember, der späteste Sonnenaufgang rund am 31. Dezember – der kürzeste Tag (Wintersonnenwende) ist erst am 21. Dezember (TU Wien). Grund: Die Sonne läuft nicht wie eine perfekt gleichmäßige Uhr; Neigung der Erdachse (23,5°) und leicht elliptische Bahn erzeugen die Zeitgleichung (wahre Sonnenzeit läuft bis etwa eine Viertelstunde vor oder nach der Uhrzeit). Genaues Datum für 2026 vor Skript mit Sonnenstand-Tabelle prüfen.",
-    "quellen": "TU Wien „Der kürzeste Tag des Jahres“ https://www.tuwien.at/alle-news/news/der-kuerzeste-tag-des-jahres ; SRF Meteo „Frühester Sonnenuntergang“ https://www.srf.ch/meteo/meteo-stories/fruehester-sonnenuntergang-am-abend-ist-das-groebste-schon-ueberstanden",
-    "hooks": [
-     "Wetten, der kürzeste Tag hat nicht den frühesten Abend? Mythos oder Fakt?",
-     "Am 21. Dezember geht die Sonne am frühesten unter. Mythos oder Fakt?",
-     "Seit dem 12. Dezember wird es abends wieder länger hell."
-    ],
-    "hook": "Wetten, der kürzeste Tag hat nicht den frühesten Abend? Mythos oder Fakt?",
-    "bitte": "kommentar: „Schreib, wann bei dir heute die Sonne untergeht“",
-    "loop": "Also: Mythos oder …",
-    "teilmoment": "„Es wird schon wieder heller!“ – Jeder schickt es in die Familiengruppe",
-    "spannung": "Sonne sinkt, Kalender 12.12. / 21.12. / 31.12.; Stempel MYTHOS; Uhr mit Zeitgleichung"
-   },
-   "20:00": {
-    "serie": "test",
-    "folge": 17,
-    "saeule": "B",
-    "thema": "Zuckerstangen-Test: Sind diese Linien parallel? (Zöllner-Täuschung)",
-    "anlass": "3. Advent (13.12.) – Zuckerstangen als Optik-Test",
-    "titelidee": "Mach den Test #17: Wetten, diese Zuckerstangen sind schief?",
-    "kernfakt": "Zwei gleich verlaufende, exakt parallele Zuckerstangen mit schrägen Streifen (Zöllner-Täuschung, Friedrich Zöllner 1860): Sie wirken schief und laufen scheinbar auseinander. Auflösung: Gitternetz/Lineal legt sich darüber – sie sind parallel. Entdeckt 1860 von Johann Karl Friedrich Zöllner (Quelle vor Skript prüfen).",
-    "quellen": "Zöllner, J. K. F. (1860), Annalen der Physik und Chemie – vor Skript prüfen; Spektrum Lexikon der Psychologie „Zöllner-Täuschung“ – URL vor Skript prüfen",
-    "hooks": [
-     "Wetten, diese Zuckerstangen sind gar nicht parallel?",
-     "Sind diese 2 Zuckerstangen schief? Du liegst falsch.",
-     "Diese Zuckerstangen sind parallel – glaub es nicht."
-    ],
-    "hook": "Sind diese 2 Zuckerstangen schief? Du liegst falsch.",
-    "bitte": "kommentar: „Schreib, ob du sie schief gesehen hast“",
-    "loop": "Also, noch mal prüfen:",
-    "teilmoment": "Auflösung mit Lineal ist verblüffend",
-    "spannung": "Zwei Zuckerstangen, Streifen schräg, Timer 3 s, Linie legt sich darüber – parallel"
-   }
-  }
- ],
- "serien_umstellung": "26.11.2026: Ab Do 26.11. drei feste Reihen: 11:30 Kleingedruckt (Geld-Fallen im Alltag, FINN Detektiv), 17:30 Mythos oder Fakt? (FINN Forscher), 20:00 Mach den Test (FINN Sport). Regeln: WORKFLOW.md Abschnitt SERIEN. Alte Einträge unter <Slot>_alt. 20:00-Lauf seit 26.11. wieder eingeschaltet (baut „Mach den Test“).",
- "studio_umstellung": "28.11.2026 23:38: Umstellung auf den Look STUDIO auf nächste Woche verschoben (Lukas: Videos brauchen mehr Handlung/Szenenwechsel, ohne Figur). Bis dahin bauen die Läufe normal im FINN-Look.",
- "experiment_E1": "Format-Test E1 läuft vom 04.12. 17:30 bis 11.12. 11:30 (Lukas, 04.12.2026 09:19). Slots mit \"experiment\" sind fest: kein Themenwechsel, kein Bänger-/Aktualitätstausch, Planer überschreiben sie nicht. Verdrängte Themen: themen_reserve.json → verschoben_durch_E1."
+    {
+      "datum": "2026-12-13",
+      "11:30": {
+        "serie": "kleingedruckt",
+        "folge": 18,
+        "saeule": "A",
+        "thema": "Das ändert sich 2027: Sozialversicherung steigt – ab Januar zahlst du bis 6.375 € Monatsgehalt Beiträge",
+        "anlass": "Reihe „Das ändert sich 2027“; Rechengrößen 2027: Kabinett 12.10., Bundesrat 20.11.2026",
+        "titelidee": "Kleingedruckt #18: Ab Januar zahlst du bei hohem Gehalt mehr Beiträge",
+        "kernfakt": "Ab 1.1.2027: Beitragsbemessungsgrenze Kranken-/Pflegeversicherung 6.375 €/Monat (2026: 5.812,50 €), Rentenversicherung 8.850 €/Monat (2026: 8.450 €), Versicherungspflichtgrenze 7.012,50 € (2026: 6.450 €). Heißt: Wer über der alten Grenze verdient, zahlt auf mehr Gehalt Beiträge → weniger Netto. Wer darunter bleibt, merkt es nicht. Rechenbeispiel im Skript nur mit belegten Werten, keine Steuer-/Anlageberatung. Zielgruppe bewusst nennen (Berufseinsteiger mit gutem Gehalt, Eltern).",
+        "quellen": "Bundesregierung „Beitragsbemessungsgrenzen 2027“ https://www.bundesregierung.de/breg-de/aktuelles/beitragsbemessungsgrenzen-2027-2454638 ; DRV Rheinland PM https://www.deutsche-rentenversicherung.de/Rheinland/DE/Presse/Pressemitteilungen/2026/26-10-09-beitragsgrenzen",
+        "hooks": [
+          "Ab Januar zahlst du bis 6.375 Euro Gehalt Beiträge.",
+          "Bei 6.000 Euro Gehalt wird dein Netto ab Januar kleiner.",
+          "Dein Netto sinkt ab Januar – wenn du über 5.812 Euro verdienst."
+        ],
+        "hook": "Ab Januar zahlst du bis 6.375 Euro Gehalt Beiträge.",
+        "bitte": "teilen: „Schick das jemandem, der gut verdient“",
+        "loop": "Also, check deine Gehaltsabrechnung im Januar und:",
+        "teilmoment": "Gut verdienende Freunde/Eltern wollen das wissen",
+        "spannung": "Gehaltsabrechnung mit Grenzbalken 5.812,50 → 6.375, Kalender 1.1.; Stempel „weniger Netto“"
+      },
+      "17:30": {
+        "serie": "mythos",
+        "folge": 18,
+        "saeule": "C",
+        "thema": "Der kürzeste Tag hat den frühesten Sonnenuntergang – Mythos oder Fakt?",
+        "anlass": "Früheste Sonnenuntergänge des Jahres um den 12./13.12.; Wintersonnenwende am 21.12.",
+        "titelidee": "Mythos oder Fakt? #18: Ist am kürzesten Tag auch der früheste Sonnenuntergang?",
+        "kernfakt": "MYTHOS. In Mitteleuropa ist der früheste Sonnenuntergang rund am 12. Dezember, der späteste Sonnenaufgang rund am 31. Dezember – der kürzeste Tag (Wintersonnenwende) ist erst am 21. Dezember (TU Wien). Grund: Die Sonne läuft nicht wie eine perfekt gleichmäßige Uhr; Neigung der Erdachse (23,5°) und leicht elliptische Bahn erzeugen die Zeitgleichung (wahre Sonnenzeit läuft bis etwa eine Viertelstunde vor oder nach der Uhrzeit). Genaues Datum für 2026 vor Skript mit Sonnenstand-Tabelle prüfen.",
+        "quellen": "TU Wien „Der kürzeste Tag des Jahres“ https://www.tuwien.at/alle-news/news/der-kuerzeste-tag-des-jahres ; SRF Meteo „Frühester Sonnenuntergang“ https://www.srf.ch/meteo/meteo-stories/fruehester-sonnenuntergang-am-abend-ist-das-groebste-schon-ueberstanden",
+        "hooks": [
+          "Wetten, der kürzeste Tag hat nicht den frühesten Abend? Mythos oder Fakt?",
+          "Am 21. Dezember geht die Sonne am frühesten unter. Mythos oder Fakt?",
+          "Seit dem 12. Dezember wird es abends wieder länger hell."
+        ],
+        "hook": "Wetten, der kürzeste Tag hat nicht den frühesten Abend? Mythos oder Fakt?",
+        "bitte": "kommentar: „Schreib, wann bei dir heute die Sonne untergeht“",
+        "loop": "Also: Mythos oder …",
+        "teilmoment": "„Es wird schon wieder heller!“ – Jeder schickt es in die Familiengruppe",
+        "spannung": "Sonne sinkt, Kalender 12.12. / 21.12. / 31.12.; Stempel MYTHOS; Uhr mit Zeitgleichung"
+      },
+      "20:00": {
+        "serie": "test",
+        "folge": 17,
+        "saeule": "B",
+        "thema": "Zuckerstangen-Test: Sind diese Linien parallel? (Zöllner-Täuschung)",
+        "anlass": "3. Advent (13.12.) – Zuckerstangen als Optik-Test",
+        "titelidee": "Mach den Test #17: Wetten, diese Zuckerstangen sind schief?",
+        "kernfakt": "Zwei gleich verlaufende, exakt parallele Zuckerstangen mit schrägen Streifen (Zöllner-Täuschung, Friedrich Zöllner 1860): Sie wirken schief und laufen scheinbar auseinander. Auflösung: Gitternetz/Lineal legt sich darüber – sie sind parallel. Entdeckt 1860 von Johann Karl Friedrich Zöllner (Quelle vor Skript prüfen).",
+        "quellen": "Zöllner, J. K. F. (1860), Annalen der Physik und Chemie – vor Skript prüfen; Spektrum Lexikon der Psychologie „Zöllner-Täuschung“ – URL vor Skript prüfen",
+        "hooks": [
+          "Wetten, diese Zuckerstangen sind gar nicht parallel?",
+          "Sind diese 2 Zuckerstangen schief? Du liegst falsch.",
+          "Diese Zuckerstangen sind parallel – glaub es nicht."
+        ],
+        "hook": "Sind diese 2 Zuckerstangen schief? Du liegst falsch.",
+        "bitte": "kommentar: „Schreib, ob du sie schief gesehen hast“",
+        "loop": "Also, noch mal prüfen:",
+        "teilmoment": "Auflösung mit Lineal ist verblüffend",
+        "spannung": "Zwei Zuckerstangen, Streifen schräg, Timer 3 s, Linie legt sich darüber – parallel"
+      }
+    }
+  ],
+  "serien_umstellung": "26.11.2026: Ab Do 26.11. drei feste Reihen: 11:30 Kleingedruckt (Geld-Fallen im Alltag, FINN Detektiv), 17:30 Mythos oder Fakt? (FINN Forscher), 20:00 Mach den Test (FINN Sport). Regeln: WORKFLOW.md Abschnitt SERIEN. Alte Einträge unter <Slot>_alt. 20:00-Lauf seit 26.11. wieder eingeschaltet (baut „Mach den Test“).",
+  "studio_umstellung": "28.11.2026 23:38: Umstellung auf den Look STUDIO auf nächste Woche verschoben (Lukas: Videos brauchen mehr Handlung/Szenenwechsel, ohne Figur). Bis dahin bauen die Läufe normal im FINN-Look.",
+  "experiment_E1": "Format-Test E1 läuft vom 04.12. 17:30 bis 11.12. 11:30 (Lukas, 04.12.2026 09:19). Slots mit \"experiment\" sind fest: kein Themenwechsel, kein Bänger-/Aktualitätstausch, Planer überschreiben sie nicht. Verdrängte Themen: themen_reserve.json → verschoben_durch_E1."
 }
