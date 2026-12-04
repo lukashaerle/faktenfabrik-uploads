@@ -1,0 +1,39 @@
+{
+ "datum": "2026-12-04",
+ "videos": [
+  {
+   "kanal": "faktenfabrik",
+   "slot": "11:30",
+   "serie": "kleingedruckt",
+   "folge": 9,
+   "thema": "Kleingedruckt #9: Handwerkerbonus – 20 % der Arbeitskosten, max. 1.200 €/Jahr Steuerermäßigung nur mit Rechnung und Zahlung aufs Konto (§ 35a Abs. 3/5 EStG), bar = kein Bonus; auch Mieter über Nebenkostenabrechnung (VLH); geplant ab 2027 15 %, max. 900 € (Regierungsentwurf Einkommensteuerreformgesetz 2027, BT-Drs. 21/8235, noch nicht beschlossen); es zählt das Zahlungsjahr → Rechnung vor Silvester überweisen",
+   "titel": "Kleingedruckt #9: Handwerker bar bezahlt? Dann sind deine 20 Prozent weg.",
+   "caption": "Kleingedruckt #9: Handwerker bar bezahlt? Dann sind deine 20 Prozent weg.\nHandwerkerbonus: 20 % der Arbeitskosten (max. 1.200 €/Jahr) gehen von der Steuer ab – nur mit Rechnung und Überweisung, auch als Mieter über die Nebenkosten. Geplant ab 2027: 15 %, max. 900 € (noch nicht beschlossen). Es zählt der Zahltag.\nQuellen: § 35a EStG, Regierungsentwurf Einkommensteuerreformgesetz 2027 (BT-Drs. 21/8235)\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n#faktenfabrik #kleingedruckt #steuertipps #handwerker #wissen",
+   "quellen_antwort": "Quelle: § 35a Abs. 3 und 5 EStG – 20 % der Arbeitskosten, max. 1.200 €, nur mit Rechnung und Zahlung aufs Konto https://www.gesetze-im-internet.de/estg/__35a.html · geplante Kürzung auf 15 %/900 €: Regierungsentwurf BT-Drs. 21/8235 (noch nicht beschlossen) https://dserver.bundestag.de/btd/21/082/2108235.pdf",
+   "laenge": 35.4,
+   "hook": "Handwerker bar bezahlt? Dann sind deine 20 Prozent weg.",
+   "hook_punkte": 85,
+   "originalitaet": "geprüft: Handwerkerbonus nicht in themen_log; nur News-/Ratgeber-Artikel, kein bekanntes Creator-Video zu Hook/Dreh gefunden; eigener Blickwinkel (Barzahlung = 0 € Bonus + geplante Kürzung + Zahltag), Kürzung ausdrücklich als 'geplant, nicht beschlossen' benannt",
+   "draft_id": "815e89cb-f725-4eb4-aac5-da3a936f0b47",
+   "ig_upload_id": "54424bdc-2dc4-4021-8096-39a8ba0cde5d",
+   "video": "2026-12-04/1130_IG.mp4",
+   "vorschau": "2026-12-04/1130_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-04",
+    "slot": "11:30",
+    "thema": "Kleingedruckt #9: Handwerkerbonus – 20 % der Arbeitskosten, max. 1.200 €/Jahr Steuerermäßigung nur mit Rechnung und Zahlung aufs Konto (§ 35a Abs. 3/5 EStG), bar = kein Bonus; auch Mieter über Nebenkostenabrechnung (VLH); geplant ab 2027 15 %, max. 900 € (Regierungsentwurf Einkommensteuerreformgesetz 2027, BT-Drs. 21/8235, noch nicht beschlossen); es zählt das Zahlungsjahr → Rechnung vor Silvester überweisen",
+    "titel": "Kleingedruckt #9: Handwerker bar bezahlt? Dann sind deine 20 Prozent weg.",
+    "format": "standard",
+    "look": "stil_a",
+    "stil": "v3",
+    "saeule": "A",
+    "serie": "kleingedruckt",
+    "folge": 9,
+    "vorspann": false,
+    "hook_formel": "falsch",
+    "laenge": 35.4
+   },
+   "status": "bereit"
+  }
+ ]
+}
