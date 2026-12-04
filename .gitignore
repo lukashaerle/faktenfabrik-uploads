@@ -1,2 +1,11 @@
 __pycache__/
 *.pyc
+
+# STIL 3D: Bildfolgen und Prüfbilder nie committen
+system/ep_*/frames/
+system/ep_*/pruef/
+system/stil3d/beispiele/*/frames/
+system/stil3d/beispiele/*/pruef/
+system/ep_*/app.js
+system/stil3d/beispiele/*/app.js
+system/stil3d/tools/__pycache__/

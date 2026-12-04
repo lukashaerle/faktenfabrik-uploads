@@ -1,0 +1,62 @@
+// Der Look von STIL 3D: Renderer, Licht-Umgebung, Schärfentiefe, Leuchten, Korn, Vignette.
+// Jede Szene wird mit look.shoot(scene, kamera, {exposure, t}) fotografiert.
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { BokehPass } from 'three/addons/postprocessing/BokehPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
+
+export const W = 1080, H = 1920;
+
+export function createLook({ fps = 60, near = 0.03, far = 30, bloom = 0.12, aperture = 0.016 } = {}) {
+  const q = location.search;
+  const canvas = document.getElementById('gl');
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, preserveDrawingBuffer: true, powerPreference: 'high-performance' });
+  renderer.setPixelRatio(1); renderer.setSize(W, H, false);
+  renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1;
+  renderer.shadowMap.enabled = !/[?&]nosh/.test(q); renderer.shadowMap.type = THREE.PCFShadowMap;
+
+  const camera = new THREE.PerspectiveCamera(20, W / H, near, far);
+  const env = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
+
+  const rt = new THREE.WebGLRenderTarget(W, H, { type: THREE.HalfFloatType, samples: /[?&]noaa/.test(q) ? 0 : 4 });
+  const composer = new EffectComposer(renderer, rt); composer.setPixelRatio(1); composer.setSize(W, H);
+  const renderPass = new RenderPass(new THREE.Scene(), camera); composer.addPass(renderPass);
+  const bokeh = new BokehPass(new THREE.Scene(), camera, { focus: 1.0, aperture: 0.02, maxblur: 0.0045 }); composer.addPass(bokeh);
+  const bloomPass = new UnrealBloomPass(new THREE.Vector2(W, H), bloom, 0.45, 1.0); composer.addPass(bloomPass);
+  composer.addPass(new OutputPass());
+  const grain = new ShaderPass({
+    uniforms: { tDiffuse: { value: null }, uTime: { value: 0 } },
+    vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.0); }',
+    fragmentShader: `uniform sampler2D tDiffuse; uniform float uTime; varying vec2 vUv;
+      float hash(vec2 p){ vec3 p3 = fract(vec3(p.xyx)*.1031); p3 += dot(p3, p3.yzx + 33.33); return fract((p3.x + p3.y)*p3.z); }
+      void main(){ vec4 c = texture2D(tDiffuse, vUv); c.rgb = clamp(c.rgb, 0.0, 1.0);
+        vec2 px = floor(vUv*vec2(${W}.0, ${H}.0)); float fr = floor(uTime*${fps}.0 + .5);
+        float n = hash(px + fr*vec2(37.7, 91.3)) - .5; float l = dot(c.rgb, vec3(.299,.587,.114)); c.rgb += n*mix(.05, .022, l);
+        vec2 d = (vUv - .5)*vec2(.92, 1.0); c.rgb *= mix(.7, 1.0, smoothstep(.86, .28, length(d))); gl_FragColor = vec4(c.rgb, 1.0); }`,
+  });
+  composer.addPass(grain);
+  if (/[?&]nb/.test(q)) bokeh.enabled = false;
+
+  const look = {
+    renderer, camera, env, composer, renderPass, bokeh, bloom: bloomPass, grain,
+    // eine Szene vorbereiten: Umgebungslicht setzen (Stärke 0.2–0.35 wirkt echt, mehr wird plastikhaft)
+    prepare(scene, envIntensity = 0.25) { scene.environment = env; scene.environmentIntensity = envIntensity; return scene; },
+    async compile(scenes) { for (const s of scenes) await renderer.compileAsync(s, camera); },
+    // k = {pos:[x,y,z], tgt:[x,y,z], fov}
+    shoot(scene, k, { exposure = 1, t = 0, dof = 1 } = {}) {
+      camera.position.set(k.pos[0], k.pos[1], k.pos[2]); camera.fov = k.fov; camera.updateProjectionMatrix();
+      camera.lookAt(k.tgt[0], k.tgt[1], k.tgt[2]); camera.updateMatrixWorld();
+      const focus = Math.hypot(k.pos[0] - k.tgt[0], k.pos[1] - k.tgt[1], k.pos[2] - k.tgt[2]);
+      renderPass.scene = scene; bokeh.scene = scene;
+      bokeh.uniforms.focus.value = focus; bokeh.uniforms.aperture.value = (aperture / focus) * dof;
+      renderer.toneMappingExposure = Math.max(0, exposure);
+      grain.uniforms.uTime.value = t;
+      composer.render();
+    },
+  };
+  return look;
+}

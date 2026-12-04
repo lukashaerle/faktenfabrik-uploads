@@ -1,0 +1,11 @@
+{
+  "name": "faktenfabrik-stil3d",
+  "private": true,
+  "description": "STIL 3D: Gegenstände als 3D-Nachbau (three.js), Bildfolge per Chrome, Ton und Schnitt per ffmpeg",
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}

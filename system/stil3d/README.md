@@ -1,0 +1,89 @@
+# STIL 3D – Bauanleitung (Standard ab Sa 05.12.2026)
+
+**Warum:** Lukas hat am 04.12.2026 den 3D-Test (Thermostat) gesehen: „das ist perfekt so, ich möchte jedes video in diesem stil ab jetzt“.
+Maßstab sind die Erklärvideos von speedy_devv (iPhone-Tastatur): **Gegenstände sehen echt aus** – 3D-Nachbau mit Licht, Schatten,
+Schärfentiefe, Material –, nicht wie Erklär-Grafik. Beispiel ansehen: `beispiele/thermostat/` (Lukas' Abnahme).
+
+Alles Übrige bleibt wie in Stil A: Skript, Hook, Stimme (eine Aufnahme), Untertitel (1–2 Wörter, gesprochenes Wort gelb), Kopfzeile mit Logo
+und Chip, Musik „Chill Wave“, Töne, Freigabe. **Nur das Bild wird anders gebaut.**
+
+## 1. Ablauf (Befehle, alles im Episodenordner `system/ep_<datum>_<slot>/`)
+
+1. Skript, Stimme, Wortzeiten, `tighten.py` genau wie bisher → `voice.mp3`, `words.json`, `paras.json`.
+2. `python3 system/stil3d/tools/neu.py system/ep_<datum>_<slot>` → `data.json` (Wörter, Untertitel, Absätze, Länge), `index.html`, `episode.js` (Gerüst).
+3. Plan schreiben (Kommentar oben in `episode.js`): pro Absatz eine Einstellung – welcher Gegenstand, was bewegt sich, auf welchem Wort.
+4. `episode.js` bauen. Vorher die Beispiele in `beispiele/*/episode.js` KOMPLETT lesen. Wiederverwendbare Gegenstände aus `objekte/` nehmen;
+   neue Gegenstände, die wiederkommen können, als eigene Datei in `objekte/` anlegen (mit der Episode committen).
+5. Nach jeder Änderung: `sh system/stil3d/tools/bauen.sh <ep>`.
+6. Ansehen: `python3 system/stil3d/tools/bilder.py <ep> --zeiten 0,2.1,5.4,9.8` → `pruef/f_*.png` in voller Größe mit dem Read-Werkzeug ANSEHEN.
+   Erst wenn die vollsten Momente gut aussehen: `python3 system/stil3d/tools/bilder.py <ep> --alle 0.5 --blatt pruef` → muss `PRUEFUNG OK`
+   melden (Text frei, im Bild, nicht in den Knöpfen, nicht im Untertitel-Band, keine Überlappung); `pruef.jpg` ansehen.
+7. Rendern im Hintergrund (60 fps, ca. 2 s pro Bild → ein 33-s-Video braucht ca. 65–75 min):
+   `nohup python3 system/stil3d/tools/render.py <ep> > <ep>/render.log 2>&1 &`
+   Fortschritt: `tail -2 <ep>/render.log` (in Abständen von 5–9 min mit `sleep`; ein Befehl darf höchstens 10 min dauern).
+   Fortsetzbar: bricht etwas ab, denselben Befehl neu starten – fertige Bilder bleiben.
+8. `python3 system/stil3d/tools/fertig.py <ep> <Kurzname>` → prüft die Bildfolge (schwarze Einzelbilder werden neu gerendert), mischt den Ton
+   (Stimme + „Chill Wave“ + Töne, ca. −15 LUFS) und schreibt `FAKTENFABRIK_<Kurzname>.mp4` (TikTok/YouTube, 1080×1920, 60 fps),
+   `FAKTENFABRIK_<Kurzname>_IG.mp4` (Instagram), `thumb.png` (Startbild), `vorschau.png` (10 Bilder), `music_credit.txt`.
+9. Ab hier wie gewohnt: Rechte-Check, Übergabe an vidIQ, Freigabe-Eintrag. `frames/` und `pruef/` NICHT committen.
+
+## 2. Bildsprache – so entsteht der Eindruck „echt“
+
+- **Ein echter Ort am Anfang.** Der Hook spielt dort, wo das Thema im Alltag passiert (Wohnzimmer mit Heizkörper, Kühlschrank, Kasse, Auto),
+  Kamera nah am Gegenstand, Hook-Text oben als Block. Bild 0 ist das Vorschaubild: Gegenstand groß + Hook-Text, nie leer.
+- **Dann der Gegenstand freigestellt im Studio** (`kit.studio()`: dunkle Wand mit Punkteraster, warmes Haupt-, kühles Kantenlicht).
+- **Der Beweis am Gegenstand selbst:** Schnitt/Röntgenblick (`xrayMaterial`), explodierte Teile, Aufdruck in Großaufnahme, Zahl als Anzeige.
+  Etiketten mit Linie benennen Teile genau dann, wenn die Stimme sie nennt (`ov.tag`). Höchstens zwei Etiketten gleichzeitig.
+- **Gegenbild** (was die Leute falsch glauben) als zweiter Gegenstand, rotes Etikett + rotes Kreuz (`ov.cross`) auf dem Wort.
+- **Urteil** als Stempel (`ov.stamp`, Ton `thud`) – MYTHOS rot, FAKT grün, HALB WAHR gelb.
+- **Bitte** (Teilen/Kommentar): Studio im Profilbild-Blau (`studio.setTon('marke', k)`), Gegenstand + kurzer Block.
+- **Loop:** Die letzte Zeile führt zurück ins Startbild – gleiche Kamera, gleicher Zustand wie bei t = 0.
+- **Tempo:** etwa jede Sekunde eine sichtbare Veränderung (Etikett, Drehung, Fahrt, Zahl), alle 2–4 s eine neue Einstellung oder Kamerafahrt.
+- **Kamera fährt ruhig** (`camAt` mit `smooth`/`sine`), kein Wackeln, kein Hüpfen, kein Ruck-Zoom. Wechsel zwischen Bühnen nur in einer
+  Sprechpause, mit kurzem Abblenden/Aufblenden über `exposure` (0,15 s) und Ton `whoosh`.
+
+### Formate (Experiment E1 und danach)
+- **A Mitmach-Challenge:** Aufgabe sofort an den Zuschauer, stilles Testfenster (Zeitleiste als Block mit `.bar`, Gegenstand groß, z. B.
+  Führerschein in der Hand-Position), Auflösung, Bitte „Schreib … in die Kommentare“.
+- **B Beweis:** Behauptung → Gegenstand → Mechanismus/Beleg am Gegenstand → Zahl → Bitte. Vorbild `beispiele/thermostat/`.
+- **C Alltagsentscheidung:** Lage → „Wenn …“ links / „Wenn …“ rechts (zwei Wege am Gegenstand, grün/rot) → Regel mit Quelle → Tipp → Bitte.
+
+## 3. Qualitätsregeln (aus dem Thermostat-Test gelernt)
+
+- Maße in Metern wie in echt (Joghurtbecher 0,07 m hoch, Münze 23 mm, Führerschein 85,6 × 54 mm). Kamera-Brennweite fov 18–24 (Tele = edel).
+- Materialien aus `kit.M` (Plastik, Lack, Metall, Papier, Gummi, Karton). Rauheit ≥ 0,4 – darunter wirkt es wie Chrom-Streifen oder Spielzeug.
+  Umgebungslicht `look.prepare(scene, 0.2–0.35)`. Genau EIN Schatten werfendes Licht pro Bühne.
+- Runde Dinge mit `revolveX` (Profil drehen: Becher, Dosen, Gläser, Münzen, Knöpfe), Kästen/Karten/Handys mit `RoundedBoxGeometry`,
+  flache Formen mit `THREE.ExtrudeGeometry`, viele gleiche Teile mit `THREE.InstancedMesh` (Münzen, Teilchen).
+- Aufdrucke (Etiketten, Datum, Felder einer Karte) mit `aufdruck()` + `schrift()` als Textur auf dem Gegenstand – lesbare Wörter dort
+  höchstens 1–3, alles Wichtige zusätzlich als Overlay-Text.
+- **Text ist heilig:** Überschriften, Zahlen, Urteile nur als Overlay (`ov.block`, `ov.tag`, `ov.stamp`). Text im Bereich x 112–900,
+  über y 1285 (dort laufen die Untertitel), nicht über die Kopfzeile. `bilder.py` prüft das.
+- Kein Glas mit `transmission` (in der Software-Grafik sehr langsam) – Glas als halbdurchsichtiges Physical-Material mit Glanz.
+- Ein einziger ungültiger Bildpunkt (NaN) macht über das Leuchten das ganze Bild schwarz: in eigenen Shadern `clamp`, keine Division durch 0.
+  `fertig.py` findet schwarze Einzelbilder und rendert sie neu.
+- Zahlen im Bild nur aus den Quellen. Was nur Darstellung ist (Temperaturverlauf, Zählerstand), als solche lassen und nicht als Messwert ausgeben.
+- Keine Logos, Marken, echten Personen, Gesichter; Ausweise/Karten mit Fantasie-Daten („MUSTERMANN“ ist ok) und ohne Foto einer echten Person.
+
+## 4. Zeitbudget (Nachtlauf)
+
+- Bauen und Ansehen: höchstens 2 Stunden. Sieht eine Einstellung nach 2 Versuchen nicht gut aus: einfacher machen (weniger Teile, ruhigere Kamera).
+- Rendern: 60 fps, ca. 2 s pro Bild. Spätestens um 05:00 starten.
+- Ist das Video bis 07:00 nicht fertig: Freigabe-Eintrag mit `"status": "fehler"` und Grund, Meldung in #fehler (siehe Lauf-Auftrag).
+
+## 5. Bausteine
+
+| Datei | Inhalt |
+|---|---|
+| `core/look.js` | Renderer, Schärfentiefe, Leuchten, Korn, Vignette; `look.shoot(scene, kamera, {exposure, t})` |
+| `core/kamera.js` | `cam(ziel, richtung, abstand, fov)`, `camAt(schlüssel, t)`, Kurven `smooth`, `sine` |
+| `core/overlay.js` | Untertitel (automatisch), `block`, `tag`, `ring`, `cross`, `stamp`, `ICON` |
+| `core/kit.js` | Bühnen `studio()` / `wohnzimmer()`, Materialien `M`, `xrayMaterial`, `aufdruck`, `schrift`, `seg7`, `kontaktschatten`, `anker` |
+| `core/zeit.js` | `wt('Wort')`, `absatz(n)` aus den Wortzeiten |
+| `core/util.js` | Kurven (eo3, eio, back …), `revolveX`, `fillet`, `canvasTex`, `hexNut`, `mulberry32` |
+| `objekte/thermostat.js` | Thermostatkopf + Ventil mit Innenleben (Fühler, Stift, Feder, Teller, Wasserstrom), Röntgenblick |
+| `objekte/heizung.js` | Profil-Heizkörper mit Heizkostenverteiler (LCD) und Ventil |
+| `objekte/gaspedal.js` | Gaspedal |
+| `beispiele/thermostat/` | Format B, 12 s, von Lukas abgenommen |
+
+Neue Gegenstände bitte in diese Tabelle eintragen.
