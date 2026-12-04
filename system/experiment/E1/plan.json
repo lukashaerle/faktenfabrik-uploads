@@ -1,0 +1,185 @@
+{
+ "experiment_id": "E1",
+ "start": "2026-12-04",
+ "slots": [
+  "11:30",
+  "17:30",
+  "20:00"
+ ],
+ "verschiebung": {
+  "E1-T1-A": [
+   8,
+   "11:30"
+  ]
+ },
+ "rotation": [
+  {
+   "tag": 1,
+   "slot": "17:30",
+   "format": "B",
+   "thema": "T3",
+   "id": "E1-T3-B",
+   "datum": "2026-12-04"
+  },
+  {
+   "tag": 1,
+   "slot": "20:00",
+   "format": "C",
+   "thema": "T5",
+   "id": "E1-T5-C",
+   "datum": "2026-12-04"
+  },
+  {
+   "tag": 2,
+   "slot": "11:30",
+   "format": "B",
+   "thema": "T4",
+   "id": "E1-T4-B",
+   "datum": "2026-12-05"
+  },
+  {
+   "tag": 2,
+   "slot": "17:30",
+   "format": "C",
+   "thema": "T6",
+   "id": "E1-T6-C",
+   "datum": "2026-12-05"
+  },
+  {
+   "tag": 2,
+   "slot": "20:00",
+   "format": "A",
+   "thema": "T2",
+   "id": "E1-T2-A",
+   "datum": "2026-12-05"
+  },
+  {
+   "tag": 3,
+   "slot": "11:30",
+   "format": "C",
+   "thema": "T7",
+   "id": "E1-T7-C",
+   "datum": "2026-12-06"
+  },
+  {
+   "tag": 3,
+   "slot": "17:30",
+   "format": "A",
+   "thema": "T3",
+   "id": "E1-T3-A",
+   "datum": "2026-12-06"
+  },
+  {
+   "tag": 3,
+   "slot": "20:00",
+   "format": "B",
+   "thema": "T5",
+   "id": "E1-T5-B",
+   "datum": "2026-12-06"
+  },
+  {
+   "tag": 4,
+   "slot": "11:30",
+   "format": "A",
+   "thema": "T4",
+   "id": "E1-T4-A",
+   "datum": "2026-12-07"
+  },
+  {
+   "tag": 4,
+   "slot": "17:30",
+   "format": "B",
+   "thema": "T6",
+   "id": "E1-T6-B",
+   "datum": "2026-12-07"
+  },
+  {
+   "tag": 4,
+   "slot": "20:00",
+   "format": "C",
+   "thema": "T1",
+   "id": "E1-T1-C",
+   "datum": "2026-12-07"
+  },
+  {
+   "tag": 5,
+   "slot": "11:30",
+   "format": "B",
+   "thema": "T7",
+   "id": "E1-T7-B",
+   "datum": "2026-12-08"
+  },
+  {
+   "tag": 5,
+   "slot": "17:30",
+   "format": "C",
+   "thema": "T2",
+   "id": "E1-T2-C",
+   "datum": "2026-12-08"
+  },
+  {
+   "tag": 5,
+   "slot": "20:00",
+   "format": "A",
+   "thema": "T5",
+   "id": "E1-T5-A",
+   "datum": "2026-12-08"
+  },
+  {
+   "tag": 6,
+   "slot": "11:30",
+   "format": "C",
+   "thema": "T3",
+   "id": "E1-T3-C",
+   "datum": "2026-12-09"
+  },
+  {
+   "tag": 6,
+   "slot": "17:30",
+   "format": "A",
+   "thema": "T6",
+   "id": "E1-T6-A",
+   "datum": "2026-12-09"
+  },
+  {
+   "tag": 6,
+   "slot": "20:00",
+   "format": "B",
+   "thema": "T1",
+   "id": "E1-T1-B",
+   "datum": "2026-12-09"
+  },
+  {
+   "tag": 7,
+   "slot": "11:30",
+   "format": "A",
+   "thema": "T7",
+   "id": "E1-T7-A",
+   "datum": "2026-12-10"
+  },
+  {
+   "tag": 7,
+   "slot": "17:30",
+   "format": "B",
+   "thema": "T2",
+   "id": "E1-T2-B",
+   "datum": "2026-12-10"
+  },
+  {
+   "tag": 7,
+   "slot": "20:00",
+   "format": "C",
+   "thema": "T4",
+   "id": "E1-T4-C",
+   "datum": "2026-12-10"
+  },
+  {
+   "tag": 8,
+   "slot": "11:30",
+   "format": "A",
+   "thema": "T1",
+   "id": "E1-T1-A",
+   "datum": "2026-12-11"
+  }
+ ]
+}
