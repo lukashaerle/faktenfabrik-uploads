@@ -322,7 +322,12 @@
         "thema": "Abgelaufen? Nur ein Datum heißt wirklich wegwerfen",
         "hook": "Nur ein Datum auf deinem Essen heißt wirklich: wegwerfen.",
         "titelidee": "Abgelaufen? Nur ein Datum heißt wirklich wegwerfen",
-        "zentrale": true
+        "fertig": {
+          "branch": "fertig-2026-12-05-1130",
+          "video": "FAKTENFABRIK_Haltbarkeit.mp4",
+          "ig": "FAKTENFABRIK_Haltbarkeit_IG.mp4",
+          "look": "stil_3d"
+        }
       },
       "17:30": {
         "experiment": {

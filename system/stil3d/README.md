@@ -84,6 +84,7 @@ und Chip, Musik „Chill Wave“, Töne, Freigabe. **Nur das Bild wird anders ge
 | `objekte/thermostat.js` | Thermostatkopf + Ventil mit Innenleben (Fühler, Stift, Feder, Teller, Wasserstrom), Röntgenblick |
 | `objekte/heizung.js` | Profil-Heizkörper mit Heizkostenverteiler (LCD) und Ventil |
 | `objekte/gaspedal.js` | Gaspedal |
+| `objekte/lebensmittel.js` | Joghurtbecher (MHD-Deckel), Hackfleisch-Schale (Verbrauchsdatum), Treteimer mit Klappdeckel, Preisschild „reduziert“ |
 | `beispiele/thermostat/` | Format B, 12 s, von Lukas abgenommen |
 
 Neue Gegenstände bitte in diese Tabelle eintragen.
