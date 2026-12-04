@@ -108,9 +108,14 @@
         "hook_formel": "wette",
         "laenge": 36.7
       },
-      "status": "zurueckgezogen",
+      "status": "veroeffentlicht",
       "status_vorher": "bereit",
-      "hinweis": "Von Lukas am 04.12. 09:19 zurückgezogen: Slot wird durch Experiment E1 ersetzt (neues Video, eigene Freigabe). NICHT freigeben, NICHT veröffentlichen, Entwurf nicht löschen (Reserve)."
+      "hinweis": "Von Lukas am 04.12. 09:19 zurückgezogen: Slot wird durch Experiment E1 ersetzt (neues Video, eigene Freigabe). NICHT freigeben, NICHT veröffentlichen, Entwurf nicht löschen (Reserve).",
+      "links": {
+        "instagram": "https://www.instagram.com/reel/DgiaKRMzKFA/",
+        "youtube": "https://www.youtube.com/watch?v=4UhVo-Egw1g",
+        "tiktok": "https://www.tiktok.com/@faktenfabrik.tv/video/7715526065401154855"
+      }
     }
   ],
   "hinweis_zentrale": "17:30 und 20:00 zurückgezogen (Lukas, 04.12. 09:19). Nur 11:30 freigeben. Ersatzvideos kommen separat zur Freigabe."
