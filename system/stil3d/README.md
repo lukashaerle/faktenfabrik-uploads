@@ -85,6 +85,8 @@ und Chip, Musik „Chill Wave“, Töne, Freigabe. **Nur das Bild wird anders ge
 | `objekte/heizung.js` | Profil-Heizkörper mit Heizkostenverteiler (LCD) und Ventil |
 | `objekte/gaspedal.js` | Gaspedal |
 | `objekte/lebensmittel.js` | Joghurtbecher (MHD-Deckel), Hackfleisch-Schale (Verbrauchsdatum), Treteimer mit Klappdeckel, Preisschild „reduziert“ |
+| `objekte/muenzen.js` | Euro-Münzen als InstancedMesh (echte Durchmesser, neutrales Relief ohne echte Münzmotive), Schraubglas (stehend/liegend, mit Füllung), Holz-Münzschale, Münzstapel |
+| `objekte/bank.js` | Kassentisch mit Förderband + Warentrenner + Terminal, Bankgebäude (Säulen, ohne Logo), Fantasie-Banknote „MUSTER“, Quittung mit Stempel-Abdruck, Handstempel, Münzzählmaschine mit LCD, Gesetzblatt (Amtsblatt-Seite) |
 | `beispiele/thermostat/` | Format B, 12 s, von Lukas abgenommen |
 
 Neue Gegenstände bitte in diese Tabelle eintragen.

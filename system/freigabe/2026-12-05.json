@@ -39,6 +39,46 @@
     "video_id": "E1-T4-B"
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "17:30",
+   "serie": "wenn–dann",
+   "folge": null,
+   "thema": "Mit Kleingeld zahlen: Ab wann darf die Kasse ablehnen?",
+   "urteil": "Regel: Über 50 Münzen pro Zahlung muss niemand annehmen (außer der Bundesbank)",
+   "titel": "Mit Kleingeld zahlen: Ab wann darf die Kasse ablehnen?",
+   "caption": "Mit Kleingeld zahlen: Ab wann darf die Kasse ablehnen?\nMehr als 50 Münzen bei einer Zahlung muss niemand annehmen (Art. 11 Verordnung (EG) Nr. 974/98). Die Bundesbank nimmt Münzen in unbegrenzter Zahl; ihre Filialen wechseln kleine Mengen direkt.\nQuellen: VO (EG) 974/98 Art. 11; § 3 Münzgesetz; Deutsche Bundesbank\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, 3D-Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n#faktenfabrik #bargeld #kleingeld #geld",
+   "quellen_antwort": "Quelle: Art. 11 Verordnung (EG) Nr. 974/98 und § 3 Münzgesetz – https://www.gesetze-im-internet.de/m_nzg_2002/__3.html · Bundesbank: https://www.bundesbank.de/de/aufgaben/bargeld/euro-muenzen/rechtliche-rahmenbedingungen-des-muenzwesens-599848",
+   "laenge": 34.3,
+   "hook": "Zahlst du mit Münzen? Über fünfzig darf die Kasse ablehnen.",
+   "hook_punkte": 95,
+   "originalitaet": "Experiment-Slot E1-T6-C: Skript, Hook und Thema fest aus videos.json (wortgleich), kein Themenwechsel; Kernfakt gegen § 3 MünzG geprüft.",
+   "draft_id": "b60c0bc4-4d95-448e-80c9-288db02b647c",
+   "draft_revision": "a963dba5-d3657774",
+   "ig_upload_id": "fc2b1f3b-425e-42ad-9b0f-bb57711cfaa8",
+   "video": "2026-12-05/1730_IG.mp4",
+   "vorschau": "2026-12-05/1730_vorschau.png",
+   "experiment_id": "E1",
+   "video_id": "E1-T6-C",
+   "format": "C",
+   "themen_log": {
+    "datum": "2026-12-05",
+    "slot": "17:30",
+    "thema": "Mit Kleingeld zahlen: Ab wann darf die Kasse ablehnen?",
+    "titel": "Mit Kleingeld zahlen: Ab wann darf die Kasse ablehnen?",
+    "format": "C",
+    "look": "stil_3d",
+    "stil": "v3",
+    "serie": "wenn–dann",
+    "folge": null,
+    "vorspann": false,
+    "hook_formel": "wenn",
+    "laenge": 34.3,
+    "experiment_id": "E1",
+    "video_id": "E1-T6-C"
+   },
+   "status": "bereit"
   }
  ]
 }
