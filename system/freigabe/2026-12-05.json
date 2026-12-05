@@ -79,6 +79,45 @@
     "video_id": "E1-T6-C"
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "20:00",
+   "serie": "test",
+   "folge": null,
+   "thema": "Führerschein: Schau in Feld 4a – hier läuft eine Frist",
+   "titel": "Führerschein: Schau in Feld 4a – hier läuft eine Frist",
+   "caption": "Führerschein: Schau in Feld 4a – hier läuft eine Frist\nKartenführerscheine von 2002 bis 2004 müssen bis 19.01.2027 getauscht sein, 2005 bis 2007 bis 19.01.2028. Das Jahr steht in Feld 4a. Vor 1953 Geborene haben Zeit bis 2033.\nQuellen: Fahrerlaubnis-Verordnung Anlage 8e und § 24a; Bundesregierung (FAQ Führerschein-Umtausch)\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, 3D-Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n#faktenfabrik #führerschein #frist2027 #auto",
+   "quellen_antwort": "Quelle: Fahrerlaubnis-Verordnung, Anlage 8e (Umtauschfristen) – https://www.gesetze-im-internet.de/fev_2010/anlage_8e.html · Bundesregierung, FAQ Führerschein-Umtausch – https://www.bundesregierung.de/breg-de/aktuelles/faq-fuehrerschein-umtausch-1842574",
+   "laenge": 35.3,
+   "hook": "Hol deinen Führerschein raus – in Feld vier a läuft eine Frist.",
+   "hook_punkte": 78,
+   "originalitaet": "Experiment-Slot E1-T2-A: Skript und Thema fest aus videos.json (wortgleich), kein Themenwechsel; keine Wiederholung im themen_log (Führerschein-Kosten 20.11. ist ein anderes Thema); Bild eigener 3D-Nachbau mit Fantasie-Daten.",
+   "draft_id": "f2a2a099-41a5-4887-b9dc-78fad894445f",
+   "draft_revision": "99561efd-f7125fa1",
+   "ig_upload_id": "86dfa50e-53f9-4a08-81ef-a9741171fcca",
+   "video": "2026-12-05/2000_IG.mp4",
+   "vorschau": "2026-12-05/2000_vorschau.png",
+   "experiment_id": "E1",
+   "video_id": "E1-T2-A",
+   "format": "A",
+   "themen_log": {
+    "datum": "2026-12-05",
+    "slot": "20:00",
+    "thema": "Führerschein: Schau in Feld 4a – hier läuft eine Frist",
+    "titel": "Führerschein: Schau in Feld 4a – hier läuft eine Frist",
+    "format": "A",
+    "look": "stil_3d",
+    "stil": "v3",
+    "serie": "test",
+    "folge": null,
+    "vorspann": false,
+    "hook_formel": "Befehl + Frist",
+    "laenge": 35.3,
+    "experiment_id": "E1",
+    "video_id": "E1-T2-A"
+   },
+   "status": "bereit"
   }
  ]
 }
