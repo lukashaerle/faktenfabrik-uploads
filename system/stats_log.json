@@ -1728,6 +1728,194 @@
      }
     }
    ]
+  },
+  {
+   "datum": "2026-12-06",
+   "stand": "21:05 Berlin (Tagesreview Sonntag; Apify TikTok 15 Videos, Instagram 15 Reels, YouTube 10 Shorts + vidIQ user_channels; Gratisguthaben). Heute (06.12.) wurde auf keiner Plattform ein neues Video gefunden; Vortag (05.12.) nur auf TikTok, nicht auf Instagram/YouTube; kein stats_log-Eintrag für 05.12. vorhanden (Vergleich zum 04.12.)",
+   "kanaele": {
+    "tiktok": {
+     "follower": 31,
+     "herzen_gesamt": 682,
+     "videos": 57,
+     "aufrufe_letzte15": 17022,
+     "likes_letzte15": 192,
+     "kommentare_letzte15": 7,
+     "shares_letzte15": 39,
+     "quelle": "Apify clockworks/tiktok-profile-scraper",
+     "hinweis": "inkl. Huss-Video vom 20.11. mit 12.700 Aufrufen"
+    },
+    "youtube": {
+     "abonnenten": 67,
+     "aufrufe_gesamt": 53322,
+     "videos": 54,
+     "aufrufe_letzte10_shorts": 9904,
+     "likes_letzte10_shorts": 104,
+     "kommentare_letzte10_shorts": 7,
+     "quelle": "vidIQ user_channels + Apify grow_media"
+    },
+    "instagram": {
+     "aufrufe_letzte15": 6210,
+     "likes_letzte15": 48,
+     "kommentare_letzte15": 3,
+     "hinweis": "Follower nicht abrufbar (Reel-Scraper liefert sie nicht); neuester Reel vom 04.12.",
+     "quelle": "Apify apify/instagram-reel-scraper"
+    }
+   },
+   "videos": [
+    {
+     "datum": "2026-12-05",
+     "slot": "11:30",
+     "thema": "Abgelaufen? Nur ein Datum heißt wirklich wegwerfen",
+     "serie": "beweis",
+     "experiment_id": "E1",
+     "video_id": "E1-T4-B",
+     "experiment_format": "B",
+     "format": "standard",
+     "look": "stil_3d",
+     "vorspann": false,
+     "tiktok": {
+      "id": "7715765309663153441",
+      "aufrufe": 173,
+      "likes": 11,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "hinweis": "auf Instagram/YouTube nicht gefunden"
+    },
+    {
+     "datum": "2026-12-05",
+     "slot": "17:30",
+     "thema": "Mit Kleingeld zahlen: Ab wann darf die Kasse ablehnen?",
+     "serie": "wenn-dann",
+     "experiment_id": "E1",
+     "video_id": "E1-T6-C",
+     "experiment_format": "C",
+     "format": "standard",
+     "look": "stil_3d",
+     "vorspann": false,
+     "tiktok": {
+      "id": "7715858088942685479",
+      "aufrufe": 255,
+      "likes": 8,
+      "kommentare": 1,
+      "shares": 0
+     },
+     "hinweis": "auf Instagram/YouTube nicht gefunden"
+    },
+    {
+     "datum": "2026-12-05",
+     "slot": "20:00",
+     "thema": "Führerschein: Schau in Feld 4a – hier läuft eine Frist",
+     "serie": "test",
+     "experiment_id": "E1",
+     "video_id": "E1-T2-A",
+     "experiment_format": "A",
+     "format": "standard",
+     "look": "stil_3d",
+     "vorspann": false,
+     "tiktok": {
+      "id": "7715897423796653345",
+      "aufrufe": 191,
+      "likes": 8,
+      "kommentare": 0,
+      "shares": 1
+     },
+     "hinweis": "auf Instagram/YouTube nicht gefunden"
+    },
+    {
+     "datum": "2026-12-04",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #9: Handwerker bar bezahlt?",
+     "serie": "kleingedruckt",
+     "format": "standard",
+     "look": "stil_a",
+     "vorspann": false,
+     "tiktok": {
+      "id": "7715394237008776487",
+      "aufrufe": 191,
+      "likes": 3,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DghfrMxMNXB",
+      "aufrufe": 170,
+      "likes": 3,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "cRW3HJ3LNXw",
+      "aufrufe": 1020,
+      "likes": 2,
+      "kommentare": 0
+     },
+     "nachmessung": true
+    },
+    {
+     "datum": "2026-12-04",
+     "slot": "17:30",
+     "thema": "Heizung auf 5 heizt nicht schneller – der Beweis",
+     "serie": "beweis",
+     "experiment_id": "E1",
+     "video_id": "E1-T3-B",
+     "experiment_format": "B",
+     "format": "standard",
+     "look": "stil_a",
+     "vorspann": false,
+     "tiktok": {
+      "id": "7715487043173780769",
+      "aufrufe": 214,
+      "likes": 11,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgiI22VT3mq",
+      "aufrufe": 252,
+      "likes": 3,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "4fQgyUuyTXk",
+      "aufrufe": 1229,
+      "likes": 9,
+      "kommentare": 1
+     },
+     "nachmessung": true
+    },
+    {
+     "datum": "2026-12-04",
+     "slot": "20:00",
+     "thema": "Tannenbaum auf dem Autodach – Fahne ab 1 m Überstand",
+     "serie": "wenn-dann",
+     "experiment_id": "E1",
+     "video_id": "E1-T5-C",
+     "experiment_format": "C",
+     "format": "standard",
+     "look": "stil_a",
+     "vorspann": false,
+     "tiktok": {
+      "id": "7715526065401154855",
+      "aufrufe": 201,
+      "likes": 7,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgiaKRMzKFA",
+      "aufrufe": 378,
+      "likes": 4,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "4UhVo-Egw1g",
+      "aufrufe": 1020,
+      "likes": 10,
+      "kommentare": 0
+     },
+     "nachmessung": true
+    }
+   ]
   }
  ]
 }
