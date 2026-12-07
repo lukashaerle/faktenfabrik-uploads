@@ -1916,6 +1916,178 @@
      "nachmessung": true
     }
    ]
+  },
+  {
+   "datum": "2026-12-07",
+   "stand": "21:05 Berlin (Tagesreview Montag; Apify TikTok 15 Videos, Instagram 15 Reels, YouTube 10 Shorts + vidIQ user_channels; Gratisguthaben). Instagram-Follower nicht abrufbar. Slots heute 13:30, 17:30, 20:00; 20:00-Videos bei Messung erst ca. 2 h alt, YouTube-20:00-Short zeigte noch 0 Aufrufe.",
+   "kanaele": {
+    "tiktok": {
+     "follower": 31,
+     "herzen_gesamt": 691,
+     "videos": 60,
+     "aufrufe_letzte15": 16790,
+     "likes_letzte15": 184,
+     "kommentare_letzte15": 7,
+     "shares_letzte15": 36,
+     "quelle": "Apify clockworks/tiktok-profile-scraper",
+     "hinweis": "inkl. Huss-Video vom 20.11. mit 12.700 Aufrufen"
+    },
+    "youtube": {
+     "abonnenten": 67,
+     "aufrufe_gesamt": 53741,
+     "videos": 57,
+     "aufrufe_letzte10_shorts": 8303,
+     "likes_letzte10_shorts": 93,
+     "kommentare_letzte10_shorts": 6,
+     "quelle": "vidIQ user_channels + Apify grow_media"
+    },
+    "instagram": {
+     "aufrufe_letzte15": 6083,
+     "likes_letzte15": 49,
+     "kommentare_letzte15": 3,
+     "hinweis": "Follower nicht abrufbar; neuester Reel vom 07.12.",
+     "quelle": "Apify apify/instagram-reel-scraper"
+    }
+   },
+   "videos": [
+    {
+     "datum": "2026-12-07",
+     "slot": "13:30",
+     "thema": "Kleingedruckt #10: Steuererklärung 2022 – bis Silvester",
+     "serie": "kleingedruckt",
+     "folge": 10,
+     "format": "standard",
+     "look": "stil_3d",
+     "laenge": 41.2,
+     "vorspann": false,
+     "tiktok": {
+      "id": "7716538699554639143",
+      "aufrufe": 165,
+      "likes": 2,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgpbxlCgkqD",
+      "aufrufe": 115,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "o944NmRhX-M",
+      "aufrufe": 168,
+      "likes": 2,
+      "kommentare": 0
+     }
+    },
+    {
+     "datum": "2026-12-07",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #9: Weißer Belag auf Schokolade",
+     "serie": "mythos",
+     "folge": 9,
+     "format": "standard",
+     "look": "stil_3d",
+     "vorspann": false,
+     "tiktok": {
+      "id": "7716600552926252321",
+      "aufrufe": 164,
+      "likes": 4,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dgp3QNhh9SY",
+      "aufrufe": 13,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "NQSknpmtKDA",
+      "aufrufe": 99,
+      "likes": 3,
+      "kommentare": 0
+     }
+    },
+    {
+     "datum": "2026-12-07",
+     "slot": "20:00",
+     "thema": "Mach den Test #8: Ebbinghaus-Plätzchen",
+     "serie": "test",
+     "folge": 8,
+     "format": "standard",
+     "look": "stil_3d",
+     "vorspann": false,
+     "tiktok": {
+      "id": "7716639663435287841",
+      "aufrufe": 70,
+      "likes": 1,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgqIVA-zypq",
+      "aufrufe": 141,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "WHYDNE-iYT8",
+      "aufrufe": 0,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "hinweis": "bei Messung nur ca. 2 h alt, nicht gewertet"
+    },
+    {
+     "datum": "2026-12-05",
+     "slot": "11:30",
+     "thema": "Abgelaufen? Nur ein Datum heißt wirklich wegwerfen",
+     "serie": "beweis",
+     "format": "standard",
+     "look": "stil_3d",
+     "tiktok": {
+      "id": "7715765309663153441",
+      "aufrufe": 178,
+      "likes": 11,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "nachmessung": true
+    },
+    {
+     "datum": "2026-12-05",
+     "slot": "17:30",
+     "thema": "Mit Kleingeld zahlen: Ab wann darf die Kasse ablehnen?",
+     "serie": "wenn-dann",
+     "format": "standard",
+     "look": "stil_3d",
+     "tiktok": {
+      "id": "7715858088942685479",
+      "aufrufe": 264,
+      "likes": 9,
+      "kommentare": 2,
+      "shares": 0
+     },
+     "nachmessung": true
+    },
+    {
+     "datum": "2026-12-05",
+     "slot": "20:00",
+     "thema": "Führerschein: Schau in Feld 4a – hier läuft eine Frist",
+     "serie": "test",
+     "format": "standard",
+     "look": "stil_3d",
+     "tiktok": {
+      "id": "7715897423796653345",
+      "aufrufe": 201,
+      "likes": 9,
+      "kommentare": 0,
+      "shares": 1
+     },
+     "nachmessung": true
+    }
+   ]
   }
  ]
 }
