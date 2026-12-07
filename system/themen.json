@@ -469,7 +469,7 @@
     "loop": "Also: ganze Scheibe frei –",
     "teilmoment": "Viele machen es jeden Morgen falsch",
     "spannung": "Was kostet das? Auflösung erst am Ende",
-    "hinweis": "Neu am 07.12. (visuell-stark + Bänger-Regeln). Nachtlauf: alle Zahlen vor dem Skript in der Primärquelle prüfen.",
+    "hinweis": "Geprüft am 07.12. abends (Zahlen oben). AUFNAHME EXISTIERT BEREITS – nicht neu aufnehmen: system/ep_flach_bremsweg/ (script.txt, voice_orig.mp3, words_raw.json, recut.json; fertig gestrafft: voice.mp3, data.json). Dort liegt auch ein fertiger Test im flachen Stil (episode.js, system/flach/flach.js). Welcher Stil für diesen Slot gilt, entscheidet Lukas – vor dem Nachtlauf in WORKFLOW.md nachsehen.",
     "visuell": "3D: vereiste Windschutzscheibe mit Frost-Kristall-Shader (Eisblumen, Raureif), Kratzer zieht ein kleines Guckloch – Kamera zeigt Sicht von innen: Fußgänger/Ampel bleiben im Eis verborgen; danach wird die ganze Scheibe freigekratzt (Eis splittert, Staub/Schneepartikel, Gegenlicht-Bokeh einer Straßenlaterne)."
    },
    "17:30": {
@@ -569,7 +569,7 @@
     "thema": "Bremsweg-Test: Wie lang ist der Bremsweg bei 50 auf Schnee? (1–4)",
     "anlass": "Erster Schnee; Bremswege werden unterschätzt",
     "titelidee": "Mach den Test: 50 km/h auf Schnee – wie weit rutschst du?",
-    "kernfakt": "Rätsel mit 4 Antworten (z. B. 25 m / 50 m / 100 m / 200 m). Faustformel Bremsweg (Normalbremsung) bei 50 km/h trocken: (50/10)² = 25 m (ADAC). Auf Schnee etwa 4× so lang ≈ 100 m (KÜS-Experte; autorevue: ~100 m), auf Eis mehr als 7× (KÜS). Auflösung: ~100 m auf Schnee. Hinweis: Faustwerte, Gefahrenbremsung ist kürzer (ADAC: ~12,5 m trocken) – im Skript klar als Faustformel benennen; Zahlen vor Skript einheitlich aus einer Quelle (ADAC/KÜS) nehmen.",
+    "kernfakt": "Rätsel mit 4 Antworten: Tempo 50, Vollbremsung – wie weit auf Schnee? 1 = gleich weit (14 m), 2 = doppelt (28 m), 3 = viermal (56 m), 4 = sechsmal (84 m). Auflösung: Nummer 3. Einheitlich nach KÜS (H.-G. Marmit, 28.11.2012): aus Tempo 50 bei guten Bedingungen „rund 14 Meter“, auf Schnee „rund viermal so lang“ (≈ 56 m, im Skript „über fünfzig Meter“), auf Eis „mehr als siebenmal“ (≈ 100 m). ADAC: bei rutschiger Straße doppelter Abstand. NICHT verwenden: „100 m auf Schnee“ (entsteht nur, wenn man die Faustformel der Normalbremsung 25 m × 4 rechnet – das mischt zwei Quellen und ist überhöht). Richtwerte, abhängig von Reifen und Fahrzeug – so in die Caption.",
     "quellen": "ADAC Bremsweg berechnen https://www.adac.de/bremsweg ; KÜS via kfz-auskunft „Faustformel Bremsweg“ https://www.kfz-auskunft.de/news/15974.html",
     "hooks": [
      "50 km/h auf Schnee – wie weit rutschst du? 1, 2, 3 oder 4?",
@@ -582,7 +582,7 @@
     "teilmoment": "Die Auflösung schockt – man will Freunde testen",
     "spannung": "Rätsel mit Auswahl, Auflösung erst am Ende",
     "hinweis": "Neu am 07.12. (visuell-stark + Bänger-Regeln). Nachtlauf: alle Zahlen vor dem Skript in der Primärquelle prüfen.",
-    "visuell": "3D: Draufsicht/Schrägsicht auf 4 Fahrspuren (trocken/nass/Schnee/Eis) mit Distanz-Markierungen; vier identische Modellautos (ohne Marke) bremsen gleichzeitig, Reifenspuren im Schnee, Schneegischt-Partikel, Eis mit Spiegelung; Meter-Tafeln 1–4 als Antwortkarten."
+    "visuell": "3D: Draufsicht/Schrägsicht auf 4 Fahrspuren (trocken/nass/Schnee/Eis) mit Distanz-Markierungen; vier identische Modellautos (ohne Marke) bremsen gleichzeitig, Reifenspuren im Schnee, Schneegischt-Partikel, Eis mit Spiegelung; Meter-Tafeln 1–4 als Antwortkarten. | Alternative (Test 07.12.): STIL FLACH, siehe system/ep_flach_bremsweg/episode.js."
    }
   },
   {
