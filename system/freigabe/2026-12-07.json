@@ -38,7 +38,8 @@
     "experiment_id": "E1",
     "video_id": "E1-T4-A"
    },
-   "status": "bereit"
+   "status": "gestrichen",
+   "gestrichen_grund": "Lukas 07.12.: Themen liefen schon am Wochenende"
   },
   {
    "kanal": "faktenfabrik",
@@ -78,7 +79,8 @@
     "experiment_id": "E1",
     "video_id": "E1-T6-B"
    },
-   "status": "bereit"
+   "status": "gestrichen",
+   "gestrichen_grund": "Lukas 07.12.: Themen liefen schon am Wochenende"
   },
   {
    "kanal": "faktenfabrik",
@@ -118,7 +120,8 @@
     "experiment_id": "E1",
     "video_id": "E1-T1-C"
    },
-   "status": "bereit"
+   "status": "gestrichen",
+   "gestrichen_grund": "Lukas 07.12.: Themen liefen schon am Wochenende"
   }
  ]
 }
