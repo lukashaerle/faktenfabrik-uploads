@@ -1,0 +1,40 @@
+{
+ "datum": "2026-12-08",
+ "videos": [
+  {
+   "kanal": "faktenfabrik",
+   "slot": "11:30",
+   "serie": "kleingedruckt",
+   "folge": 11,
+   "thema": "Guckloch in der Eisscheibe – Bußgeld, Gefährdung, Mithaftung",
+   "titel": "Kleingedruckt #11: Nur ein Guckloch frei? Das kostet dich zehn Euro.",
+   "caption": "Kleingedruckt #11: Nur ein Guckloch frei? Das kostet dich zehn Euro.\nGilt für alle, die bei Frost morgens losfahren: Scheiben und beide Außenspiegel müssen vor der Fahrt frei sein. Mit Gefährdung ab 35 €, bei einem Unfall droht Mithaftung. Trick: Wecker 5 Minuten früher stellen.\nQuellen: ADAC; HUK-Coburg\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n🏭 Fabrik-Crew: Welchen Fakt sollen wir als Nächstes prüfen?\n#faktenfabrik #kleingedruckt #autofahren #winter",
+   "quellen_antwort": "Quelle: ADAC – https://presse.adac.de/meldungen/adac-ev/recht/ohne-guckloch-aber-mit-bergpiktogramm.html · HUK-Coburg – https://www.huk.de/fahrzeuge/ratgeber/news/vereiste-scheibe-bussgeld.html",
+   "laenge": 33.5,
+   "hook": "Nur ein Guckloch frei? Das kostet dich zehn Euro.",
+   "hook_punkte": 95,
+   "originalitaet": "geprüft: kein Guckloch-Thema in themen_log.json (Motor warmlaufen 23.11. ist anders); Thema in Ratgeber-Artikeln verbreitet, kein bekanntes Vorbild-Video – eigener Hook (Geld-Frage), eigener Aufbau (Loch → Innensicht → Draufsicht → Zebrastreifen → Unfall → Wecker)",
+   "look": "flach",
+   "draft_id": "41a8f018-45ce-408d-9d07-402f33ed6ade",
+   "ig_upload_id": "2ee0a398-da4a-435e-a578-d38a34660e63",
+   "video": "2026-12-08/1130_IG.mp4",
+   "vorschau": "2026-12-08/1130_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-08",
+    "slot": "11:30",
+    "thema": "Guckloch in der Eisscheibe: Scheiben und beide Außenspiegel müssen frei sein (§ 23 StVO), Bußgeld 10 €, mit Gefährdung ab 35 €, bei Unfall droht Mithaftung (ADAC, HUK-Coburg); Trick: Wecker 5 Minuten früher",
+    "titel": "Kleingedruckt #11: Nur ein Guckloch frei? Das kostet dich zehn Euro.",
+    "format": "standard",
+    "look": "flach",
+    "stil": "v3",
+    "serie": "kleingedruckt",
+    "folge": 11,
+    "saeule": "A",
+    "vorspann": false,
+    "hook_formel": "zahl",
+    "laenge": 33.5
+   },
+   "status": "bereit"
+  }
+ ]
+}
