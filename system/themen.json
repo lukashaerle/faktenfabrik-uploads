@@ -451,153 +451,223 @@
     {
       "datum": "2026-12-08",
       "11:30": {
-        "experiment": {
-          "id": "E1",
-          "video_id": "E1-T7-B",
-          "format": "B",
-          "format_name": "Beweis",
-          "datei": "system/experiment/E1/videos.json",
-          "chip": "beweis"
-        },
-        "serie": "beweis",
-        "thema": "Ausweis immer dabeihaben? Das steht wirklich im Gesetz",
-        "hook": "Du musst deinen Ausweis nicht dabeihaben – nur besitzen.",
-        "titelidee": "Ausweis immer dabeihaben? Das steht wirklich im Gesetz"
+        "serie": "kleingedruckt",
+        "folge": 11,
+        "saeule": "A",
+        "thema": "Krankenkasse darf Beitrag erhöhen, ohne dir Bescheid zu sagen",
+        "anlass": "Reihe „Das ändert sich 2027“; viele Kassen erhöhen den Zusatzbeitrag zum Jahreswechsel; Informationspflicht ist seit dem GKV-Beitragssatzstabilisierungsgesetz weggefallen",
+        "titelidee": "Kleingedruckt #13: Deine Krankenkasse wird teurer – und schreibt dir nicht mal",
+        "kernfakt": "Gesetzliche Kassen müssen bei einer Zusatzbeitrags-Erhöhung nicht mehr schriftlich informieren (Wegfall der Informationspflicht). 76 % der Versicherten wissen das nicht (forsa im Auftrag des vzbv, 27.–31.8.2026, n = 1.021, vzbv-PM 11.9.2026). Trick: Sonderkündigungsrecht – bei Erhöhung kannst du die 12-monatige Bindung umgehen; die Kündigung muss bis Ende des Monats eingehen, in dem der höhere Beitrag erstmals erhoben wird (bei Erhöhung zum 1.1. also bis 31.1.). Zusatzbeitrag der eigenen Kasse selbst nachsehen (Gehaltsabrechnung / Kassen-Website). Keine Kassen-Empfehlung, keine Marken nennen.",
+        "quellen": "vzbv PM 11.9.2026 https://www.vzbv.de/pressemitteilungen/beitrag-steigt-kasse-schweigt-mehrheit-kennt-wegfall-der-informationspflicht ; Verbraucherzentrale „Zusatzbeitrag: Sonderkündigung und Wechsel möglich“ https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/krankenversicherung/zusatzbeitrag-der-krankenkasse-sonderkuendigung-und-wechsel-moeglich-10581",
+        "hooks": [
+          "Krankenkasse teurer? Bis 31. Januar darfst du wechseln.",
+          "76 Prozent wissen nicht, wann ihre Kasse teurer wird.",
+          "Deine Krankenkasse wird teurer – ohne Brief an dich."
+        ],
+        "hook": "Krankenkasse teurer? Bis 31. Januar darfst du wechseln.",
+        "bitte": "teilen: „Schick das jemandem, der gesetzlich versichert ist“",
+        "loop": "Also, schau nach, was deine Kasse ab Januar verlangt und:",
+        "teilmoment": "Fast jeder ist gesetzlich versichert, Ärger über „heimliche“ Erhöhung",
+        "spannung": "Briefkasten leer, Umfrage-Balken 76 %, Kalender 31.1. mit Frist-Stempel",
+        "hinweis": "Ersetzt E1-Slot (E1 am 07.12. beendet, Lukas: keine Wiederholungen)"
       },
       "17:30": {
-        "experiment": {
-          "id": "E1",
-          "video_id": "E1-T2-C",
-          "format": "C",
-          "format_name": "Alltagsentscheidung",
-          "datei": "system/experiment/E1/videos.json",
-          "chip": "wenn–dann"
-        },
-        "serie": "wenn–dann",
-        "thema": "Führerschein jetzt tauschen oder warten? Drei Regeln",
-        "hook": "Musst du deinen Führerschein jetzt tauschen? Ein Feld sagt es dir.",
-        "titelidee": "Führerschein jetzt tauschen oder warten? Drei Regeln"
+        "serie": "mythos",
+        "folge": 10,
+        "saeule": "C",
+        "thema": "Beim Kochen verfliegt der Alkohol komplett – Mythos oder Fakt?",
+        "anlass": "Glühwein, Punsch, Rumtopf, Weihnachtsbäckerei und Soßen in der Adventszeit",
+        "titelidee": "Mythos oder Fakt? #14: Verfliegt Alkohol beim Kochen komplett?",
+        "kernfakt": "MYTHOS. US-Landwirtschaftsministerium-Studie (Augustin u. a., J Am Diet Assoc 1992): nach 15 Minuten Köcheln blieben etwa 40 % des Alkohols im Essen, nach 2,5 Stunden noch rund 5 %; flambiert blieben etwa 75 %. Zahlen vor Skript in der Quelle prüfen. Nur Faktenaussage, keine Gesundheits- oder Fahrtüchtigkeits-Ratschläge außer „Rest bleibt drin“.",
+        "quellen": "Augustin, Ficker, Jeffery u. a., „Alcohol retention in food preparation“, J Am Diet Assoc 92(4), 1992 https://pubmed.ncbi.nlm.nih.gov/1556354/ ; Utopia „Kochen mit Alkohol: Verdampft er wirklich komplett?“ https://utopia.de/ratgeber/kochen-mit-alkohol-verdampft-er-wirklich-komplett/",
+        "hooks": [
+          "Beim Kochen verfliegt der Alkohol komplett. Mythos oder Fakt?",
+          "Dein Punsch kocht 15 Minuten? 40 Prozent Alkohol bleiben.",
+          "Wetten, dein gekochter Punsch hat noch Alkohol?"
+        ],
+        "hook": "Dein Punsch kocht 15 Minuten? 40 Prozent Alkohol bleiben.",
+        "bitte": "kommentar: „Schreib, was du an Weihnachten mit Alkohol kochst“",
+        "loop": "Also: Mythos oder …",
+        "teilmoment": "Eltern/Köche streiten darüber („Der verkocht doch!“)",
+        "spannung": "Topf mit Dampf, Balken 100 % → 40 % nach 15 Min → 5 % nach 2,5 h; Stempel MYTHOS",
+        "hinweis": "Ersetzt E1-Slot (E1 am 07.12. beendet, Lukas: keine Wiederholungen)"
       },
       "20:00": {
-        "experiment": {
-          "id": "E1",
-          "video_id": "E1-T5-A",
-          "format": "A",
-          "format_name": "Mitmach-Challenge",
-          "datei": "system/experiment/E1/videos.json",
-          "chip": "test"
-        },
         "serie": "test",
-        "thema": "Drei Tannenbäume im Auto: Welcher braucht eine Fahne?",
-        "hook": "Drei Tannenbäume im Auto: Erkennst du, welcher Geld kostet?",
-        "titelidee": "Drei Tannenbäume im Auto: Welcher braucht eine Fahne?"
+        "folge": 9,
+        "saeule": "B",
+        "thema": "Christbaumkugel-Test: Zwei Kugeln, gleiche Farbe (Schatten-Täuschung)",
+        "anlass": "2. Advent (6.12.) – Christbäume werden geschmückt",
+        "titelidee": "Mach den Test #10: Welche Kugel ist heller?",
+        "kernfakt": "Zwei Christbaumkugeln, eine im Schatten eines Zweigs, eine im Licht. Die im Schatten wirkt heller – beide haben exakt denselben Grauton. Wie bei Adelsons Schachbrett-Schatten-Täuschung (MIT, 1995) rechnet das Gehirn den Schatten heraus. Auflösung: Verbindungsbalken in der gleichen Farbe zieht sich zwischen beiden Kugeln.",
+        "quellen": "Edward H. Adelson, MIT „Checker Shadow Illusion“ https://persci.mit.edu/gallery/checkershadow ; Adelson, Science 262, 1993 (Lightness perception) – vor Skript prüfen",
+        "hooks": [
+          "Wetten, du siehst diese 2 Kugeln in verschiedenen Farben?",
+          "Sag in 3 Sekunden, welche Kugel heller ist.",
+          "Diese 2 Christbaumkugeln sind gleich – dein Auge lügt."
+        ],
+        "hook": "Diese 2 Christbaumkugeln sind gleich – dein Auge lügt.",
+        "bitte": "kommentar: „Schreib, welche Kugel du heller fandest – oben oder unten“",
+        "loop": "Also, noch mal vergleichen:",
+        "teilmoment": "Unglaubliche Auflösung, man will sie Freunden zeigen",
+        "spannung": "Baum-Ausschnitt mit Schatten, Timer 3 s, Auflösung: Balken verbindet die Kugeln, Hintergrund wird ausgeblendet",
+        "hinweis": "Ersetzt E1-Slot (E1 am 07.12. beendet, Lukas: keine Wiederholungen)"
       }
     },
     {
       "datum": "2026-12-09",
       "11:30": {
-        "experiment": {
-          "id": "E1",
-          "video_id": "E1-T3-C",
-          "format": "C",
-          "format_name": "Alltagsentscheidung",
-          "datei": "system/experiment/E1/videos.json",
-          "chip": "wenn–dann"
-        },
-        "serie": "wenn–dann",
-        "thema": "Ein paar Tage weg: Heizung aus oder runter?",
-        "hook": "Du fährst zwei Tage weg: Heizung aus? Besser nicht ganz.",
-        "titelidee": "Ein paar Tage weg: Heizung aus oder runter?"
+        "serie": "kleingedruckt",
+        "folge": 12,
+        "saeule": "A",
+        "thema": "Gas wird teurer? Dann darfst du kündigen – bis zum Tag der Erhöhung",
+        "anlass": "Reihe „Das ändert sich 2027“; Gas wird vielerorts zum 1.1.2027 teurer; Ankündigung muss mindestens 6 Wochen vorher kommen (Grundversorgung)",
+        "titelidee": "Kleingedruckt #16: Preiserhöhung vom Gasanbieter? Du darfst sofort kündigen",
+        "kernfakt": "Bei Preiserhöhung durch Strom-/Gasanbieter besteht in der Regel ein Sonderkündigungsrecht. Ankündigung: Grundversorgung 6 Wochen vorher per Brief + öffentliche Bekanntmachung, Sonderverträge meist mindestens 1 Monat vorher (Verbraucherzentrale). Kündigung muss bis zu dem Tag beim Anbieter eingehen, an dem die Erhöhung wirksam wird (Erhöhung zum 1.1. → Kündigung bis 31.12.). Selbst kündigen, nicht den neuen Anbieter beauftragen. Bonus kann verloren gehen. Mitteilung muss Anlass, Umfang, alte/neue Preise und Hinweis auf Kündigungsrecht enthalten (§ 41 EnWG), bloße Hinterlegung im Kundenportal genügt nicht. Keine Anbieter nennen, keine Tarif-Empfehlung.",
+        "quellen": "Verbraucherzentrale „Preiserhöhungen bei Strom und Gas – was ist erlaubt?“ https://www.verbraucherzentrale.de/wissen/energie/probleme-mit-vertraegen-und-rechnungen/preiserhoehungen-bei-strom-und-gas-was-ist-erlaubt-13201 ; § 41 EnWG https://www.gesetze-im-internet.de/enwg_2005/__41.html ; inside-digital „Was sich 2027 ändert“ (Gas teurer ab Januar)",
+        "hooks": [
+          "Brief vom Gasanbieter? Bis 31. Dezember darfst du kündigen.",
+          "Dein Gasanbieter erhöht den Preis? Dann darfst du gehen.",
+          "Gas wird teurer: Bis 31. Dezember kündigst du ohne Frist."
+        ],
+        "hook": "Gas wird teurer: Bis 31. Dezember kündigst du ohne Frist.",
+        "bitte": "speichern: „Speicher das, falls dein Gasanbieter die Preise erhöht“",
+        "loop": "Also, check deinen Briefkasten und:",
+        "teilmoment": "Jeder Mieter mit Gasvertrag, sofort anwendbar, Geld sparen",
+        "spannung": "Brief mit „ab 1.1. teurer“, Stempel „Kündigung bis 31.12.“, Kalender-Countdown",
+        "hinweis": "Ersetzt E1-Slot (E1 am 07.12. beendet, Lukas: keine Wiederholungen)"
       },
       "17:30": {
-        "experiment": {
-          "id": "E1",
-          "video_id": "E1-T6-A",
-          "format": "A",
-          "format_name": "Mitmach-Challenge",
-          "datei": "system/experiment/E1/videos.json",
-          "chip": "test"
-        },
-        "serie": "test",
-        "thema": "Zähl dein Kleingeld: Wo liegt die Grenze an der Kasse?",
-        "hook": "Zähl die Münzen in deinem Geldbeutel: Mehr als fünfzig?",
-        "titelidee": "Zähl dein Kleingeld: Wo liegt die Grenze an der Kasse?"
+        "serie": "mythos",
+        "folge": 11,
+        "saeule": "C",
+        "thema": "Zu kalt zum Schneien – Mythos oder Fakt?",
+        "anlass": "Winter/Dezember: Schnee und Frost-Gespräche in der Adventszeit (Wetterlage vor Skript mit DWD prüfen)",
+        "titelidee": "Mythos oder Fakt? #13: Schneit es bei zu großer Kälte nicht mehr?",
+        "kernfakt": "MYTHOS (mit Haken). Schnee kann auch bei sehr tiefen Frostgraden fallen. Aber: kalte Luft kann weniger Wasserdampf halten, deshalb schneit es bei Extremkälte meist weniger ergiebig – die Wolken sind „leer“. Nicht die Kälte verbietet den Schnee, sondern die fehlende Feuchtigkeit. Zahlen (z. B. −30 °C) vor Skript in Quelle prüfen.",
+        "quellen": "NOAA / National Weather Service „Too cold to snow?“ – URL vor Skript prüfen (z. B. weather.gov); DWD Wetterlexikon „Schnee“ https://www.dwd.de/DE/service/lexikon/lexikon_node.html",
+        "hooks": [
+          "Bei minus 20 Grad kann es nicht mehr schneien. Mythos oder Fakt?",
+          "Zu kalt zum Schneien? Mythos oder Fakt?",
+          "Wetten, es schneit auch bei Extremfrost? Mythos oder Fakt?"
+        ],
+        "hook": "Wetten, es schneit auch bei Extremfrost? Mythos oder Fakt?",
+        "bitte": "kommentar: „Schreib, wie kalt es bei dir bisher war“",
+        "loop": "Also: Mythos oder …",
+        "teilmoment": "Jedes Jahr streiten Familien darüber („Es ist zu kalt zum Schneien!“)",
+        "spannung": "Thermometer fällt, Schneeflocken fallen weiter; Stempel MYTHOS; Wolke „leer“ bei Extremkälte",
+        "hinweis": "Ersetzt E1-Slot (E1 am 07.12. beendet, Lukas: keine Wiederholungen)"
       },
       "20:00": {
-        "experiment": {
-          "id": "E1",
-          "video_id": "E1-T1-B",
-          "format": "B",
-          "format_name": "Beweis",
-          "datei": "system/experiment/E1/videos.json",
-          "chip": "beweis"
-        },
-        "serie": "beweis",
-        "thema": "Nachzahlung weg? Was nach Silvester im Mietrecht gilt",
-        "hook": "Kommt die Abrechnung nach Silvester, ist deine Nachzahlung weg.",
-        "titelidee": "Nachzahlung weg? Was nach Silvester im Mietrecht gilt"
+        "serie": "test",
+        "folge": 10,
+        "saeule": "B",
+        "thema": "Lichterketten-Test: Welche Linie ist länger? (Müller-Lyer-Täuschung)",
+        "anlass": "Adventszeit – Lichterketten und Fensterdeko werden aufgehängt",
+        "titelidee": "Mach den Test #13: Wetten, du hältst die falsche Lichterkette für länger?",
+        "kernfakt": "Zwei gleich lange Lichterketten, eine mit nach außen, eine mit nach innen zeigenden Pfeilspitzen (Müller-Lyer-Täuschung, Franz Carl Müller-Lyer 1889). Die Kette mit den Pfeilen nach außen wirkt länger, beide sind exakt gleich lang. Die Täuschung bleibt auch bestehen, wenn man es weiß. Auflösung: Lineal/Markierungen legen sich über beide.",
+        "quellen": "Müller-Lyer, F. C. (1889), Archiv für Anatomie und Physiologie – vor Skript prüfen; Überblick Spektrum Lexikon der Psychologie „Müller-Lyer-Täuschung“ – URL vor Skript prüfen",
+        "hooks": [
+          "Wetten, du hältst die falsche Lichterkette für länger?",
+          "Welche dieser 2 Lichterketten ist länger? Du hast unrecht.",
+          "Diese 2 Lichterketten sind gleich lang – glaub es nicht."
+        ],
+        "hook": "Welche dieser 2 Lichterketten ist länger? Du hast unrecht.",
+        "bitte": "kommentar: „Schreib, welche Kette du länger fandest – oben oder unten“",
+        "loop": "Also, noch mal vergleichen:",
+        "teilmoment": "Auflösung ist verblüffend, zum Nachmessen am eigenen Bildschirm",
+        "spannung": "Zwei Lichterketten, Timer 3 s, Linien legen sich über beide – gleich lang",
+        "hinweis": "Ersetzt E1-Slot (E1 am 07.12. beendet, Lukas: keine Wiederholungen)"
       }
     },
     {
       "datum": "2026-12-10",
       "11:30": {
-        "experiment": {
-          "id": "E1",
-          "video_id": "E1-T7-A",
-          "format": "A",
-          "format_name": "Mitmach-Challenge",
-          "datei": "system/experiment/E1/videos.json",
-          "chip": "test"
-        },
-        "serie": "test",
-        "thema": "Wetten, du kennst das Ablaufdatum deines Ausweises nicht?",
-        "hook": "Wetten, du kennst das Ablaufdatum deines Ausweises nicht?",
-        "titelidee": "Wetten, du kennst das Ablaufdatum deines Ausweises nicht?"
+        "serie": "kleingedruckt",
+        "folge": 13,
+        "saeule": "A",
+        "thema": "Das ändert sich 2027: Paket im Laden kostet ab Januar mehr als online",
+        "anlass": "Reihe „Das ändert sich 2027“; Paketpreise zum 1.1.2027 (DHL-Mitteilung, Bundesnetzagentur muss noch genehmigen)",
+        "titelidee": "Kleingedruckt #14: Dasselbe Paket kostet ab Januar im Laden 60 Cent mehr",
+        "kernfakt": "Ab 1.1.2027 (geplant, Genehmigung der Bundesnetzagentur steht noch aus): Online-Preis Paket 2 kg bleibt 6,19 €, 5 kg 7,69 €; in der Filiale kostet das 2-kg-Paket 6,79 € (= 60 ct mehr als online). Packstation-Adresse spart 20 ct (5,99 €). Päckchen bekommt Sendungsverfolgung und Haftung bis 20 € (Päckchen S online ab 4,49 €); Päckchen nur noch bis 1 kg (Quelle inside-digital – vor Skript prüfen). Briefporto Standardbrief 1,15 €. Haushalt im Schnitt unter 75 ct/Monat mehr (laut Post). Weitere Erhöhung 1.1.2028 geplant. Trick: online frankieren. Vorherigen Filialpreis vor Skript prüfen, Hook nur online-vs-Filiale.",
+        "quellen": "DHL Group PM „Deutsche Post AG passt Paketpreise für Privatkunden zum 1. Januar 2027 moderat an“ https://group.dhl.com/de/presse/pressemitteilungen/2026/deutsche-post-ag-passt-paketpreise-fuer-privatkunden-zum-1-januar-2027-moderat-an.html ; Deutsche Post „Das ändert sich 2027“ https://www.deutschepost.de/2027",
+        "hooks": [
+          "Im Laden zahlst du ab Januar 60 Cent mehr fürs Paket.",
+          "Online ein Paket frankieren spart dir ab Januar 60 Cent.",
+          "Gleiches Paket: Im Laden zahlst du ab Januar 60 Cent mehr."
+        ],
+        "hook": "Online ein Paket frankieren spart dir ab Januar 60 Cent.",
+        "bitte": "speichern: „Speicher das, bevor du im Januar das nächste Paket aufgibst“",
+        "loop": "Also, frankier dein Paket online und:",
+        "teilmoment": "Jeder verschickt Pakete, Spar-Trick sofort anwendbar",
+        "spannung": "Waage mit Paket, zwei Preisschilder Laden 6,79 / online 6,19, Packstation 5,99; Stempel „−60 ct“",
+        "hinweis": "Ersetzt E1-Slot (E1 am 07.12. beendet, Lukas: keine Wiederholungen)"
       },
       "17:30": {
-        "experiment": {
-          "id": "E1",
-          "video_id": "E1-T2-B",
-          "format": "B",
-          "format_name": "Beweis",
-          "datei": "system/experiment/E1/videos.json",
-          "chip": "beweis"
-        },
-        "serie": "beweis",
-        "thema": "Läuft dein Führerschein am 19. Januar ab? Der Beleg",
-        "hook": "Dein Führerschein gilt vielleicht nur bis zum neunzehnten Januar.",
-        "titelidee": "Läuft dein Führerschein am 19. Januar ab? Der Beleg"
+        "serie": "mythos",
+        "folge": 12,
+        "saeule": "C",
+        "thema": "Sternschnuppen sind fallende Sterne – Mythos oder Fakt?",
+        "anlass": "Geminiden-Maximum in der Nacht 13./14.12.2026 (bis 150 pro Stunde, weitgehend mondfrei)",
+        "titelidee": "Mythos oder Fakt? #17: Ist eine Sternschnuppe ein fallender Stern?",
+        "kernfakt": "MYTHOS. Sternschnuppen sind winzige Staub- oder Gesteinskörnchen, die in rund 100 km Höhe verglühen, kein Stern. Geminiden: Maximum 13./14.12.2026, theoretisch bis 150/Stunde, unter dunklem Landhimmel etwa 60–100/Stunde; Quelle ist der Asteroid Phaethon (kein Komet); Radiant im Sternbild Zwillinge, früh am Abend schon hoch. Höhen-/Größen-Angabe vor Skript bei NASA/ESA prüfen.",
+        "quellen": "Sterngucker „Geminiden 2026“ https://www.sterngucker.de/sternschnuppen/geminiden/ ; zdfheute „Geminiden-Höhepunkt steht bevor“ https://www.zdfheute.de/panorama/sternschnuppen-geminiden-wochenende-hoehepunkt-100.html ; NASA Meteor FAQ – URL vor Skript prüfen",
+        "hooks": [
+          "Sternschnuppen sind fallende Sterne. Mythos oder Fakt?",
+          "Heute Nacht fallen bis zu 150 Sterne. Mythos oder Fakt?",
+          "Wetten, eine Sternschnuppe ist kleiner als dein Fingernagel?"
+        ],
+        "hook": "Wetten, eine Sternschnuppe ist kleiner als dein Fingernagel?",
+        "bitte": "kommentar: „Schreib, was du dir gewünscht hast“",
+        "loop": "Also: Mythos oder …",
+        "teilmoment": "Perfekt zum Verschicken: „Schau heute Nacht nach oben“",
+        "spannung": "Sternenhimmel, Strich leuchtet, Zoom auf Sandkorn; Stempel MYTHOS; Datum 13./14.12.",
+        "hinweis": "Ersetzt E1-Slot (E1 am 07.12. beendet, Lukas: keine Wiederholungen)"
       },
       "20:00": {
-        "experiment": {
-          "id": "E1",
-          "video_id": "E1-T4-C",
-          "format": "C",
-          "format_name": "Alltagsentscheidung",
-          "datei": "system/experiment/E1/videos.json",
-          "chip": "wenn–dann"
-        },
-        "serie": "wenn–dann",
-        "thema": "Datum abgelaufen: essen oder wegwerfen? Die Regel",
-        "hook": "Essen oder weg? Zwei Wörter auf deiner Packung entscheiden.",
-        "titelidee": "Datum abgelaufen: essen oder wegwerfen? Die Regel"
+        "serie": "test",
+        "folge": 11,
+        "saeule": "B",
+        "thema": "Blinder-Fleck-Test: Dein Auge macht den Weihnachtsstern unsichtbar",
+        "anlass": "2. Advent (6.12.) / Baum-Schmücken-Zeit – Mitmach-Test mit Weihnachtsmotiv",
+        "titelidee": "Mach den Test #11: Wetten, dein Auge löscht diesen Stern?",
+        "kernfakt": "Jedes Auge hat einen blinden Fleck (dort verlässt der Sehnerv die Netzhaut, keine Lichtsinneszellen). Test: rechtes Auge zu, linkes starrt auf den Baum, Handy ca. 30 cm Abstand und näher/weiter bewegen – der Stern verschwindet. Das Gehirn füllt die Lücke mit dem Hintergrund auf. Entdeckt von Edme Mariotte (1660er). Auf dem Handy-Bildschirm so gestalten, dass es funktioniert (Abstand-Hinweis im Bild).",
+        "quellen": "National Eye Institute (NIH) Informationen zur Netzhaut/Sehnerv – URL vor Skript prüfen; Mariotte 1668/1670 (Wikipedia „Blinder Fleck“ nur zur Orientierung, Primärquelle vor Skript prüfen)",
+        "hooks": [
+          "Wetten, dein Auge löscht diesen Stern in 5 Sekunden?",
+          "Halte dir ein Auge zu: Dieser Stern verschwindet.",
+          "Nur wenn du es richtig machst, verschwindet der Stern."
+        ],
+        "hook": "Wetten, dein Auge löscht diesen Stern in 5 Sekunden?",
+        "bitte": "kommentar: „Schreib, bei welchem Abstand er verschwunden ist“",
+        "loop": "Also, noch mal von vorn:",
+        "teilmoment": "Man will es sofort dem Nächsten zeigen",
+        "spannung": "Baum links, Stern rechts, Countdown; Stern verschwindet, Hintergrund füllt sich",
+        "hinweis": "Ersetzt E1-Slot (E1 am 07.12. beendet, Lukas: keine Wiederholungen)"
       }
     },
     {
       "datum": "2026-12-11",
       "11:30": {
-        "experiment": {
-          "id": "E1",
-          "video_id": "E1-T1-A",
-          "format": "A",
-          "format_name": "Mitmach-Challenge",
-          "datei": "system/experiment/E1/videos.json",
-          "chip": "test"
-        },
-        "serie": "test",
-        "thema": "Nebenkosten: Dieses Datum entscheidet, ob du nachzahlst",
-        "hook": "Prüf deine Nebenkosten: Ein Datum entscheidet, ob du zahlst.",
-        "titelidee": "Nebenkosten: Dieses Datum entscheidet, ob du nachzahlst"
+        "serie": "kleingedruckt",
+        "folge": 14,
+        "saeule": "A",
+        "thema": "Das ändert sich 2027: Riester wird vom Altersvorsorgedepot abgelöst – 540 € Zulage",
+        "anlass": "Reihe „Das ändert sich 2027“; Altersvorsorgedepot startet am 1.1.2027 (Bundesrat 8.5.2026)",
+        "titelidee": "Kleingedruckt #15: Du zahlst 150 Euro ein – der Staat legt 540 Euro im Jahr drauf",
+        "kernfakt": "Altersvorsorgedepot ersetzt im Neugeschäft ab 1.1.2027 die Riester-Rente (Bundesrat 8.5.2026; bestehende Verträge laufen weiter). Beispiel Förderung: 1.800 €/Jahr (150 €/Monat) Eigenbeitrag → 540 € Grundzulage im Jahr; je Kind mit Kindergeld +300 €/Jahr (Familie mit 2 Kindern bis 1.140 €); volle Kinderzulage ab 25 € Eigenbeitrag/Monat. Kleingedrucktes/Trick: Kosten und Gebühren des Anbieters vergleichen, Produkte kommen erst im Lauf 2026/27 – nicht blind abschließen. Keine Anlageberatung, keine Anbieter nennen.",
+        "quellen": "Finanztip „AV-Depot endgültig beschlossen“ https://www.finanztip.de/daily/av-depot-endgueltig-beschlossen/ ; test.de Altersvorsorgedepot https://test.de/altersvorsorgedepot ; inside-digital „Was sich 2027 ändert“ https://www.inside-digital.de/was-sich-2027-aendert-neue-gesetze-und-regeln-ab-januar (Zulagen vor Skript in Primärquelle prüfen)",
+        "hooks": [
+          "Du zahlst 150 Euro ein, der Staat legt 540 drauf.",
+          "Riester ist ab Januar Geschichte – das kommt jetzt.",
+          "Ab 1. Januar bekommst du bis 540 Euro vom Staat."
+        ],
+        "hook": "Du zahlst 150 Euro ein, der Staat legt 540 drauf.",
+        "bitte": "teilen: „Schick das jemandem, der noch nichts für die Rente tut“",
+        "loop": "Also, vergleich die Gebühren, bevor du unterschreibst und:",
+        "teilmoment": "Rente + Staatsgeld = sehr teilbar, Eltern/Azubis",
+        "spannung": "Sparschwein 150 €/Monat, Staat wirft 540 € dazu, Kalender 1.1., Stempel „Gebühren prüfen“",
+        "hinweis": "Ersetzt E1-Slot (E1 am 07.12. beendet, Lukas: keine Wiederholungen)"
       },
       "17:30": {
         "serie": "mythos",

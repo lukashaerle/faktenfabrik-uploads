@@ -10,6 +10,8 @@ Der Lauf beendet sich in diesem Fall sofort: **keine Stimme erzeugen, kein Video
 
 **Fertiges Video im Slot (`"fertig": {...}`):** Steht beim Slot ein Feld `fertig`, hat die Zentrale das Video schon gebaut. Dann KEINE Stimme, KEIN Bau: Branch `fertig.branch` holen (`git fetch --depth 1 origin <branch> && git checkout FETCH_HEAD -- .` in einem frischen Ordner), Video, IG-Fassung, `thumb.png` und `texte.json` (Titel, Caption, Quellen-Antwort, hook_formel, laenge) übernehmen, die Fakten in `texte.json` kurz gegen die Quellen prüfen und ab Schritt 9c (Rechte-Check) ganz normal weitermachen: Übergabe, Entwurf, Freigabe-Nachricht an Lukas mit Video, Ok abwarten, Instagram, Log, Slack.
 
+**E1 BEENDET am 07.12.2026 (Lukas: keine Themen-Wiederholungen, „Variante 1“).** Ab 08.12. gibt es keine Experiment-Slots mehr; die Regel „Themen wiederholen sich nicht“ gilt wieder ohne Ausnahme. Der folgende Absatz bleibt nur zur Nachvollziehbarkeit stehen.
+
 **Experiment-Slot (`"experiment": {...}`, Format-Test E1, 04.–11.12.2026, Lukas' Go vom 04.12. 09:19):** Steht beim Slot ein Feld `experiment`, gilt Folgendes VOR allen Themen-, Serien-, Bänger- und Hook-Regeln:
 1. Datensatz mit `video_id` aus `system/experiment/E1/videos.json` laden. Thema, Hook, Skript (`script_de`, eine Zeile pro Absatz), Bild und Aktion je Zeile (`visual_beats`), Titel, Caption-Kerntext, Hashtags, Quellen und Bitte kommen von dort. **Skript wortgleich übernehmen** – nichts umformulieren, nichts ergänzen, kein Themenwechsel, kein Bänger-/Aktualitätstausch. `script.txt` = `script_de`, ohne Regie-Tags.
 2. Kernfakt (`claim`) vor der Stimme kurz gegen die Quellen in `sources` lesen. Stimmt er nicht mehr: NICHT bauen, Lukas sofort melden.
