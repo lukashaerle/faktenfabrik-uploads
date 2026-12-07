@@ -39,6 +39,46 @@
     "video_id": "E1-T4-A"
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "17:30",
+   "serie": "beweis",
+   "folge": null,
+   "thema": "50 Münzen: Mehr muss keine Kasse annehmen – der Beleg",
+   "urteil": "FAKT: Mehr als 50 Münzen pro Zahlung muss niemand annehmen (Art. 11 VO (EG) 974/98) – außer der Bundesbank, die jede Menge annehmen/umtauschen muss (§ 3 Abs. 2 MünzG)",
+   "titel": "50 Münzen: Mehr muss keine Kasse annehmen – der Beleg",
+   "caption": "50 Münzen: Mehr muss keine Kasse annehmen – der Beleg\nArt. 11 der Euro-Verordnung (EG) Nr. 974/98: Niemand außer der ausgebenden Behörde muss mehr als 50 Münzen bei einer Zahlung annehmen. Es zählt die Stückzahl, nicht der Betrag.\nQuellen: Art. 11 VO (EG) Nr. 974/98; § 3 Münzgesetz; Deutsche Bundesbank\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, 3D-Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n#faktenfabrik #bargeld #kleingeld #geld",
+   "quellen_antwort": "Quelle: Art. 11 Verordnung (EG) Nr. 974/98 und § 3 Münzgesetz – https://www.gesetze-im-internet.de/m_nzg_2002/__3.html · Bundesbank: https://www.bundesbank.de/de/aufgaben/bargeld/euro-muenzen/rechtliche-rahmenbedingungen-des-muenzwesens-599848",
+   "laenge": 36.1,
+   "hook": "Fünfzig Münzen – mehr muss keine Kasse von dir annehmen.",
+   "hook_punkte": 95,
+   "originalitaet": "Experiment-Slot E1-T6-B: Skript, Hook und Thema fest aus videos.json (wortgleich), kein Themenwechsel; gleicher Themenblock T6 lief am 05.12. als Format C (so im Experiment geplant); Kernfakt gegen Bundesbank-Seite und § 3 MünzG geprüft.",
+   "draft_id": "b941f3de-6227-4bd5-be80-4abea18bbcf8",
+   "draft_revision": "1d263d56-4ca4b4c4",
+   "ig_upload_id": "727d5ee5-4dbd-4e62-b912-60f8fca73c91",
+   "video": "2026-12-07/1730_IG.mp4",
+   "vorschau": "2026-12-07/1730_vorschau.png",
+   "experiment_id": "E1",
+   "video_id": "E1-T6-B",
+   "format": "B",
+   "themen_log": {
+    "datum": "2026-12-07",
+    "slot": "17:30",
+    "thema": "50 Münzen: Mehr muss keine Kasse annehmen – der Beleg",
+    "titel": "50 Münzen: Mehr muss keine Kasse annehmen – der Beleg",
+    "format": "B",
+    "look": "stil_3d",
+    "stil": "v3",
+    "serie": "beweis",
+    "folge": null,
+    "vorspann": false,
+    "hook_formel": "Zahl + Grenze",
+    "laenge": 36.1,
+    "experiment_id": "E1",
+    "video_id": "E1-T6-B"
+   },
+   "status": "bereit"
   }
  ]
 }
