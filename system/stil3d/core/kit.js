@@ -128,3 +128,73 @@ export function wohnzimmer({ wand = 0x4d5561, seed = 1204, keyAt = [-0.9, 2.5, 2
 export function schatten(obj, cast = true, receive = true) { obj.traverse((o) => { if (o.isMesh) { o.castShadow = cast; o.receiveShadow = receive; } }); return obj; }
 export function anker(parent, x, y, z) { const o = new THREE.Object3D(); o.position.set(x, y, z); parent.add(o); return o; }
 export { sstep };
+
+// ======================= EDEL-PAKET (07.12.2026) – allgemeine Tricks für „sieht teuer aus“ =======================
+// 1) atmosphaere(scene): ganz leichter Dunst, damit Tiefe entsteht und Lichter in der Luft glühen (Dichte klein halten, 0.04–0.12 bei unseren Maßstäben).
+export function atmosphaere(scene, { farbe = 0x1a2030, dichte = 0.08 } = {}) { scene.fog = new THREE.FogExp2(farbe, dichte); return scene.fog; }
+
+// 2) bokehLichter(scene): kleine leuchtende Punkte weit hinter dem Motiv – die Schärfentiefe macht daraus weiche Lichtkugeln.
+//    Ergibt sofort „Kinolook“. Farben warm (Standard) oder passend zum Thema. update(t) lässt sie ganz langsam pulsieren.
+export function bokehLichter(scene, { n = 40, mitte = [0, 0.2, -1.2], breite = 1.6, hoehe = 0.9, tiefe = 0.6, groesse = 0.012, farben = [0xffc77a, 0xffb060, 0xffe2b0], seed = 77, staerke = 2.2 } = {}) {
+  const rnd = mulberry32(seed);
+  const geo = new THREE.SphereGeometry(1, 10, 8);
+  const m = new THREE.InstancedMesh(geo, new THREE.MeshBasicMaterial({ color: 0xffffff, toneMapped: false, fog: false }), n);
+  const o = new THREE.Object3D(), col = new THREE.Color(), daten = [];
+  for (let i = 0; i < n; i++) {
+    const p = [mitte[0] + (rnd() - 0.5) * breite, mitte[1] + (rnd() - 0.5) * hoehe, mitte[2] + (rnd() - 0.5) * tiefe];
+    const s = groesse * (0.6 + rnd() * 0.8);
+    daten.push({ p, s, ph: rnd() * 6.3, f: 0.3 + rnd() * 0.5 });
+    o.position.set(...p); o.scale.setScalar(s); o.updateMatrix(); m.setMatrixAt(i, o.matrix);
+    col.setHex(farben[Math.floor(rnd() * farben.length)]).multiplyScalar(staerke * (0.6 + rnd() * 0.6)); m.setColorAt(i, col);
+  }
+  m.frustumCulled = false; scene.add(m);
+  m.userData.update = (t) => { for (let i = 0; i < n; i++) { const d = daten[i]; o.position.set(...d.p); o.scale.setScalar(d.s * (0.85 + 0.15 * Math.sin(t * d.f + d.ph))); o.updateMatrix(); m.setMatrixAt(i, o.matrix); } m.instanceMatrix.needsUpdate = true; };
+  return m;
+}
+
+// 3) staub(scene): feine Schwebeteilchen im Licht (sehr dezent). update(t) bewegt sie langsam (rein aus t, kein Zufall pro Bild).
+export function staub(scene, { n = 160, mitte = [0, 0.15, 0], groesse = [0.6, 0.4, 0.5], seed = 5, farbe = 0xfff1d8, helligkeit = 0.9 } = {}) {
+  const rnd = mulberry32(seed);
+  const m = new THREE.InstancedMesh(new THREE.SphereGeometry(1, 6, 4), new THREE.MeshBasicMaterial({ color: new THREE.Color(farbe).multiplyScalar(helligkeit), transparent: true, opacity: 0.35, depthWrite: false, toneMapped: false }), n);
+  const d = []; for (let i = 0; i < n; i++) d.push([(rnd() - 0.5) * groesse[0], (rnd() - 0.5) * groesse[1], (rnd() - 0.5) * groesse[2], 0.0005 + rnd() * 0.0009, rnd() * 6.3, 0.004 + rnd() * 0.01]);
+  const o = new THREE.Object3D();
+  m.userData.update = (t) => { for (let i = 0; i < n; i++) { const [x, y, z, s, ph, v] = d[i];
+    o.position.set(mitte[0] + x + 0.01 * Math.sin(t * 0.3 + ph), mitte[1] + ((y + t * v + groesse[1] * 5) % groesse[1]) - groesse[1] / 2, mitte[2] + z + 0.01 * Math.cos(t * 0.25 + ph));
+    o.scale.setScalar(s); o.updateMatrix(); m.setMatrixAt(i, o.matrix); } m.instanceMatrix.needsUpdate = true; };
+  m.userData.update(0); m.frustumCulled = false; scene.add(m); return m;
+}
+
+// 4) holz(): Holz, das nicht nach Plastik aussieht – Maserung entlang des Bretts, jedes Brett leicht anders, dunkle Fugen/Kanten,
+//    dazu eine Rauheits-Karte (Lack glänzt nicht überall gleich). Gibt ein Material zurück. bretter = Anzahl Bretter quer.
+export function holz({ ton = '#7a5234', bretter = 6, seed = 11, repeat = [1, 1], lack = 0.25 } = {}) {
+  const rnd = mulberry32(seed);
+  const tone = [];
+  const map = canvasTex(1024, 1024, (c, W, H) => {
+    const bh = H / bretter, base = new THREE.Color(ton);
+    for (let b = 0; b < bretter; b++) {
+      const k = base.clone().offsetHSL((rnd() - 0.5) * 0.02, (rnd() - 0.5) * 0.08, (rnd() - 0.5) * 0.08); tone.push(k);
+      c.fillStyle = '#' + k.getHexString(); c.fillRect(0, b * bh, W, bh);
+      for (let i = 0; i < 70; i++) {                   // Maserung: lange, leicht wellige Linien
+        const y0 = b * bh + rnd() * bh, a = 0.6 + rnd() * 3, f = 0.002 + rnd() * 0.006, ph = rnd() * 6.3;
+        c.strokeStyle = `rgba(${30 + rnd() * 30},${15 + rnd() * 20},${5 + rnd() * 10},${0.08 + rnd() * 0.22})`; c.lineWidth = 0.6 + rnd() * 2.2;
+        c.beginPath(); for (let x = 0; x <= W; x += 16) { const y = y0 + Math.sin(x * f + ph) * a * 3; x ? c.lineTo(x, y) : c.moveTo(x, y); } c.stroke();
+      }
+      if (rnd() < 0.5) { const x = rnd() * W, y = b * bh + bh * (0.3 + rnd() * 0.4), r = 6 + rnd() * 10;   // Ast
+        const g = c.createRadialGradient(x, y, 0, x, y, r * 2.2); g.addColorStop(0, 'rgba(40,20,8,0.7)'); g.addColorStop(1, 'rgba(40,20,8,0)'); c.fillStyle = g; c.beginPath(); c.ellipse(x, y, r * 2.2, r, 0, 0, 6.3); c.fill(); }
+      const fu = c.createLinearGradient(0, b * bh, 0, b * bh + bh);   // dunklere Kanten + Fuge
+      fu.addColorStop(0, 'rgba(10,5,2,0.55)'); fu.addColorStop(0.06, 'rgba(10,5,2,0)'); fu.addColorStop(0.94, 'rgba(10,5,2,0)'); fu.addColorStop(1, 'rgba(10,5,2,0.6)');
+      c.fillStyle = fu; c.fillRect(0, b * bh, W, bh);
+    }
+  }, { repeat });
+  const rough = canvasTex(512, 512, (c, W, H) => { const r2 = mulberry32(seed + 1); c.fillStyle = '#9a9a9a'; c.fillRect(0, 0, W, H);
+    for (let i = 0; i < 260; i++) { c.fillStyle = `rgba(${r2() < 0.5 ? 255 : 0},${r2() < 0.5 ? 255 : 0},${r2() < 0.5 ? 255 : 0},0.04)`; c.fillRect(0, r2() * H, W, 2 + r2() * 6); } }, { repeat });
+  rough.colorSpace = THREE.NoColorSpace;
+  return new THREE.MeshPhysicalMaterial({ map, roughnessMap: rough, roughness: 0.62, clearcoat: lack, clearcoatRoughness: 0.45 });
+}
+
+// 5) praktischesLicht(scene, pos): warmes Punktlicht mit kleinem sichtbaren Glühkörper (Lampe im Bild = Lichtquelle mit Glanz).
+export function praktischesLicht(scene, pos, { farbe = 0xffb36b, staerke = 0.6, reichweite = 1.2, glueh = 0.006 } = {}) {
+  const l = new THREE.PointLight(farbe, staerke, reichweite, 2); l.position.set(...pos); scene.add(l);
+  const k = new THREE.Mesh(new THREE.SphereGeometry(glueh, 12, 8), new THREE.MeshBasicMaterial({ color: new THREE.Color(farbe).multiplyScalar(4), toneMapped: false })); k.position.set(...pos); scene.add(k);
+  return { licht: l, kugel: k };
+}

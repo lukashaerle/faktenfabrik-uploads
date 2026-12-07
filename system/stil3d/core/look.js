@@ -8,15 +8,18 @@ import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js'
 import { BokehPass } from 'three/addons/postprocessing/BokehPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
+import { GTAOPass } from 'three/addons/postprocessing/GTAOPass.js';
 
 export const W = 1080, H = 1920;
 
-export function createLook({ fps = 60, near = 0.03, far = 30, bloom = 0.12, aperture = 0.016 } = {}) {
+// Optionen „edel“ (seit 07.12.2026, Tricks aus dem Blender-Prompt „STALL“): grade = Farblook (S-Kurve, warme Lichter/kühle Schatten,
+// leichte Sättigung, Lichthof um helle Stellen), ao = Kontakt-/Fugenschatten (GTAO), agx = weicherer Tonverlauf in den Lichtern.
+export function createLook({ fps = 60, near = 0.03, far = 30, bloom = 0.12, aperture = 0.016, grade = false, ao = false, agx = false } = {}) {
   const q = location.search;
   const canvas = document.getElementById('gl');
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, preserveDrawingBuffer: true, powerPreference: 'high-performance' });
   renderer.setPixelRatio(1); renderer.setSize(W, H, false);
-  renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1;
+  renderer.toneMapping = agx ? THREE.AgXToneMapping : THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1;
   renderer.shadowMap.enabled = !/[?&]nosh/.test(q); renderer.shadowMap.type = THREE.PCFShadowMap;
 
   const camera = new THREE.PerspectiveCamera(20, W / H, near, far);
@@ -25,6 +28,9 @@ export function createLook({ fps = 60, near = 0.03, far = 30, bloom = 0.12, aper
   const rt = new THREE.WebGLRenderTarget(W, H, { type: THREE.HalfFloatType, samples: /[?&]noaa/.test(q) ? 0 : 4 });
   const composer = new EffectComposer(renderer, rt); composer.setPixelRatio(1); composer.setSize(W, H);
   const renderPass = new RenderPass(new THREE.Scene(), camera); composer.addPass(renderPass);
+  let aoPass = null;
+  if (ao && !/[?&]noao/.test(q)) { aoPass = new GTAOPass(new THREE.Scene(), camera, W, H); aoPass.output = GTAOPass.OUTPUT.Default; aoPass.blendIntensity = 0.85;
+    aoPass.updateGtaoMaterial({ radius: 0.06, distanceExponent: 1.5, thickness: 0.05, scale: 1.0, samples: 12 }); aoPass.updatePdMaterial({ lumaPhi: 10, depthPhi: 2, normalPhi: 3, radius: 6, rings: 2, samples: 12 }); composer.addPass(aoPass); }
   const bokeh = new BokehPass(new THREE.Scene(), camera, { focus: 1.0, aperture: 0.02, maxblur: 0.0045 }); composer.addPass(bokeh);
   const bloomPass = new UnrealBloomPass(new THREE.Vector2(W, H), bloom, 0.45, 1.0); composer.addPass(bloomPass);
   composer.addPass(new OutputPass());
@@ -34,6 +40,11 @@ export function createLook({ fps = 60, near = 0.03, far = 30, bloom = 0.12, aper
     fragmentShader: `uniform sampler2D tDiffuse; uniform float uTime; varying vec2 vUv;
       float hash(vec2 p){ vec3 p3 = fract(vec3(p.xyx)*.1031); p3 += dot(p3, p3.yzx + 33.33); return fract((p3.x + p3.y)*p3.z); }
       void main(){ vec4 c = texture2D(tDiffuse, vUv); c.rgb = clamp(c.rgb, 0.0, 1.0);
+        ${grade ? `{ float l0 = dot(c.rgb, vec3(.2126,.7152,.0722));
+          c.rgb = mix(vec3(l0), c.rgb, 1.08);                                   // leicht mehr Sättigung
+          c.rgb = c.rgb*c.rgb*(3.0-2.0*c.rgb)*0.35 + c.rgb*0.65;                 // sanfte S-Kurve
+          c.rgb += vec3(.025,.012,-.02)*smoothstep(.45,1.,l0) + vec3(-.012,0.,.022)*(1.-smoothstep(0.,.4,l0)); // warme Lichter, kühle Schatten
+          c.rgb = clamp(c.rgb, 0.0, 1.0); }` : ''}
         vec2 px = floor(vUv*vec2(${W}.0, ${H}.0)); float fr = floor(uTime*${fps}.0 + .5);
         float n = hash(px + fr*vec2(37.7, 91.3)) - .5; float l = dot(c.rgb, vec3(.299,.587,.114)); c.rgb += n*mix(.05, .022, l);
         vec2 d = (vUv - .5)*vec2(.92, 1.0); c.rgb *= mix(.7, 1.0, smoothstep(.86, .28, length(d))); gl_FragColor = vec4(c.rgb, 1.0); }`,
@@ -42,7 +53,7 @@ export function createLook({ fps = 60, near = 0.03, far = 30, bloom = 0.12, aper
   if (/[?&]nb/.test(q)) bokeh.enabled = false;
 
   const look = {
-    renderer, camera, env, composer, renderPass, bokeh, bloom: bloomPass, grain,
+    renderer, camera, env, composer, renderPass, bokeh, bloom: bloomPass, grain, ao: aoPass,
     // eine Szene vorbereiten: Umgebungslicht setzen (Stärke 0.2–0.35 wirkt echt, mehr wird plastikhaft)
     prepare(scene, envIntensity = 0.25) { scene.environment = env; scene.environmentIntensity = envIntensity; return scene; },
     async compile(scenes) { for (const s of scenes) await renderer.compileAsync(s, camera); },
@@ -51,7 +62,7 @@ export function createLook({ fps = 60, near = 0.03, far = 30, bloom = 0.12, aper
       camera.position.set(k.pos[0], k.pos[1], k.pos[2]); camera.fov = k.fov; camera.updateProjectionMatrix();
       camera.lookAt(k.tgt[0], k.tgt[1], k.tgt[2]); camera.updateMatrixWorld();
       const focus = Math.hypot(k.pos[0] - k.tgt[0], k.pos[1] - k.tgt[1], k.pos[2] - k.tgt[2]);
-      renderPass.scene = scene; bokeh.scene = scene;
+      renderPass.scene = scene; bokeh.scene = scene; if (aoPass) aoPass.scene = scene;
       bokeh.uniforms.focus.value = focus; bokeh.uniforms.aperture.value = (aperture / focus) * dof;
       renderer.toneMappingExposure = Math.max(0, exposure);
       grain.uniforms.uTime.value = t;

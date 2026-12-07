@@ -97,3 +97,15 @@ und Chip, Musik „Chill Wave“, Töne, Freigabe. **Nur das Bild wird anders ge
 | `beispiele/thermostat/` | Format B, 12 s, von Lukas abgenommen |
 
 Neue Gegenstände bitte in diese Tabelle eintragen.
+
+## 6. Edel-Paket (seit 07.12.2026, Standard für neue Episoden)
+
+Tricks aus dem Blender-Prompt „STALL“ (Lukas, 07.12.), übertragen auf three.js. Bei jeder neuen Episode verwenden:
+- `createLook({ fps: 60, grade: true, ao: true, bloom: 0.16 })` – Farblook (sanfte S-Kurve, warme Lichter/kühle Schatten), Kontaktschatten in Fugen (GTAO).
+- **Warm gegen kalt:** Schlüssellicht warm (`S.lights.key.color.set(0xffc98f)`, Stärke ~8.5), Kantenlicht kühl blau (`0x7fb4ff`, ~2.6), Studiowand blau-dunkel (`studio({ wand: 0x2c3a52 })`). Szenen-Töne (`setTon`) bleiben.
+- `atmosphaere(scene, { farbe: 0x18243a, dichte: 0.7 })` – leichter Dunst für Tiefe (Studio-Maßstab; in großen Räumen kleiner, z. B. 0.08).
+- `bokehLichter(scene, { mitte: [x, y, wandZ + 0.09], breite, hoehe })` – Lichtpunkte vor der Hinterwand, die Schärfentiefe macht weiche Kugeln daraus. In `frame()` `bk.userData.update(t)`.
+- `staub(scene, {...})` – sehr dezente Schwebeteilchen im Licht, in `frame()` `st.userData.update(t)`.
+- `holz({ ton, bretter })` – Holz mit Maserung, Brett-Unterschieden und dunklen Fugen statt glattem Braun.
+- `praktischesLicht(scene, pos)` – sichtbare kleine Lampe mit warmem Licht; nicht direkt neben dunkle Gegenstände stellen (färbt sie orange).
+- Prüfen wie immer mit `bilder.py`; Testbild-Vergleich vorher/nachher: Schoko-Szene 07.12.
