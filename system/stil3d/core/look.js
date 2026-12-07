@@ -14,7 +14,7 @@ export const W = 1080, H = 1920;
 
 // Optionen „edel“ (seit 07.12.2026, Tricks aus dem Blender-Prompt „STALL“): grade = Farblook (S-Kurve, warme Lichter/kühle Schatten,
 // leichte Sättigung, Lichthof um helle Stellen), ao = Kontakt-/Fugenschatten (GTAO), agx = weicherer Tonverlauf in den Lichtern.
-export function createLook({ fps = 60, near = 0.03, far = 30, bloom = 0.12, aperture = 0.016, grade = false, ao = false, agx = false } = {}) {
+export function createLook({ fps = 60, near = 0.03, far = 30, bloom = 0.12, aperture = 0.016, grade = false, ao = false, agx = false, vivid = false } = {}) {
   const q = location.search;
   const canvas = document.getElementById('gl');
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, preserveDrawingBuffer: true, powerPreference: 'high-performance' });
@@ -41,12 +41,12 @@ export function createLook({ fps = 60, near = 0.03, far = 30, bloom = 0.12, aper
       float hash(vec2 p){ vec3 p3 = fract(vec3(p.xyx)*.1031); p3 += dot(p3, p3.yzx + 33.33); return fract((p3.x + p3.y)*p3.z); }
       void main(){ vec4 c = texture2D(tDiffuse, vUv); c.rgb = clamp(c.rgb, 0.0, 1.0);
         ${grade ? `{ float l0 = dot(c.rgb, vec3(.2126,.7152,.0722));
-          c.rgb = mix(vec3(l0), c.rgb, 1.08);                                   // leicht mehr Sättigung
-          c.rgb = c.rgb*c.rgb*(3.0-2.0*c.rgb)*0.35 + c.rgb*0.65;                 // sanfte S-Kurve
+          c.rgb = mix(vec3(l0), c.rgb, ${vivid ? '1.22' : '1.08'});                                   // Sättigung (vivid: kräftig)
+          c.rgb = c.rgb*c.rgb*(3.0-2.0*c.rgb)*${vivid ? '0.6' : '0.35'} + c.rgb*${vivid ? '0.4' : '0.65'};                 // S-Kurve (vivid: mehr Kontrast)
           c.rgb += vec3(.025,.012,-.02)*smoothstep(.45,1.,l0) + vec3(-.012,0.,.022)*(1.-smoothstep(0.,.4,l0)); // warme Lichter, kühle Schatten
           c.rgb = clamp(c.rgb, 0.0, 1.0); }` : ''}
         vec2 px = floor(vUv*vec2(${W}.0, ${H}.0)); float fr = floor(uTime*${fps}.0 + .5);
-        float n = hash(px + fr*vec2(37.7, 91.3)) - .5; float l = dot(c.rgb, vec3(.299,.587,.114)); c.rgb += n*mix(.05, .022, l);
+        float n = hash(px + fr*vec2(37.7, 91.3)) - .5; float l = dot(c.rgb, vec3(.299,.587,.114)); c.rgb += n*mix(${vivid ? '.022' : '.05'}, ${vivid ? '.01' : '.022'}, l);
         vec2 d = (vUv - .5)*vec2(.92, 1.0); c.rgb *= mix(.7, 1.0, smoothstep(.86, .28, length(d))); gl_FragColor = vec4(c.rgb, 1.0); }`,
   });
   composer.addPass(grain);
