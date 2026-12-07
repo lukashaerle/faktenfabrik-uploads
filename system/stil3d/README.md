@@ -128,3 +128,11 @@ Lukas: „zu trüb, zu monoton, sieht nicht schön aus“ und „wir müssen uns
 - Der Held dreht sich langsam (`drehen()`), Teile schweben (`schweben()`, `splitter()`), Staub im Licht (`staub()`), Objekte tun etwas (wachsen, brechen, fahren ein).
 
 **Referenz-Demo:** `system/ep_demo_neu/` (Schoko-Folge in der Fabrik). Bei Unsicherheit dort abschauen.
+
+## 8. BLENDER-BRÜCKE (Stand 07.12.2026 abends – im Test, noch nicht für Nachtläufe freigegeben)
+Echtes Licht/Spiegelungen in Blender (EEVEE) auf Lukas' MacBook Air; Szene, Kamera und Texte bleiben aus unserer Episode.
+1. `python3 stil3d/tools/blender_export.py <ep> --fps 30` → `<ep>/blender/szene.glb, bake.json, auftrag.json` (InstancedMesh wird zu normaler Mesh, Lichter kommen aus Blender).
+2. Auftrag auf den Mac: Ordner `~/Claude/faktenfabrik_render/auftraege/<name>/` (device_commit_files, Zip ≤ 25 MB, im Mac-Linux entpacken, `szene.glb` zuletzt per mv). Optional `optionen.json`: samples (24), rt ("1"), prozent (100), licht_k (0.22), look ("AgX - Punchy"), von/bis, format (JPEG).
+3. Der Render-Helfer (launchd `tv.faktenfabrik.render`, `worker.sh`) rendert automatisch; fertig = `fertig.txt`, Fehler = `fehler.txt` + `blender.log`. Messung: **2,1 s pro Bild** bei 1080×1920, 24 Samples, Raytracing → ca. 40 min pro Video (30 fps).
+4. Bilder holen (device_stage_files, je 50) → `python3 stil3d/tools/blender_fertig.py <ep> <Kurz> --bilder <ordner>` (Texte als durchsichtige Ebene drüber, dann fertig.py --blender).
+Bekannt offen: Warnstreifen-Textur wird in Blender noch nicht als Muster gezeigt; Texturen, die sich während des Videos ändern (Reif, Tropfen), stehen in Blender still; Staub steht still.
