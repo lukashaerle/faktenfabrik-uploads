@@ -129,19 +129,19 @@ export function zaehlmaschine() {
   return g;
 }
 
-// ---------- Gesetzblatt (A4), Titel als Aufdruck (kopf, titel, nr, art, zeile wählbar; Standard = VO (EG) 974/98 Art. 11). Ursprung Mitte, liegt flach.
-export function gesetzblatt({ kopf = 'AMTSBLATT', titel = 'VERORDNUNG', nr = '(EG) Nr. 974/98', art = 'Artikel 11', zeile = 'höchstens 50 Münzen' } = {}) {
+// ---------- Gesetzblatt (A4), Titel als Aufdruck. Ursprung Mitte, liegt flach.
+export function gesetzblatt() {
   const p = aufdruck(0.21, 0.297, 1200, (c, w, h) => {
     c.fillStyle = '#f7f5ef'; c.fillRect(0, 0, w, h);
     c.fillStyle = '#1f3d7a'; c.fillRect(w * 0.08, h * 0.05, w * 0.84, h * 0.012);
-    schrift(c, kopf, w / 2, h * 0.1, { size: 64, weight: 700, color: '#1f3d7a', maxW: w * 0.8, track: 6 });
-    schrift(c, titel, w / 2, h * 0.19, { size: 110, weight: 900, color: '#15181e', maxW: w * 0.84 });
-    schrift(c, nr, w / 2, h * 0.245, { size: 70, weight: 700, color: '#15181e', maxW: w * 0.84 });
+    schrift(c, 'AMTSBLATT', w / 2, h * 0.1, { size: 64, weight: 700, color: '#1f3d7a', maxW: w * 0.8, track: 6 });
+    schrift(c, 'VERORDNUNG', w / 2, h * 0.19, { size: 110, weight: 900, color: '#15181e', maxW: w * 0.84 });
+    schrift(c, '(EG) Nr. 974/98', w / 2, h * 0.245, { size: 70, weight: 700, color: '#15181e', maxW: w * 0.84 });
     c.fillStyle = 'rgba(21,24,30,0.32)';
     for (let i = 0; i < 6; i++) c.fillRect(w * 0.1, h * (0.31 + i * 0.03), w * (0.7 + ((i * 13) % 10) / 50), 9);
     c.fillStyle = 'rgba(255,211,61,0.75)'; c.fillRect(w * 0.08, h * 0.5, w * 0.84, h * 0.085);
-    schrift(c, art, w * 0.1, h * 0.523, { size: 76, weight: 900, color: '#15181e', align: 'left' });
-    schrift(c, zeile, w * 0.1, h * 0.565, { size: 56, weight: 700, color: '#15181e', align: 'left' });
+    schrift(c, 'Artikel 11', w * 0.1, h * 0.523, { size: 76, weight: 900, color: '#15181e', align: 'left' });
+    schrift(c, 'höchstens 50 Münzen', w * 0.1, h * 0.565, { size: 56, weight: 700, color: '#15181e', align: 'left' });
     c.fillStyle = 'rgba(21,24,30,0.32)';
     for (let i = 0; i < 9; i++) c.fillRect(w * 0.1, h * (0.62 + i * 0.03), w * (0.68 + ((i * 17) % 12) / 50), 9);
   }, { roughness: 0.92, side: THREE.DoubleSide });

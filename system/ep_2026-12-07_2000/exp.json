@@ -1,0 +1,125 @@
+{
+ "experiment_id": "E1",
+ "video_id": "E1-T1-C",
+ "topic_block_id": "T1",
+ "format": "C",
+ "format_name": "Alltagsentscheidung",
+ "platforms": [
+  "tiktok",
+  "instagram",
+  "youtube"
+ ],
+ "scheduled_at_local": "2026-12-07T20:00:00+01:00",
+ "claim": "Der Vermieter muss die Betriebskostenabrechnung spätestens zwölf Monate nach Ende des Abrechnungszeitraums mitteilen; danach ist eine Nachforderung ausgeschlossen, außer er hat die Verspätung nicht zu vertreten.",
+ "scope": "Nur Wohnraummiete mit Vorauszahlungen. Der Stichtag hängt vom eigenen Abrechnungszeitraum ab. Ausnahme: Vermieter hat die Verspätung nicht zu vertreten. „Guthaben bleibt“ ist eine Schlussfolgerung aus dem Wortlaut (ausgeschlossen ist nur die Nachforderung). Keine Einzelfallberatung.",
+ "valid_from": "geltendes Recht; für das Abrechnungsjahr 2025 (Kalenderjahr) endet die Frist am 31.12.2026",
+ "sources": [
+  {
+   "publisher": "Bundesamt für Justiz – Gesetze im Internet",
+   "titel": "BGB § 556 Vereinbarungen über Betriebskosten",
+   "url": "https://www.gesetze-im-internet.de/bgb/__556.html",
+   "locator": "Abs. 3 Satz 2, 3, 5 und 6",
+   "id": "S1",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "hook": {
+  "spoken": "Nachzahlung im Januar? Zahl nicht, bevor du ein Datum prüfst.",
+  "on_screen": "ZAHLEN ODER NICHT?",
+  "score": 95
+ },
+ "title": "Nebenkosten-Nachzahlung im Januar: zahlen oder nicht?",
+ "caption_core": "Kam die Abrechnung für 2025 bis 31.12.2026 an: prüfen, Einwände binnen zwölf Monaten. Kam sie später: Nachforderung in der Regel ausgeschlossen (§ 556 Abs. 3 BGB). Gilt, wenn das Abrechnungsjahr das Kalenderjahr ist.",
+ "hashtags": "#faktenfabrik #nebenkosten #miete #mietrecht",
+ "script_de": [
+  "Nachzahlung im Januar? Zahl nicht, bevor du ein Datum prüfst.",
+  "Die Lage: Der Vermieter will Geld für das Jahr zweitausendfünfundzwanzig.",
+  "Schau, wann die Abrechnung bei dir angekommen ist.",
+  "Fall eins: bis Silvester. Dann prüfst du sie ganz normal.",
+  "Für Einwände hast du zwölf Monate ab Zugang.",
+  "Fall zwei: erst nach Silvester. Dann ist die Nachforderung in der Regel ausgeschlossen.",
+  "Zahl nicht vorschnell. Weis schriftlich auf die Frist hin.",
+  "Das gilt, wenn dein Abrechnungsjahr das Kalenderjahr ist.",
+  "Speicher dir das für den Januar.",
+  "Denn die Frage kommt jedes Jahr:"
+ ],
+ "word_count": 88,
+ "char_count": 551,
+ "est_duration_s": 34.1,
+ "test_window": null,
+ "visual_beats": [
+  {
+   "line": 1,
+   "anchor": "Nachzahlung",
+   "action": "Brief mit Betrag, Hand stoppt vor dem Überweisen"
+  },
+  {
+   "line": 2,
+   "anchor": "Die",
+   "action": "Abrechnung „2025“ groß, Betrag pulsiert"
+  },
+  {
+   "line": 3,
+   "anchor": "Schau,",
+   "action": "Eingangsstempel mit Datum erscheint"
+  },
+  {
+   "line": 4,
+   "anchor": "Fall",
+   "action": "Weiche links „bis 31.12.“, Lupe"
+  },
+  {
+   "line": 5,
+   "anchor": "Für",
+   "action": "Zähler 12 läuft unter dem linken Weg"
+  },
+  {
+   "line": 6,
+   "anchor": "Fall",
+   "action": "Weiche rechts „nach 31.12.“, Betrag durchgestrichen"
+  },
+  {
+   "line": 7,
+   "anchor": "Zahl",
+   "action": "Stift schreibt kurzen Brief, „§ 556“ erscheint"
+  },
+  {
+   "line": 8,
+   "anchor": "Das",
+   "action": "Kalenderblatt Januar bis Dezember, Haken"
+  },
+  {
+   "line": 9,
+   "anchor": "Speicher",
+   "action": "Lesezeichen klappt über die zwei Wege"
+  },
+  {
+   "line": 10,
+   "anchor": "Denn",
+   "action": "Jahreszahlen laufen, zurück zum Brief"
+  }
+ ],
+ "cta": "speichern",
+ "template": "beispiele/episode_a_gutschein.py",
+ "disclosure": {
+  "tiktok": "KI-generiert-Schalter an",
+  "youtube": "veränderte oder synthetische Inhalte: ja",
+  "instagram": "KI-Label an",
+  "caption_line": "Dieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code)."
+ },
+ "rights": {
+  "music_track": "Chill Wave",
+  "music_creator": "Kevin MacLeod (incompetech.com)",
+  "music_license": "CC BY 4.0",
+  "music_attribution": "Musik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "mix_version": "stil_a_v1 (studio.audio)",
+  "platform_scope": "TikTok, Instagram, YouTube (eigene Masterdatei)",
+  "sfx": "selbst erzeugt (pipeline.sfx_sounds)",
+  "third_party_assets": "keine"
+ },
+ "approval": {
+  "script": "offen",
+  "video": "offen"
+ },
+ "qa_flags": []
+}
