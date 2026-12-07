@@ -778,5 +778,16 @@
     "youtube_url": "https://www.youtube.com/watch?v=NQSknpmtKDA",
     "instagram_url": null,
     "look": "stil_3d"
+  },
+  {
+    "datum": "2026-12-07",
+    "slot": "20:00",
+    "serie": "test",
+    "folge": 8,
+    "thema": "Ebbinghaus-Täuschung mit Plätzchen: gleich große Plätzchen wirken neben großen Lebkuchen kleiner, neben kleinen Keksen größer",
+    "titel": "Mach den Test #8: Welches Plätzchen ist größer?",
+    "youtube_url": "https://www.youtube.com/watch?v=WHYDNE-iYT8",
+    "instagram_url": "https://www.instagram.com/reel/DgqIVA-zypq/",
+    "look": "stil_3d"
   }
 ]

@@ -8,8 +8,9 @@ from mathutils import Matrix
 argv = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else []
 DIR = os.path.abspath(argv[0]) if argv else os.path.dirname(os.path.abspath(__file__))
 opt = {argv[i][2:]: argv[i + 1] for i in range(1, len(argv) - 1) if argv[i].startswith('--')}
+if os.path.exists(os.path.join(DIR, 'optionen.json')): opt = {**json.load(open(os.path.join(DIR, 'optionen.json'))), **opt}
 A = json.load(open(os.path.join(DIR, 'auftrag.json'))); B = json.load(open(os.path.join(DIR, 'bake.json')))
-N = B['frames']; VON = int(opt.get('von', 0)); BIS = int(opt.get('bis', N)); SAMPLES = int(opt.get('samples', 32))
+N = B['frames']; VON = int(opt.get('von', 0)); BIS = int(opt.get('bis', N)); SAMPLES = int(opt.get('samples', 16)); RT = str(opt.get('rt', '0')) == '1'; PROZENT = int(opt.get('prozent', 100))
 OUT = os.path.join(DIR, 'bilder'); os.makedirs(OUT, exist_ok=True)
 
 C = Matrix(((1, 0, 0, 0), (0, 0, -1, 0), (0, 1, 0, 0), (0, 0, 0, 1))); Ci = C.inverted()
@@ -75,7 +76,7 @@ cam.rotation_mode = 'QUATERNION'; cam_d.sensor_fit = 'VERTICAL'; cam_d.sensor_he
 cam_d.dof.use_dof = True; cam_d.dof.aperture_fstop = float(opt.get('blende', 2.2))
 for f, k in enumerate(B['kamera']):
     if f < VON or f >= BIS: continue
-    cam.matrix_world = conv(k[:16]); cam_d.lens = 12 / math.tan(math.radians(k[16]) / 2); cam_d.dof.focus_distance = k[17]
+    e = k[:16]; cam.matrix_world = C @ Matrix([[e[0], e[4], e[8], e[12]], [e[1], e[5], e[9], e[13]], [e[2], e[6], e[10], e[14]], [0, 0, 0, 1]]); cam_d.lens = 12 / math.tan(math.radians(k[16]) / 2); cam_d.dof.focus_distance = k[17]
     cam.keyframe_insert('location', frame=f); cam.keyframe_insert('rotation_quaternion', frame=f); cam_d.keyframe_insert('lens', frame=f); cam_d.dof.keyframe_insert('focus_distance', frame=f)
 
 # Licht wie in buehne(): warme Softbox vorne links oben, türkises Kantenlicht hinten rechts, Deckenstreifen, dunkle Umgebung
@@ -93,7 +94,7 @@ sc.world = bpy.data.worlds.new('welt'); sc.world.use_nodes = True; sc.world.node
 engines = [e.identifier for e in bpy.types.RenderSettings.bl_rna.properties['engine'].enum_items]
 sc.render.engine = 'BLENDER_EEVEE_NEXT' if 'BLENDER_EEVEE_NEXT' in engines else 'BLENDER_EEVEE'
 ee = sc.eevee
-for k, v in (('taa_render_samples', SAMPLES), ('use_raytracing', True), ('use_shadows', True), ('shadow_ray_count', 2), ('use_gtao', True), ('fast_gi_method', 'GLOBAL_ILLUMINATION')):
+for k, v in (('taa_render_samples', SAMPLES), ('use_raytracing', RT), ('use_shadows', True), ('shadow_ray_count', 1), ('use_gtao', True), ('fast_gi_method', 'GLOBAL_ILLUMINATION')):
     try: setattr(ee, k, v)
     except Exception: pass
 try: ee.ray_tracing_options.resolution_scale = '2'
@@ -102,14 +103,25 @@ vt = [v.identifier for v in type(sc.view_settings).bl_rna.properties['view_trans
 sc.view_settings.view_transform = 'AgX' if 'AgX' in vt else 'Filmic'
 try: sc.view_settings.look = 'AgX - Medium High Contrast'
 except Exception: pass
-sc.render.resolution_x, sc.render.resolution_y, sc.render.resolution_percentage = A['breite'], A['hoehe'], 100
+sc.render.resolution_x, sc.render.resolution_y, sc.render.resolution_percentage = A['breite'], A['hoehe'], PROZENT
 sc.render.fps = A['fps']; sc.render.image_settings.file_format = 'PNG'; sc.render.film_transparent = False
 
 t1 = time.time(); fertig = 0
-for f in range(VON, BIS):
-    p = os.path.join(OUT, f'f_{f:05d}.png')
-    if os.path.exists(p): continue
-    sc.frame_set(f); sc.render.filepath = p + '.tmp.png'; bpy.ops.render.render(write_still=True); os.replace(p + '.tmp.png', p); fertig += 1
-    if fertig % 10 == 0: print(f'Bild {f + 1}/{BIS} · {(time.time() - t1) / fertig:.2f} s/Bild', flush=True)
+if str(opt.get('anim', '1')) == '1':
+    # Ganze Bildfolge in EINEM Render-Aufruf: Blender behält Shader/Texturen zwischen den Bildern (viel schneller)
+    start = VON
+    while start < BIS and os.path.exists(os.path.join(OUT, f'f_{start:05d}.png')): start += 1
+    if start < BIS:
+        sc.frame_start, sc.frame_end = start, BIS - 1; sc.render.filepath = os.path.join(OUT, 'f_#####')
+        def nach_bild(scene, *a):
+            print(f'ZEIT Bild {scene.frame_current}: {time.time() - nach_bild.t:.1f} s', flush=True); nach_bild.t = time.time()
+        nach_bild.t = time.time(); bpy.app.handlers.render_write.append(nach_bild)
+        bpy.ops.render.render(animation=True); fertig = BIS - start
+else:
+    for f in range(VON, BIS):
+        p = os.path.join(OUT, f'f_{f:05d}.png')
+        if os.path.exists(p): continue
+        tb = time.time(); sc.frame_set(f); sc.render.filepath = p + '.tmp.png'; bpy.ops.render.render(write_still=True); os.replace(p + '.tmp.png', p); fertig += 1
+        print(f'ZEIT Bild {f}: {time.time() - tb:.1f} s', flush=True)
 open(os.path.join(DIR, 'fertig.txt'), 'w').write(f'{fertig} Bilder, {(time.time() - t1) / max(1, fertig):.2f} s/Bild\n')
 print('FERTIG', fertig, 'Bilder', flush=True)

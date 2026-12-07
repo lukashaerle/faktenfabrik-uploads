@@ -68,19 +68,20 @@ def mix(ep, dur):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('ep'); ap.add_argument('name'); ap.add_argument('--ton', default=None); ap.add_argument('--fps', type=int, default=None)
+    ap.add_argument('ep'); ap.add_argument('name'); ap.add_argument('--ton', default=None); ap.add_argument('--fps', type=int, default=None); ap.add_argument('--blender', action='store_true')
     a = ap.parse_args()
     ep = os.path.abspath(a.ep); fr = os.path.join(ep, 'frames')
     info = json.load(open(os.path.join(ep, 'sfx.json'))); fps = a.fps or info['fps']; N = info['frames']; dur = info['dur']
     have = len(glob.glob(os.path.join(fr, 'f_*.jpg')))
     if have < N:
         sys.exit(f'Bildfolge unvollständig: {have}/{N} – erst render.py fertig laufen lassen')
-    for runde in range(3):
+    for runde in range(0 if a.blender else 3):
         bad = lum_drops(fr, fps)
         if not bad: break
         print('Schwarze Einzelbilder, rendere neu:', bad)
         subprocess.check_call([sys.executable, os.path.join(S3D, 'tools', 'render.py'), ep, '--fps', str(fps), '--nur', ','.join(map(str, bad))])
     else:
+      if not a.blender:
         sys.exit('Schwarze Einzelbilder bleiben – Ursache im Shader suchen (NaN, Division durch 0)')
     print('Bildfolge geprüft: keine schwarzen Einzelbilder')
     ton = os.path.abspath(a.ton) if a.ton else os.path.join(ep, 'mix.wav')

@@ -176,9 +176,14 @@
    "draft_revision": "0eb14ed9-3bb54ee1",
    "ig_upload_id": "f1db47e7-15ac-4626-9a96-36af2a441469",
    "look": "stil_3d",
-   "status": "geplant",
+   "status": "veroeffentlicht",
    "ersatz_fuer": "E1-T1-C",
-   "ok": "Lukas 07.12. 13:00 „Oke alle“"
+   "ok": "Lukas 07.12. 13:00 „Oke alle“",
+   "links": {
+    "youtube": "https://www.youtube.com/watch?v=WHYDNE-iYT8",
+    "instagram": "https://www.instagram.com/reel/DgqIVA-zypq/",
+    "tiktok": "geplant 20:00 (vidIQ)"
+   }
   }
  ]
 }

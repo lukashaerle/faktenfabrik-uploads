@@ -9,7 +9,7 @@ function blenderBruecke(ctx) {
   const benennen = () => { let i = 0; scene().traverse((o) => { o.userData.__bn = o.userData.__bn || ('n' + String(i++).padStart(4, '0') + (o.name ? '_' + o.name.replace(/[^A-Za-z0-9]/g, '') : '')); o.name = o.userData.__bn; }); };
   window.__ffGLB = async () => { benennen(); const ex = new GLTFExporter();
     const lichter = []; scene().traverse((o) => { if (o.isLight) lichter.push(o); }); lichter.forEach((l) => (l.userData.__vis = l.visible, l.visible = false));
-    const buf = await ex.parseAsync(scene(), { binary: true, onlyVisible: false, maxTextureSize: 2048 });
+    const buf = await ex.parseAsync(scene(), { binary: true, onlyVisible: false, maxTextureSize: 1024 });
     lichter.forEach((l) => (l.visible = l.userData.__vis));
     let bin = ''; const u = new Uint8Array(buf); for (let i = 0; i < u.length; i += 0x8000) bin += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000)); return btoa(bin); };
   window.__ffBake = (t) => { window.__ffRenderAt(t); const out = { t, objekte: {} }; const cam = ctx.look.camera; cam.updateMatrixWorld();

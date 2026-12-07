@@ -74,7 +74,7 @@ export function createLook({ fps = 60, near = 0.03, far = 30, bloom = 0.12, aper
       bokeh.uniforms.focus.value = focus; bokeh.uniforms.aperture.value = (aperture / focus) * dof;
       renderer.toneMappingExposure = Math.max(0, exposure);
       grain.uniforms.uTime.value = t;
-      composer.render();
+      if (!window.__ffNurText) composer.render();
     },
   };
   return look;
