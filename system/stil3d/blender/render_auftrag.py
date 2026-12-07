@@ -104,7 +104,110 @@ L = float(opt.get('licht_k', 0.22))
 area('key', (-0.5, -0.9, 0.95), 160 * L, 0.9, (1, 0.93, 0.84))
 area('rim', (0.75, 0.5, 0.4), 90 * L * 1.2, 0.35, (0.45, 0.88, 1.0))
 area('decke', (0, 0.2, 1.4), 40 * L * 0.5, 2.0, (1, 1, 1))
-sc.world = bpy.data.worlds.new('welt'); sc.world.use_nodes = True; sc.world.node_tree.nodes['Background'].inputs['Strength'].default_value = 0.03
+
+# ============ AUFWERTEN (Lukas 07.12.: Spielzeug-Look, flau, zu unscharf, Fabrik leer) ============
+import random
+rnd = random.Random(7)
+def nodes_of(m): return m.node_tree.nodes, m.node_tree.links
+# 1) Formen: weiche Kanten (Bevel fängt Licht) + glatte Schattierung
+meshes = [o for o in sc.objects if o.type == 'MESH' and 'buehne' not in o.name]
+for o in meshes:
+    if len(o.data.vertices) > 60000: continue
+    bv = o.modifiers.new('kante', 'BEVEL'); bv.width = float(opt.get('bevel', 0.0012)); bv.segments = 2; bv.limit_method = 'ANGLE'; bv.angle_limit = math.radians(35); bv.affect = 'EDGES'
+    o.data.polygons.foreach_set('use_smooth', [True] * len(o.data.polygons))
+    try:
+        if hasattr(o.data, 'set_sharp_from_angle'): o.data.set_sharp_from_angle(angle=math.radians(40))
+    except Exception: pass
+# 2) Materialien: Mikro-Unruhe in Rauheit + feine Beule, Schokolade glänzend, Metall gebürstet, Papier matt
+done = set()
+for o in meshes:
+    for slot in o.material_slots:
+        m = slot.material
+        if not m or m.name in done or not m.use_nodes: continue
+        done.add(m.name); n, L = nodes_of(m); b = n.get('Principled BSDF')
+        if not b: continue
+        bc = b.inputs['Base Color'].default_value; r, g, bb = bc[0], bc[1], bc[2]
+        rough = b.inputs['Roughness'].default_value; met = b.inputs['Metallic'].default_value
+        noise = n.new('ShaderNodeTexNoise'); noise.inputs['Scale'].default_value = 900; noise.inputs['Detail'].default_value = 6
+        bump = n.new('ShaderNodeBump'); bump.inputs['Strength'].default_value = 0.04; bump.inputs['Distance'].default_value = 0.0004
+        L.new(noise.outputs['Fac'], bump.inputs['Height'])
+        if not b.inputs['Normal'].is_linked: L.new(bump.outputs['Normal'], b.inputs['Normal'])
+        if not b.inputs['Roughness'].is_linked:
+            mr = n.new('ShaderNodeMapRange'); mr.inputs['To Min'].default_value = max(0.05, rough - 0.08); mr.inputs['To Max'].default_value = min(1, rough + 0.08)
+            sm = n.new('ShaderNodeTexNoise'); sm.inputs['Scale'].default_value = 60; L.new(sm.outputs['Fac'], mr.inputs['Value']); L.new(mr.outputs['Result'], b.inputs['Roughness'])
+        braun = r > g > bb and r < 0.5 and r > 0.05 and (r - bb) > 0.03
+        if braun and met < 0.3 and not b.inputs['Base Color'].is_linked or (braun and met < 0.3):
+            if 'Coat Weight' in b.inputs: b.inputs['Coat Weight'].default_value = 0.35; b.inputs['Coat Roughness'].default_value = 0.18
+            if 'Subsurface Weight' in b.inputs: b.inputs['Subsurface Weight'].default_value = 0.08
+        if met > 0.5:
+            bump.inputs['Strength'].default_value = 0.08
+            if 'Anisotropic' in b.inputs: b.inputs['Anisotropic'].default_value = 0.4
+# 3) Unschärfe weniger
+B0 = float(opt.get('blende', 4.0))
+for f, k in enumerate(B['kamera']):
+    if f < VON or f >= BIS: continue
+    cam_d.dof.aperture_fstop = max(B0, B0 * 0.6 / max(0.05, k[17])); cam_d.dof.keyframe_insert('aperture_fstop', frame=f)
+# 4) Fabrikhalle statt Farbwand: Betonboden, Ziegelwand mit Fenstern weit hinten, Säulen, Träger, Rohre, Kisten, Dunst
+buehne = [o for o in sc.objects if 'buehne' in o.name]
+for o in buehne: o.hide_render = True; o.hide_viewport = True
+    # (Keyframes auf hide_render der Bühne überschreiben)
+for o in buehne:
+    if o.animation_data: o.animation_data_clear()
+    o.hide_render = True
+def mat_p(name, col, rough=0.6, met=0.0, emit=None, es=0.0):
+    m = bpy.data.materials.new(name); m.use_nodes = True; b = m.node_tree.nodes['Principled BSDF']
+    b.inputs['Base Color'].default_value = (*col, 1); b.inputs['Roughness'].default_value = rough; b.inputs['Metallic'].default_value = met
+    if emit: b.inputs['Emission Color'].default_value = (*emit, 1); b.inputs['Emission Strength'].default_value = es
+    return m
+def box(name, loc, dim, m):
+    bpy.ops.mesh.primitive_cube_add(size=1, location=loc); o = bpy.context.object; o.name = name; o.scale = dim; o.data.materials.append(m); return o
+Z0 = -0.32
+beton = mat_p('beton', (0.16, 0.16, 0.17), 0.85)
+n, L = nodes_of(beton); b = n['Principled BSDF']; nz = n.new('ShaderNodeTexNoise'); nz.inputs['Scale'].default_value = 8; nz.inputs['Detail'].default_value = 10
+cr = n.new('ShaderNodeValToRGB'); cr.color_ramp.elements[0].color = (0.09, 0.09, 0.1, 1); cr.color_ramp.elements[1].color = (0.14, 0.135, 0.13, 1); L.new(nz.outputs['Fac'], cr.inputs['Fac']); L.new(cr.outputs['Color'], b.inputs['Base Color'])
+box('boden', (0, 2.0, Z0 - 0.01), (8, 8, 0.02), beton)
+ziegel = mat_p('ziegel', (0.3, 0.12, 0.08), 0.9); n, L = nodes_of(ziegel); b = n['Principled BSDF']
+br = n.new('ShaderNodeTexBrick'); br.inputs['Scale'].default_value = 6; br.inputs['Color1'].default_value = (0.32, 0.11, 0.07, 1); br.inputs['Color2'].default_value = (0.22, 0.08, 0.05, 1); br.inputs['Mortar'].default_value = (0.35, 0.33, 0.3, 1)
+tcz = n.new('ShaderNodeTexCoord'); L.new(tcz.outputs['Object'], br.inputs['Vector']); L.new(br.outputs['Color'], b.inputs['Base Color'])
+wand = box('wand', (0, 3.2, 1.0), (8, 0.1, 2.8), ziegel); wand.rotation_euler = (0, 0, 0)
+fenster = mat_p('fenster', (0.8, 0.9, 1.0), 0.2, emit=(0.75, 0.88, 1.0), es=3.0)
+for i in range(7):
+    box(f'fenster{i}', (-3 + i * 1.0, 3.14, 1.35), (0.55, 0.02, 0.9), fenster)
+    for k in range(3): box(f'sprosse{i}_{k}', (-3 + i * 1.0, 3.12, 1.05 + k * 0.3), (0.56, 0.01, 0.015), mat_p('sprosse', (0.05, 0.05, 0.05), 0.5, 0.8))
+stahl = mat_p('stahl', (0.35, 0.37, 0.4), 0.45, 0.8); gelb = mat_p('gelbstahl', (0.85, 0.55, 0.02), 0.45, 0.2)
+for x in (-2.2, -0.9, 0.9, 2.2):
+    for y in (1.3, 2.6):
+        box('saeule', (x, y, 0.8), (0.12, 0.12, 2.3), gelb if y < 2 else stahl)
+box('traeger', (0, 1.3, 1.9), (6, 0.1, 0.16), stahl); box('traeger2', (0, 2.6, 1.9), (6, 0.1, 0.16), stahl)
+for i in range(3):
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.03, depth=7, location=(0, 1.0 + i * 0.15, 1.6 + i * 0.07), rotation=(0, math.radians(90), 0)); c = bpy.context.object; c.data.materials.append(stahl)
+karton = mat_p('karton', (0.28, 0.19, 0.1), 0.85)
+for i in range(14):
+    x = rnd.uniform(-2.8, 2.8); y = rnd.uniform(1.0, 2.9)
+    if abs(x) < 0.5 and y < 1.4: continue
+    hgt = rnd.choice([0.25, 0.35, 0.5]); box('kiste', (x, y, Z0 + hgt / 2), (rnd.uniform(0.3, 0.5), rnd.uniform(0.3, 0.5), hgt), karton)
+# zweites Fließband hinten (Fabrik lebt)
+box('band2', (0, 1.8, -0.05), (6, 0.35, 0.05), mat_p('gummi2', (0.03, 0.03, 0.035), 0.7)); box('band2w', (0, 1.6, -0.05), (6, 0.03, 0.08), gelb)
+# Hängelampen mit echtem Licht + Akzentlicht in Kapitelfarbe (aus der Palette)
+for x in (-1.5, 0.0, 1.5):
+    bpy.ops.mesh.primitive_cone_add(radius1=0.18, radius2=0.05, depth=0.12, location=(x, 1.0, 1.25)); sch = bpy.context.object; sch.data.materials.append(mat_p('schirm', (0.05, 0.05, 0.05), 0.4, 0.8))
+    d = bpy.data.lights.new('lampe', 'SPOT'); d.energy = float(opt.get('lampe', 60)); d.spot_size = math.radians(70); d.color = (1, 0.82, 0.6); d.shadow_soft_size = 0.05
+    lo = bpy.data.objects.new('lampe', d); sc.collection.objects.link(lo); lo.location = (x, 1.0, 1.17)
+akzent_d = bpy.data.lights.new('akzent', 'AREA'); akzent_d.energy = float(opt.get('akzent', 35)); akzent_d.size = 3
+ak = bpy.data.objects.new('akzent', akzent_d); sc.collection.objects.link(ak); ak.location = (0, 2.2, 0.6); ak.rotation_euler = (math.radians(-90), 0, 0)
+if pal_nodes:
+    an = pal_nodes[0].outputs[0]
+    for name, spur in B['objekte'].items():
+        if 'buehne' in name:
+            for ev in spur:
+                if len(ev) > 3:
+                    col = [srgb2lin(c) for c in hexrgb(ev[3][0])]; akzent_d.color = col; akzent_d.keyframe_insert('color', frame=ev[0])
+# Dunst im Raum (Lichtkegel sichtbar)
+sc.world = bpy.data.worlds.new('welt'); sc.world.use_nodes = True; sc.world.node_tree.nodes['Background'].inputs['Strength'].default_value = 0.02
+if str(opt.get('dunst', '1')) == '1':
+    wn = sc.world.node_tree.nodes; vs = wn.new('ShaderNodeVolumeScatter'); vs.inputs['Density'].default_value = float(opt.get('dichte', 0.012)); sc.world.node_tree.links.new(vs.outputs[0], wn['World Output'].inputs['Volume'])
+    try: sc.eevee.volumetric_tile_size = '8'; sc.eevee.volumetric_samples = 32; sc.eevee.volumetric_end = 6
+    except Exception: pass
 
 # EEVEE
 engines = [e.identifier for e in bpy.types.RenderSettings.bl_rna.properties['engine'].enum_items]
@@ -123,6 +226,27 @@ sc.render.resolution_x, sc.render.resolution_y, sc.render.resolution_percentage 
 sc.render.fps = A['fps']; FMT = opt.get('format', 'JPEG'); EXT = 'jpg' if FMT == 'JPEG' else 'png'; sc.render.image_settings.file_format = FMT
 if FMT == 'JPEG': sc.render.image_settings.quality = 93
 sc.render.film_transparent = False
+
+# Farbe/Kontrast nachschärfen (Compositor)
+try:
+    sc.use_nodes = True; tree = sc.node_tree if hasattr(sc, 'node_tree') and sc.node_tree else None
+    if tree is None and hasattr(sc, 'compositing_node_group'):
+        tree = bpy.data.node_groups.new('ff_comp', 'CompositorNodeTree'); sc.compositing_node_group = tree
+        gi = tree.nodes.new('NodeGroupInput'); go = tree.nodes.new('NodeGroupOutput'); tree.interface.new_socket('Image', in_out='INPUT', socket_type='NodeSocketColor'); tree.interface.new_socket('Image', in_out='OUTPUT', socket_type='NodeSocketColor')
+        rl = tree.nodes.new('CompositorNodeRLayers'); src = rl.outputs['Image']; out_in = go.inputs[0]
+    else:
+        rl = tree.nodes.get('Render Layers') or tree.nodes.new('CompositorNodeRLayers'); comp = tree.nodes.get('Composite') or tree.nodes.new('CompositorNodeComposite'); src = rl.outputs['Image']; out_in = comp.inputs['Image']
+    tree.links.new(src, out_in)   # erst direkt verbinden, dann Farbe einschieben, wenn es klappt
+    try:
+        hs = tree.nodes.new('CompositorNodeHueSat')
+        sat = float(opt.get('saett', 1.18))
+        if 'Saturation' in hs.inputs: hs.inputs['Saturation'].default_value = sat
+        else: hs.color_saturation = sat
+        tree.links.new(src, hs.inputs['Image']); tree.links.new(hs.outputs['Image'], out_in)
+    except Exception as e: print('Sättigung übersprungen:', e, flush=True)
+    print('Compositor ok', flush=True)
+except Exception as e:
+    print('Compositor übersprungen:', e, flush=True)
 
 t1 = time.time(); fertig = 0
 if str(opt.get('anim', '1')) == '1':
