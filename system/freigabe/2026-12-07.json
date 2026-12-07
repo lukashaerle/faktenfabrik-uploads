@@ -134,9 +134,11 @@
       "draft_revision": "3b73546b-bddf1b1b",
       "ig_upload_id": "a88d142f-20fa-4e62-9bf2-3dc6cc50420b",
       "look": "stil_3d",
-      "status": "wartet_auf_ok",
+      "status": "geplant",
       "ersatz_fuer": "E1-T4-A",
-      "notiz": "Neu gebaut am 07.12. auf Lukas' Wunsch (Themen liefen schon)"
+      "notiz": "Neu gebaut am 07.12. auf Lukas' Wunsch (Themen liefen schon)",
+      "ok": "Lukas 07.12. 13:00 „Oke alle“",
+      "slot_tatsaechlich": "13:30"
     },
     {
       "kanal": "faktenfabrik",
@@ -149,8 +151,9 @@
       "draft_revision": "654c0d04-71b8b599",
       "ig_upload_id": "e8a11754-a567-4b04-b7a5-3a2380cdd944",
       "look": "stil_3d",
-      "status": "wartet_auf_ok",
-      "ersatz_fuer": "E1-T6-B"
+      "status": "geplant",
+      "ersatz_fuer": "E1-T6-B",
+      "ok": "Lukas 07.12. 13:00 „Oke alle“"
     },
     {
       "kanal": "faktenfabrik",
@@ -163,8 +166,9 @@
       "draft_revision": "0eb14ed9-3bb54ee1",
       "ig_upload_id": "f1db47e7-15ac-4626-9a96-36af2a441469",
       "look": "stil_3d",
-      "status": "wartet_auf_ok",
-      "ersatz_fuer": "E1-T1-C"
+      "status": "geplant",
+      "ersatz_fuer": "E1-T1-C",
+      "ok": "Lukas 07.12. 13:00 „Oke alle“"
     }
   ]
 }
