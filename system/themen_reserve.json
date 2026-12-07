@@ -1,369 +1,540 @@
 {
-  "beschreibung": "Gute Themen, die verschoben wurden. Beim nächsten Wochenplan bevorzugt einplanen (dann hier löschen).",
-  "themen": [
-    {
-      "thema": "Deine innere Zellfabrik: Millionen neue Zellen pro Sekunde",
-      "titelidee": "Seit du dieses Video gestartet hast, hast du Millionen Zellen ausgetauscht",
-      "kernfakt": "Der Körper tauscht etwa 330 Milliarden Zellen pro Tag aus (über 3,8 Millionen pro Sekunde), fast 90 % davon Blutzellen; in rund 80–100 Tagen entspricht das der Zahl aller Körperzellen",
-      "quellen": "Sender & Milo, Nature Medicine 2021 (Weizmann-Institut)",
-      "hook": "In den nächsten 60 Sekunden baut dein Körper über 200 Millionen neue Zellen. Und wirft genauso viele weg.",
-      "teilmoment": "Ein neues Ich in rund 80 Tagen – schick es weiter",
-      "spannung": "Live-Zähler im Bild, der während des Videos hochzählt; Schleife: 'Und manche Zellen tauschst du nie aus'",
-      "slot": "11:30",
-      "verschoben_von": "2026-11-19",
-      "grund": "GTA-6-Tag"
-    },
-    {
-      "thema": "Der Schlag des Fangschreckenkrebses",
-      "titelidee": "Dieses Tier schlägt so schnell zu, dass Wasser platzt",
-      "kernfakt": "Der Schlag ist so schnell, dass Kavitationsblasen entstehen; sie fallen mit Licht, Hitze und Knall zusammen und treffen die Beute ein zweites Mal",
-      "quellen": "Patek, Korff & Caldwell, Nature 2004; Patek & Caldwell, Journal of Experimental Biology 2005",
-      "hook": "Ein Krebs, kleiner als deine Hand, schlägt zweimal zu – mit nur einer Bewegung.",
-      "teilmoment": "Das härteste kleine Tier im Meer",
-      "spannung": "Rätsel: 'Wie kann ein Schlag zweimal treffen?' erst in Absatz 8 auflösen; keine Temperatur-Angaben, die nur für Pistolenkrebse belegt sind",
-      "slot": "17:30",
-      "verschoben_von": "2026-11-19",
-      "grund": "GTA-6-Tag"
-    },
-    {
-      "thema": "Warum Kreide auf der Tafel dich schüttelt",
-      "titelidee": "Warum dich DIESES Geräusch so fertig macht",
-      "kernfakt": "Bei sehr unangenehmen Geräuschen verstärkt die Amygdala die Aktivität des Hörzentrums; im Ranking der Studie lagen Messer auf Flasche und Gabel auf Glas noch vor Kreide auf Tafel",
-      "quellen": "Kumar et al., Journal of Neuroscience 2012 (Newcastle University)",
-      "hook": "Stell dir vor: Fingernägel. Tafel. Langsam. Spürst du es schon?",
-      "teilmoment": "Markiere jemanden, der genau dieses Geräusch hasst",
-      "spannung": "Mitmach: nur vorstellen lassen (kein echtes Kreischgeräusch im Ton!); Quiz 'Was ist das schlimmste Geräusch?' mit Auflösung Messer auf Flasche",
-      "slot": "20:00",
-      "verschoben_von": "2026-11-19",
-      "grund": "GTA-6-Tag"
-    },
-    {
-      "thema": "Warum Warten glücklicher macht als das Spiel selbst (Vorfreude-Effekt)",
-      "titelidee": "13 Jahre auf GTA 6 gewartet? Die Wissenschaft sagt: Das war der beste Teil",
-      "kernfakt": "In einer Studie mit 1.530 Niederländern waren Urlauber VOR der Reise deutlich glücklicher als Nicht-Urlauber – nach der Rückkehr war der Unterschied meist weg (nur sehr entspannte Reisen wirkten nach). Vorfreude ist also oft der glücklichste Teil.",
-      "quellen": "Nawijn, Marchand, Veenhoven & Vingerhoets, Applied Research in Quality of Life 2010 (Erasmus-Universität Rotterdam); ergänzend Kumar, Killingsworth & Gilovich, Psychological Science 2014 (Vorfreude auf Erlebnisse > auf Dinge)",
-      "hook": "Seit GTA 5 sind 13 Jahre vergangen. Heute ist das Warten vorbei – und laut Forschern war das Warten vielleicht das Beste daran.",
-      "teilmoment": "Schick das jedem, der heute Nacht nicht schlafen konnte",
-      "spannung": "Quiz: 'Wann ist man am glücklichsten – vor, während oder nach dem Urlaub?' Auflösung nach Pause. Zähler 1.530 Teilnehmer. Wendepunkt: 'Nach dem Urlaub? Kein Unterschied mehr.' Loop: 'Also genieß die letzten Stunden Vorfreude.' Studie ist über Urlaub – sauber übertragen ('Forscher vermuten, dass das auch für andere große Momente gilt').",
-      "slot": "11:30",
-      "verschoben_von": "2026-11-19",
-      "grund": "durch GTA-6-Themen ersetzt; GTA-Aufhänger im Hook/Titel weglassen und neu formulieren"
-    },
-    {
-      "thema": "Pythons im echten Florida: Die Schlangen, die fast alle Säugetiere der Everglades verschwinden ließen",
-      "titelidee": "GTA 6 spielt im Fake-Florida. Im echten passiert etwas viel Krasseres",
-      "kernfakt": "Seit den 2000ern haben sich ausgesetzte Tigerpythons (Burmese pythons) in den Everglades massiv vermehrt. Bei nächtlichen Zählungen sanken die Sichtungen von Waschbären um 99,3 %, Opossums um 98,9 %, Weißwedelhirschen um 94,1 % und Rotluchsen um 87,5 %; Kaninchen und Füchse wurden gar nicht mehr gesehen.",
-      "quellen": "Dorcas et al., PNAS 2012 (Davidson College, U.S. Geological Survey, National Park Service); National Park Service Everglades",
-      "hook": "Heute erscheint GTA 6 – das Spiel im Fake-Florida. Doch im echten Florida frisst sich gerade ein Eindringling durch ein ganzes Ökosystem.",
-      "teilmoment": "Das zeigt, warum man Haustiere nie aussetzen darf",
-      "spannung": "Rätsel: 'Wo sind die Waschbären hin?' erst nach Pause auflösen. draw_bars mit den Rückgängen (99,3 / 98,9 / 94,1 / 87,5 %), Stempel '99 %!'. Herkunft: viele waren ausgesetzte oder entkommene Haustiere (u. a. Hurrikan Andrew 1992 vermutet – nur als 'vermutet' sagen). Keine Behauptung, dass es Pythons im Spiel gibt. Schlange selbst gezeichnet, nicht gruselig-brutal.",
-      "slot": "17:30",
-      "verschoben_von": "2026-11-19",
-      "grund": "durch GTA-6-Themen ersetzt; GTA-Aufhänger im Hook/Titel weglassen und neu formulieren"
-    },
-    {
-      "thema": "Warum kommen die verrücktesten Schlagzeilen aus Florida? („Florida Man“)",
-      "titelidee": "Warum ist Florida so verrückt? Die Antwort ist ein Gesetz",
-      "kernfakt": "Florida hat eines der offensten Akteneinsichtsgesetze der USA (Public Records Law seit 1909, 'Government in the Sunshine'-Gesetz seit 1967): Polizeiberichte und Festnahmen sind sehr leicht öffentlich einsehbar. Reporter kommen dadurch schneller an skurrile Fälle – verrückte Geschichten gibt es überall, in Florida landen sie nur öfter in den Nachrichten.",
-      "quellen": "Florida Statutes Kapitel 119 (Public Records) und § 286.011 (Sunshine Law); Reason Magazine 2023; CNN 2019",
-      "hook": "Florida ist das Vorbild für GTA 6. Und kein Ort der Welt produziert so verrückte Schlagzeilen. Aber nicht, weil die Leute dort verrückter sind.",
-      "teilmoment": "Markiere deinen persönlichen 'Florida Man'",
-      "spannung": "Entweder-oder-Karten als Hook: 'Sind Floridianer verrückter?' A 'Ja' / B 'Nein – es liegt an einem Gesetz'; Auflösung B mit Stempel 'GESETZ!'. Keine echten Personen, Namen oder echten Fälle nennen oder zeigen (Persönlichkeitsrechte!), nur allgemein ('ein Mann und ein Alligator'). Kein Spott über psychisch kranke Menschen.",
-      "slot": "20:00",
-      "verschoben_von": "2026-11-19",
-      "grund": "durch GTA-6-Themen ersetzt; GTA-Aufhänger im Hook/Titel weglassen und neu formulieren"
-    }
-  ],
-  "aktuell": [
-    {
-      "thema": "Nilpferde in der Arabischen Wüste – und die ältesten Giftwaffen?",
-      "termin": "sofort (Science 12.11.2026)",
-      "slot": "17:30",
-      "kernfakt": "Vor ca. 125.000 Jahren See (~340 km², fast 30 m tief) in der Rub al-Chali; über 500 Tierfossilien inkl. Nilpferd; Giftspuren (Acokanthera) an Steinspitzen – Spitzen selbst nicht direkt datiert, vorsichtig formulieren",
-      "quellen": "https://www.smithsonianmag.com/smart-news/ancient-humans-may-have-hunted-hippos-with-poisoned-spear-tips-on-the-arabian-peninsula-125000-years-ago-180989880/"
-    },
-    {
-      "serie": "mythos",
-      "folge": 10,
-      "saeule": "C",
-      "thema": "Ab Februar 2027 tauschst du jeden Handy-Akku selbst – Mythos oder Fakt?",
-      "anlass": "Reihe „Das ändert sich 2027“; EU-Batterieverordnung greift im Februar 2027 – passend zum Handy-Kauf vor Weihnachten",
-      "titelidee": "Mythos oder Fakt? #10: Kannst du ab 2027 deinen Handy-Akku selbst tauschen?",
-      "kernfakt": "HALB WAHR. Ab Februar 2027 müssen neu verkaufte Geräte grundsätzlich einen Akku haben, den Nutzer mit handelsüblichem Werkzeug selbst tauschen können (Spezialwerkzeug nur, wenn kostenlos beigelegt). Aber: Smartphones und Tablets laufen über die Ökodesign-Regeln mit Ausnahme für wasserdichte Geräte mit besonders langlebigem Akku; Wearables sind ausgenommen. Alte Handys ändern sich nicht. Genaues Datum (18.2.2027) vor Skript in der Verordnung prüfen.",
-      "quellen": "Stiftung Warentest https://www.test.de/EU-Batterieverordnung-Austauschbare-Akkus-sind-bald-Pflicht-6321797-0/ ; EU-Batterieverordnung (EU) 2023/1542, Art. 11 https://eur-lex.europa.eu/eli/reg/2023/1542/oj",
-      "hooks": [
-        "Ab Februar tauschst du jeden Handy-Akku selbst. Mythos oder Fakt?",
-        "Ab 2027 Akku selbst tauschen? Nur halb wahr.",
-        "Du tauschst ab Februar jeden Akku selbst? Nur halb wahr."
-      ],
-      "hook": "Du tauschst ab Februar jeden Akku selbst? Nur halb wahr.",
-      "bitte": "kommentar: „Würdest du deinen Akku selbst tauschen? Schreib’s“",
-      "loop": "Also: Mythos oder …",
-      "teilmoment": "Handy-Kauf vor Weihnachten – jeder will wissen, ob sich Warten lohnt",
-      "spannung": "Handy öffnet sich, Akku gleitet raus; Haken bei Laptop/Kamera, Fragezeichen bei wasserdichtem Handy; Stempel HALB WAHR",
-      "verschoben": "30.11.: Platz 05.12. 17:30 an das fertige Goldfisch-Video gegeben (Lukas: „kannst du irgendwann mal einplanen“)"
-    }
-  ],
-  "verschoben_durch_umstellung_20_11": [
-    "Neutronensterne: Ein Teelöffel wiegt Milliarden Tonnen",
-    "Seeotter: Händchenhalten und ein Lieblingsstein",
-    "Mythos 5-Sekunden-Regel – als Quiz",
-    "Der Mond haut ab – gemessen mit Spiegeln vom Mond",
-    "Faultier: einmal pro Woche aufs Klo",
-    "Warum du dich nicht selbst kitzeln kannst",
-    "Krähen merken sich dein Gesicht – und erzählen es weiter",
-    "Warum dieser eine Song in deinem Kopf festhängt",
-    "Neutronensterne (Video war fertig produziert, nicht veröffentlicht; Skript in ep_2026-11-20_1730, nicht im Repo)"
-  ],
-  "verschoben_kein_baenger_20_11": [
-    {
-      "thema": "Die Schaltsekunde wird abgeschafft – weil die Erde sich schneller dreht",
-      "anlass": "Google Trends DE: 'koordinierte weltzeit 2027' 200K+ Suchen (20.11.2026); CGPM-Beschluss 15.10.2026, gilt ab 20.05.2027",
-      "titelidee": "Ab 2027 tickt die Weltzeit anders – schuld ist die Erde",
-      "kernfakt": "Seit 1972 27 Schaltsekunden, letzte Ende 2016; Erde dreht zuletzt schneller → erstmals negative Schaltsekunde drohte; ab 2027 keine Schaltsekunden mehr, Toleranz bis 1 Stunde; Pannen z. B. 2012 Qantas-Check-in, 2016 Cloudflare",
-      "quellen": "https://www.euronews.com/2026/10/16/global-timekeeping-rules-change-leap-second-scrapped-from-2027 ; BIPM/CGPM-Primärquelle suchen",
-      "hook": "Ab 2027 läuft die Uhr auf der ganzen Welt anders. Und schuld ist die Erde selbst.",
-      "teilmoment": "Für alle, die gerade 'Weltzeit 2027' gegoogelt haben",
-      "spannung": "Wendung: Die Erde wird gerade SCHNELLER, nicht langsamer",
-      "ursprünglich": "2026-11-21 11:30"
-    },
-    {
-      "thema": "Hera ist am Asteroiden angekommen, den die NASA gerammt hat",
-      "anlass": "ESA-Meldung 11.11.2026, ScienceDaily 17.11.2026; Annäherung auf 20 km im Dezember",
-      "titelidee": "Die Menschheit hat einen Asteroiden verschoben – jetzt kommt die Spurensicherung",
-      "kernfakt": "DART traf 2022 Dimorphos (151 m) und verkürzte dessen Umlauf um Didymos um ca. 33 Minuten; ESA-Sonde Hera (25 Instrumente) jetzt 25–30 km entfernt, zwei CubeSats sollen landen",
-      "quellen": "https://sciencedaily.com/releases/2026/11/261115085545.htm ; ESA-Primärquelle",
-      "hook": "Die Menschheit hat schon mal einen Asteroiden aus der Bahn geschubst. Jetzt schauen wir nach, was übrig ist.",
-      "teilmoment": "Planetenschutz ist kein Film mehr",
-      "spannung": "Schätzfrage: Um wie viele Minuten hat der Aufprall die Bahn verändert?",
-      "ursprünglich": "2026-11-21 17:30"
-    },
-    {
-      "thema": "Warum leise Pupse schlimmer stinken – Mythos-Check",
-      "anlass": "Erklärstück eines Mikrobiologie-Professors (University of Illinois, via The Conversation), ScienceDaily 18.11.2026",
-      "titelidee": "Laut oder leise – welcher Pups stinkt mehr?",
-      "kernfakt": "Hauptgase (Stickstoff, Wasserstoff, CO₂, Methan) sind geruchlos; Geruch kommt von Spuren schwefelhaltiger Gase wie Schwefelwasserstoff; Lautstärke hängt von Menge/Geschwindigkeit ab, Geruch von der Chemie – beides unabhängig. Keine Gesundheitsaussagen.",
-      "quellen": "https://www.sciencedaily.com/releases/2026/11/261118065521.htm",
-      "hook": "Laut oder leise: Welcher Pups ist schlimmer? Fast alle tippen falsch.",
-      "teilmoment": "Schick's dem Kumpel, der immer 'der Leise war's nicht' sagt",
-      "spannung": "Entweder-oder-Karten im Hook, Auflösung mit Durchstreichen",
-      "ursprünglich": "2026-11-21 20:00"
-    },
-    {
-      "thema": "Wie viel CO₂ atmest du aus? (Schnee-Alternative: Warum Schneeflocken sechs Arme haben)",
-      "anlass": "Studie Lancet Planetary Health (Uni Bath, Okt. 2026, ScienceDaily 07.11.); FALLS am 22.11. in Deutschland Schnee fällt: stattdessen Schneeflocken-Thema (TUHH, wissenschaft.de)",
-      "titelidee": "Du atmest CO₂ aus – ist das schlecht fürs Klima?",
-      "kernfakt": "Menschlicher Stoffwechsel: 2,05 Mrd. t CO₂ (2015), 1985 1,18 Mrd. t; Atmung treibt den Klimawandel nicht, weil der Kohlenstoff aus Pflanzen stammt (kurzer Kreislauf)",
-      "quellen": "https://www.bath.ac.uk/announcements/human-metabolism-produces-two-billion-tonnes-of-co2-a-year-global-study-finds/",
-      "hook": "Die Menschheit atmet jedes Jahr zwei Milliarden Tonnen CO₂ aus. Ist das ein Problem?",
-      "teilmoment": "Klimafrage, die jeder schon mal gestellt hat",
-      "spannung": "Wendung: Nein – und der Grund ist überraschend",
-      "ursprünglich": "2026-11-22 11:30"
-    },
-    {
-      "thema": "4.139 Tiere auf faustgroßen Steinen in 5.000 m Tiefe (Manganknollen)",
-      "anlass": "idw-Meldung MARUM/Uni Bremen 11.11.2026, Scientific Reports",
-      "titelidee": "Dieser Stein ist Millionen Jahre alt – und voller Leben",
-      "kernfakt": "244 Manganknollen aus 4.000–6.000 m Tiefe im Pazifik: 4.139 Tiere, im Schnitt 17 pro Knolle, bis zu 245 auf einer; Knollen wachsen nur wenige Millimeter pro Million Jahre. Tiefseebergbau-Politik weglassen.",
-      "quellen": "https://www.research-in-germany.org/idw-news/en_US/2026/11/2026-11-11_Hidden_Worlds_in_the_Deep_Ocean",
-      "hook": "Ein Stein so groß wie deine Faust. Und 245 Tiere wohnen drauf.",
-      "teilmoment": "Forschung aus Bremen",
-      "spannung": "Zähler 0→4.139; Schleife: wie alt der Stein ist",
-      "ursprünglich": "2026-11-22 17:30"
-    },
-    {
-      "thema": "Der Wal mit beiden Nasenlöchern auf einer Seite (Scaphokogia huachafo)",
-      "anlass": "Uni Zürich 09.11.2026, ScienceDaily 19.11.2026, Communications Biology; Erstautor jetzt an der FAU Erlangen",
-      "titelidee": "Forscher dachten, dieser Schädel sei kaputt. Er war einfach so.",
-      "kernfakt": "Ausgestorbener Zwergpottwal, 6,3–5,6 Mio. Jahre, ca. 2,7 m, Peru; beide knöchernen Nasenlöcher links – stärkste Gesichtsasymmetrie bei Walen, evtl. bei Säugetieren; Schnauze 31° nach unten; 'huachafo' = peruanisch für 'kitschig/bizarr'",
-      "quellen": "https://www.eurekalert.org/news-releases/1151087",
-      "hook": "Forscher hielten diesen Schädel für zerquetscht. Dann merkten sie: Der Wal sah wirklich so aus.",
-      "teilmoment": "Das schiefste Gesicht der Tierwelt",
-      "spannung": "Entweder-oder: kaputt oder echt? Auflösung mit Stempel",
-      "ursprünglich": "2026-11-22 20:00"
-    }
-  ],
-  "verschoben_durch_E1": [
-    {
-      "serie": "kleingedruckt",
-      "folge": 10,
-      "saeule": "A",
-      "thema": "Schoko-Nikolaus-Falle: pro Kilo teurer als die Tafel",
-      "anlass": "Nikolaus am Sonntag (6.12.) – Samstag ist Großeinkaufstag für Schoko-Nikoläuse",
-      "titelidee": "Kleingedruckt #10: Dein Schoko-Nikolaus ist pro Kilo teurer als die Tafel",
-      "kernfakt": "Hohlfiguren kosten pro Kilo oft deutlich mehr als die Tafel derselben Sorte – man zahlt für Form, Folie und Saison. 2026 sind viele Eigenmarken-Figuren billiger geworden, Markenfiguren teils teurer. Trick: auf den Grundpreis (€/kg, Pflicht am Regal) schauen und mit der Tafel vergleichen. Konkrete Beispielzahlen vor dem Skript aus dem aktuellen VZHH-Preisvergleich übernehmen; keine Marken anprangern.",
-      "quellen": "Verbraucherzentrale Hamburg https://www.vzhh.de/themen/lebensmittel-ernaehrung/einkaufsfalle-supermarkt/schoko-weihnachtsmaenner-meist-guenstiger-aber-immer-noch-teuer ; ms-aktuell (03.11.2026) https://ms-aktuell.de/welt/schoko-weihnachtsmaenner-preise-03-11-2026/ ; zdfheute https://www.zdfheute.de/wirtschaft/schokolade-weihnachten-preise-anstieg-kakao-100.html",
-      "hooks": [
-        "Dieser Schoko-Nikolaus ist pro Kilo teurer als die Tafel.",
-        "Schau vor Sonntag auf den Kilopreis vom Nikolaus.",
-        "Du zahlst beim Schoko-Nikolaus mehr für Folie als gedacht."
-      ],
-      "hook": "Schau vor Sonntag auf den Kilopreis vom Nikolaus.",
-      "bitte": "teilen: „Schick das jemandem, der morgen Nikolaus-Stiefel füllt“",
-      "loop": "Also, bevor du den Stiefel füllst:",
-      "teilmoment": "Einen Tag vor Nikolaus – sofort anwendbar im Supermarkt",
-      "spannung": "Waage: Nikolaus vs. Tafel, Grundpreis-Schild mit Lupe; Detektiv-Stempel „FALLE“",
-      "urspruenglich": "2026-12-05 11:30"
-    },
-    {
-      "serie": "mythos",
-      "folge": 11,
-      "saeule": "C",
-      "thema": "Nikolaus-Zucker macht Kinder hyperaktiv – Mythos oder Fakt?",
-      "anlass": "Nikolaustag (6.12.) – Stiefel voller Süßigkeiten",
-      "titelidee": "Mythos oder Fakt? #11: Macht Zucker Kinder zappelig?",
-      "kernfakt": "MYTHOS. Eine Auswertung von 16 Doppelblind-Studien (Wolraich u. a., JAMA 1995) fand keinen Effekt von Zucker auf Verhalten oder Denkleistung von Kindern. In einem Experiment (Hoover & Milich 1994) bewerteten Mütter ihr Kind als hyperaktiver, wenn sie glaubten, es habe Zucker bekommen – obwohl es ein Placebo war. Keine Ernährungs-Ratschläge.",
-      "quellen": "Wolraich, Wilson & White, JAMA 274(20), 1995 https://jamanetwork.com/journals/jama/fullarticle/391812 ; Hoover & Milich, Journal of Abnormal Child Psychology 22, 1994 https://doi.org/10.1007/BF02168088",
-      "hooks": [
-        "Du denkst, Zucker macht Kinder wild? 16 Studien sagen nein.",
-        "Zwei Schoko-Nikoläuse machen dein Kind zappelig. Mythos oder Fakt?",
-        "Wetten, das Zappeln kommt nicht vom Zucker?"
-      ],
-      "hook": "Zwei Schoko-Nikoläuse machen dein Kind zappelig. Mythos oder Fakt?",
-      "bitte": "kommentar: „Schreib, ob du das bei Kindern auch beobachtet hast“",
-      "loop": "Also: Mythos oder …",
-      "teilmoment": "Eltern und Geschwister streiten jedes Jahr an Nikolaus darüber",
-      "spannung": "Zwei Kinder, eins mit Zucker, eins mit Placebo – Eltern-Brille färbt das Urteil; Stempel MYTHOS",
-      "urspruenglich": "2026-12-06 17:30"
-    },
-    {
-      "serie": "kleingedruckt",
-      "folge": 12,
-      "saeule": "A",
-      "thema": "Das ändert sich 2027: Deutschlandticket kostet 66,80 € statt 63 €",
-      "anlass": "Reihe „Das ändert sich 2027“; neuer Preis gilt ab 1.1.2027 (Koordinierungsrat Bund/Länder 30.9.2026)",
-      "titelidee": "Kleingedruckt #12: Dein Deutschlandticket wird ab Januar 45 Euro im Jahr teurer",
-      "kernfakt": "Ab 1. Januar 2027 kostet das Deutschlandticket 66,80 € statt 63 € (+3,80 €/Monat, 12 × 66,80 = 801,60 € statt 756 €, also +45,60 € im Jahr). Preis am 30.09.2026 vom Koordinierungsrat festgelegt. Monatlich kündbar. Jobticket 63,46 €, Semesterticket 40,08 € (Schüler/Studis-Kontext nur nennen, wenn im Skript Platz). Trick: Wer es nur im Winter braucht, kann monatlich kündigen und neu buchen – Rechne Fahrten nach, ob sich 66,80 € gegen Einzeltickets lohnen.",
-      "quellen": "zdfheute „Deutschlandticket kostet ab Januar 66,80 Euro“ https://www.zdfheute.de/politik/deutschland/deutschlandticket-preis-2027-regionalverkehr-nahverkehr-100.html ; Bayerisches Verkehrsministerium PM „Preisanpassung bei Deutschlandticket“ https://www.stmb.bayern.de/med/pressemitteilungen/pressearchiv/2026/115/index.php",
-      "hooks": [
-        "Ab Januar kostet dich das Deutschlandticket über 45 Euro mehr.",
-        "Ab 1. Januar: 66,80 Euro statt 63 Euro für dein Ticket.",
-        "Dein Deutschlandticket wird teurer – wann ist Schluss?"
-      ],
-      "hook": "Ab Januar kostet dich das Deutschlandticket über 45 Euro mehr.",
-      "bitte": "teilen: „Schick das jedem, der ein Deutschlandticket hat“",
-      "loop": "Also, rechne nach, was dich das Ticket 2027 kostet:",
-      "teilmoment": "Jeder Ticket-Besitzer kennt den Preis, jeder schickt es in die WG-Gruppe",
-      "spannung": "Preisschild 63 → 66,80 mit Jahres-Rechnung, Kalender 1.1., Stempel „+45,60 €“",
-      "urspruenglich": "2026-12-07 11:30"
-    },
-    {
-      "serie": "mythos",
-      "folge": 12,
-      "saeule": "C",
-      "thema": "Die Wüstenmaus aus Dune trinkt nie Wasser – Mythos oder Fakt?",
-      "anlass": "Dune: Part Three startet am 17.12.2026 (Kino-Anlass, Maus „Muad’Dib“ aus der Reihe)",
-      "titelidee": "Mythos oder Fakt? #12: Trinkt die Dune-Wüstenmaus wirklich nie?",
-      "kernfakt": "HALB WAHR. Das Vorbild, die Kängururatte (US-Nationalparkdienst: Muad’Dib ähnelt Kängururatte/Taschenmaus), muss kaum Wasser trinken: Sie deckt ihren Bedarf größtenteils aus der Nahrung (Samen), ihre Nieren konzentrieren Urin mind. 4× effizienter, sie springt bis 3 m weit. „Nie“ stimmt also fast, aber sie braucht Wasser – nur aus dem Futter. Genaue Zahlen vor Skript in den Quellen prüfen.",
-      "quellen": "National Park Service „Surviving in the desert“ https://www.nps.gov/cabr/blogs/surviving-in-the-desert.htm ; EarthSky „Kangaroo rats are desert dwellers“ https://earthsky.org/earth/kangaroo-rats-are-desert-dwellers-lifeform-of-the-week/",
-      "hooks": [
-        "Die Dune-Wüstenmaus trinkt nie Wasser. Mythos oder Fakt?",
-        "Wetten, diese Wüstenmaus trinkt fast nie? Mythos oder Fakt?",
-        "Diese Maus braucht kein Wasser zum Trinken. Mythos oder Fakt?"
-      ],
-      "hook": "Wetten, diese Wüstenmaus trinkt fast nie? Mythos oder Fakt?",
-      "bitte": "kommentar: „Schreib, ob du Dune im Kino schaust“",
-      "loop": "Also: Mythos oder …",
-      "teilmoment": "Dune-Fans schicken es sich vor dem Kinostart",
-      "spannung": "Maus im Sand, Wasserglas „0“; Stempel HALB WAHR; Wasser steckt im Samenkorn. Keine „100 Tage“-Behauptung ohne Quelle – Hook-Variante 2 nur mit Beleg verwenden",
-      "urspruenglich": "2026-12-07 17:30"
-    },
-    {
-      "serie": "test",
-      "folge": 12,
-      "saeule": "B",
-      "thema": "Lineal-Test: Fängst du den Zimt-Stern, bevor er fällt?",
-      "anlass": "Adventszeit – Plätzchen-Test mit Alltags-Gegenstand (Lineal)",
-      "titelidee": "Mach den Test #12: Wetten, du fängst das Lineal zu spät?",
-      "kernfakt": "Reaktionstest: Jemand lässt ein Lineal fallen, du fängst es mit Daumen und Zeigefinger. Je weniger cm es fällt, desto schneller bist du. Physik: Fallstrecke s = ½·g·t²; bei 0,2 s Reaktionszeit ≈ 20 cm (g = 9,81 m/s²: 0,5·9,81·0,04 = 19,6 cm). Typische einfache visuelle Reaktionszeit grob 0,2–0,3 s – genaue Mittelwerte vor Skript in der Quelle prüfen. Wer vorher weiß, wann es fällt, ist nicht schneller; das Gehirn braucht Zeit für Sehen → Entscheiden → Greifen.",
-      "quellen": "Woods et al., Frontiers in Human Neuroscience 2015 „Factors influencing the latency of simple reaction time“ https://doi.org/10.3389/fnhum.2015.00131 – vor Skript prüfen; Freier Fall s = ½gt² (Physik-Grundlage)",
-      "hooks": [
-        "Wetten, du fängst dieses Lineal erst nach 20 Zentimetern?",
-        "Fang das Lineal – aber du bist zu langsam.",
-        "Wenn dieses Lineal fällt, fängst du es zu spät."
-      ],
-      "hook": "Wetten, du fängst dieses Lineal erst nach 20 Zentimetern?",
-      "bitte": "kommentar: „Schreib, bei welcher Zahl du das Lineal gefangen hast“",
-      "loop": "Also, probier es noch mal:",
-      "teilmoment": "Zu zweit nachmachen, Zahl vergleichen",
-      "spannung": "Lineal mit Skala im Bild, fällt auf Countdown, Fangmoment bei x cm, Tabelle 5/10/15/20 cm",
-      "urspruenglich": "2026-12-08 20:00"
-    },
-    {
-      "serie": "test",
-      "folge": 14,
-      "saeule": "B",
-      "thema": "Rentier-Test: Zähl die Geschenke – und siehst du das Rentier?",
-      "anlass": "Adventszeit – Geschenke zählen als Aufmerksamkeits-Test (eigene Version, kein Gorilla-Video)",
-      "titelidee": "Mach den Test #14: Wetten, du übersiehst das Rentier?",
-      "kernfakt": "Aufmerksamkeitstest: Zähle, wie oft die Geschenke den Besitzer wechseln. Währenddessen läuft ein Rentier durchs Bild. Bei Simons & Chabris (Perception, 1999) bemerkte etwa die Hälfte der Teilnehmer den Gorilla nicht, der durch das Basketball-Video lief („Unaufmerksamkeitsblindheit“). Eigenes Motiv, eigener Ablauf – nicht das Original nachbauen. Auflösung: Rentier + erneutes Abspielen. Zahl vor Skript in der Studie prüfen.",
-      "quellen": "Simons & Chabris, „Gorillas in our midst“, Perception 28(9), 1999 https://doi.org/10.1068/p281059",
-      "hooks": [
-        "Wetten, du übersiehst das Rentier in diesem Video?",
-        "Zähl die Geschenke – du verpasst etwas.",
-        "Die Hälfte übersieht das Rentier in diesem Video."
-      ],
-      "hook": "Wetten, du übersiehst das Rentier in diesem Video?",
-      "bitte": "kommentar: „Schreib, wie viele Geschenke du gezählt hast“",
-      "loop": "Also, zähl noch mal mit:",
-      "teilmoment": "Auflösung zeigt, dass man selbst blind war – Freunden zeigen",
-      "spannung": "Geschenke wandern von Hand zu Hand, Zähler, Rentier läuft durch; Wiederholung mit Kreis ums Rentier",
-      "urspruenglich": "2026-12-10 20:00"
-    }
-  ],
-  "e1_beendet_07_12": {
-    "grund": "Lukas 07.12.: Themen-Wiederholungen unerwünscht, Variante 1 (E1 beenden)",
-    "ersetzte_slots": [
-      {
-        "datum": "2026-12-08",
-        "slot": "11:30",
-        "video_id": "E1-T7-B"
-      },
-      {
-        "datum": "2026-12-08",
-        "slot": "17:30",
-        "video_id": "E1-T2-C"
-      },
-      {
-        "datum": "2026-12-08",
-        "slot": "20:00",
-        "video_id": "E1-T5-A"
-      },
-      {
-        "datum": "2026-12-09",
-        "slot": "11:30",
-        "video_id": "E1-T3-C"
-      },
-      {
-        "datum": "2026-12-09",
-        "slot": "17:30",
-        "video_id": "E1-T6-A"
-      },
-      {
-        "datum": "2026-12-09",
-        "slot": "20:00",
-        "video_id": "E1-T1-B"
-      },
-      {
-        "datum": "2026-12-10",
-        "slot": "11:30",
-        "video_id": "E1-T7-A"
-      },
-      {
-        "datum": "2026-12-10",
-        "slot": "17:30",
-        "video_id": "E1-T2-B"
-      },
-      {
-        "datum": "2026-12-10",
-        "slot": "20:00",
-        "video_id": "E1-T4-C"
-      },
-      {
-        "datum": "2026-12-11",
-        "slot": "11:30",
-        "video_id": "E1-T1-A"
-      }
-    ]
+ "beschreibung": "Gute Themen, die verschoben wurden. Beim nächsten Wochenplan bevorzugt einplanen (dann hier löschen).",
+ "themen": [
+  {
+   "thema": "Deine innere Zellfabrik: Millionen neue Zellen pro Sekunde",
+   "titelidee": "Seit du dieses Video gestartet hast, hast du Millionen Zellen ausgetauscht",
+   "kernfakt": "Der Körper tauscht etwa 330 Milliarden Zellen pro Tag aus (über 3,8 Millionen pro Sekunde), fast 90 % davon Blutzellen; in rund 80–100 Tagen entspricht das der Zahl aller Körperzellen",
+   "quellen": "Sender & Milo, Nature Medicine 2021 (Weizmann-Institut)",
+   "hook": "In den nächsten 60 Sekunden baut dein Körper über 200 Millionen neue Zellen. Und wirft genauso viele weg.",
+   "teilmoment": "Ein neues Ich in rund 80 Tagen – schick es weiter",
+   "spannung": "Live-Zähler im Bild, der während des Videos hochzählt; Schleife: 'Und manche Zellen tauschst du nie aus'",
+   "slot": "11:30",
+   "verschoben_von": "2026-11-19",
+   "grund": "GTA-6-Tag"
+  },
+  {
+   "thema": "Der Schlag des Fangschreckenkrebses",
+   "titelidee": "Dieses Tier schlägt so schnell zu, dass Wasser platzt",
+   "kernfakt": "Der Schlag ist so schnell, dass Kavitationsblasen entstehen; sie fallen mit Licht, Hitze und Knall zusammen und treffen die Beute ein zweites Mal",
+   "quellen": "Patek, Korff & Caldwell, Nature 2004; Patek & Caldwell, Journal of Experimental Biology 2005",
+   "hook": "Ein Krebs, kleiner als deine Hand, schlägt zweimal zu – mit nur einer Bewegung.",
+   "teilmoment": "Das härteste kleine Tier im Meer",
+   "spannung": "Rätsel: 'Wie kann ein Schlag zweimal treffen?' erst in Absatz 8 auflösen; keine Temperatur-Angaben, die nur für Pistolenkrebse belegt sind",
+   "slot": "17:30",
+   "verschoben_von": "2026-11-19",
+   "grund": "GTA-6-Tag"
+  },
+  {
+   "thema": "Warum Kreide auf der Tafel dich schüttelt",
+   "titelidee": "Warum dich DIESES Geräusch so fertig macht",
+   "kernfakt": "Bei sehr unangenehmen Geräuschen verstärkt die Amygdala die Aktivität des Hörzentrums; im Ranking der Studie lagen Messer auf Flasche und Gabel auf Glas noch vor Kreide auf Tafel",
+   "quellen": "Kumar et al., Journal of Neuroscience 2012 (Newcastle University)",
+   "hook": "Stell dir vor: Fingernägel. Tafel. Langsam. Spürst du es schon?",
+   "teilmoment": "Markiere jemanden, der genau dieses Geräusch hasst",
+   "spannung": "Mitmach: nur vorstellen lassen (kein echtes Kreischgeräusch im Ton!); Quiz 'Was ist das schlimmste Geräusch?' mit Auflösung Messer auf Flasche",
+   "slot": "20:00",
+   "verschoben_von": "2026-11-19",
+   "grund": "GTA-6-Tag"
+  },
+  {
+   "thema": "Warum Warten glücklicher macht als das Spiel selbst (Vorfreude-Effekt)",
+   "titelidee": "13 Jahre auf GTA 6 gewartet? Die Wissenschaft sagt: Das war der beste Teil",
+   "kernfakt": "In einer Studie mit 1.530 Niederländern waren Urlauber VOR der Reise deutlich glücklicher als Nicht-Urlauber – nach der Rückkehr war der Unterschied meist weg (nur sehr entspannte Reisen wirkten nach). Vorfreude ist also oft der glücklichste Teil.",
+   "quellen": "Nawijn, Marchand, Veenhoven & Vingerhoets, Applied Research in Quality of Life 2010 (Erasmus-Universität Rotterdam); ergänzend Kumar, Killingsworth & Gilovich, Psychological Science 2014 (Vorfreude auf Erlebnisse > auf Dinge)",
+   "hook": "Seit GTA 5 sind 13 Jahre vergangen. Heute ist das Warten vorbei – und laut Forschern war das Warten vielleicht das Beste daran.",
+   "teilmoment": "Schick das jedem, der heute Nacht nicht schlafen konnte",
+   "spannung": "Quiz: 'Wann ist man am glücklichsten – vor, während oder nach dem Urlaub?' Auflösung nach Pause. Zähler 1.530 Teilnehmer. Wendepunkt: 'Nach dem Urlaub? Kein Unterschied mehr.' Loop: 'Also genieß die letzten Stunden Vorfreude.' Studie ist über Urlaub – sauber übertragen ('Forscher vermuten, dass das auch für andere große Momente gilt').",
+   "slot": "11:30",
+   "verschoben_von": "2026-11-19",
+   "grund": "durch GTA-6-Themen ersetzt; GTA-Aufhänger im Hook/Titel weglassen und neu formulieren"
+  },
+  {
+   "thema": "Pythons im echten Florida: Die Schlangen, die fast alle Säugetiere der Everglades verschwinden ließen",
+   "titelidee": "GTA 6 spielt im Fake-Florida. Im echten passiert etwas viel Krasseres",
+   "kernfakt": "Seit den 2000ern haben sich ausgesetzte Tigerpythons (Burmese pythons) in den Everglades massiv vermehrt. Bei nächtlichen Zählungen sanken die Sichtungen von Waschbären um 99,3 %, Opossums um 98,9 %, Weißwedelhirschen um 94,1 % und Rotluchsen um 87,5 %; Kaninchen und Füchse wurden gar nicht mehr gesehen.",
+   "quellen": "Dorcas et al., PNAS 2012 (Davidson College, U.S. Geological Survey, National Park Service); National Park Service Everglades",
+   "hook": "Heute erscheint GTA 6 – das Spiel im Fake-Florida. Doch im echten Florida frisst sich gerade ein Eindringling durch ein ganzes Ökosystem.",
+   "teilmoment": "Das zeigt, warum man Haustiere nie aussetzen darf",
+   "spannung": "Rätsel: 'Wo sind die Waschbären hin?' erst nach Pause auflösen. draw_bars mit den Rückgängen (99,3 / 98,9 / 94,1 / 87,5 %), Stempel '99 %!'. Herkunft: viele waren ausgesetzte oder entkommene Haustiere (u. a. Hurrikan Andrew 1992 vermutet – nur als 'vermutet' sagen). Keine Behauptung, dass es Pythons im Spiel gibt. Schlange selbst gezeichnet, nicht gruselig-brutal.",
+   "slot": "17:30",
+   "verschoben_von": "2026-11-19",
+   "grund": "durch GTA-6-Themen ersetzt; GTA-Aufhänger im Hook/Titel weglassen und neu formulieren"
+  },
+  {
+   "thema": "Warum kommen die verrücktesten Schlagzeilen aus Florida? („Florida Man“)",
+   "titelidee": "Warum ist Florida so verrückt? Die Antwort ist ein Gesetz",
+   "kernfakt": "Florida hat eines der offensten Akteneinsichtsgesetze der USA (Public Records Law seit 1909, 'Government in the Sunshine'-Gesetz seit 1967): Polizeiberichte und Festnahmen sind sehr leicht öffentlich einsehbar. Reporter kommen dadurch schneller an skurrile Fälle – verrückte Geschichten gibt es überall, in Florida landen sie nur öfter in den Nachrichten.",
+   "quellen": "Florida Statutes Kapitel 119 (Public Records) und § 286.011 (Sunshine Law); Reason Magazine 2023; CNN 2019",
+   "hook": "Florida ist das Vorbild für GTA 6. Und kein Ort der Welt produziert so verrückte Schlagzeilen. Aber nicht, weil die Leute dort verrückter sind.",
+   "teilmoment": "Markiere deinen persönlichen 'Florida Man'",
+   "spannung": "Entweder-oder-Karten als Hook: 'Sind Floridianer verrückter?' A 'Ja' / B 'Nein – es liegt an einem Gesetz'; Auflösung B mit Stempel 'GESETZ!'. Keine echten Personen, Namen oder echten Fälle nennen oder zeigen (Persönlichkeitsrechte!), nur allgemein ('ein Mann und ein Alligator'). Kein Spott über psychisch kranke Menschen.",
+   "slot": "20:00",
+   "verschoben_von": "2026-11-19",
+   "grund": "durch GTA-6-Themen ersetzt; GTA-Aufhänger im Hook/Titel weglassen und neu formulieren"
   }
+ ],
+ "aktuell": [
+  {
+   "thema": "Nilpferde in der Arabischen Wüste – und die ältesten Giftwaffen?",
+   "termin": "sofort (Science 12.11.2026)",
+   "slot": "17:30",
+   "kernfakt": "Vor ca. 125.000 Jahren See (~340 km², fast 30 m tief) in der Rub al-Chali; über 500 Tierfossilien inkl. Nilpferd; Giftspuren (Acokanthera) an Steinspitzen – Spitzen selbst nicht direkt datiert, vorsichtig formulieren",
+   "quellen": "https://www.smithsonianmag.com/smart-news/ancient-humans-may-have-hunted-hippos-with-poisoned-spear-tips-on-the-arabian-peninsula-125000-years-ago-180989880/"
+  },
+  {
+   "serie": "mythos",
+   "folge": 10,
+   "saeule": "C",
+   "thema": "Ab Februar 2027 tauschst du jeden Handy-Akku selbst – Mythos oder Fakt?",
+   "anlass": "Reihe „Das ändert sich 2027“; EU-Batterieverordnung greift im Februar 2027 – passend zum Handy-Kauf vor Weihnachten",
+   "titelidee": "Mythos oder Fakt? #10: Kannst du ab 2027 deinen Handy-Akku selbst tauschen?",
+   "kernfakt": "HALB WAHR. Ab Februar 2027 müssen neu verkaufte Geräte grundsätzlich einen Akku haben, den Nutzer mit handelsüblichem Werkzeug selbst tauschen können (Spezialwerkzeug nur, wenn kostenlos beigelegt). Aber: Smartphones und Tablets laufen über die Ökodesign-Regeln mit Ausnahme für wasserdichte Geräte mit besonders langlebigem Akku; Wearables sind ausgenommen. Alte Handys ändern sich nicht. Genaues Datum (18.2.2027) vor Skript in der Verordnung prüfen.",
+   "quellen": "Stiftung Warentest https://www.test.de/EU-Batterieverordnung-Austauschbare-Akkus-sind-bald-Pflicht-6321797-0/ ; EU-Batterieverordnung (EU) 2023/1542, Art. 11 https://eur-lex.europa.eu/eli/reg/2023/1542/oj",
+   "hooks": [
+    "Ab Februar tauschst du jeden Handy-Akku selbst. Mythos oder Fakt?",
+    "Ab 2027 Akku selbst tauschen? Nur halb wahr.",
+    "Du tauschst ab Februar jeden Akku selbst? Nur halb wahr."
+   ],
+   "hook": "Du tauschst ab Februar jeden Akku selbst? Nur halb wahr.",
+   "bitte": "kommentar: „Würdest du deinen Akku selbst tauschen? Schreib’s“",
+   "loop": "Also: Mythos oder …",
+   "teilmoment": "Handy-Kauf vor Weihnachten – jeder will wissen, ob sich Warten lohnt",
+   "spannung": "Handy öffnet sich, Akku gleitet raus; Haken bei Laptop/Kamera, Fragezeichen bei wasserdichtem Handy; Stempel HALB WAHR",
+   "verschoben": "30.11.: Platz 05.12. 17:30 an das fertige Goldfisch-Video gegeben (Lukas: „kannst du irgendwann mal einplanen“)"
+  }
+ ],
+ "verschoben_durch_umstellung_20_11": [
+  "Neutronensterne: Ein Teelöffel wiegt Milliarden Tonnen",
+  "Seeotter: Händchenhalten und ein Lieblingsstein",
+  "Mythos 5-Sekunden-Regel – als Quiz",
+  "Der Mond haut ab – gemessen mit Spiegeln vom Mond",
+  "Faultier: einmal pro Woche aufs Klo",
+  "Warum du dich nicht selbst kitzeln kannst",
+  "Krähen merken sich dein Gesicht – und erzählen es weiter",
+  "Warum dieser eine Song in deinem Kopf festhängt",
+  "Neutronensterne (Video war fertig produziert, nicht veröffentlicht; Skript in ep_2026-11-20_1730, nicht im Repo)"
+ ],
+ "verschoben_kein_baenger_20_11": [
+  {
+   "thema": "Die Schaltsekunde wird abgeschafft – weil die Erde sich schneller dreht",
+   "anlass": "Google Trends DE: 'koordinierte weltzeit 2027' 200K+ Suchen (20.11.2026); CGPM-Beschluss 15.10.2026, gilt ab 20.05.2027",
+   "titelidee": "Ab 2027 tickt die Weltzeit anders – schuld ist die Erde",
+   "kernfakt": "Seit 1972 27 Schaltsekunden, letzte Ende 2016; Erde dreht zuletzt schneller → erstmals negative Schaltsekunde drohte; ab 2027 keine Schaltsekunden mehr, Toleranz bis 1 Stunde; Pannen z. B. 2012 Qantas-Check-in, 2016 Cloudflare",
+   "quellen": "https://www.euronews.com/2026/10/16/global-timekeeping-rules-change-leap-second-scrapped-from-2027 ; BIPM/CGPM-Primärquelle suchen",
+   "hook": "Ab 2027 läuft die Uhr auf der ganzen Welt anders. Und schuld ist die Erde selbst.",
+   "teilmoment": "Für alle, die gerade 'Weltzeit 2027' gegoogelt haben",
+   "spannung": "Wendung: Die Erde wird gerade SCHNELLER, nicht langsamer",
+   "ursprünglich": "2026-11-21 11:30"
+  },
+  {
+   "thema": "Hera ist am Asteroiden angekommen, den die NASA gerammt hat",
+   "anlass": "ESA-Meldung 11.11.2026, ScienceDaily 17.11.2026; Annäherung auf 20 km im Dezember",
+   "titelidee": "Die Menschheit hat einen Asteroiden verschoben – jetzt kommt die Spurensicherung",
+   "kernfakt": "DART traf 2022 Dimorphos (151 m) und verkürzte dessen Umlauf um Didymos um ca. 33 Minuten; ESA-Sonde Hera (25 Instrumente) jetzt 25–30 km entfernt, zwei CubeSats sollen landen",
+   "quellen": "https://sciencedaily.com/releases/2026/11/261115085545.htm ; ESA-Primärquelle",
+   "hook": "Die Menschheit hat schon mal einen Asteroiden aus der Bahn geschubst. Jetzt schauen wir nach, was übrig ist.",
+   "teilmoment": "Planetenschutz ist kein Film mehr",
+   "spannung": "Schätzfrage: Um wie viele Minuten hat der Aufprall die Bahn verändert?",
+   "ursprünglich": "2026-11-21 17:30"
+  },
+  {
+   "thema": "Warum leise Pupse schlimmer stinken – Mythos-Check",
+   "anlass": "Erklärstück eines Mikrobiologie-Professors (University of Illinois, via The Conversation), ScienceDaily 18.11.2026",
+   "titelidee": "Laut oder leise – welcher Pups stinkt mehr?",
+   "kernfakt": "Hauptgase (Stickstoff, Wasserstoff, CO₂, Methan) sind geruchlos; Geruch kommt von Spuren schwefelhaltiger Gase wie Schwefelwasserstoff; Lautstärke hängt von Menge/Geschwindigkeit ab, Geruch von der Chemie – beides unabhängig. Keine Gesundheitsaussagen.",
+   "quellen": "https://www.sciencedaily.com/releases/2026/11/261118065521.htm",
+   "hook": "Laut oder leise: Welcher Pups ist schlimmer? Fast alle tippen falsch.",
+   "teilmoment": "Schick's dem Kumpel, der immer 'der Leise war's nicht' sagt",
+   "spannung": "Entweder-oder-Karten im Hook, Auflösung mit Durchstreichen",
+   "ursprünglich": "2026-11-21 20:00"
+  },
+  {
+   "thema": "Wie viel CO₂ atmest du aus? (Schnee-Alternative: Warum Schneeflocken sechs Arme haben)",
+   "anlass": "Studie Lancet Planetary Health (Uni Bath, Okt. 2026, ScienceDaily 07.11.); FALLS am 22.11. in Deutschland Schnee fällt: stattdessen Schneeflocken-Thema (TUHH, wissenschaft.de)",
+   "titelidee": "Du atmest CO₂ aus – ist das schlecht fürs Klima?",
+   "kernfakt": "Menschlicher Stoffwechsel: 2,05 Mrd. t CO₂ (2015), 1985 1,18 Mrd. t; Atmung treibt den Klimawandel nicht, weil der Kohlenstoff aus Pflanzen stammt (kurzer Kreislauf)",
+   "quellen": "https://www.bath.ac.uk/announcements/human-metabolism-produces-two-billion-tonnes-of-co2-a-year-global-study-finds/",
+   "hook": "Die Menschheit atmet jedes Jahr zwei Milliarden Tonnen CO₂ aus. Ist das ein Problem?",
+   "teilmoment": "Klimafrage, die jeder schon mal gestellt hat",
+   "spannung": "Wendung: Nein – und der Grund ist überraschend",
+   "ursprünglich": "2026-11-22 11:30"
+  },
+  {
+   "thema": "4.139 Tiere auf faustgroßen Steinen in 5.000 m Tiefe (Manganknollen)",
+   "anlass": "idw-Meldung MARUM/Uni Bremen 11.11.2026, Scientific Reports",
+   "titelidee": "Dieser Stein ist Millionen Jahre alt – und voller Leben",
+   "kernfakt": "244 Manganknollen aus 4.000–6.000 m Tiefe im Pazifik: 4.139 Tiere, im Schnitt 17 pro Knolle, bis zu 245 auf einer; Knollen wachsen nur wenige Millimeter pro Million Jahre. Tiefseebergbau-Politik weglassen.",
+   "quellen": "https://www.research-in-germany.org/idw-news/en_US/2026/11/2026-11-11_Hidden_Worlds_in_the_Deep_Ocean",
+   "hook": "Ein Stein so groß wie deine Faust. Und 245 Tiere wohnen drauf.",
+   "teilmoment": "Forschung aus Bremen",
+   "spannung": "Zähler 0→4.139; Schleife: wie alt der Stein ist",
+   "ursprünglich": "2026-11-22 17:30"
+  },
+  {
+   "thema": "Der Wal mit beiden Nasenlöchern auf einer Seite (Scaphokogia huachafo)",
+   "anlass": "Uni Zürich 09.11.2026, ScienceDaily 19.11.2026, Communications Biology; Erstautor jetzt an der FAU Erlangen",
+   "titelidee": "Forscher dachten, dieser Schädel sei kaputt. Er war einfach so.",
+   "kernfakt": "Ausgestorbener Zwergpottwal, 6,3–5,6 Mio. Jahre, ca. 2,7 m, Peru; beide knöchernen Nasenlöcher links – stärkste Gesichtsasymmetrie bei Walen, evtl. bei Säugetieren; Schnauze 31° nach unten; 'huachafo' = peruanisch für 'kitschig/bizarr'",
+   "quellen": "https://www.eurekalert.org/news-releases/1151087",
+   "hook": "Forscher hielten diesen Schädel für zerquetscht. Dann merkten sie: Der Wal sah wirklich so aus.",
+   "teilmoment": "Das schiefste Gesicht der Tierwelt",
+   "spannung": "Entweder-oder: kaputt oder echt? Auflösung mit Stempel",
+   "ursprünglich": "2026-11-22 20:00"
+  }
+ ],
+ "verschoben_durch_E1": [
+  {
+   "serie": "kleingedruckt",
+   "folge": 10,
+   "saeule": "A",
+   "thema": "Schoko-Nikolaus-Falle: pro Kilo teurer als die Tafel",
+   "anlass": "Nikolaus am Sonntag (6.12.) – Samstag ist Großeinkaufstag für Schoko-Nikoläuse",
+   "titelidee": "Kleingedruckt #10: Dein Schoko-Nikolaus ist pro Kilo teurer als die Tafel",
+   "kernfakt": "Hohlfiguren kosten pro Kilo oft deutlich mehr als die Tafel derselben Sorte – man zahlt für Form, Folie und Saison. 2026 sind viele Eigenmarken-Figuren billiger geworden, Markenfiguren teils teurer. Trick: auf den Grundpreis (€/kg, Pflicht am Regal) schauen und mit der Tafel vergleichen. Konkrete Beispielzahlen vor dem Skript aus dem aktuellen VZHH-Preisvergleich übernehmen; keine Marken anprangern.",
+   "quellen": "Verbraucherzentrale Hamburg https://www.vzhh.de/themen/lebensmittel-ernaehrung/einkaufsfalle-supermarkt/schoko-weihnachtsmaenner-meist-guenstiger-aber-immer-noch-teuer ; ms-aktuell (03.11.2026) https://ms-aktuell.de/welt/schoko-weihnachtsmaenner-preise-03-11-2026/ ; zdfheute https://www.zdfheute.de/wirtschaft/schokolade-weihnachten-preise-anstieg-kakao-100.html",
+   "hooks": [
+    "Dieser Schoko-Nikolaus ist pro Kilo teurer als die Tafel.",
+    "Schau vor Sonntag auf den Kilopreis vom Nikolaus.",
+    "Du zahlst beim Schoko-Nikolaus mehr für Folie als gedacht."
+   ],
+   "hook": "Schau vor Sonntag auf den Kilopreis vom Nikolaus.",
+   "bitte": "teilen: „Schick das jemandem, der morgen Nikolaus-Stiefel füllt“",
+   "loop": "Also, bevor du den Stiefel füllst:",
+   "teilmoment": "Einen Tag vor Nikolaus – sofort anwendbar im Supermarkt",
+   "spannung": "Waage: Nikolaus vs. Tafel, Grundpreis-Schild mit Lupe; Detektiv-Stempel „FALLE“",
+   "urspruenglich": "2026-12-05 11:30"
+  },
+  {
+   "serie": "mythos",
+   "folge": 11,
+   "saeule": "C",
+   "thema": "Nikolaus-Zucker macht Kinder hyperaktiv – Mythos oder Fakt?",
+   "anlass": "Nikolaustag (6.12.) – Stiefel voller Süßigkeiten",
+   "titelidee": "Mythos oder Fakt? #11: Macht Zucker Kinder zappelig?",
+   "kernfakt": "MYTHOS. Eine Auswertung von 16 Doppelblind-Studien (Wolraich u. a., JAMA 1995) fand keinen Effekt von Zucker auf Verhalten oder Denkleistung von Kindern. In einem Experiment (Hoover & Milich 1994) bewerteten Mütter ihr Kind als hyperaktiver, wenn sie glaubten, es habe Zucker bekommen – obwohl es ein Placebo war. Keine Ernährungs-Ratschläge.",
+   "quellen": "Wolraich, Wilson & White, JAMA 274(20), 1995 https://jamanetwork.com/journals/jama/fullarticle/391812 ; Hoover & Milich, Journal of Abnormal Child Psychology 22, 1994 https://doi.org/10.1007/BF02168088",
+   "hooks": [
+    "Du denkst, Zucker macht Kinder wild? 16 Studien sagen nein.",
+    "Zwei Schoko-Nikoläuse machen dein Kind zappelig. Mythos oder Fakt?",
+    "Wetten, das Zappeln kommt nicht vom Zucker?"
+   ],
+   "hook": "Zwei Schoko-Nikoläuse machen dein Kind zappelig. Mythos oder Fakt?",
+   "bitte": "kommentar: „Schreib, ob du das bei Kindern auch beobachtet hast“",
+   "loop": "Also: Mythos oder …",
+   "teilmoment": "Eltern und Geschwister streiten jedes Jahr an Nikolaus darüber",
+   "spannung": "Zwei Kinder, eins mit Zucker, eins mit Placebo – Eltern-Brille färbt das Urteil; Stempel MYTHOS",
+   "urspruenglich": "2026-12-06 17:30"
+  },
+  {
+   "serie": "kleingedruckt",
+   "folge": 12,
+   "saeule": "A",
+   "thema": "Das ändert sich 2027: Deutschlandticket kostet 66,80 € statt 63 €",
+   "anlass": "Reihe „Das ändert sich 2027“; neuer Preis gilt ab 1.1.2027 (Koordinierungsrat Bund/Länder 30.9.2026)",
+   "titelidee": "Kleingedruckt #12: Dein Deutschlandticket wird ab Januar 45 Euro im Jahr teurer",
+   "kernfakt": "Ab 1. Januar 2027 kostet das Deutschlandticket 66,80 € statt 63 € (+3,80 €/Monat, 12 × 66,80 = 801,60 € statt 756 €, also +45,60 € im Jahr). Preis am 30.09.2026 vom Koordinierungsrat festgelegt. Monatlich kündbar. Jobticket 63,46 €, Semesterticket 40,08 € (Schüler/Studis-Kontext nur nennen, wenn im Skript Platz). Trick: Wer es nur im Winter braucht, kann monatlich kündigen und neu buchen – Rechne Fahrten nach, ob sich 66,80 € gegen Einzeltickets lohnen.",
+   "quellen": "zdfheute „Deutschlandticket kostet ab Januar 66,80 Euro“ https://www.zdfheute.de/politik/deutschland/deutschlandticket-preis-2027-regionalverkehr-nahverkehr-100.html ; Bayerisches Verkehrsministerium PM „Preisanpassung bei Deutschlandticket“ https://www.stmb.bayern.de/med/pressemitteilungen/pressearchiv/2026/115/index.php",
+   "hooks": [
+    "Ab Januar kostet dich das Deutschlandticket über 45 Euro mehr.",
+    "Ab 1. Januar: 66,80 Euro statt 63 Euro für dein Ticket.",
+    "Dein Deutschlandticket wird teurer – wann ist Schluss?"
+   ],
+   "hook": "Ab Januar kostet dich das Deutschlandticket über 45 Euro mehr.",
+   "bitte": "teilen: „Schick das jedem, der ein Deutschlandticket hat“",
+   "loop": "Also, rechne nach, was dich das Ticket 2027 kostet:",
+   "teilmoment": "Jeder Ticket-Besitzer kennt den Preis, jeder schickt es in die WG-Gruppe",
+   "spannung": "Preisschild 63 → 66,80 mit Jahres-Rechnung, Kalender 1.1., Stempel „+45,60 €“",
+   "urspruenglich": "2026-12-07 11:30"
+  },
+  {
+   "serie": "mythos",
+   "folge": 12,
+   "saeule": "C",
+   "thema": "Die Wüstenmaus aus Dune trinkt nie Wasser – Mythos oder Fakt?",
+   "anlass": "Dune: Part Three startet am 17.12.2026 (Kino-Anlass, Maus „Muad’Dib“ aus der Reihe)",
+   "titelidee": "Mythos oder Fakt? #12: Trinkt die Dune-Wüstenmaus wirklich nie?",
+   "kernfakt": "HALB WAHR. Das Vorbild, die Kängururatte (US-Nationalparkdienst: Muad’Dib ähnelt Kängururatte/Taschenmaus), muss kaum Wasser trinken: Sie deckt ihren Bedarf größtenteils aus der Nahrung (Samen), ihre Nieren konzentrieren Urin mind. 4× effizienter, sie springt bis 3 m weit. „Nie“ stimmt also fast, aber sie braucht Wasser – nur aus dem Futter. Genaue Zahlen vor Skript in den Quellen prüfen.",
+   "quellen": "National Park Service „Surviving in the desert“ https://www.nps.gov/cabr/blogs/surviving-in-the-desert.htm ; EarthSky „Kangaroo rats are desert dwellers“ https://earthsky.org/earth/kangaroo-rats-are-desert-dwellers-lifeform-of-the-week/",
+   "hooks": [
+    "Die Dune-Wüstenmaus trinkt nie Wasser. Mythos oder Fakt?",
+    "Wetten, diese Wüstenmaus trinkt fast nie? Mythos oder Fakt?",
+    "Diese Maus braucht kein Wasser zum Trinken. Mythos oder Fakt?"
+   ],
+   "hook": "Wetten, diese Wüstenmaus trinkt fast nie? Mythos oder Fakt?",
+   "bitte": "kommentar: „Schreib, ob du Dune im Kino schaust“",
+   "loop": "Also: Mythos oder …",
+   "teilmoment": "Dune-Fans schicken es sich vor dem Kinostart",
+   "spannung": "Maus im Sand, Wasserglas „0“; Stempel HALB WAHR; Wasser steckt im Samenkorn. Keine „100 Tage“-Behauptung ohne Quelle – Hook-Variante 2 nur mit Beleg verwenden",
+   "urspruenglich": "2026-12-07 17:30"
+  },
+  {
+   "serie": "test",
+   "folge": 12,
+   "saeule": "B",
+   "thema": "Lineal-Test: Fängst du den Zimt-Stern, bevor er fällt?",
+   "anlass": "Adventszeit – Plätzchen-Test mit Alltags-Gegenstand (Lineal)",
+   "titelidee": "Mach den Test #12: Wetten, du fängst das Lineal zu spät?",
+   "kernfakt": "Reaktionstest: Jemand lässt ein Lineal fallen, du fängst es mit Daumen und Zeigefinger. Je weniger cm es fällt, desto schneller bist du. Physik: Fallstrecke s = ½·g·t²; bei 0,2 s Reaktionszeit ≈ 20 cm (g = 9,81 m/s²: 0,5·9,81·0,04 = 19,6 cm). Typische einfache visuelle Reaktionszeit grob 0,2–0,3 s – genaue Mittelwerte vor Skript in der Quelle prüfen. Wer vorher weiß, wann es fällt, ist nicht schneller; das Gehirn braucht Zeit für Sehen → Entscheiden → Greifen.",
+   "quellen": "Woods et al., Frontiers in Human Neuroscience 2015 „Factors influencing the latency of simple reaction time“ https://doi.org/10.3389/fnhum.2015.00131 – vor Skript prüfen; Freier Fall s = ½gt² (Physik-Grundlage)",
+   "hooks": [
+    "Wetten, du fängst dieses Lineal erst nach 20 Zentimetern?",
+    "Fang das Lineal – aber du bist zu langsam.",
+    "Wenn dieses Lineal fällt, fängst du es zu spät."
+   ],
+   "hook": "Wetten, du fängst dieses Lineal erst nach 20 Zentimetern?",
+   "bitte": "kommentar: „Schreib, bei welcher Zahl du das Lineal gefangen hast“",
+   "loop": "Also, probier es noch mal:",
+   "teilmoment": "Zu zweit nachmachen, Zahl vergleichen",
+   "spannung": "Lineal mit Skala im Bild, fällt auf Countdown, Fangmoment bei x cm, Tabelle 5/10/15/20 cm",
+   "urspruenglich": "2026-12-08 20:00"
+  },
+  {
+   "serie": "test",
+   "folge": 14,
+   "saeule": "B",
+   "thema": "Rentier-Test: Zähl die Geschenke – und siehst du das Rentier?",
+   "anlass": "Adventszeit – Geschenke zählen als Aufmerksamkeits-Test (eigene Version, kein Gorilla-Video)",
+   "titelidee": "Mach den Test #14: Wetten, du übersiehst das Rentier?",
+   "kernfakt": "Aufmerksamkeitstest: Zähle, wie oft die Geschenke den Besitzer wechseln. Währenddessen läuft ein Rentier durchs Bild. Bei Simons & Chabris (Perception, 1999) bemerkte etwa die Hälfte der Teilnehmer den Gorilla nicht, der durch das Basketball-Video lief („Unaufmerksamkeitsblindheit“). Eigenes Motiv, eigener Ablauf – nicht das Original nachbauen. Auflösung: Rentier + erneutes Abspielen. Zahl vor Skript in der Studie prüfen.",
+   "quellen": "Simons & Chabris, „Gorillas in our midst“, Perception 28(9), 1999 https://doi.org/10.1068/p281059",
+   "hooks": [
+    "Wetten, du übersiehst das Rentier in diesem Video?",
+    "Zähl die Geschenke – du verpasst etwas.",
+    "Die Hälfte übersieht das Rentier in diesem Video."
+   ],
+   "hook": "Wetten, du übersiehst das Rentier in diesem Video?",
+   "bitte": "kommentar: „Schreib, wie viele Geschenke du gezählt hast“",
+   "loop": "Also, zähl noch mal mit:",
+   "teilmoment": "Auflösung zeigt, dass man selbst blind war – Freunden zeigen",
+   "spannung": "Geschenke wandern von Hand zu Hand, Zähler, Rentier läuft durch; Wiederholung mit Kreis ums Rentier",
+   "urspruenglich": "2026-12-10 20:00"
+  }
+ ],
+ "e1_beendet_07_12": {
+  "grund": "Lukas 07.12.: Themen-Wiederholungen unerwünscht, Variante 1 (E1 beenden)",
+  "ersetzte_slots": [
+   {
+    "datum": "2026-12-08",
+    "slot": "11:30",
+    "video_id": "E1-T7-B"
+   },
+   {
+    "datum": "2026-12-08",
+    "slot": "17:30",
+    "video_id": "E1-T2-C"
+   },
+   {
+    "datum": "2026-12-08",
+    "slot": "20:00",
+    "video_id": "E1-T5-A"
+   },
+   {
+    "datum": "2026-12-09",
+    "slot": "11:30",
+    "video_id": "E1-T3-C"
+   },
+   {
+    "datum": "2026-12-09",
+    "slot": "17:30",
+    "video_id": "E1-T6-A"
+   },
+   {
+    "datum": "2026-12-09",
+    "slot": "20:00",
+    "video_id": "E1-T1-B"
+   },
+   {
+    "datum": "2026-12-10",
+    "slot": "11:30",
+    "video_id": "E1-T7-A"
+   },
+   {
+    "datum": "2026-12-10",
+    "slot": "17:30",
+    "video_id": "E1-T2-B"
+   },
+   {
+    "datum": "2026-12-10",
+    "slot": "20:00",
+    "video_id": "E1-T4-C"
+   },
+   {
+    "datum": "2026-12-11",
+    "slot": "11:30",
+    "video_id": "E1-T1-A"
+   }
+  ]
+ },
+ "verschoben_visuell_07_12": [
+  {
+   "serie": "kleingedruckt",
+   "folge": 11,
+   "saeule": "A",
+   "thema": "Krankenkasse darf Beitrag erhöhen, ohne dir Bescheid zu sagen",
+   "anlass": "Reihe „Das ändert sich 2027“; viele Kassen erhöhen den Zusatzbeitrag zum Jahreswechsel; Informationspflicht ist seit dem GKV-Beitragssatzstabilisierungsgesetz weggefallen",
+   "titelidee": "Kleingedruckt #13: Deine Krankenkasse wird teurer – und schreibt dir nicht mal",
+   "kernfakt": "Gesetzliche Kassen müssen bei einer Zusatzbeitrags-Erhöhung nicht mehr schriftlich informieren (Wegfall der Informationspflicht). 76 % der Versicherten wissen das nicht (forsa im Auftrag des vzbv, 27.–31.8.2026, n = 1.021, vzbv-PM 11.9.2026). Trick: Sonderkündigungsrecht – bei Erhöhung kannst du die 12-monatige Bindung umgehen; die Kündigung muss bis Ende des Monats eingehen, in dem der höhere Beitrag erstmals erhoben wird (bei Erhöhung zum 1.1. also bis 31.1.). Zusatzbeitrag der eigenen Kasse selbst nachsehen (Gehaltsabrechnung / Kassen-Website). Keine Kassen-Empfehlung, keine Marken nennen.",
+   "quellen": "vzbv PM 11.9.2026 https://www.vzbv.de/pressemitteilungen/beitrag-steigt-kasse-schweigt-mehrheit-kennt-wegfall-der-informationspflicht ; Verbraucherzentrale „Zusatzbeitrag: Sonderkündigung und Wechsel möglich“ https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/krankenversicherung/zusatzbeitrag-der-krankenkasse-sonderkuendigung-und-wechsel-moeglich-10581",
+   "hooks": [
+    "Krankenkasse teurer? Bis 31. Januar darfst du wechseln.",
+    "76 Prozent wissen nicht, wann ihre Kasse teurer wird.",
+    "Deine Krankenkasse wird teurer – ohne Brief an dich."
+   ],
+   "hook": "Krankenkasse teurer? Bis 31. Januar darfst du wechseln.",
+   "bitte": "teilen: „Schick das jemandem, der gesetzlich versichert ist“",
+   "loop": "Also, schau nach, was deine Kasse ab Januar verlangt und:",
+   "teilmoment": "Fast jeder ist gesetzlich versichert, Ärger über „heimliche“ Erhöhung",
+   "spannung": "Briefkasten leer, Umfrage-Balken 76 %, Kalender 31.1. mit Frist-Stempel",
+   "hinweis": "Ersetzt E1-Slot (E1 am 07.12. beendet, Lukas: keine Wiederholungen)"
+  },
+  {
+   "serie": "mythos",
+   "folge": 10,
+   "saeule": "C",
+   "thema": "Beim Kochen verfliegt der Alkohol komplett – Mythos oder Fakt?",
+   "anlass": "Glühwein, Punsch, Rumtopf, Weihnachtsbäckerei und Soßen in der Adventszeit",
+   "titelidee": "Mythos oder Fakt? #14: Verfliegt Alkohol beim Kochen komplett?",
+   "kernfakt": "MYTHOS. US-Landwirtschaftsministerium-Studie (Augustin u. a., J Am Diet Assoc 1992): nach 15 Minuten Köcheln blieben etwa 40 % des Alkohols im Essen, nach 2,5 Stunden noch rund 5 %; flambiert blieben etwa 75 %. Zahlen vor Skript in der Quelle prüfen. Nur Faktenaussage, keine Gesundheits- oder Fahrtüchtigkeits-Ratschläge außer „Rest bleibt drin“.",
+   "quellen": "Augustin, Ficker, Jeffery u. a., „Alcohol retention in food preparation“, J Am Diet Assoc 92(4), 1992 https://pubmed.ncbi.nlm.nih.gov/1556354/ ; Utopia „Kochen mit Alkohol: Verdampft er wirklich komplett?“ https://utopia.de/ratgeber/kochen-mit-alkohol-verdampft-er-wirklich-komplett/",
+   "hooks": [
+    "Beim Kochen verfliegt der Alkohol komplett. Mythos oder Fakt?",
+    "Dein Punsch kocht 15 Minuten? 40 Prozent Alkohol bleiben.",
+    "Wetten, dein gekochter Punsch hat noch Alkohol?"
+   ],
+   "hook": "Dein Punsch kocht 15 Minuten? 40 Prozent Alkohol bleiben.",
+   "bitte": "kommentar: „Schreib, was du an Weihnachten mit Alkohol kochst“",
+   "loop": "Also: Mythos oder …",
+   "teilmoment": "Eltern/Köche streiten darüber („Der verkocht doch!“)",
+   "spannung": "Topf mit Dampf, Balken 100 % → 40 % nach 15 Min → 5 % nach 2,5 h; Stempel MYTHOS",
+   "hinweis": "Ersetzt E1-Slot (E1 am 07.12. beendet, Lukas: keine Wiederholungen)"
+  },
+  {
+   "serie": "kleingedruckt",
+   "folge": 12,
+   "saeule": "A",
+   "thema": "Gas wird teurer? Dann darfst du kündigen – bis zum Tag der Erhöhung",
+   "anlass": "Reihe „Das ändert sich 2027“; Gas wird vielerorts zum 1.1.2027 teurer; Ankündigung muss mindestens 6 Wochen vorher kommen (Grundversorgung)",
+   "titelidee": "Kleingedruckt #16: Preiserhöhung vom Gasanbieter? Du darfst sofort kündigen",
+   "kernfakt": "Bei Preiserhöhung durch Strom-/Gasanbieter besteht in der Regel ein Sonderkündigungsrecht. Ankündigung: Grundversorgung 6 Wochen vorher per Brief + öffentliche Bekanntmachung, Sonderverträge meist mindestens 1 Monat vorher (Verbraucherzentrale). Kündigung muss bis zu dem Tag beim Anbieter eingehen, an dem die Erhöhung wirksam wird (Erhöhung zum 1.1. → Kündigung bis 31.12.). Selbst kündigen, nicht den neuen Anbieter beauftragen. Bonus kann verloren gehen. Mitteilung muss Anlass, Umfang, alte/neue Preise und Hinweis auf Kündigungsrecht enthalten (§ 41 EnWG), bloße Hinterlegung im Kundenportal genügt nicht. Keine Anbieter nennen, keine Tarif-Empfehlung.",
+   "quellen": "Verbraucherzentrale „Preiserhöhungen bei Strom und Gas – was ist erlaubt?“ https://www.verbraucherzentrale.de/wissen/energie/probleme-mit-vertraegen-und-rechnungen/preiserhoehungen-bei-strom-und-gas-was-ist-erlaubt-13201 ; § 41 EnWG https://www.gesetze-im-internet.de/enwg_2005/__41.html ; inside-digital „Was sich 2027 ändert“ (Gas teurer ab Januar)",
+   "hooks": [
+    "Brief vom Gasanbieter? Bis 31. Dezember darfst du kündigen.",
+    "Dein Gasanbieter erhöht den Preis? Dann darfst du gehen.",
+    "Gas wird teurer: Bis 31. Dezember kündigst du ohne Frist."
+   ],
+   "hook": "Gas wird teurer: Bis 31. Dezember kündigst du ohne Frist.",
+   "bitte": "speichern: „Speicher das, falls dein Gasanbieter die Preise erhöht“",
+   "loop": "Also, check deinen Briefkasten und:",
+   "teilmoment": "Jeder Mieter mit Gasvertrag, sofort anwendbar, Geld sparen",
+   "spannung": "Brief mit „ab 1.1. teurer“, Stempel „Kündigung bis 31.12.“, Kalender-Countdown",
+   "hinweis": "Ersetzt E1-Slot (E1 am 07.12. beendet, Lukas: keine Wiederholungen)"
+  },
+  {
+   "serie": "mythos",
+   "folge": 11,
+   "saeule": "C",
+   "thema": "Zu kalt zum Schneien – Mythos oder Fakt?",
+   "anlass": "Winter/Dezember: Schnee und Frost-Gespräche in der Adventszeit (Wetterlage vor Skript mit DWD prüfen)",
+   "titelidee": "Mythos oder Fakt? #13: Schneit es bei zu großer Kälte nicht mehr?",
+   "kernfakt": "MYTHOS (mit Haken). Schnee kann auch bei sehr tiefen Frostgraden fallen. Aber: kalte Luft kann weniger Wasserdampf halten, deshalb schneit es bei Extremkälte meist weniger ergiebig – die Wolken sind „leer“. Nicht die Kälte verbietet den Schnee, sondern die fehlende Feuchtigkeit. Zahlen (z. B. −30 °C) vor Skript in Quelle prüfen.",
+   "quellen": "NOAA / National Weather Service „Too cold to snow?“ – URL vor Skript prüfen (z. B. weather.gov); DWD Wetterlexikon „Schnee“ https://www.dwd.de/DE/service/lexikon/lexikon_node.html",
+   "hooks": [
+    "Bei minus 20 Grad kann es nicht mehr schneien. Mythos oder Fakt?",
+    "Zu kalt zum Schneien? Mythos oder Fakt?",
+    "Wetten, es schneit auch bei Extremfrost? Mythos oder Fakt?"
+   ],
+   "hook": "Wetten, es schneit auch bei Extremfrost? Mythos oder Fakt?",
+   "bitte": "kommentar: „Schreib, wie kalt es bei dir bisher war“",
+   "loop": "Also: Mythos oder …",
+   "teilmoment": "Jedes Jahr streiten Familien darüber („Es ist zu kalt zum Schneien!“)",
+   "spannung": "Thermometer fällt, Schneeflocken fallen weiter; Stempel MYTHOS; Wolke „leer“ bei Extremkälte",
+   "hinweis": "Ersetzt E1-Slot (E1 am 07.12. beendet, Lukas: keine Wiederholungen)"
+  },
+  {
+   "serie": "test",
+   "folge": 10,
+   "saeule": "B",
+   "thema": "Lichterketten-Test: Welche Linie ist länger? (Müller-Lyer-Täuschung)",
+   "anlass": "Adventszeit – Lichterketten und Fensterdeko werden aufgehängt",
+   "titelidee": "Mach den Test #13: Wetten, du hältst die falsche Lichterkette für länger?",
+   "kernfakt": "Zwei gleich lange Lichterketten, eine mit nach außen, eine mit nach innen zeigenden Pfeilspitzen (Müller-Lyer-Täuschung, Franz Carl Müller-Lyer 1889). Die Kette mit den Pfeilen nach außen wirkt länger, beide sind exakt gleich lang. Die Täuschung bleibt auch bestehen, wenn man es weiß. Auflösung: Lineal/Markierungen legen sich über beide.",
+   "quellen": "Müller-Lyer, F. C. (1889), Archiv für Anatomie und Physiologie – vor Skript prüfen; Überblick Spektrum Lexikon der Psychologie „Müller-Lyer-Täuschung“ – URL vor Skript prüfen",
+   "hooks": [
+    "Wetten, du hältst die falsche Lichterkette für länger?",
+    "Welche dieser 2 Lichterketten ist länger? Du hast unrecht.",
+    "Diese 2 Lichterketten sind gleich lang – glaub es nicht."
+   ],
+   "hook": "Welche dieser 2 Lichterketten ist länger? Du hast unrecht.",
+   "bitte": "kommentar: „Schreib, welche Kette du länger fandest – oben oder unten“",
+   "loop": "Also, noch mal vergleichen:",
+   "teilmoment": "Auflösung ist verblüffend, zum Nachmessen am eigenen Bildschirm",
+   "spannung": "Zwei Lichterketten, Timer 3 s, Linien legen sich über beide – gleich lang",
+   "hinweis": "Ersetzt E1-Slot (E1 am 07.12. beendet, Lukas: keine Wiederholungen)"
+  },
+  {
+   "serie": "kleingedruckt",
+   "folge": 13,
+   "saeule": "A",
+   "thema": "Das ändert sich 2027: Paket im Laden kostet ab Januar mehr als online",
+   "anlass": "Reihe „Das ändert sich 2027“; Paketpreise zum 1.1.2027 (DHL-Mitteilung, Bundesnetzagentur muss noch genehmigen)",
+   "titelidee": "Kleingedruckt #14: Dasselbe Paket kostet ab Januar im Laden 60 Cent mehr",
+   "kernfakt": "Ab 1.1.2027 (geplant, Genehmigung der Bundesnetzagentur steht noch aus): Online-Preis Paket 2 kg bleibt 6,19 €, 5 kg 7,69 €; in der Filiale kostet das 2-kg-Paket 6,79 € (= 60 ct mehr als online). Packstation-Adresse spart 20 ct (5,99 €). Päckchen bekommt Sendungsverfolgung und Haftung bis 20 € (Päckchen S online ab 4,49 €); Päckchen nur noch bis 1 kg (Quelle inside-digital – vor Skript prüfen). Briefporto Standardbrief 1,15 €. Haushalt im Schnitt unter 75 ct/Monat mehr (laut Post). Weitere Erhöhung 1.1.2028 geplant. Trick: online frankieren. Vorherigen Filialpreis vor Skript prüfen, Hook nur online-vs-Filiale.",
+   "quellen": "DHL Group PM „Deutsche Post AG passt Paketpreise für Privatkunden zum 1. Januar 2027 moderat an“ https://group.dhl.com/de/presse/pressemitteilungen/2026/deutsche-post-ag-passt-paketpreise-fuer-privatkunden-zum-1-januar-2027-moderat-an.html ; Deutsche Post „Das ändert sich 2027“ https://www.deutschepost.de/2027",
+   "hooks": [
+    "Im Laden zahlst du ab Januar 60 Cent mehr fürs Paket.",
+    "Online ein Paket frankieren spart dir ab Januar 60 Cent.",
+    "Gleiches Paket: Im Laden zahlst du ab Januar 60 Cent mehr."
+   ],
+   "hook": "Online ein Paket frankieren spart dir ab Januar 60 Cent.",
+   "bitte": "speichern: „Speicher das, bevor du im Januar das nächste Paket aufgibst“",
+   "loop": "Also, frankier dein Paket online und:",
+   "teilmoment": "Jeder verschickt Pakete, Spar-Trick sofort anwendbar",
+   "spannung": "Waage mit Paket, zwei Preisschilder Laden 6,79 / online 6,19, Packstation 5,99; Stempel „−60 ct“",
+   "hinweis": "Ersetzt E1-Slot (E1 am 07.12. beendet, Lukas: keine Wiederholungen)"
+  },
+  {
+   "serie": "mythos",
+   "folge": 12,
+   "saeule": "C",
+   "thema": "Sternschnuppen sind fallende Sterne – Mythos oder Fakt?",
+   "anlass": "Geminiden-Maximum in der Nacht 13./14.12.2026 (bis 150 pro Stunde, weitgehend mondfrei)",
+   "titelidee": "Mythos oder Fakt? #17: Ist eine Sternschnuppe ein fallender Stern?",
+   "kernfakt": "MYTHOS. Sternschnuppen sind winzige Staub- oder Gesteinskörnchen, die in rund 100 km Höhe verglühen, kein Stern. Geminiden: Maximum 13./14.12.2026, theoretisch bis 150/Stunde, unter dunklem Landhimmel etwa 60–100/Stunde; Quelle ist der Asteroid Phaethon (kein Komet); Radiant im Sternbild Zwillinge, früh am Abend schon hoch. Höhen-/Größen-Angabe vor Skript bei NASA/ESA prüfen.",
+   "quellen": "Sterngucker „Geminiden 2026“ https://www.sterngucker.de/sternschnuppen/geminiden/ ; zdfheute „Geminiden-Höhepunkt steht bevor“ https://www.zdfheute.de/panorama/sternschnuppen-geminiden-wochenende-hoehepunkt-100.html ; NASA Meteor FAQ – URL vor Skript prüfen",
+   "hooks": [
+    "Sternschnuppen sind fallende Sterne. Mythos oder Fakt?",
+    "Heute Nacht fallen bis zu 150 Sterne. Mythos oder Fakt?",
+    "Wetten, eine Sternschnuppe ist kleiner als dein Fingernagel?"
+   ],
+   "hook": "Wetten, eine Sternschnuppe ist kleiner als dein Fingernagel?",
+   "bitte": "kommentar: „Schreib, was du dir gewünscht hast“",
+   "loop": "Also: Mythos oder …",
+   "teilmoment": "Perfekt zum Verschicken: „Schau heute Nacht nach oben“",
+   "spannung": "Sternenhimmel, Strich leuchtet, Zoom auf Sandkorn; Stempel MYTHOS; Datum 13./14.12.",
+   "hinweis": "Ersetzt E1-Slot (E1 am 07.12. beendet, Lukas: keine Wiederholungen)"
+  },
+  {
+   "serie": "kleingedruckt",
+   "folge": 14,
+   "saeule": "A",
+   "thema": "Das ändert sich 2027: Riester wird vom Altersvorsorgedepot abgelöst – 540 € Zulage",
+   "anlass": "Reihe „Das ändert sich 2027“; Altersvorsorgedepot startet am 1.1.2027 (Bundesrat 8.5.2026)",
+   "titelidee": "Kleingedruckt #15: Du zahlst 150 Euro ein – der Staat legt 540 Euro im Jahr drauf",
+   "kernfakt": "Altersvorsorgedepot ersetzt im Neugeschäft ab 1.1.2027 die Riester-Rente (Bundesrat 8.5.2026; bestehende Verträge laufen weiter). Beispiel Förderung: 1.800 €/Jahr (150 €/Monat) Eigenbeitrag → 540 € Grundzulage im Jahr; je Kind mit Kindergeld +300 €/Jahr (Familie mit 2 Kindern bis 1.140 €); volle Kinderzulage ab 25 € Eigenbeitrag/Monat. Kleingedrucktes/Trick: Kosten und Gebühren des Anbieters vergleichen, Produkte kommen erst im Lauf 2026/27 – nicht blind abschließen. Keine Anlageberatung, keine Anbieter nennen.",
+   "quellen": "Finanztip „AV-Depot endgültig beschlossen“ https://www.finanztip.de/daily/av-depot-endgueltig-beschlossen/ ; test.de Altersvorsorgedepot https://test.de/altersvorsorgedepot ; inside-digital „Was sich 2027 ändert“ https://www.inside-digital.de/was-sich-2027-aendert-neue-gesetze-und-regeln-ab-januar (Zulagen vor Skript in Primärquelle prüfen)",
+   "hooks": [
+    "Du zahlst 150 Euro ein, der Staat legt 540 drauf.",
+    "Riester ist ab Januar Geschichte – das kommt jetzt.",
+    "Ab 1. Januar bekommst du bis 540 Euro vom Staat."
+   ],
+   "hook": "Du zahlst 150 Euro ein, der Staat legt 540 drauf.",
+   "bitte": "teilen: „Schick das jemandem, der noch nichts für die Rente tut“",
+   "loop": "Also, vergleich die Gebühren, bevor du unterschreibst und:",
+   "teilmoment": "Rente + Staatsgeld = sehr teilbar, Eltern/Azubis",
+   "spannung": "Sparschwein 150 €/Monat, Staat wirft 540 € dazu, Kalender 1.1., Stempel „Gebühren prüfen“",
+   "hinweis": "Ersetzt E1-Slot (E1 am 07.12. beendet, Lukas: keine Wiederholungen)"
+  }
+ ],
+ "verschoben_visuell_07_12_hinweis": "Am 07.12. aus 08.–11.12. verschoben, weil visuell schwächer; bei Bedarf wieder einplanen, aber nur mit starker 3D-Idee."
 }
