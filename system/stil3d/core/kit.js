@@ -222,7 +222,7 @@ export function buehne({ pal = 'rot', massstab = 1, key = 5.0, rim = 4.0, hinter
   for (let j = 0; j < prof.length; j++) for (let i = 0; i <= nx; i++) { pos.push(-W / 2 + (i / nx) * W, prof[j][0], prof[j][1]); col.push(1, 1, 1); }
   for (let j = 0; j < prof.length - 1; j++) for (let i = 0; i < nx; i++) { const a = j * (nx + 1) + i, b = a + nx + 1; idx.push(a, b, a + 1, b, b + 1, a + 1); }
   const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3)); g.setIndex(idx); g.computeVertexNormals();
-  const flaeche = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.6, side: THREE.DoubleSide })); flaeche.receiveShadow = true; flaeche.position.y = boden; scene.add(flaeche);
+  const flaeche = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.6, side: THREE.DoubleSide })); flaeche.receiveShadow = true; flaeche.position.y = boden; flaeche.name = 'buehne'; scene.add(flaeche);
   const keyL = new THREE.SpotLight(0xfff0dc, key, 0, 0.5, 0.75, 2); keyL.position.set(-0.5 * s, 0.9 * s, 0.9 * s); keyL.target.position.set(0, 0.03 * s, 0); scene.add(keyL, keyL.target);
   keyL.castShadow = true; keyL.shadow.mapSize.set(2048, 2048); keyL.shadow.camera.near = 0.3 * s; keyL.shadow.camera.far = 4 * s; keyL.shadow.bias = -0.00008; keyL.shadow.normalBias = 0.0012 * s; keyL.shadow.radius = 4;
   const rimL = new THREE.SpotLight(0x5fe0ff, rim, 0, 0.6, 0.6, 2); rimL.position.set(0.7 * s, 0.35 * s, -0.5 * s); rimL.target.position.set(0, 0.04 * s, 0); scene.add(rimL, rimL.target);
@@ -235,7 +235,7 @@ export function buehne({ pal = 'rot', massstab = 1, key = 5.0, rim = 4.0, hinter
     const c = g.attributes.color;
     for (let j = 0; j < prof.length; j++) { const h = Math.min(1, Math.max(0, prof[j][0] / (1.2 * s))); const fz = Math.min(1, Math.max(0, (prof[j][1] - 0.3 * s) / (1.2 * s)));
       tmp.copy(ca).lerp(cb, Math.pow(h, 0.7)); tmp.multiplyScalar(1 - 0.55 * fz); for (let i = 0; i <= nx; i++) c.setXYZ(j * (nx + 1) + i, tmp.r, tmp.g, tmp.b); }
-    c.needsUpdate = true; };
+    c.needsUpdate = true; flaeche.userData.pal = [ca.getHex(), cb.getHex()]; };
   setPal(pal);
   // Kompatibel zu studio(): setTon(name, k) mit den alten Ton-Namen
   const TON = { null: pal, marke: 'marke', urteil: 'rot', geld: 'gruen', zeit: 'gold', beleg: 'blau' };
