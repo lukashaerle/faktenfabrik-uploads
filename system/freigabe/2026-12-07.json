@@ -1,0 +1,44 @@
+{
+ "datum": "2026-12-07",
+ "videos": [
+  {
+   "kanal": "faktenfabrik",
+   "slot": "11:30",
+   "serie": "test",
+   "folge": null,
+   "thema": "Kühlschrank-Test: Welches Datum steht auf deiner Packung?",
+   "titel": "Kühlschrank-Test: Welches Datum steht auf deiner Packung?",
+   "caption": "Kühlschrank-Test: Welches Datum steht auf deiner Packung?\nSteht „mindestens haltbar bis“ drauf: nach dem Datum anschauen, riechen, probieren. Steht „zu verbrauchen bis“ drauf: danach nicht mehr essen. Das Mindesthaltbarkeitsdatum gilt nur ungeöffnet.\nQuellen: EU-VO 1169/2011 Art. 24; Verbraucherzentrale; BMLEH „Zu gut für die Tonne“\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, 3D-Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n#faktenfabrik #mhd #lebensmittel #küche",
+   "quellen_antwort": "Quelle: EU-Verordnung 1169/2011, Art. 24 – https://gesetze.legal/eu/vo_eu_2011_1169/24 · Verbraucherzentrale: https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/mindesthaltbarkeitsdatum-mhd-ist-nicht-gleich-verbrauchsdatum-13452",
+   "laenge": 35.3,
+   "hook": "Nimm eine Packung aus dem Kühlschrank: Darfst du das noch essen?",
+   "hook_punkte": 88,
+   "originalitaet": "Experiment-Slot E1-T4-A: Skript, Hook und Thema fest aus videos.json (wortgleich), kein Themenwechsel; Kernfakt gegen Verbraucherzentrale geprüft. Gleiches Thema wie E1-T4-B (05.12.) im Format B – so im Experiment geplant.",
+   "draft_id": "b51242fc-99d8-45c6-8151-2f9f276b85b5",
+   "draft_revision": "12246789-5648639b",
+   "ig_upload_id": "e6c0987f-8df9-438c-bdc3-bc7221f2701a",
+   "video": "2026-12-07/1130_IG.mp4",
+   "vorschau": "2026-12-07/1130_vorschau.png",
+   "experiment_id": "E1",
+   "video_id": "E1-T4-A",
+   "format": "A",
+   "themen_log": {
+    "datum": "2026-12-07",
+    "slot": "11:30",
+    "thema": "Kühlschrank-Test: Welches Datum steht auf deiner Packung?",
+    "titel": "Kühlschrank-Test: Welches Datum steht auf deiner Packung?",
+    "format": "A",
+    "look": "stil_3d",
+    "stil": "v3",
+    "serie": "test",
+    "folge": null,
+    "vorspann": false,
+    "hook_formel": "Befehl + Frage",
+    "laenge": 35.3,
+    "experiment_id": "E1",
+    "video_id": "E1-T4-A"
+   },
+   "status": "bereit"
+  }
+ ]
+}

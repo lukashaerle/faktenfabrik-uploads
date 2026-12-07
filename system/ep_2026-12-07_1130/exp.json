@@ -1,0 +1,138 @@
+{
+ "experiment_id": "E1",
+ "video_id": "E1-T4-A",
+ "topic_block_id": "T4",
+ "format": "A",
+ "format_name": "Mitmach-Challenge",
+ "platforms": [
+  "tiktok",
+  "instagram",
+  "youtube"
+ ],
+ "scheduled_at_local": "2026-12-07T11:30:00+01:00",
+ "claim": "„Mindestens haltbar bis“ ist ein Qualitätsdatum, kein Wegwerfdatum. „Zu verbrauchen bis“ ist eine echte Grenze: Danach gilt das Lebensmittel als nicht sicher.",
+ "scope": "Das Mindesthaltbarkeitsdatum gilt nur ungeöffnet und bei richtiger Lagerung. Nach dem Verbrauchsdatum nicht mehr essen. Kein Gesundheitsrat für den Einzelfall.",
+ "valid_from": "geltendes EU-Recht (seit 13.12.2014)",
+ "sources": [
+  {
+   "publisher": "EU (Text über gesetze.legal geöffnet)",
+   "titel": "Verordnung (EU) Nr. 1169/2011, Artikel 24",
+   "url": "https://gesetze.legal/eu/vo_eu_2011_1169/24",
+   "locator": "Art. 24 Abs. 1 (Verbrauchsdatum, „gilt als nicht sicher“)",
+   "id": "S7",
+   "checked_at": "2026-12-04"
+  },
+  {
+   "publisher": "Verbraucherzentrale",
+   "titel": "Mindesthaltbarkeitsdatum (MHD) ist nicht gleich Verbrauchsdatum (Stand 01.12.2026)",
+   "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/mindesthaltbarkeitsdatum-mhd-ist-nicht-gleich-verbrauchsdatum-13452",
+   "locator": "Geruch, Geschmack, Nährwert bis zum MHD; Verkauf nach Ablauf erlaubt; Verbrauchsdatum bei Hackfleisch, frischem Fisch, vorgeschnittenen Salaten; Warnzeichen; MHD gilt nur ungeöffnet",
+   "id": "S8",
+   "checked_at": "2026-12-04"
+  },
+  {
+   "publisher": "Bundesministerium für Landwirtschaft, Ernährung und Heimat – Zu gut für die Tonne",
+   "titel": "Flyer „Tipps zum Mindesthaltbarkeitsdatum“ (Stand 11/2025)",
+   "url": "https://www.zugutfuerdietonne.de/fileadmin/zgfdt/inhalt/Service/Materialdatein/25_BMEL_0097_ZGFDT-2025_MHD-Flyer_105x210_barrierefrei_WEB_final.pdf",
+   "locator": "„Das MHD ist ein Qualitäts- und kein Wegwerfdatum“; Hersteller garantiert Geschmack, Geruch, Aussehen, Nährwert; nach Verbrauchsdatum nicht mehr verzehren",
+   "id": "S9",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "hook": {
+  "spoken": "Nimm eine Packung aus dem Kühlschrank: Darfst du das noch essen?",
+  "on_screen": "NOCH ESSBAR?",
+  "score": 88
+ },
+ "title": "Kühlschrank-Test: Welches Datum steht auf deiner Packung?",
+ "caption_core": "Steht „mindestens haltbar bis“ drauf: nach dem Datum anschauen, riechen, probieren. Steht „zu verbrauchen bis“ drauf: danach nicht mehr essen. Das Mindesthaltbarkeitsdatum gilt nur ungeöffnet.",
+ "hashtags": "#faktenfabrik #mhd #lebensmittel #küche",
+ "script_de": [
+  "Nimm eine Packung aus dem Kühlschrank: Darfst du das noch essen?",
+  "Such das Datum. Lies die zwei, drei Wörter davor.",
+  "Steht da: mindestens haltbar bis? Dann ist das kein Wegwerfdatum.",
+  "Danach gilt: anschauen, riechen, probieren.",
+  "Steht da: zu verbrauchen bis? Dann ist es eine echte Grenze.",
+  "Nach diesem Tag gilt die Ware laut EU-Verordnung als nicht sicher.",
+  "Typisch dafür: Hackfleisch, frischer Fisch, vorgeschnittener Salat.",
+  "Schreib in die Kommentare, was auf deiner Packung stand.",
+  "Und beim nächsten Griff ins Fach:"
+ ],
+ "word_count": 80,
+ "char_count": 503,
+ "est_duration_s": 33.6,
+ "test_window": {
+  "after_line": 2,
+  "seconds": 2.5
+ },
+ "visual_beats": [
+  {
+   "line": 1,
+   "anchor": "Nimm",
+   "action": "Kühlschrank geht auf, Packung springt in die Hand"
+  },
+  {
+   "line": 2,
+   "anchor": "Such",
+   "action": "Lupe auf Etikett, Wörter als „… … bis“, Countdown-Ring"
+  },
+  {
+   "line": 3,
+   "anchor": "Steht",
+   "action": "Ergebnis-Karte 1 grün"
+  },
+  {
+   "line": 4,
+   "anchor": "Danach",
+   "action": "Auge, Nase, Löffel nacheinander"
+  },
+  {
+   "line": 5,
+   "anchor": "Steht",
+   "action": "Ergebnis-Karte 2 rot"
+  },
+  {
+   "line": 6,
+   "anchor": "Nach",
+   "action": "Beweis-Karte „Art. 24“, Stempel"
+  },
+  {
+   "line": 7,
+   "anchor": "Typisch",
+   "action": "drei Schalen reihen sich auf"
+  },
+  {
+   "line": 8,
+   "anchor": "Schreib",
+   "action": "beide Ergebnis-Karten nebeneinander"
+  },
+  {
+   "line": 9,
+   "anchor": "Und",
+   "action": "Hand greift erneut in den Kühlschrank"
+  }
+ ],
+ "cta": "kommentar",
+ "template": "beispiele/episode_a_stroop.py",
+ "disclosure": {
+  "tiktok": "KI-generiert-Schalter an",
+  "youtube": "veränderte oder synthetische Inhalte: ja",
+  "instagram": "KI-Label an",
+  "caption_line": "Dieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code)."
+ },
+ "rights": {
+  "music_track": "Chill Wave",
+  "music_creator": "Kevin MacLeod (incompetech.com)",
+  "music_license": "CC BY 4.0",
+  "music_attribution": "Musik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "mix_version": "stil_a_v1 (studio.audio)",
+  "platform_scope": "TikTok, Instagram, YouTube (eigene Masterdatei)",
+  "sfx": "selbst erzeugt (pipeline.sfx_sounds)",
+  "third_party_assets": "keine"
+ },
+ "approval": {
+  "script": "offen",
+  "video": "offen"
+ },
+ "qa_flags": []
+}

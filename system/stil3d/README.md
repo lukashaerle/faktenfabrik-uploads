@@ -88,6 +88,7 @@ und Chip, Musik „Chill Wave“, Töne, Freigabe. **Nur das Bild wird anders ge
 | `objekte/muenzen.js` | Euro-Münzen als InstancedMesh (echte Durchmesser, neutrales Relief ohne echte Münzmotive), Schraubglas (stehend/liegend, mit Füllung), Holz-Münzschale, Münzstapel |
 | `objekte/bank.js` | Kassentisch mit Förderband + Warentrenner + Terminal, Bankgebäude (Säulen, ohne Logo), Fantasie-Banknote „MUSTER“, Quittung mit Stempel-Abdruck, Handstempel, Münzzählmaschine mit LCD, Gesetzblatt (Amtsblatt-Seite) |
 | `objekte/fuehrerschein.js` | Kartenführerschein (rosa alt / neu ab 2013, Fantasie-Daten, Feld 4a markierbar, Anker `a4a`), Geldbörse, Verwarnungs-Zettel |
+| `objekte/kuehlschrank.js` | Kühlschrank-Innenraum als Bühne (Glasböden, Gemüsefach, Licht innen), Fischschale und Salatbeutel (je „zu verbrauchen bis“), Milchkarton, Butter |
 | `beispiele/thermostat/` | Format B, 12 s, von Lukas abgenommen |
 
 Neue Gegenstände bitte in diese Tabelle eintragen.
