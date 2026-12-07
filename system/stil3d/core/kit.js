@@ -271,3 +271,32 @@ export function atmen(k, t, { staerke = 0.035, drift = 0.04 } = {}) {
   const x = v[0] * c - v[2] * sn, z = v[0] * sn + v[2] * c;
   return { pos: [k.tgt[0] + x, k.tgt[1] + v[1], k.tgt[2] + z], tgt: k.tgt, fov: k.fov };
 }
+
+// 10) veredeln(scene): nimmt allen Oberflächen den „perfekten CGI-Plastik“-Look (Lukas 07.12.: „sieht nach schlecht gerenderter KI aus“).
+//     Jedes Standard-Material ohne eigene Rauheitskarte bekommt feine Rauheits-Unterschiede (Schlieren, Fingerabdruck-Flecken, Staub)
+//     und eine minimale Oberflächen-Unruhe (Bump). Spiegelungen brechen dadurch unregelmäßig wie bei echten Dingen.
+//     Ausnahmen: Materialien mit userData.glatt = true, Basic-Materialien, die Bühne (vertexColors).
+let _verTex = null;
+function veredelTex() {
+  if (_verTex) return _verTex;
+  const rnd = mulberry32(777);
+  const rough = canvasTex(1024, 1024, (c, W, H) => { c.fillStyle = '#b8b8b8'; c.fillRect(0, 0, W, H);
+    for (let i = 0; i < 90; i++) { const x = rnd() * W, y = rnd() * H, r = 20 + rnd() * 110, v = rnd() < 0.5 ? 255 : 60;
+      const g = c.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, `rgba(${v},${v},${v},${0.10 + rnd() * 0.12})`); g.addColorStop(1, `rgba(${v},${v},${v},0)`); c.fillStyle = g; c.fillRect(x - r, y - r, 2 * r, 2 * r); }
+    for (let i = 0; i < 60; i++) { c.strokeStyle = `rgba(255,255,255,${0.04 + rnd() * 0.06})`; c.lineWidth = 1 + rnd() * 5; c.beginPath(); const x = rnd() * W, y = rnd() * H; c.moveTo(x, y); c.bezierCurveTo(x + rnd() * 200 - 100, y + rnd() * 200 - 100, x + rnd() * 300 - 150, y + rnd() * 300 - 150, x + rnd() * 400 - 200, y + rnd() * 400 - 200); c.stroke(); }
+    for (let i = 0; i < 9000; i++) { const v = rnd() < 0.5 ? 255 : 0; c.fillStyle = `rgba(${v},${v},${v},0.05)`; c.fillRect(rnd() * W, rnd() * H, 1 + rnd() * 2, 1 + rnd() * 2); }
+  }, { srgb: false, repeat: [2, 2] });
+  const bump = canvasTex(512, 512, (c, W, H) => { c.fillStyle = '#808080'; c.fillRect(0, 0, W, H);
+    for (let i = 0; i < 26000; i++) { const v = 100 + rnd() * 56; c.fillStyle = `rgba(${v},${v},${v},0.5)`; c.fillRect(rnd() * W, rnd() * H, 1, 1); } }, { srgb: false, repeat: [6, 6] });
+  rough.colorSpace = THREE.NoColorSpace; bump.colorSpace = THREE.NoColorSpace;
+  return (_verTex = { rough, bump });
+}
+export function veredeln(scene, { bump = 0.0015 } = {}) {
+  const { rough, bump: bt } = veredelTex(); const seen = new Set();
+  scene.traverse((o) => { if (!o.isMesh) return; for (const m of Array.isArray(o.material) ? o.material : [o.material]) {
+    if (!m || seen.has(m) || !m.isMeshStandardMaterial || m.vertexColors || m.userData.glatt) continue; seen.add(m);
+    if (!m.roughnessMap) { m.roughnessMap = rough; m.roughness = Math.min(1, Math.max(0.12, m.roughness * 1.15)); }
+    if (!m.bumpMap && !m.normalMap) { m.bumpMap = bt; m.bumpScale = bump; }
+    if (m.metalness > 0.5) m.roughness = Math.max(m.roughness, 0.3);    // Metall nie spiegelglatt (weiße Streifen = CGI)
+    m.needsUpdate = true; } });
+}

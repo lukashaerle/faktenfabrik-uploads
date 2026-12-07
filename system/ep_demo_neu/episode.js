@@ -14,7 +14,7 @@ import { boot } from '../stil3d/core/boot.js';
 import { createLook } from '../stil3d/core/look.js';
 import { cam, camAt, sine, smooth } from '../stil3d/core/kamera.js';
 import { Overlay, ICON } from '../stil3d/core/overlay.js';
-import { RoundedBoxGeometry, splitter, staub, atmen, PALETTEN } from '../stil3d/core/kit.js';
+import { RoundedBoxGeometry, splitter, staub, atmen, PALETTEN, veredeln } from '../stil3d/core/kit.js';
 import { fabrik } from '../stil3d/objekte/fabrik.js';
 import { zeiten } from '../stil3d/core/zeit.js';
 import { pr, sstep, canvasTex, mulberry32 } from '../stil3d/core/util.js';
@@ -57,15 +57,16 @@ const SOUNDS = [];
 const snd = (t, k, g) => SOUNDS.push([+t.toFixed(3), k, g]);
 
 async function build(lap) {
-  const look = createLook({ fps: 60, grade: true, ao: true, bloom: 0.1, vivid: true });
+  const look = createLook({ fps: 60, grade: true, ao: true, bloom: 0.08, vivid: true, foto: true, agx: true });
   const F = fabrik({ pal: 'rot', maschineX: MX }); look.prepare(F.scene, 0.32);
   const S = F;
   const t1 = tafel({ art: 'fett', seed: 3 }); t1.position.set(...T1); t1.rotation.y = 0.12; S.scene.add(t1);
   const t2 = tafel({ art: 'zucker', seed: 8 }); t2.position.set(...T2); t2.rotation.y = -0.1; S.scene.add(t2);
   const nk = nikolaus(); nk.position.set(...NK); nk.rotation.y = -0.6; S.scene.add(nk);
   const th = thermometer(); th.position.set(...TH); th.rotation.y = -0.35; S.scene.add(th);
-  const sp = splitter(S.scene, { n: 8, mitte: [-0.05, 0.12, 0.08], breite: [0.5, 0.1, 0.12] });
-  const dust = staub(S.scene, { n: 120, mitte: [0, 0.15, 0], groesse: [0.8, 0.35, 0.5], farbe: 0xffd9a0, helligkeit: 1.0 });
+  const sp = splitter(S.scene, { n: 6, mitte: [-0.05, 0.14, -0.12], breite: [0.6, 0.08, 0.08] });   // nur hinter dem Motiv
+  const dust = staub(S.scene, { n: 70, mitte: [0, 0.15, -0.15], groesse: [0.8, 0.3, 0.25], farbe: 0xffe6c0, helligkeit: 0.7 });
+  veredeln(S.scene);
   lap('Szene');
 
   const ov = new Overlay(DATA, { chip: 'Mythos oder Fakt?', folge: 9 });
@@ -113,7 +114,7 @@ function frame(t, ctx) {
   const z = (a, b) => sstep(a, a + 0.35, t) * (1 - sstep(b - 0.2, b + 0.15, t));
   const warm = z(P(5), P(6)), kalt = z(P(6), P(7)), gruen = z(P(8), P(9)), blau = z(P(9) - 0.1, P(10));
   if (blau > 0) S.setPal('rot', 'marke', blau); else if (warm > 0) S.setPal('rot', 'orange', warm); else if (kalt > 0) S.setPal('rot', 'blau', kalt); else S.setPal('rot', 'gruen', gruen);
-  look.shoot(S.scene, atmen(camAt(KS, t), t), { exposure: 0.95, t });
+  look.shoot(S.scene, atmen(camAt(KS, t), t), { exposure: 1.1, t });
   ov.update(t, null, look.camera);
 }
 
