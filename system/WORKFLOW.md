@@ -22,7 +22,19 @@ Der Lauf beendet sich in diesem Fall sofort: **keine Stimme erzeugen, kein Video
 7. Danach weiter wie gewohnt (Rechte-Check, Ablage im Freigabe-Zweig, Sammel-Freigabe). In `system/freigabe/<Datum>.json` und `themen_log.json` zusätzlich `"experiment_id": "E1"`, `"video_id"`, `"format"` eintragen.
 8. Planer (Wochenauftrag, Sicherheitsnetz) überschreiben Slots mit `experiment` NIE und verschieben sie nicht.
 
-## LOOK v4 + FABRIK-WELT + FAN-RITUALE (Lukas, 07.12.2026, 18:36–18:45 – gilt ab dem Nachtlauf 08.12. für JEDE Faktenfabrik-Folge, geht allen älteren Stil-Regeln vor)
+## STIL FLACH – PRODUKTION (Lukas, 07.12.2026, 23:24: „mach alles ab jetzt in diesem stil, das gefällt mir sehr gut“ – gilt ab dem Nachtlauf 08.12. für JEDE Faktenfabrik-Folge und geht ALLEN Bild-Regeln unten vor: „LOOK v4“ (Bild/Tempo-Teil), „STIL 3D“ Punkt 2, Abschnitt 7 der stil3d/README)
+
+**Vorbild (KOMPLETT lesen, Aufbau übernehmen):** `system/ep_flach_bremsweg/episode.js` + Bibliothek `system/flach/flach.js`, Anleitung `system/flach/README.md`. Gezeichnete, flache 2D-Welt als SVG (keine 3D-Objekte, kein three.js-Look, keine Fabrikhalle als Pflicht-Kulisse). Werkzeuge bleiben dieselben: `neu.py` → `episode.js` → `bauen.sh` → `bilder.py` (`--alle 0.5` muss PRUEFUNG OK melden, Standbilder ANSEHEN) → `render.py` (ca. 0,07 s/Bild, ca. 3 min) → `fertig.py`.
+- **Es passiert immer etwas Sichtbares:** Jeder Absatz hat eine Handlung mit Figur/Gegenstand, dem etwas passiert (Auto rutscht, Zähler läuft, Schild wird durchgestrichen), nicht nur Text auf Hintergrund. Spätestens alle 2,5 s neue Einstellung (Kamerafahrt, Zoom, Farbflut-Wechsel) – `window.__ffSchnitte` setzen.
+- **Formate, die am besten ankommen:** Rätsel mit Auswahl 1–4 (Schilder/Kacheln 1–4, Countdown-Balken, Auflösung mit Stempel), Vergleich mit Zahl (Spuren/Balken nebeneinander, Zähler zählt hoch), Du gegen Autorität mit Summe.
+- **Bühne:** dunkle, farbige Welten (je Kapitel eigene Palette), Tiefe durch Ebenen (Berge/Hügel/Tannen o. ä. mit Parallaxe), Szenenwechsel per `flut()` in Sprechpausen. Nichts hüpft oder wackelt.
+- **Text:** nur über `overlay.js` (Blöcke, Etiketten mit `anker2d`, Stempel) – nie Text ins SVG, außer Ziffern auf Schildern/Kacheln.
+- **Fan-Rituale bleiben** (Crew-Ansprache, „Mehr Fakten frisch aus der Fabrik.“ – als Abspann die gezeichnete Fabrik aus dem Vorbild, Stempel-Sound `thud` nach `whoosh`).
+- **Caption-KI-Zeile:** „Dieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).“ themen_log/Freigabe: `"look": "flach"`.
+- **Themen:** Die VISUELL-STARK-REGEL gilt sinngemäß – „3D-Test“ heißt jetzt „Zeichen-Test“: Gibt es eine Handlung, die man als flache Animation zeigen kann? Feld `visuell` beschreibt die 2D-Idee.
+- Blender-Brücke ist auf Eis (nicht benutzen).
+
+## LOOK v4 + FABRIK-WELT + FAN-RITUALE (Lukas, 07.12.2026, 18:36–18:45 – BILD-TEIL seit 07.12. 23:24 durch „STIL FLACH“ ersetzt; Fan-Rituale gelten weiter)
 - **Bild:** `system/stil3d/README.md` Abschnitt 7 ist Pflicht: Jede Folge spielt in der Faktenfabrik (`fabrik()`: Fließband, Warnstreifen, Halle, Prüfmaschine), farbig statt grau (Palette je Kapitel), Look `vivid`, kein Nebel. Das Urteil stempelt immer die Prüfmaschine (MYTHOS/FAKT/ERLAUBT/VERBOTEN …).
 - **Tempo:** spätestens alle 2,5 s eine neue Einstellung (Totale/Nah/Makro im Wechsel), Objekte fahren auf dem Band ein, Held dreht sich, nichts steht still. `bilder.py` prüft den Takt („TAKT“-Meldung = nachbessern, nicht ignorieren).
 - **Fan-Rituale (Fans heißen „Fabrik-Crew“):**

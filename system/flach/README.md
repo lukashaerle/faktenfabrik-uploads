@@ -1,0 +1,17 @@
+# STIL FLACH (Standard ab Nachtlauf 08.12.2026)
+
+Flache, gezeichnete 2D-Welt als SVG in derselben Seite wie STIL 3D (index.html aus stil3d/vorlage, Kopfzeile, Untertitel, Blöcke,
+Etiketten, Stempel aus stil3d/core/overlay.js). Vorbild: `system/ep_flach_bremsweg/episode.js` – komplett lesen.
+
+## Bausteine (flach.js)
+- `buehne2d()` – legt `<svg id="fl">` unter die Text-Ebene, blendet die 3D-Abdunklung aus. `#gl` bleibt (die Werkzeuge lesen davon ein Pixel).
+- `S(tag, attrs, parent, text)` – SVG-Element. `KAM2D` + `anker2d(x, y)` – Etiketten (`ov.tag`) an Bildschirmpunkten; Anker pro Bild setzen (`A.x = …`).
+- `auto()` (Seitenansicht, `set({x, weg, nick, bremse, sichtbar})`), `berge()`, `huegel()`, `tannen()`, `schnee()`, `schildchen()`, `geist()`, `flut()` (Farbflut-Übergang).
+- Kamera: Welt-Gruppe mit `translate/scale` (siehe `kamera()`/`mix()` im Vorbild); ferne Ebenen mit Parallaxe (`spurBild()`).
+
+## Regeln
+- frame(t) hängt nur von t ab. Zufall nur mit `mulberry32(seed)`.
+- Jede Bewegung startet auf dem Wort (`wt('…')`). Pro Absatz eine sichtbare Handlung; spätestens alle 2,5 s neue Einstellung, `window.__ffSchnitte` setzen.
+- Text nur im HTML-Overlay; im SVG höchstens Ziffern auf Schildern.
+- Töne über `ctx.sounds` ([t, art, gain]).
+- Ablauf: `neu.py` → `episode.js` → `bauen.sh` → `bilder.py --alle 0.5 --blatt pruef` (PRUEFUNG OK) → `render.py --fps 60` → `fertig.py`.
