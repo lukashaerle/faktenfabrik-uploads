@@ -34,7 +34,7 @@ const E = [
   [P(2) - 0.1,   c([NK[0], 0.065, NK[2]], [0.35, 0.18, 1], 0.62, 20)],      // Nikolaus, leicht von unten
   [wt('Wegwerfen') - 0.15, c([NK[0], 0.06, NK[2]], [-0.45, 0.3, 1], 0.62, 22)], // Gegenschuss
   [P(3) - 0.35,  c([MX, 0.17, -0.06], [0.55, 0.25, 1], 1.45, 24)],          // Prüfmaschine stempelt MYTHOS
-  [P(3) + 0.55,  c([MX, 0.0, 0.0], [0.0, 1, 0.35], 0.6, 22)],            // Abdruck auf dem Band von oben
+  [P(3) + 0.4,   c([MX, 0.0, 0.03], [0.25, 0.75, 1], 0.75, 22)],            // Abdruck auf dem Band von oben
   [P(4) - 0.05,  c([T1[0], 0.006, T1[2]], [0.3, 0.35, 1], 0.32, 18)],     // Tafel ganz nah
   [wt('Wasser') - 0.3, c([T1[0] + 0.03, 0.004, T1[2]], [-0.35, 0.6, 1], 0.26, 18)],
   [P(5) - 0.05,  c([T1[0], 0.01, T1[2]], [0.0, 0.8, 1], 0.42, 20)],       // Reif: Draufsicht schräg
@@ -73,7 +73,7 @@ async function build(lap) {
   ov.block({ html: hook, top: 330, tIn: -1, tOut: P(2) - 0.2, blur: 0 });
   ov.block({ html: hook, top: 330, tIn: P(10) + 0.2 });
   ov.tag({ html: 'GRAUE FLECKEN', cls: 'yel', anchor: nk.userData.anker, off: [-200, -260], tIn: wt('Flecken') - 0.04, tOut: P(3) - 0.15 });
-  ov.stamp({ text: 'MYTHOS', kind: 'rot', top: 420, rot: -8, tIn: wt('Mythos') + 0.12, tOut: P(4) - 0.1 }).el.style.fontSize = '78px';
+  ov.stamp({ text: 'MYTHOS', kind: 'rot', top: 420, rot: -8, tIn: wt('Mythos') + 0.12, tOut: P(3) + 0.45 }).el.style.fontSize = '78px';
   ov.block({ html: 'ZU WENIG WASSER<br><span class="y">FÜR SCHIMMEL</span>', cls: 'hl xs', top: 340, tIn: wt('Wasser') - 0.05, tOut: P(5) - 0.1 });
   ov.block({ html: '<span class="y">FETTREIF</span>', cls: 'hl s', top: 340, tIn: wt('Fettreif') - 0.03, tOut: P(6) - 0.1 });
   ov.tag({ html: 'KAKAOBUTTER', anchor: t1.userData.anker, off: [-150, -300], tIn: wt('Kakaobutter') - 0.04, tOut: P(6) - 0.1 });
