@@ -71,12 +71,21 @@ def main():
         os.remove(f)
     with seite(ep, a.q) as pg:
         dur = pg.evaluate('window.__ffDur')
+        # LOOK v4: Takt-Prüfung – spätestens alle 3,2 s eine neue Einstellung (window.__ffSchnitte = Startzeiten der Einstellungen)
+        takt = []
+        sch = pg.evaluate('window.__ffSchnitte || null')
+        if sch is None:
+            takt.append('TAKT: window.__ffSchnitte fehlt (Look v4: Liste der Einstellungs-Wechsel angeben)')
+        else:
+            pts = sorted([0.0] + [float(x) for x in sch] + [float(dur)])
+            for x0, x1 in zip(pts, pts[1:]):
+                if x1 - x0 > 3.2: takt.append(f'TAKT: {x0:.2f}–{x1:.2f} s ohne neue Einstellung ({x1 - x0:.1f} s > 3,2 s)')
         if a.zeiten:
             ts = [float(x) for x in a.zeiten.split(',')]
         else:
             st = a.alle or 0.5; ts = [round(i * st, 3) for i in range(int(dur / st) + 1)]
             if ts[-1] < dur - 0.05: ts.append(round(dur - 0.02, 3))
-        probs = []
+        probs = list(takt)
         for t in ts:
             p = os.path.join(out, f'f_{t:06.2f}.jpg' if (a.alle or a.blatt) else f'f_{t:06.2f}.png')
             bild(pg, t, p, 90)

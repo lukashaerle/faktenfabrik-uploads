@@ -109,3 +109,22 @@ Tricks aus dem Blender-Prompt „STALL“ (Lukas, 07.12.), übertragen auf three
 - `holz({ ton, bretter })` – Holz mit Maserung, Brett-Unterschieden und dunklen Fugen statt glattem Braun.
 - `praktischesLicht(scene, pos)` – sichtbare kleine Lampe mit warmem Licht; nicht direkt neben dunkle Gegenstände stellen (färbt sie orange).
 - Prüfen wie immer mit `bilder.py`; Testbild-Vergleich vorher/nachher: Schoko-Szene 07.12.
+
+## 7. LOOK v4 + FABRIK-WELT (seit 07.12.2026 abends – PFLICHT für jede neue Faktenfabrik-Folge, geht Abschnitt 6 vor)
+Lukas: „zu trüb, zu monoton, sieht nicht schön aus“ und „wir müssen uns abheben, wir brauchen Fans“. Daraus:
+
+**Signatur: Jede Folge spielt in der FAKTENFABRIK.** `import { fabrik } from '../stil3d/objekte/fabrik.js'`
+- `const F = fabrik({ pal: 'rot', maschineX: 0.32 }); look.prepare(F.scene, 0.32);` – Fließband (Oberkante y = 0, läuft entlang x) mit gelb-schwarzen Warnstreifen, Fabrikhalle mit Hängelampen (unscharf), farbige Hohlkehle als Hintergrund, Prüfmaschine (C-Presse hinter dem Band).
+- Objekte stehen auf dem Band. Neue Objekte **fahren auf dem Band herein**: `F.aufsBand(obj, t, t0, xZiel)`; raus: `F.wegBand(...)`. Band-Textur/Rollen: `F.update(t, { weg })`.
+- **Das Urteil stempelt immer die Prüfmaschine:** `F.stempel(t, t0, 'MYTHOS' | 'FAKT' | …)` (andere Wörter vorher mit `F.platte('VERBOTEN')` anmelden). Danach eine Einstellung von oben auf den Abdruck. Dazu der 2D-Stempel 0,1 s nach dem Aufschlag (`fontSize 78px`) + Ton `thud`, 0,2 s vorher `whoosh`. Das ist unser Markenzeichen in JEDER Serie (Kleingedruckt z. B. ERLAUBT/VERBOTEN/TEUER, Test: Auflösungs-Zahl als Wort).
+- Hallenfarbe je Kapitel: `F.setPal('rot', 'orange', k)` usw. (PALETTEN in kit.js: rot, orange, gold, gruen, tuerkis, blau, marke, lila, pink, nacht, schnee). Pro Video eine Grundpalette passend zum Thema, Wechsel bei jedem Kapitel – nie grau.
+
+**Look:** `createLook({ fps: 60, grade: true, ao: true, bloom: 0.1, vivid: true })`, exposure ≈ 0.95. KEIN `atmosphaere()`-Nebel und kein `studio()` mehr (machen das Bild trüb). Hauptlicht warm, Kantenlicht türkis (beides in `buehne()`/`fabrik()` enthalten).
+
+**Bewegung – nichts steht still:**
+- **Takt:** spätestens alle 2,5 s (Prüfung: 3,2 s) eine NEUE Einstellung. Episoden definieren eine Liste `E = [[start, cam(...)], …]` und setzen `window.__ffSchnitte = E.slice(1).map(e => e[0])` – `bilder.py` meldet sonst „TAKT“. Fahrt zwischen Einstellungen 0,45 s (`smooth`), Muster siehe `ep_demo_neu/episode.js`.
+- Wechsel Totale ↔ Nah ↔ extremes Makro (Abstand 0,2–0,3, fov 16–18, Schärfentiefe macht den Hintergrund weich), dazu Untersicht/Gegenschuss.
+- `atmen(camAt(KS, t), t)` über jede Kamera: der Abstand atmet leicht, kein eingefrorenes Bild (kein Wackeln, kein Hüpfen).
+- Der Held dreht sich langsam (`drehen()`), Teile schweben (`schweben()`, `splitter()`), Staub im Licht (`staub()`), Objekte tun etwas (wachsen, brechen, fahren ein).
+
+**Referenz-Demo:** `system/ep_demo_neu/` (Schoko-Folge in der Fabrik). Bei Unsicherheit dort abschauen.

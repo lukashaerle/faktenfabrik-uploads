@@ -22,6 +22,15 @@ Der Lauf beendet sich in diesem Fall sofort: **keine Stimme erzeugen, kein Video
 7. Danach weiter wie gewohnt (Rechte-Check, Ablage im Freigabe-Zweig, Sammel-Freigabe). In `system/freigabe/<Datum>.json` und `themen_log.json` zusätzlich `"experiment_id": "E1"`, `"video_id"`, `"format"` eintragen.
 8. Planer (Wochenauftrag, Sicherheitsnetz) überschreiben Slots mit `experiment` NIE und verschieben sie nicht.
 
+## LOOK v4 + FABRIK-WELT + FAN-RITUALE (Lukas, 07.12.2026, 18:36–18:45 – gilt ab dem Nachtlauf 08.12. für JEDE Faktenfabrik-Folge, geht allen älteren Stil-Regeln vor)
+- **Bild:** `system/stil3d/README.md` Abschnitt 7 ist Pflicht: Jede Folge spielt in der Faktenfabrik (`fabrik()`: Fließband, Warnstreifen, Halle, Prüfmaschine), farbig statt grau (Palette je Kapitel), Look `vivid`, kein Nebel. Das Urteil stempelt immer die Prüfmaschine (MYTHOS/FAKT/ERLAUBT/VERBOTEN …).
+- **Tempo:** spätestens alle 2,5 s eine neue Einstellung (Totale/Nah/Makro im Wechsel), Objekte fahren auf dem Band ein, Held dreht sich, nichts steht still. `bilder.py` prüft den Takt („TAKT“-Meldung = nachbessern, nicht ignorieren).
+- **Fan-Rituale (Fans heißen „Fabrik-Crew“):**
+  1. Festes Ende jeder Folge (letzter Satz vor dem Loop, gesprochen): „Mehr Fakten frisch aus der Fabrik.“ – danach wie bisher der Loop-Satz. Ausnahme: wenn das Skript dadurch über die Zielzeit kommt, nur in der Caption.
+  2. Die Kommentar-Bitte spricht die Crew an („Crew, schreibt …“), die Caption endet mit „🏭 Fabrik-Crew: Welchen Fakt sollen wir als Nächstes prüfen?“
+  3. **„Die Crew fragt“:** Mindestens 1 Thema pro Woche stammt aus einer Kommentar-Frage unserer Videos (Kommentare über vidIQ lesen; Frage sachlich übernehmen, KEINEN Nutzernamen nennen, „Aus der Crew kam die Frage …“). Im Themenplan Feld `crew_frage: true`.
+  4. Gleicher Stempel-Sound (`thud` nach `whoosh`) bei jedem Urteil – das Ohr soll die Faktenfabrik erkennen.
+
 ## STIL 3D – PRODUKTION (Standard ab Sa 05.12.2026 · ersetzt beim BAUEN des Bildes „STIL A“)
 
 **Warum (Lukas, 04.12.2026):** Er wollte die Gegenstände im Bild „viel hochwertiger“, nicht im „typischen Claude-Design“ (Vorbild: Erklärvideos mit echt wirkenden 3D-Nachbauten). Nach dem 3D-Test (Thermostat) schrieb er: „das ist perfekt so, ich möchte jedes video in diesem stil ab jetzt“.

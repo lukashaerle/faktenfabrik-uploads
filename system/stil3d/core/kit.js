@@ -198,3 +198,76 @@ export function praktischesLicht(scene, pos, { farbe = 0xffb36b, staerke = 0.6, 
   const k = new THREE.Mesh(new THREE.SphereGeometry(glueh, 12, 8), new THREE.MeshBasicMaterial({ color: new THREE.Color(farbe).multiplyScalar(4), toneMapped: false })); k.position.set(...pos); scene.add(k);
   return { licht: l, kugel: k };
 }
+
+// =====================================================================================================
+// LOOK v4 (Lukas, 07.12.2026: „zu trüb, zu monoton“) – Standard für jede neue Faktenfabrik-Folge.
+// =====================================================================================================
+// 6) buehne(): farbige Endlos-Hohlkehle (Boden geht in einer Rundung in die Wand über) mit Farbverlauf, dazu Licht mit Kontrast:
+//    warmes Hauptlicht mit Schatten, türkises Kantenlicht von hinten, wenig Füllung. Boden bei y = 0, Motiv um (0, 0, 0).
+//    Paletten je Kapitel; setPal(a, b, k) mischt sanft von Palette a nach b (k 0..1, z. B. sstep um einen Absatzwechsel).
+//    massstab: 1 = Objekte ~0,1–0,3 groß (Tisch-Maßstab der Objekt-Bibliothek). Für Wohnzimmer-Maßstab (Meter) massstab: 8.
+export const PALETTEN = {
+  rot: [0xc0392b, 0x3a0a14], orange: [0xe67e22, 0x4a1606], gold: [0xd4a017, 0x3d2304], gruen: [0x20bf6b, 0x06301c],
+  tuerkis: [0x14a3a3, 0x05282e], blau: [0x2e86de, 0x0a1440], marke: [0x3867d6, 0x0c1238], lila: [0x8e44ad, 0x1e0a33],
+  pink: [0xe84393, 0x3a0a24], nacht: [0x2c3e66, 0x070b18], schnee: [0x9fc4e8, 0x1a2a44],
+};
+export function buehne({ pal = 'rot', massstab = 1, key = 5.0, rim = 4.0, hintergrund = 0x0c0508, boden = 0 } = {}) {
+  const s = massstab;
+  const scene = new THREE.Scene(); scene.background = new THREE.Color(hintergrund);
+  const prof = []; const R = 0.35 * s, Z0 = -0.25 * s;
+  for (let z = 2.0 * s; z > Z0; z -= 0.05 * s) prof.push([0, z]);
+  for (let i = 0; i <= 24; i++) { const a = (i / 24) * Math.PI / 2; prof.push([R - R * Math.cos(a), Z0 - R * Math.sin(a)]); }
+  for (let y = R + 0.05 * s; y < 3.0 * s; y += 0.05 * s) prof.push([y, Z0 - R]);
+  const nx = 60, W = 6 * s, pos = [], col = [], idx = [];
+  for (let j = 0; j < prof.length; j++) for (let i = 0; i <= nx; i++) { pos.push(-W / 2 + (i / nx) * W, prof[j][0], prof[j][1]); col.push(1, 1, 1); }
+  for (let j = 0; j < prof.length - 1; j++) for (let i = 0; i < nx; i++) { const a = j * (nx + 1) + i, b = a + nx + 1; idx.push(a, b, a + 1, b, b + 1, a + 1); }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3)); g.setIndex(idx); g.computeVertexNormals();
+  const flaeche = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.6, side: THREE.DoubleSide })); flaeche.receiveShadow = true; flaeche.position.y = boden; scene.add(flaeche);
+  const keyL = new THREE.SpotLight(0xfff0dc, key, 0, 0.5, 0.75, 2); keyL.position.set(-0.5 * s, 0.9 * s, 0.9 * s); keyL.target.position.set(0, 0.03 * s, 0); scene.add(keyL, keyL.target);
+  keyL.castShadow = true; keyL.shadow.mapSize.set(2048, 2048); keyL.shadow.camera.near = 0.3 * s; keyL.shadow.camera.far = 4 * s; keyL.shadow.bias = -0.00008; keyL.shadow.normalBias = 0.0012 * s; keyL.shadow.radius = 4;
+  const rimL = new THREE.SpotLight(0x5fe0ff, rim, 0, 0.6, 0.6, 2); rimL.position.set(0.7 * s, 0.35 * s, -0.5 * s); rimL.target.position.set(0, 0.04 * s, 0); scene.add(rimL, rimL.target);
+  const fill = new THREE.HemisphereLight(0xffffff, 0x220a0a, 0.25); scene.add(fill);
+  const ca = new THREE.Color(), cb = new THREE.Color(), tmp = new THREE.Color(); let letzte = '';
+  const P = (n) => (typeof n === 'string' ? PALETTEN[n] : n);
+  const setPal = (a, b = a, k = 0) => {
+    const key2 = a + '|' + b + '|' + k.toFixed(3); if (key2 === letzte) return; letzte = key2;
+    const A = P(a), B = P(b); ca.set(A[0]).lerp(tmp.set(B[0]), k); cb.set(A[1]).lerp(tmp.set(B[1]), k);
+    const c = g.attributes.color;
+    for (let j = 0; j < prof.length; j++) { const h = Math.min(1, Math.max(0, prof[j][0] / (1.2 * s))); const fz = Math.min(1, Math.max(0, (prof[j][1] - 0.3 * s) / (1.2 * s)));
+      tmp.copy(ca).lerp(cb, Math.pow(h, 0.7)); tmp.multiplyScalar(1 - 0.55 * fz); for (let i = 0; i <= nx; i++) c.setXYZ(j * (nx + 1) + i, tmp.r, tmp.g, tmp.b); }
+    c.needsUpdate = true; };
+  setPal(pal);
+  // Kompatibel zu studio(): setTon(name, k) mit den alten Ton-Namen
+  const TON = { null: pal, marke: 'marke', urteil: 'rot', geld: 'gruen', zeit: 'gold', beleg: 'blau' };
+  return { scene, flaeche, setPal, setTon: (ton = null, k = 1) => setPal(pal, TON[ton] || pal, k), lights: { key: keyL, rim: rimL, fill } };
+}
+
+// 7) Bewegung: nichts steht still. Alles rein aus t (reproduzierbar), keine Sprünge.
+//    schweben(obj, t, {hub, tempo, phase}) – sanftes Auf und Ab um die Grundhöhe obj.userData.y0 (wird beim ersten Aufruf gemerkt)
+//    drehen(obj, t, {basis, tempo, pendel}) – Held dreht sich langsam weiter, leichtes Pendeln dazu
+//    einfliegen(obj, t, t0, {von, dauer}) – fliegt von 'von' (Versatz) an seinen Platz, bremst weich ab (kein Überschwingen)
+export function schweben(obj, t, { hub = 0.004, tempo = 1.2, phase = 0 } = {}) {
+  if (obj.userData.y0 === undefined) obj.userData.y0 = obj.position.y;
+  obj.position.y = obj.userData.y0 + hub * Math.sin(t * tempo + phase);
+}
+export function drehen(obj, t, { basis = 0, tempo = 0.15, pendel = 0.3 } = {}) { obj.rotation.y = basis + t * tempo + pendel * Math.sin(t * 0.6); }
+export function einfliegen(obj, t, t0, { von = [0, 0.15, 0], dauer = 0.6, dreh = 0 } = {}) {
+  if (!obj.userData.p0) obj.userData.p0 = obj.position.clone(), obj.userData.r0 = obj.rotation.y;
+  const k = Math.min(1, Math.max(0, (t - t0) / dauer)), e = 1 - Math.pow(1 - k, 3);
+  const p0 = obj.userData.p0; obj.position.set(p0.x + von[0] * (1 - e), p0.y + von[1] * (1 - e), p0.z + von[2] * (1 - e));
+  obj.rotation.y = obj.userData.r0 + dreh * (1 - e); obj.visible = t >= t0 - 0.001;
+}
+// 8) splitter(scene, {n, farbe, mitte, breite}) – kleine schwebende Stücke des Themas (Schoko, Eis, Münzen …) für Tiefe und Bewegung.
+export function splitter(scene, { n = 9, farbe = 0x4a2414, mitte = [0, 0.1, 0.05], breite = [0.35, 0.12, 0.15], groesse = 0.012, seed = 42, material = null } = {}) {
+  const rnd = mulberry32(seed); const mat = material || new THREE.MeshStandardMaterial({ color: farbe, roughness: 0.35 }); const L = [];
+  for (let i = 0; i < n; i++) { const m = new THREE.Mesh(new RoundedBoxGeometry(groesse * (1 + rnd()), groesse * 0.5, groesse * (0.8 + rnd() * 0.8), 2, groesse * 0.12), mat); m.castShadow = true;
+    m.userData = { p: [mitte[0] + (rnd() - 0.5) * breite[0], mitte[1] + (rnd() - 0.3) * breite[1], mitte[2] + (rnd() - 0.5) * breite[2]], r: [rnd() * 6, rnd() * 6], s: 0.4 + rnd() }; scene.add(m); L.push(m); }
+  return { teile: L, update(t) { for (const m of L) { const u = m.userData; m.position.set(u.p[0], u.p[1] + 0.01 * Math.sin(t * u.s + u.r[0]), u.p[2]); m.rotation.set(u.r[0] + t * 0.5 * u.s, u.r[1] + t * 0.7 * u.s, 0); } } };
+}
+// 9) atmen(k, t) – Kamera nie eingefroren: Abstand atmet ±3 %, dazu ein Hauch seitliche Drift. Auf das Ergebnis von camAt anwenden.
+export function atmen(k, t, { staerke = 0.035, drift = 0.04 } = {}) {
+  const f = 1 - staerke * Math.sin(t * 0.7), a = drift * Math.sin(t * 0.37);
+  const v = k.pos.map((p, j) => (p - k.tgt[j]) * f); const c = Math.cos(a), sn = Math.sin(a);
+  const x = v[0] * c - v[2] * sn, z = v[0] * sn + v[2] * c;
+  return { pos: [k.tgt[0] + x, k.tgt[1] + v[1], k.tgt[2] + z], tgt: k.tgt, fov: k.fov };
+}
