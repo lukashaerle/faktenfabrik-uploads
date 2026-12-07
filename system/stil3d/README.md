@@ -86,8 +86,10 @@ und Chip, Musik „Chill Wave“, Töne, Freigabe. **Nur das Bild wird anders ge
 | `objekte/gaspedal.js` | Gaspedal |
 | `objekte/lebensmittel.js` | Joghurtbecher (MHD-Deckel), Hackfleisch-Schale (Verbrauchsdatum), Treteimer mit Klappdeckel, Preisschild „reduziert“ |
 | `objekte/muenzen.js` | Euro-Münzen als InstancedMesh (echte Durchmesser, neutrales Relief ohne echte Münzmotive), Schraubglas (stehend/liegend, mit Füllung), Holz-Münzschale, Münzstapel |
-| `objekte/bank.js` | Kassentisch mit Förderband + Warentrenner + Terminal, Bankgebäude (Säulen, ohne Logo), Fantasie-Banknote „MUSTER“, Quittung mit Stempel-Abdruck, Handstempel, Münzzählmaschine mit LCD, Gesetzblatt (Amtsblatt-Seite) |
+| `objekte/bank.js` | Kassentisch mit Förderband + Warentrenner + Terminal, Bankgebäude (Säulen, ohne Logo), Fantasie-Banknote „MUSTER“, Quittung mit Stempel-Abdruck, Handstempel, Münzzählmaschine mit LCD, Gesetzblatt (Amtsblatt-Seite; Texte wählbar: `gesetzblatt({ kopf, titel, nr, art, zeile })`) |
+| `objekte/sparschwein.js` | Sparschwein aus Keramik (17 cm, Münzschlitz mit Anker `schlitz`, `koerper` zum Wackeln) |
 | `objekte/fuehrerschein.js` | Kartenführerschein (rosa alt / neu ab 2013, Fantasie-Daten, Feld 4a markierbar, Anker `a4a`), Geldbörse, Verwarnungs-Zettel |
+| `objekte/kuehlschrank.js` | Kühlschrank-Innenraum als Bühne (Glasböden, Gemüsefach, Licht innen), Fischschale und Salatbeutel (je „zu verbrauchen bis“), Milchkarton, Butter |
 | `objekte/post.js` | Nebenkosten-Abrechnung A4 (Fantasie-Daten, „MUSTER“, Anker Betrag/Jahr), Briefumschlag DIN lang mit Eingangsstempel-Abdruck, Smartphone mit Überweisungs-Maske (ohne Bank-Logo), Tisch-Abreißkalender mit Umblättern, Lupe, Kugelschreiber, Notizblatt A5 mit Schreib-Fortschritt, Monatstafel JAN–DEZ, Lesezeichen |
 | `beispiele/thermostat/` | Format B, 12 s, von Lukas abgenommen |
 

@@ -1,0 +1,133 @@
+{
+ "experiment_id": "E1",
+ "video_id": "E1-T6-B",
+ "topic_block_id": "T6",
+ "format": "B",
+ "format_name": "Beweis",
+ "platforms": [
+  "tiktok",
+  "instagram",
+  "youtube"
+ ],
+ "scheduled_at_local": "2026-12-07T17:30:00+01:00",
+ "claim": "Niemand außer der ausgebenden Behörde ist verpflichtet, bei einer Zahlung mehr als 50 Münzen anzunehmen; die Bundesbank muss Münzen in unbegrenzter Zahl annehmen oder umtauschen.",
+ "scope": "Die Regel sagt nur etwas über mehr als 50 Münzen. Ob ein Laden Bargeld überhaupt annehmen muss, ist eine andere Frage. Die Bundesbank wechselt kleine Mengen sofort, größere gegen Quittung. Ob das Wechseln nichts kostet, steht auf den geöffneten Seiten nicht ausdrücklich: nicht behaupten.",
+ "valid_from": "geltendes EU-Recht (Verordnung (EG) Nr. 974/98, Art. 11) und Münzgesetz § 3",
+ "sources": [
+  {
+   "publisher": "Deutsche Bundesbank",
+   "titel": "Rechtliche Rahmenbedingungen des Münzwesens",
+   "url": "https://www.bundesbank.de/de/aufgaben/bargeld/euro-muenzen/rechtliche-rahmenbedingungen-des-muenzwesens-599848",
+   "locator": "Art. 11 VO (EG) Nr. 974/98 (50 Umlaufmünzen); § 3 Abs. 1 und 2 Münzgesetz",
+   "id": "S10",
+   "checked_at": "2026-12-04"
+  },
+  {
+   "publisher": "Deutsche Bundesbank",
+   "titel": "Dienstleistungsangebot für andere als Bargeldgeschäftspartner (Jedermann)",
+   "url": "https://www.bundesbank.de/de/aufgaben/bargeld/dienstleistungsangebot/fuer-andere-jedermann-",
+   "locator": "Umwechslung von Münzen in Banknoten „in kleinen Mengen“; größere Mengen gegen vorläufige Quittung; keine Angabe zu Gebühren",
+   "id": "S12",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "hook": {
+  "spoken": "Fünfzig Münzen – mehr muss keine Kasse von dir annehmen.",
+  "on_screen": "MAX. 50 MÜNZEN",
+  "score": 95
+ },
+ "title": "50 Münzen: Mehr muss keine Kasse annehmen – der Beleg",
+ "caption_core": "Art. 11 der Euro-Verordnung (EG) Nr. 974/98: Niemand außer der ausgebenden Behörde muss mehr als 50 Münzen bei einer Zahlung annehmen. Es zählt die Stückzahl, nicht der Betrag.",
+ "hashtags": "#faktenfabrik #bargeld #kleingeld #geld",
+ "script_de": [
+  "Fünfzig Münzen – mehr muss keine Kasse von dir annehmen.",
+  "Kein Scherz der Kassiererin. Das ist EU-Recht.",
+  "Der Beleg: die Euro-Verordnung von neunzehnhundertachtundneunzig, Artikel elf.",
+  "Dort steht: Niemand ist verpflichtet, mehr als fünfzig Münzen pro Zahlung anzunehmen.",
+  "Es zählt die Anzahl, nicht der Betrag.",
+  "Schon bei einundfünfzig Ein-Cent-Stücken darf die Kasse Nein sagen.",
+  "Eine Ausnahme nennt das deutsche Münzgesetz: die Bundesbank.",
+  "Sie muss Münzen in jeder Menge annehmen oder umtauschen.",
+  "Schick das jemandem mit einem vollen Sparschwein.",
+  "Und nenn ihm gleich die Regel:"
+ ],
+ "word_count": 86,
+ "char_count": 565,
+ "est_duration_s": 33.4,
+ "test_window": null,
+ "visual_beats": [
+  {
+   "line": 1,
+   "anchor": "Fünfzig",
+   "action": "Münzen stapeln sich, Zähler stoppt hart bei 50"
+  },
+  {
+   "line": 2,
+   "anchor": "Kein",
+   "action": "Kassen-Symbol, EU-Sternenkranz als Skizze"
+  },
+  {
+   "line": 3,
+   "anchor": "Der",
+   "action": "Beweis-Karte „VO (EG) Nr. 974/98, Art. 11“"
+  },
+  {
+   "line": 4,
+   "anchor": "Dort",
+   "action": "Satz gelb markiert, „fünfzig“ groß"
+  },
+  {
+   "line": 5,
+   "anchor": "Es",
+   "action": "Waage: Stückzahl schlägt Eurobetrag"
+  },
+  {
+   "line": 6,
+   "anchor": "Schon",
+   "action": "51 Cent-Münzen, Summe „0,51 €“, rotes Kreuz"
+  },
+  {
+   "line": 7,
+   "anchor": "Eine",
+   "action": "zweite Karte „Münzgesetz § 3“"
+  },
+  {
+   "line": 8,
+   "anchor": "Sie",
+   "action": "Münzen fließen ins Gebäude, Schein kommt heraus"
+  },
+  {
+   "line": 9,
+   "anchor": "Schick",
+   "action": "Handy mit Teilen-Pfeil, Sparschwein"
+  },
+  {
+   "line": 10,
+   "anchor": "Und",
+   "action": "Sparschwein wackelt, zurück zum Zähler"
+  }
+ ],
+ "cta": "teilen",
+ "template": "beispiele/episode_a_goldfisch.py",
+ "disclosure": {
+  "tiktok": "KI-generiert-Schalter an",
+  "youtube": "veränderte oder synthetische Inhalte: ja",
+  "instagram": "KI-Label an",
+  "caption_line": "Dieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafiken per Code)."
+ },
+ "rights": {
+  "music_track": "Chill Wave",
+  "music_creator": "Kevin MacLeod (incompetech.com)",
+  "music_license": "CC BY 4.0",
+  "music_attribution": "Musik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "mix_version": "stil_a_v1 (studio.audio)",
+  "platform_scope": "TikTok, Instagram, YouTube (eigene Masterdatei)",
+  "sfx": "selbst erzeugt (pipeline.sfx_sounds)",
+  "third_party_assets": "keine"
+ },
+ "approval": {
+  "script": "offen",
+  "video": "offen"
+ },
+ "qa_flags": []
+}
