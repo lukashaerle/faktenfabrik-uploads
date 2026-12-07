@@ -73,44 +73,62 @@ for o in sc.objects:
 # Kamera
 cam_d = bpy.data.cameras.new('kamera'); cam = bpy.data.objects.new('kamera', cam_d); sc.collection.objects.link(cam); sc.camera = cam
 cam.rotation_mode = 'QUATERNION'; cam_d.sensor_fit = 'VERTICAL'; cam_d.sensor_height = 24; cam_d.clip_start = 0.01; cam_d.clip_end = 30
-cam_d.dof.use_dof = True; cam_d.dof.aperture_fstop = float(opt.get('blende', 2.2))
+cam_d.dof.use_dof = str(opt.get('dof', '1')) == '1'; cam_d.dof.aperture_fstop = float(opt.get('blende', 2.2))
 for f, k in enumerate(B['kamera']):
     if f < VON or f >= BIS: continue
     e = k[:16]; cam.matrix_world = C @ Matrix([[e[0], e[4], e[8], e[12]], [e[1], e[5], e[9], e[13]], [e[2], e[6], e[10], e[14]], [0, 0, 0, 1]]); cam_d.lens = 12 / math.tan(math.radians(k[16]) / 2); cam_d.dof.focus_distance = k[17]
     cam.keyframe_insert('location', frame=f); cam.keyframe_insert('rotation_quaternion', frame=f); cam_d.keyframe_insert('lens', frame=f); cam_d.dof.keyframe_insert('focus_distance', frame=f)
 
+if str(opt.get('uebersicht', '0')) == '1':   # Fehlersuche: Kamera von schräg oben auf alles, ohne Bake
+    if cam.animation_data: cam.animation_data_clear()
+    if cam_d.animation_data: cam_d.animation_data_clear()
+    cam.rotation_mode = 'XYZ'; cam.location = (1.6, -2.2, 1.4); cam_d.lens = 30; cam_d.dof.use_dof = False
+    tz = bpy.data.objects.new('ue_ziel', None); sc.collection.objects.link(tz); tz.location = (0, 0, 0)
+    cc = cam.constraints.new('TRACK_TO'); cc.target = tz; cc.track_axis = 'TRACK_NEGATIVE_Z'; cc.up_axis = 'UP_Y'
+    bpy.ops.mesh.primitive_uv_sphere_add(radius=0.03, location=(0, 0, 0))   # Markierung am Ursprung
+    print('OBJEKTE', [(o.name, tuple(round(x, 2) for x in o.matrix_world.translation)) for o in sc.objects if o.type == 'MESH'][:25], flush=True)
+
+sc.frame_set(VON); _f = cam.matrix_world.to_3x3() @ __import__('mathutils').Vector((0, 0, -1))
+print('KAMERA pos', tuple(round(x, 3) for x in cam.matrix_world.translation), 'blick', tuple(round(x, 3) for x in _f), 'lens', round(cam_d.lens, 1), 'roh', [round(x, 3) for x in B['kamera'][VON][:16]], flush=True)
+
 # Licht wie in buehne(): warme Softbox vorne links oben, türkises Kantenlicht hinten rechts, Deckenstreifen, dunkle Umgebung
 def area(name, pos, energy, size, col, ziel=(0, 0, 0.03)):
-    d = bpy.data.lights.new(name, 'AREA'); d.energy = energy; d.size = size; d.color = col
+    typ = 'SPOT' if opt.get('licht') == 'spot' else 'AREA'
+    d = bpy.data.lights.new(name, typ); d.energy = energy * (3 if typ == 'SPOT' else 1); d.color = col
+    if typ == 'AREA': d.size = size
+    else: d.spot_size = 1.2; d.shadow_soft_size = size * 0.15
     o = bpy.data.objects.new(name, d); sc.collection.objects.link(o); o.location = pos
     e = bpy.data.objects.new(name + '_ziel', None); sc.collection.objects.link(e); e.location = ziel
     c = o.constraints.new('TRACK_TO'); c.target = e; c.track_axis = 'TRACK_NEGATIVE_Z'; c.up_axis = 'UP_Y'; return d
-area('key', (-0.5, -0.9, 0.95), 160, 0.9, (1, 0.93, 0.84))
-area('rim', (0.75, 0.5, 0.4), 90, 0.35, (0.45, 0.88, 1.0))
-area('decke', (0, 0.2, 1.4), 40, 2.0, (1, 1, 1))
+L = float(opt.get('licht_k', 0.22))
+area('key', (-0.5, -0.9, 0.95), 160 * L, 0.9, (1, 0.93, 0.84))
+area('rim', (0.75, 0.5, 0.4), 90 * L * 1.2, 0.35, (0.45, 0.88, 1.0))
+area('decke', (0, 0.2, 1.4), 40 * L * 0.5, 2.0, (1, 1, 1))
 sc.world = bpy.data.worlds.new('welt'); sc.world.use_nodes = True; sc.world.node_tree.nodes['Background'].inputs['Strength'].default_value = 0.03
 
 # EEVEE
 engines = [e.identifier for e in bpy.types.RenderSettings.bl_rna.properties['engine'].enum_items]
 sc.render.engine = 'BLENDER_EEVEE_NEXT' if 'BLENDER_EEVEE_NEXT' in engines else 'BLENDER_EEVEE'
 ee = sc.eevee
-for k, v in (('taa_render_samples', SAMPLES), ('use_raytracing', RT), ('use_shadows', True), ('shadow_ray_count', 1), ('use_gtao', True), ('fast_gi_method', 'GLOBAL_ILLUMINATION')):
+for k, v in (('taa_render_samples', SAMPLES), ('use_raytracing', RT), ('use_shadows', str(opt.get('schatten', '1')) == '1'), ('shadow_ray_count', 1), ('use_gtao', str(opt.get('ao', '1')) == '1'), ('fast_gi_method', 'GLOBAL_ILLUMINATION')):
     try: setattr(ee, k, v)
     except Exception: pass
 try: ee.ray_tracing_options.resolution_scale = '2'
 except Exception: pass
 vt = [v.identifier for v in type(sc.view_settings).bl_rna.properties['view_transform'].enum_items]
 sc.view_settings.view_transform = 'AgX' if 'AgX' in vt else 'Filmic'
-try: sc.view_settings.look = 'AgX - Medium High Contrast'
+try: sc.view_settings.look = opt.get('look', 'AgX - Punchy')
 except Exception: pass
 sc.render.resolution_x, sc.render.resolution_y, sc.render.resolution_percentage = A['breite'], A['hoehe'], PROZENT
-sc.render.fps = A['fps']; sc.render.image_settings.file_format = 'PNG'; sc.render.film_transparent = False
+sc.render.fps = A['fps']; FMT = opt.get('format', 'JPEG'); EXT = 'jpg' if FMT == 'JPEG' else 'png'; sc.render.image_settings.file_format = FMT
+if FMT == 'JPEG': sc.render.image_settings.quality = 93
+sc.render.film_transparent = False
 
 t1 = time.time(); fertig = 0
 if str(opt.get('anim', '1')) == '1':
     # Ganze Bildfolge in EINEM Render-Aufruf: Blender behält Shader/Texturen zwischen den Bildern (viel schneller)
     start = VON
-    while start < BIS and os.path.exists(os.path.join(OUT, f'f_{start:05d}.png')): start += 1
+    while start < BIS and os.path.exists(os.path.join(OUT, f'f_{start:05d}.{EXT}')): start += 1
     if start < BIS:
         sc.frame_start, sc.frame_end = start, BIS - 1; sc.render.filepath = os.path.join(OUT, 'f_#####')
         def nach_bild(scene, *a):

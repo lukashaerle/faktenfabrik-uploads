@@ -29,7 +29,8 @@ def main():
             if os.path.exists(ziel): continue
             pg.evaluate(f'window.__ffRenderAt({i / fps})')
             txt = os.path.join(fr, '_text.png'); pg.screenshot(path=txt, omit_background=True)
-            grund = Image.open(os.path.join(bl, f'f_{i:05d}.png')).convert('RGB')
+            q = os.path.join(bl, f'f_{i:05d}.jpg'); q = q if os.path.exists(q) else q[:-3] + 'png'
+            grund = Image.open(q).convert('RGB')
             ober = Image.open(txt).convert('RGBA')
             grund.paste(ober, (0, 0), ober); grund.save(ziel, quality=95)
             if i % 60 == 0: print(f'Bild {i}/{N}', flush=True)

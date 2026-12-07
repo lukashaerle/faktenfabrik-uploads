@@ -18,7 +18,7 @@ def main():
     a = ap.parse_args(); ep = os.path.abspath(a.ep); out = os.path.join(ep, 'blender'); os.makedirs(out, exist_ok=True)
     with seite(ep) as pg:
         dur = pg.evaluate('window.__ffDur'); end = min(dur, a.bis) if a.bis else dur; N = int(round(end * a.fps))
-        pg.evaluate('window.__ffRenderAt(0)')
+        pg.evaluate('window.__ffNurText = true; window.__ffRenderAt(0)')
         glb = base64.b64decode(pg.evaluate('window.__ffGLB()'))
         open(os.path.join(out, 'szene.glb'), 'wb').write(glb)
         letzte = {}; spuren = {}; kamera = []
