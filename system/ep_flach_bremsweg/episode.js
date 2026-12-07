@@ -242,7 +242,7 @@ async function build() {
   const fab = fabrik(svg), fl = flut(svg);
 
   // ---------- Text (HTML): Kopfzeile, Blöcke, Etiketten, Stempel
-  const ov = new Overlay(DATA, { chip: 'mach den test', folge: 10 });
+  const ov = new Overlay(DATA, { chip: 'mach den test', folge: 9 });
   const kopf = 'TEMPO <span class="y">50</span><br>AUF SCHNEE';
   ov.block({ html: kopf, top: 335, tIn: -1, tOut: 2.05 }); ov.block({ html: kopf, top: 335, tIn: tFlutA + 0.25, tOut: 99 });
   ov.block({ html: 'WIE WEIT<br><span class="y">RUTSCHST DU?</span>', cls: 'hl s', top: 345, tIn: wt('wie'), tOut: tFlutD - 0.1 });

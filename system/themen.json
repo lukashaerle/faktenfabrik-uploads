@@ -498,22 +498,30 @@
     "serie": "test",
     "folge": 9,
     "saeule": "B",
-    "thema": "Christbaumkugel-Test: Zwei Kugeln, gleiche Farbe (Schatten-Täuschung)",
-    "anlass": "2. Advent (6.12.) – Christbäume werden geschmückt",
-    "titelidee": "Mach den Test #10: Welche Kugel ist heller?",
-    "kernfakt": "Zwei Christbaumkugeln, eine im Schatten eines Zweigs, eine im Licht. Die im Schatten wirkt heller – beide haben exakt denselben Grauton. Wie bei Adelsons Schachbrett-Schatten-Täuschung (MIT, 1995) rechnet das Gehirn den Schatten heraus. Auflösung: Verbindungsbalken in der gleichen Farbe zieht sich zwischen beiden Kugeln.",
-    "quellen": "Edward H. Adelson, MIT „Checker Shadow Illusion“ https://persci.mit.edu/gallery/checkershadow ; Adelson, Science 262, 1993 (Lightness perception) – vor Skript prüfen",
+    "thema": "Bremsweg-Test: Wie lang ist der Bremsweg bei 50 auf Schnee? (1–4)",
+    "anlass": "Erster Schnee; Bremswege werden unterschätzt",
+    "titelidee": "Mach den Test #9: Tempo 50 auf Schnee – wie weit rutschst du?",
+    "kernfakt": "Rätsel mit 4 Antworten: Tempo 50, Vollbremsung – wie weit auf Schnee? 1 = gleich weit (14 m), 2 = doppelt (28 m), 3 = viermal (56 m), 4 = sechsmal (84 m). Auflösung: Nummer 3. Einheitlich nach KÜS (H.-G. Marmit, 28.11.2012): aus Tempo 50 bei guten Bedingungen „rund 14 Meter“, auf Schnee „rund viermal so lang“ (≈ 56 m, im Skript „über fünfzig Meter“), auf Eis „mehr als siebenmal“ (≈ 100 m). ADAC: bei rutschiger Straße doppelter Abstand. NICHT verwenden: „100 m auf Schnee“ (entsteht nur, wenn man die Faustformel der Normalbremsung 25 m × 4 rechnet – das mischt zwei Quellen und ist überhöht). Richtwerte, abhängig von Reifen und Fahrzeug – so in die Caption.",
+    "quellen": "ADAC Bremsweg berechnen https://www.adac.de/bremsweg ; KÜS via kfz-auskunft „Faustformel Bremsweg“ https://www.kfz-auskunft.de/news/15974.html",
     "hooks": [
-     "Wetten, du siehst diese 2 Kugeln in verschiedenen Farben?",
-     "Sag in 3 Sekunden, welche Kugel heller ist.",
-     "Diese 2 Christbaumkugeln sind gleich – dein Auge lügt."
+     "50 km/h auf Schnee – wie weit rutschst du? 1, 2, 3 oder 4?",
+     "Rate mal: Wie lang ist dein Bremsweg auf Schnee?",
+     "Fast alle tippen hier falsch: Bremsweg auf Schnee."
     ],
-    "hook": "Diese 2 Christbaumkugeln sind gleich – dein Auge lügt.",
-    "bitte": "kommentar: „Schreib, welche Kugel du heller fandest – oben oder unten“",
-    "loop": "Also, noch mal vergleichen:",
-    "teilmoment": "Unglaubliche Auflösung, man will sie Freunden zeigen",
-    "spannung": "Baum-Ausschnitt mit Schatten, Timer 3 s, Auflösung: Balken verbindet die Kugeln, Hintergrund wird ausgeblendet",
-    "hinweis": "Ersetzt E1-Slot (E1 am 07.12. beendet, Lukas: keine Wiederholungen)"
+    "hook": "50 km/h auf Schnee – wie weit rutschst du? 1, 2, 3 oder 4?",
+    "bitte": "kommentar: „Schreib deine Zahl 1–4, bevor die Auflösung kommt!“",
+    "loop": "Also noch mal: Welche Zahl hattest du?",
+    "teilmoment": "Die Auflösung schockt – man will Freunde testen",
+    "spannung": "Rätsel mit Auswahl, Auflösung erst am Ende",
+    "hinweis": "Fertig von der Zentrale (Stil flach). Nicht neu bauen, nicht neu aufnehmen.",
+    "visuell": "3D: Draufsicht/Schrägsicht auf 4 Fahrspuren (trocken/nass/Schnee/Eis) mit Distanz-Markierungen; vier identische Modellautos (ohne Marke) bremsen gleichzeitig, Reifenspuren im Schnee, Schneegischt-Partikel, Eis mit Spiegelung; Meter-Tafeln 1–4 als Antwortkarten. | Alternative (Test 07.12.): STIL FLACH, siehe system/ep_flach_bremsweg/episode.js.",
+    "fertig": {
+     "branch": "fertig-2026-12-08-2000",
+     "video": "FAKTENFABRIK_Bremsweg.mp4",
+     "ig": "FAKTENFABRIK_Bremsweg_IG.mp4",
+     "look": "flach"
+    },
+    "ok_lukas": "07.12.2026 23:24 im Haupt-Chat: „das video kann gerne gepostet werden“ – Termin Di 08.12. 20:00. Gilt als Freigabe; in der Sammel-Freigabe nur noch zur Info zeigen."
    }
   },
   {
@@ -566,23 +574,23 @@
     "serie": "test",
     "folge": 10,
     "saeule": "B",
-    "thema": "Bremsweg-Test: Wie lang ist der Bremsweg bei 50 auf Schnee? (1–4)",
-    "anlass": "Erster Schnee; Bremswege werden unterschätzt",
-    "titelidee": "Mach den Test: 50 km/h auf Schnee – wie weit rutschst du?",
-    "kernfakt": "Rätsel mit 4 Antworten: Tempo 50, Vollbremsung – wie weit auf Schnee? 1 = gleich weit (14 m), 2 = doppelt (28 m), 3 = viermal (56 m), 4 = sechsmal (84 m). Auflösung: Nummer 3. Einheitlich nach KÜS (H.-G. Marmit, 28.11.2012): aus Tempo 50 bei guten Bedingungen „rund 14 Meter“, auf Schnee „rund viermal so lang“ (≈ 56 m, im Skript „über fünfzig Meter“), auf Eis „mehr als siebenmal“ (≈ 100 m). ADAC: bei rutschiger Straße doppelter Abstand. NICHT verwenden: „100 m auf Schnee“ (entsteht nur, wenn man die Faustformel der Normalbremsung 25 m × 4 rechnet – das mischt zwei Quellen und ist überhöht). Richtwerte, abhängig von Reifen und Fahrzeug – so in die Caption.",
-    "quellen": "ADAC Bremsweg berechnen https://www.adac.de/bremsweg ; KÜS via kfz-auskunft „Faustformel Bremsweg“ https://www.kfz-auskunft.de/news/15974.html",
+    "thema": "Christbaumkugel-Test: Zwei Kugeln, gleiche Farbe (Schatten-Täuschung)",
+    "anlass": "2. Advent (6.12.) – Christbäume werden geschmückt",
+    "titelidee": "Mach den Test #10: Welche Kugel ist heller?",
+    "kernfakt": "Zwei Christbaumkugeln, eine im Schatten eines Zweigs, eine im Licht. Die im Schatten wirkt heller – beide haben exakt denselben Grauton. Wie bei Adelsons Schachbrett-Schatten-Täuschung (MIT, 1995) rechnet das Gehirn den Schatten heraus. Auflösung: Verbindungsbalken in der gleichen Farbe zieht sich zwischen beiden Kugeln.",
+    "quellen": "Edward H. Adelson, MIT „Checker Shadow Illusion“ https://persci.mit.edu/gallery/checkershadow ; Adelson, Science 262, 1993 (Lightness perception) – vor Skript prüfen",
     "hooks": [
-     "50 km/h auf Schnee – wie weit rutschst du? 1, 2, 3 oder 4?",
-     "Rate mal: Wie lang ist dein Bremsweg auf Schnee?",
-     "Fast alle tippen hier falsch: Bremsweg auf Schnee."
+     "Wetten, du siehst diese 2 Kugeln in verschiedenen Farben?",
+     "Sag in 3 Sekunden, welche Kugel heller ist.",
+     "Diese 2 Christbaumkugeln sind gleich – dein Auge lügt."
     ],
-    "hook": "50 km/h auf Schnee – wie weit rutschst du? 1, 2, 3 oder 4?",
-    "bitte": "kommentar: „Schreib deine Zahl 1–4, bevor die Auflösung kommt!“",
-    "loop": "Also noch mal: Welche Zahl hattest du?",
-    "teilmoment": "Die Auflösung schockt – man will Freunde testen",
-    "spannung": "Rätsel mit Auswahl, Auflösung erst am Ende",
-    "hinweis": "Neu am 07.12. (visuell-stark + Bänger-Regeln). Nachtlauf: alle Zahlen vor dem Skript in der Primärquelle prüfen.",
-    "visuell": "3D: Draufsicht/Schrägsicht auf 4 Fahrspuren (trocken/nass/Schnee/Eis) mit Distanz-Markierungen; vier identische Modellautos (ohne Marke) bremsen gleichzeitig, Reifenspuren im Schnee, Schneegischt-Partikel, Eis mit Spiegelung; Meter-Tafeln 1–4 als Antwortkarten. | Alternative (Test 07.12.): STIL FLACH, siehe system/ep_flach_bremsweg/episode.js."
+    "hook": "Diese 2 Christbaumkugeln sind gleich – dein Auge lügt.",
+    "bitte": "kommentar: „Schreib, welche Kugel du heller fandest – oben oder unten“",
+    "loop": "Also, noch mal vergleichen:",
+    "teilmoment": "Unglaubliche Auflösung, man will sie Freunden zeigen",
+    "spannung": "Baum-Ausschnitt mit Schatten, Timer 3 s, Auflösung: Balken verbindet die Kugeln, Hintergrund wird ausgeblendet",
+    "hinweis": "Von Di 08.12. auf Mi 09.12. getauscht (Bremsweg vorgezogen, Lukas 07.12. 23:30). Im STIL FLACH bauen.",
+    "visuell": "Flach: gezeichneter Christbaum-Ausschnitt, ein Zweig wirft Schatten auf eine Kugel; Timer 3 s mit Kacheln oben/unten; Auflösung: Balken in exakt derselben Farbe wächst von Kugel zu Kugel, Baum und Schatten blenden aus."
    }
   },
   {
