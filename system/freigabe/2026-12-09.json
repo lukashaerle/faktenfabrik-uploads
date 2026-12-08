@@ -1,0 +1,39 @@
+{
+ "datum": "2026-12-09",
+ "videos": [
+  {
+   "kanal": "faktenfabrik",
+   "slot": "11:30",
+   "serie": "kleingedruckt",
+   "folge": 12,
+   "thema": "Kleingedruckt #12: Böller vor Silvester zünden – F2 nur am 31.12./1.1. erlaubt (§ 23 Abs. 2 1. SprengV), sonst Ordnungswidrigkeit mit Geldbuße bis 50.000 € (§ 41 SprengG, Höchstrahmen); viele Städte zusätzlich Verbotszonen; Trick: F2 auf der Packung",
+   "titel": "Kleingedruckt #12: Dein Böller zu früh? Kann dich 50.000 Euro kosten.",
+   "caption": "Kleingedruckt #12: Dein Böller zu früh? Kann dich 50.000 Euro kosten.\nSilvesterfeuerwerk (Kategorie F2) darfst du ohne Erlaubnis nur am 31.12. und 1.1. zünden – vorher ist es eine Ordnungswidrigkeit, Bußgeld bis zu 50.000 € (Höchstrahmen). Viele Städte haben zusätzlich Verbotszonen. Trick: Steht F2 auf der Packung, gilt das.\nQuellen: § 23 1. SprengV; § 41 SprengG; Senat Berlin\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n🏭 Fabrik-Crew: Welchen Fakt sollen wir als Nächstes prüfen?\n#faktenfabrik #kleingedruckt #silvester #feuerwerk",
+   "quellen_antwort": "Quelle: § 23 Abs. 2 1. SprengV (nur 31.12. und 1.1.) – https://www.gesetze-im-internet.de/sprengv_1/__23.html · § 41 SprengG (Geldbuße bis zu 50.000 €) – https://www.gesetze-im-internet.de/sprengg_1976/__41.html",
+   "laenge": 36.4,
+   "hook": "Dein Böller zu früh? Kann dich 50.000 Euro kosten.",
+   "hook_punkte": 95,
+   "originalitaet": "Geprüft: kein Böller/Silvester-Thema in themen_log; andere Videos/Artikel nennen 50.000 € meist zu Verbotszonen – eigener Dreh (Zeitpunkt + Kalender + F2-Trick), eigener Hook und Aufbau.",
+   "draft_id": "084d352a-5549-4317-bbd9-0bb7714b2d11",
+   "ig_upload_id": "c05f0f7e-e992-4402-97a3-4391c2557eaa",
+   "video": "2026-12-09/1130_IG.mp4",
+   "vorschau": "2026-12-09/1130_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-09",
+    "slot": "11:30",
+    "thema": "Kleingedruckt #12: Böller vor Silvester zünden – F2 nur am 31.12./1.1. erlaubt (§ 23 Abs. 2 1. SprengV), sonst Ordnungswidrigkeit mit Geldbuße bis 50.000 € (§ 41 SprengG, Höchstrahmen); viele Städte zusätzlich Verbotszonen; Trick: F2 auf der Packung",
+    "titel": "Kleingedruckt #12: Dein Böller zu früh? Kann dich 50.000 Euro kosten.",
+    "format": "standard",
+    "look": "flach",
+    "stil": "v3",
+    "saeule": "A",
+    "serie": "kleingedruckt",
+    "folge": 12,
+    "vorspann": false,
+    "hook_formel": "zahl",
+    "laenge": 36.4
+   },
+   "status": "bereit"
+  }
+ ]
+}
