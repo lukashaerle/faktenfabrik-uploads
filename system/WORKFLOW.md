@@ -112,9 +112,10 @@ Die Teilnummer als Wort schreiben (Jesco liest Ziffern manchmal falsch); Nummer 
 **Mythos oder Fakt? – Aufbau:**
 1. Hook-Formel: „[Behauptung]. Mythos oder Fakt?“
 2. Direkt danach eine kurze Frage an den Zuschauer („Was glaubst du?“) – FINN schaut in die Kamera, 1 s Bühne mit „MYTHOS?“ / „FAKT?“ (Kommentar-Köder).
-3. Auflösung spätestens bei 40 % der Länge als großer Stempel: **MYTHOS** (rot), **FAKT** (grün) oder **HALB WAHR** (gelb). Dafür `C.stamp(c, 'MYTHOS', x, y, 150, C.RED, lt, t0)` (bzw. `C.GREEN` / `C.YEL`).
-4. Dann: was wirklich stimmt (Zahl/Studie) und woher der Irrtum kommt. Nur belegte Aussagen; bei Körper-/Gesundheitsthemen keine Ratschläge, die über die Quelle hinausgehen.
-5. Bitte: kommentieren. Loop-Zeile: „Also: Mythos oder …“
+3. **AUFLÖSUNG ERST AM ENDE (Lukas, 08.12.2026, 18:19 – gilt ab sofort für jede Folge, geht älteren Regeln vor):** Die Frage „Mythos oder Fakt?“ kommt gleich am Anfang (Hook), das Urteil erst ganz am Schluss. Dazwischen Spannung aufbauen, ohne das Ergebnis zu verraten: was dafür spricht, was dagegen spricht, der Test/die Zahl, die es entscheidet, woher der Glaube kommt. Kein Satz und kein Bild davor darf das Urteil vorwegnehmen (auch nicht „nur halb“, „stimmt nicht ganz“, rote/grüne Farben, durchgestrichene Behauptung).
+4. Das Urteil als großer Stempel bei ca. 80–90 % der Länge, gesprochen „Die Antwort: Mythos.“ (bzw. Fakt / halb wahr) – **MYTHOS** (rot), **FAKT** (grün) oder **HALB WAHR** (gelb), Ton `whoosh` + `thud`. Direkt danach ein Satz mit dem, was wirklich stimmt (Zahl/Quelle). Nur belegte Aussagen; bei Körper-/Gesundheitsthemen keine Ratschläge, die über die Quelle hinausgehen.
+5. Kommentar-Bitte VOR der Auflösung („Crew, was tippt ihr – Mythos oder Fakt? Schreibt's in die Kommentare.“), danach Auflösung, „Mehr Fakten frisch aus der Fabrik.“, Loop-Zeile („Also: Mythos oder …“).
+6. **Titel, Startbild, Caption-Anfang und Hook verraten das Urteil nie** (kein „– MYTHOS“ im Titel, kein „stimmt nicht“). Das Urteil steht frühestens in der zweiten Caption-Zeile.
 
 **Mach den Test – Aufbau:**
 1. Hook-Formel: Herausforderung an „du“ („Nur wenige schaffen …“, „Ich beweise dir in 10 Sekunden …“). Keine erfundenen Quoten wie „nur 1 von 10“, wenn es dafür keine Quelle gibt.

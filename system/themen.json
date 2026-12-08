@@ -568,7 +568,8 @@
     "teilmoment": "Der Morgen-danach-Moment, den jeder kennt",
     "spannung": "Mythos oder Fakt? Die Uhr zeigt es",
     "hinweis": "Neu am 07.12. (visuell-stark + Bänger-Regeln). Nachtlauf: alle Zahlen vor dem Skript in der Primärquelle prüfen.",
-    "visuell": "3D: Glas-Sanduhr gefüllt mit bernsteinfarbener Flüssigkeit, rinnt Stunde für Stunde (Uhr-Zeiger 0:00→9:00), daneben dampfende Kaffeetasse (Dampf-Partikel) – Kaffee wird hineingegossen, Sanduhr läuft nicht schneller; Promille-Anzeige zählt 1,5 → 0,6. Keine Marken, keine Personen."
+    "visuell": "3D: Glas-Sanduhr gefüllt mit bernsteinfarbener Flüssigkeit, rinnt Stunde für Stunde (Uhr-Zeiger 0:00→9:00), daneben dampfende Kaffeetasse (Dampf-Partikel) – Kaffee wird hineingegossen, Sanduhr läuft nicht schneller; Promille-Anzeige zählt 1,5 → 0,6. Keine Marken, keine Personen.",
+    "aufloesung": "erst am Ende (Regel 08.12.): Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts"
    },
    "20:00": {
     "serie": "test",
@@ -637,7 +638,8 @@
     "teilmoment": "Jeder Autofahrer will sofort seine Reifen checken",
     "spannung": "Mythos oder Fakt? Das Symbol verrät es",
     "hinweis": "Neu am 07.12. (visuell-stark + Bänger-Regeln). Nachtlauf: alle Zahlen vor dem Skript in der Primärquelle prüfen.",
-    "visuell": "3D: Makro-Kamerafahrt über eine Reifenflanke (Gummi-Material mit Normal-Map, Profilblöcke mit Lamellen), Licht streift die Prägung: erst 'M+S', dann Bergpiktogramm mit Schneeflocke; Reifen dreht im Schnee, Profiltiefen-Messer zeigt 1,6 mm; Kalenderblatt 'Oktober' wird durchgestrichen."
+    "visuell": "3D: Makro-Kamerafahrt über eine Reifenflanke (Gummi-Material mit Normal-Map, Profilblöcke mit Lamellen), Licht streift die Prägung: erst 'M+S', dann Bergpiktogramm mit Schneeflocke; Reifen dreht im Schnee, Profiltiefen-Messer zeigt 1,6 mm; Kalenderblatt 'Oktober' wird durchgestrichen.",
+    "aufloesung": "erst am Ende (Regel 08.12.): Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts"
    },
    "20:00": {
     "serie": "test",
@@ -699,11 +701,12 @@
      "Wetten, über Nacht laden schadet deinem Akku nur halb?",
      "Handy über Nacht laden: Mythos oder Fakt?"
     ],
-    "hook": "Wetten, über Nacht laden schadet deinem Akku nur halb?",
+    "hook": "Handy über Nacht laden zerstört den Akku. Mythos oder Fakt?",
     "bitte": "kommentar: „Schreib, ob dein Handy nachts am Kabel hängt“",
     "loop": "Also: Mythos oder …",
     "teilmoment": "Jeder lädt nachts, jeder hat Meinung",
-    "spannung": "Handy am Kabel, Akku-Anzeige 100 %, Stempel HALB WAHR; Hitze-Symbol"
+    "spannung": "Handy am Kabel, Akku-Anzeige 100 %, Stempel HALB WAHR; Hitze-Symbol",
+    "aufloesung": "erst am Ende (Regel 08.12.): Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts"
    },
    "20:00": {
     "serie": "test",
@@ -759,7 +762,8 @@
      "thumb": "thumb.png",
      "texte": "texte.json"
     },
-    "hinweis": "Von der Zentrale am 30.11. fertig gebaut (Stil A, vorhandene Aufnahme, keine Credits). Lauf baut NICHT neu, sondern übernimmt das Video – siehe WORKFLOW „ZUERST PRÜFEN“."
+    "hinweis": "Von der Zentrale am 30.11. fertig gebaut (Stil A, vorhandene Aufnahme, keine Credits). Lauf baut NICHT neu, sondern übernimmt das Video – siehe WORKFLOW „ZUERST PRÜFEN“.",
+    "aufloesung": "erst am Ende (Regel 08.12.): Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts"
    },
    "20:00": {
     "serie": "test",
@@ -818,11 +822,12 @@
      "Am 21. Dezember geht die Sonne am frühesten unter. Mythos oder Fakt?",
      "Seit dem 12. Dezember wird es abends wieder länger hell."
     ],
-    "hook": "Wetten, der kürzeste Tag hat nicht den frühesten Abend? Mythos oder Fakt?",
+    "hook": "Der kürzeste Tag hat den frühesten Sonnenuntergang. Mythos oder Fakt?",
     "bitte": "kommentar: „Schreib, wann bei dir heute die Sonne untergeht“",
     "loop": "Also: Mythos oder …",
     "teilmoment": "„Es wird schon wieder heller!“ – Jeder schickt es in die Familiengruppe",
-    "spannung": "Sonne sinkt, Kalender 12.12. / 21.12. / 31.12.; Stempel MYTHOS; Uhr mit Zeitgleichung"
+    "spannung": "Sonne sinkt, Kalender 12.12. / 21.12. / 31.12.; Stempel MYTHOS; Uhr mit Zeitgleichung",
+    "aufloesung": "erst am Ende (Regel 08.12.): Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts"
    },
    "20:00": {
     "serie": "test",
