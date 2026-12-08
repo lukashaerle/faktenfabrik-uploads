@@ -825,5 +825,23 @@
     "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7716971532727094561",
     "youtube_url": "https://youtube.com/shorts/Cgmv5Vg4O4Q",
     "instagram_url": "https://www.instagram.com/reel/DgscCpAPdUj/"
+  },
+  {
+    "datum": "2026-12-08",
+    "slot": "20:00",
+    "thema": "Bremsweg-Test: Tempo 50 auf Schnee – wie weit rutschst du?",
+    "titel": "Mach den Test #9: Tempo 50 auf Schnee – wie weit rutschst du?",
+    "format": "standard",
+    "look": "flach",
+    "stil": "v3",
+    "saeule": "B",
+    "serie": "test",
+    "folge": 9,
+    "vorspann": false,
+    "hook_formel": "Rätsel 1–4",
+    "laenge": 35.2,
+    "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7717010812027555111",
+    "youtube_url": "https://youtube.com/shorts/Qwy2nyhebgs",
+    "instagram_url": "https://www.instagram.com/reel/DgstNBGNH7-/"
   }
 ]
