@@ -35,6 +35,45 @@
     "laenge": 33.5
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "17:30",
+   "serie": "mythos",
+   "folge": 10,
+   "thema": "Schneeflocke ist weiß? – einzelne Eiskristalle sind durchsichtig; Weiß entsteht durch Lichtstreuung (Neuschnee ~90 % Luft, reflektiert bis zu 90 %)",
+   "urteil": "MYTHOS",
+   "titel": "Mythos oder Fakt? #10: Schau: Eine Schneeflocke ist weiß. Mythos oder Fakt?",
+   "caption": "Mythos oder Fakt? #10: Schau: Eine Schneeflocke ist weiß. Mythos oder Fakt?\nWarum ist Schnee weiß, obwohl Eis durchsichtig ist?\nEinzeln ist jeder Eiskristall durchsichtig – wie Glas. Weiß wirkt Schnee erst durch das Licht: Neuschnee ist zu rund 90 Prozent Luft, das Licht prallt an unzähligen Kristallflächen kreuz und quer ab, alle Farben kommen gemischt zurück – und das sehen wir als Weiß. Neuschnee wirft bis zu 90 Prozent des Sonnenlichts zurück.\nQuellen: Spektrum der Wissenschaft; SLF Davos\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n🏭 Fabrik-Crew: Welchen Fakt sollen wir als Nächstes prüfen?\n#faktenfabrik #mythosoderfakt #schnee #wissen",
+   "quellen_antwort": "Quelle: Spektrum der Wissenschaft – https://www.spektrum.de/frage/warum-ist-schnee-weiss/1432102 · SLF Davos (90 % Luft) – https://slf.ch/en/snow/snow-as-a-material/optical-properties",
+   "laenge": 37.8,
+   "hook": "Schau: Eine Schneeflocke ist weiß. Mythos oder Fakt?",
+   "hook_punkte": 100,
+   "originalitaet": "geprüft: kein Schnee-Farbe-Thema in themen_log.json (Schneeflocke-6-Arme 2025/11 ist anderer Kernfakt); kein bekanntes Vorbild-Video gefunden – eigener Hook (Mythos-Formel), eigener Aufbau (Flocke wird durchsichtig → Licht → 90 % Luft → Streuung → Farben = Weiß)",
+   "draft_id": "7ed257d4-7772-4574-882a-772592e28f97",
+   "draft_revision": "02221aa1-fb7e3bca",
+   "ig_upload_id": "640d643c-99c2-4c2c-b8f0-66aa362dac57",
+   "yt_thumbnail_image_id": "53e7bad9-63e7-4353-a9f2-04ac270e7768",
+   "video": "2026-12-08/1730_IG.mp4",
+   "vorschau": "2026-12-08/1730_vorschau.png",
+   "look": "flach",
+   "hinweis": "Gebaut im STIL FLACH (WORKFLOW: Standard ab Nachtlauf 08.12., Lukas 07.12. 23:24). Länge 37,8 s (über Ziel 36 s, unter Grenze 42 s; eine Aufnahme, nicht neu aufgenommen).",
+   "themen_log": {
+    "datum": "2026-12-08",
+    "slot": "17:30",
+    "thema": "Mythos oder Fakt? #10: Ist eine Schneeflocke weiß? – MYTHOS. Einzelne Eiskristalle sind durchsichtig (Spektrum); weiß wirkt Schnee durch Lichtstreuung an vielen Kristallflächen, alle Farben gemischt (SLF); Neuschnee ~90 % Luft (SLF/Löwe), reflektiert bis zu 90 % des Sonnenlichts (Spektrum)",
+    "titel": "Mythos oder Fakt? #10: Schau: Eine Schneeflocke ist weiß. Mythos oder Fakt?",
+    "format": "standard",
+    "look": "flach",
+    "stil": "v3",
+    "saeule": "C",
+    "serie": "mythos",
+    "folge": 10,
+    "vorspann": false,
+    "hook_formel": "mythos",
+    "laenge": 37.8
+   },
+   "status": "bereit"
   }
  ]
 }
