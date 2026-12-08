@@ -2088,6 +2088,216 @@
      "nachmessung": true
     }
    ]
+  },
+  {
+   "datum": "2026-12-08",
+   "stand": "21:05 Berlin (Tagesreview Dienstag; Apify TikTok 15 Videos, Instagram 15 Reels, YouTube 10 Shorts + vidIQ user_channels; Gratisguthaben). Instagram-Follower nicht abrufbar. 20:00-Videos bei Messung erst ca. 2 h alt; erster Tag im Look flach/V3.",
+   "kanaele": {
+    "tiktok": {
+     "follower": 31,
+     "herzen_gesamt": 721,
+     "videos": 63,
+     "aufrufe_letzte15": 16175,
+     "likes_letzte15": 173,
+     "kommentare_letzte15": 7,
+     "shares_letzte15": 36,
+     "quelle": "Apify clockworks/tiktok-profile-scraper",
+     "hinweis": "inkl. Huss-Video vom 20.11. mit 12.700 Aufrufen"
+    },
+    "youtube": {
+     "abonnenten": 71,
+     "aufrufe_gesamt": 56475,
+     "videos": 60,
+     "aufrufe_letzte10_shorts": 9464,
+     "likes_letzte10_shorts": 112,
+     "kommentare_letzte10_shorts": 7,
+     "quelle": "vidIQ user_channels + Apify grow_media"
+    },
+    "instagram": {
+     "aufrufe_letzte15": 6312,
+     "likes_letzte15": 58,
+     "kommentare_letzte15": 0,
+     "hinweis": "Follower nicht abrufbar",
+     "quelle": "Apify apify/instagram-reel-scraper"
+    }
+   },
+   "videos": [
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "kleingedruckt",
+     "folge": 11,
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "laenge": 33.5,
+     "format": "standard",
+     "datum": "2026-12-08",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #11: Nur ein Guckloch frei? Das kostet dich zehn Euro",
+     "tiktok": {
+      "id": "7716878618642681121",
+      "aufrufe": 184,
+      "likes": 16,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dgry217BOXj",
+      "aufrufe": 484,
+      "likes": 11,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "PWi0MEeXkMk",
+      "aufrufe": 1038,
+      "likes": 15,
+      "kommentare": 0
+     }
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "mythos",
+     "folge": 10,
+     "saeule": "C",
+     "hook_formel": "mythos",
+     "laenge": 37.8,
+     "format": "standard",
+     "datum": "2026-12-08",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #10: Ist eine Schneeflocke weiß?",
+     "tiktok": {
+      "id": "7716971532727094561",
+      "aufrufe": 150,
+      "likes": 6,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgscCpAPdUj",
+      "aufrufe": 123,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "Cgmv5Vg4O4Q",
+      "aufrufe": 407,
+      "likes": 7,
+      "kommentare": 0
+     }
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "test",
+     "folge": 9,
+     "saeule": "B",
+     "hook_formel": "Rätsel 1–4",
+     "laenge": 35.2,
+     "format": "standard",
+     "datum": "2026-12-08",
+     "slot": "20:00",
+     "thema": "Mach den Test #9: Tempo 50 auf Schnee",
+     "tiktok": {
+      "id": "7717010812027555111",
+      "aufrufe": 66,
+      "likes": 0,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgstNBGNH7-",
+      "aufrufe": 142,
+      "likes": 2,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "Qwy2nyhebgs",
+      "aufrufe": 1,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "hinweis": "bei Messung nur ca. 2 h alt, nicht gewertet"
+    },
+    {
+     "datum": "2026-12-07",
+     "slot": "13:30",
+     "thema": "Kleingedruckt #10: Steuererklärung 2022",
+     "format": "standard",
+     "look": "stil_3d",
+     "tiktok": {
+      "aufrufe": 168,
+      "likes": 2,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgpbxlCgkqD",
+      "aufrufe": 115,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "o944NmRhX-M",
+      "aufrufe": 949,
+      "likes": 6,
+      "kommentare": 0
+     },
+     "nachmessung": true
+    },
+    {
+     "datum": "2026-12-07",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #9: Weißer Belag auf Schokolade",
+     "format": "standard",
+     "look": "stil_3d",
+     "tiktok": {
+      "aufrufe": 170,
+      "likes": 4,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dgp3QNhh9SY",
+      "aufrufe": 111,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "NQSknpmtKDA",
+      "aufrufe": 1031,
+      "likes": 9,
+      "kommentare": 0
+     },
+     "nachmessung": true
+    },
+    {
+     "datum": "2026-12-07",
+     "slot": "20:00",
+     "thema": "Mach den Test #8: Ebbinghaus-Plätzchen",
+     "format": "standard",
+     "look": "stil_3d",
+     "tiktok": {
+      "aufrufe": 179,
+      "likes": 8,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgqIVA-zypq",
+      "aufrufe": 395,
+      "likes": 2,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "WHYDNE-iYT8",
+      "aufrufe": 1612,
+      "likes": 37,
+      "kommentare": 2
+     },
+     "nachmessung": true
+    }
+   ]
   }
  ]
 }
