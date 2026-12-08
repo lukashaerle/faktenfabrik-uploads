@@ -74,6 +74,46 @@
     "laenge": 37.8
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "20:00",
+   "serie": "test",
+   "folge": 9,
+   "thema": "Bremsweg-Test: Tempo 50 auf Schnee – wie weit rutschst du? (1–4; Auflösung 3 = rund viermal so lang, über 50 m)",
+   "titel": "Mach den Test #9: Tempo 50 auf Schnee – wie weit rutschst du?",
+   "caption": "Mach den Test #9: Tempo 50 auf Schnee – wie weit rutschst du?\nWelche Zahl hast du getippt? 1, 2, 3 oder 4?\nAuf trockener Straße stehst du bei einer Vollbremsung aus Tempo 50 nach rund 14 Metern. Auf Schnee ist der Bremsweg rund viermal so lang – über 50 Meter. Auf Eis mehr als siebenmal so lang, rund 100 Meter. Deshalb bei Glätte mindestens doppelten Abstand halten. Richtwerte – abhängig von Reifen und Fahrzeug.\nQuellen: KÜS; ADAC\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n🏭 Fabrik-Crew: Welchen Fakt sollen wir als Nächstes prüfen?\n#faktenfabrik #machdentest #bremsweg #autofahren",
+   "quellen_antwort": "Quelle: KÜS über kfz-auskunft.de – https://www.kfz-auskunft.de/news/15974.html · ADAC – https://www.adac.de/bremsweg",
+   "laenge": 35.2,
+   "hook": "Tempo fünfzig auf Schnee – wie weit rutschst du?",
+   "hook_punkte": 80,
+   "originalitaet": "von der Zentrale gebaut und von Lukas freigegeben; kein Bremsweg-Thema in themen_log.json – eigener Aufbau (Rätsel 1–4 mit vier Spuren)",
+   "look": "flach",
+   "draft_id": "d93302a6-fe3e-49aa-9ff6-3ba886f36676",
+   "draft_revision": "7d3e71ab-c3c5cd23",
+   "tiktok_upload_id": "f8b55d6d-31d2-4fb6-8a1f-303ddce4bac0",
+   "yt_thumbnail_image_id": "ec593e49-7439-4311-b310-f5785af8840a",
+   "ig_upload_id": "3fbf4acc-2c38-4802-bf47-fbfbf4fd2c8d",
+   "video": "2026-12-08/2000_IG.mp4",
+   "vorschau": "2026-12-08/2000_vorschau.png",
+   "ok_lukas": "07.12.2026 23:24 im Haupt-Chat: „das video kann gerne gepostet werden“ – in der Sammel-Freigabe nur noch zur Info zeigen.",
+   "hinweis": "Fertiges Video der Zentrale (Branch fertig-2026-12-08-2000, STIL FLACH) – nicht neu gebaut, nicht neu aufgenommen. Fakten am 08.12. 01:20 gegen KÜS/kfz-auskunft geprüft (14 m, ×4 Schnee, ×7 Eis). Caption: #machdentest statt #winter ergänzt.",
+   "themen_log": {
+    "datum": "2026-12-08",
+    "slot": "20:00",
+    "thema": "Bremsweg-Test: Tempo 50 auf Schnee – wie weit rutschst du?",
+    "titel": "Mach den Test #9: Tempo 50 auf Schnee – wie weit rutschst du?",
+    "format": "standard",
+    "look": "flach",
+    "stil": "v3",
+    "saeule": "B",
+    "serie": "test",
+    "folge": 9,
+    "vorspann": false,
+    "hook_formel": "Rätsel 1–4",
+    "laenge": 35.2
+   },
+   "status": "bereit"
   }
  ]
 }
