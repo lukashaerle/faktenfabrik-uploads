@@ -32,6 +32,8 @@ Der Lauf beendet sich in diesem Fall sofort: **keine Stimme erzeugen, kein Video
 - **Fan-Rituale bleiben** (Crew-Ansprache, „Mehr Fakten frisch aus der Fabrik.“ – als Abspann die gezeichnete Fabrik aus dem Vorbild, Stempel-Sound `thud` nach `whoosh`).
 - **Caption-KI-Zeile:** „Dieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).“ themen_log/Freigabe: `"look": "flach"`.
 - **Themen:** Die VISUELL-STARK-REGEL gilt sinngemäß – „3D-Test“ heißt jetzt „Zeichen-Test“: Gibt es eine Handlung, die man als flache Animation zeigen kann? Feld `visuell` beschreibt die 2D-Idee.
+- **Effekte gezielt einsetzen (Lukas, 08.12.2026: „überall einfach das beste mitnehmen und einbauen“):** Pro Video mindestens ein „Wow-Moment“, der die Geschichte trägt – z. B. Schneegestöber, Funkenregen, Rauch/Dampf, Wirbel/Tornado, Splitter, Wasser, Glitzern, Zähler, der hochrast. Als 2D-Partikel im SVG (Muster: Gischt/Schneefall in `ep_flach_bremsweg/episode.js`); ein einzelner three.js-Effekt in einer eigenen Ebene ist erlaubt, wenn er flach eingefärbt ist und zum Stil passt (kein 3D-Look). Effekte nie als Deko ohne Bezug.
+- **Von anderen lernen:** Gute Ideen aus erfolgreichen Kanälen (Format, Schnitt, Effekte, Hooks) übernehmen und in unseren Stil übersetzen – nie Skript, Bilder oder Formulierungen kopieren.
 - Blender-Brücke ist auf Eis (nicht benutzen).
 
 ## LOOK v4 + FABRIK-WELT + FAN-RITUALE (Lukas, 07.12.2026, 18:36–18:45 – BILD-TEIL seit 07.12. 23:24 durch „STIL FLACH“ ersetzt; Fan-Rituale gelten weiter)
