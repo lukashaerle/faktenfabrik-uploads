@@ -752,7 +752,8 @@
     "bitte": "speichern: „Speicher das für die Rücksende-Zeit nach Weihnachten“",
     "loop": "Also, heb die Versandbestätigung auf und:",
     "teilmoment": "Alle bestellen jetzt Geschenke, Nutzen sofort",
-    "spannung": "Kalender Lieferung 23.12. → Frist 6.1., Paket-Rückläufer, Stempel „14 Tage ab Erhalt“"
+    "spannung": "Kalender Lieferung 23.12. → Frist 6.1., Paket-Rückläufer, Stempel „14 Tage ab Erhalt“",
+    "zentrale": true
    },
    "17:30": {
     "serie": "mythos",
