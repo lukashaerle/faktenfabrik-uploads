@@ -707,7 +707,8 @@
     "loop": "Also: Mythos oder …",
     "teilmoment": "Jeder lädt nachts, jeder hat Meinung",
     "spannung": "Handy am Kabel, Akku-Anzeige 100 %, Stempel HALB WAHR; Hitze-Symbol",
-    "aufloesung": "erst am Ende (Regel 08.12.): Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts"
+    "aufloesung": "erst am Ende (Regel 08.12.): Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts",
+    "zentrale": true
    },
    "20:00": {
     "serie": "test",
