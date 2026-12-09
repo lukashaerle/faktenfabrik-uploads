@@ -35,6 +35,42 @@
    },
    "status": "bereit",
    "vorproduktion": true
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "20:00",
+   "serie": "test",
+   "folge": 16,
+   "thema": "Mach den Test #16: Merk-Test – 9 Ziffern 3 Sekunden merken; Kurzzeitgedächtnis fasst ca. 7 ± 2 Einheiten (Miller, Psychological Review 1956), neuere Forschung eher ca. 4 Chunks (Cowan 2001); Trick: in Dreierblöcke gruppieren (Chunking) wie eine Telefonnummer",
+   "titel": "Mach den Test #16: Wetten, du merkst dir nur sieben Zahlen?",
+   "caption": "Mach den Test #16: Wetten, du merkst dir nur sieben Zahlen?\nWie viele der 9 Ziffern hattest du nach 3 Sekunden noch im Kopf?\nDie meisten schaffen um die 7, plus oder minus 2 – das beschrieb der Psychologe George A. Miller schon 1956. Neuere Forschung (Nelson Cowan, 2001) sieht eher rund 4 Päckchen. Trick: Ziffern in Dreierblöcke packen wie bei einer Telefonnummer.\nQuellen: G. A. Miller (Psychological Review, 1956); N. Cowan (Behavioral and Brain Sciences, 2001)\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n🏭 Fabrik-Crew: Welchen Fakt sollen wir als Nächstes prüfen?\n#faktenfabrik #machdentest #gedächtnis #psychologie",
+   "quellen_antwort": "Quelle: G. A. Miller, Psychological Review 1956 (7 ± 2) – https://doi.org/10.1037/h0043158 · N. Cowan, Behavioral and Brain Sciences 2001 (eher ca. 4 Chunks) – https://pubmed.ncbi.nlm.nih.gov/11515286/",
+   "laenge": 36.31,
+   "hook": "Wetten, du merkst dir nur sieben Zahlen?",
+   "hook_punkte": 100,
+   "originalitaet": "Geprüft: kein Gedächtnisspanne-/Ziffern-Test in themen_log (Test #7 am 03.12. war Wortlisten-Falscherinnerung, anderes Phänomen); Ziffern-Merktests sind verbreitet, kein bestimmtes Video übernommen – eigener Hook, Geschenk-Tresor-Aufbau mit Chunking-Trick.",
+   "draft_id": "09602b58-9598-4e73-8693-e950b5b7c218",
+   "ig_upload_id": "5952a1ed-712a-4752-b7a4-12a7ee8a9114",
+   "video": "2026-12-12/2000_IG.mp4",
+   "vorschau": "2026-12-12/2000_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-12",
+    "slot": "20:00",
+    "thema": "Mach den Test #16: Merk-Test – 9 Ziffern 3 Sekunden merken; Kurzzeitgedächtnis fasst ca. 7 ± 2 Einheiten (Miller, Psychological Review 1956), neuere Forschung eher ca. 4 Chunks (Cowan 2001); Trick: in Dreierblöcke gruppieren (Chunking) wie eine Telefonnummer",
+    "titel": "Mach den Test #16: Wetten, du merkst dir nur sieben Zahlen?",
+    "format": "standard",
+    "look": "flach",
+    "stil": "v3",
+    "saeule": "B",
+    "serie": "test",
+    "folge": 16,
+    "vorspann": false,
+    "hook_formel": "wette",
+    "laenge": 36.31
+   },
+   "vorproduktion": true,
+   "hinweis": "Vorproduktion vom 09.12. (Lukas in Manchester). Bild im STIL FLACH. Bänger-/Aktualitäts-Check entfällt bei Vorproduktion (zeitloser Mitmach-Test, Adventsrahmen). Upload-Branch upload-20261212-2000.",
+   "status": "bereit"
   }
  ]
 }
