@@ -71,6 +71,43 @@
    },
    "hinweis": "Vorproduktion vom 09.12. (Lukas in Manchester). Bild im STIL FLACH. Urteil bei ca. 68 % der Länge (Aufnahme-bedingt). Folgennummer 16 laut themen.json – zuletzt online war #11 (09.12.), am 10.12. ist #12 geplant: Nummerierung bitte prüfen.",
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "20:00",
+   "serie": "test",
+   "folge": 15,
+   "thema": "Plätzchen-Glas-Test: Wie viele Plätzchen sind im Glas? (Weisheit der Vielen, Galton 1907)",
+   "titel": "Mach den Test #15: Wetten, du verschätzt dich bei diesem Glas in 5 Sekunden?",
+   "caption": "Mach den Test #15: Wetten, du verschätzt dich bei diesem Glas in 5 Sekunden?\nWie viele Plätzchen waren für dich im Glas?\nAuflösung: genau 63. Einzeln liegen Schätzungen oft weit daneben – zusammen werden sie erstaunlich genau. 1907 schätzten auf einem Viehmarkt rund 800 Leute das Gewicht eines Ochsen: Der Durchschnitt lag bei 1.197 Pfund, der Ochse wog 1.198 Pfund (Francis Galton, Nature).\nQuellen: F. Galton, Nature 1907 („Vox Populi“, „The Ballot-Box“)\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n🏭 Fabrik-Crew: Welchen Fakt sollen wir als Nächstes prüfen?\n#faktenfabrik #machdentest #schätzen #weihnachten",
+   "quellen_antwort": "Quelle: F. Galton, „Vox Populi“, Nature 1907 – https://doi.org/10.1038/075450a0 (Mittelwert 1.197 Pfund im Folgebrief „The Ballot-Box“, Nature 1907). Im Glas sind genau 63 Plätzchen gezeichnet.",
+   "laenge": 42.1,
+   "hook": "Wetten, du verschätzt dich bei diesem Glas in fünf Sekunden?",
+   "hook_punkte": 95,
+   "originalitaet": "geprüft: Galton/Schätz-Thema nicht in themen_log; eigener Aufbau (63 gezeichnete Plätzchen, eigener Hook statt Plan-Hook, der das Ergebnis behauptete), Fakten aus Primärquelle Nature 1907",
+   "draft_id": "8d49613f-a08d-4821-a90e-aca15fdbd1a2",
+   "ig_upload_id": "e9173ab9-8036-4ee4-9c15-1aeb87fd6c7b",
+   "video": "2026-12-11/2000_IG.mp4",
+   "vorschau": "2026-12-11/2000_vorschau.png",
+   "vorproduktion": "09.12.2026 (Lukas in Manchester 11.–13.12.)",
+   "hinweis": "Länge 42,1 s wegen 5-s-Testpause (Grenze 42 s minimal überschritten)",
+   "themen_log": {
+    "datum": "2026-12-11",
+    "slot": "20:00",
+    "thema": "Plätzchen-Glas-Test: Wie viele Plätzchen sind im Glas? (Weisheit der Vielen, Galton 1907)",
+    "titel": "Mach den Test #15: Wetten, du verschätzt dich bei diesem Glas in 5 Sekunden?",
+    "format": "standard",
+    "look": "flach",
+    "stil": "v3",
+    "saeule": "B",
+    "serie": "test",
+    "folge": 15,
+    "vorspann": false,
+    "hook_formel": "wette",
+    "laenge": 42.1,
+    "quellen_antwort": "Quelle: F. Galton, „Vox Populi“, Nature 1907 – https://doi.org/10.1038/075450a0 (Mittelwert 1.197 Pfund im Folgebrief „The Ballot-Box“, Nature 1907). Im Glas sind genau 63 Plätzchen gezeichnet."
+   },
+   "status": "bereit"
   }
  ]
 }
