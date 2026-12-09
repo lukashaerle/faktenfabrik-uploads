@@ -728,7 +728,8 @@
     "bitte": "kommentar: „Schreib deine Schätzung – wie viele Plätzchen sind im Glas?“",
     "loop": "Also, schätz noch mal:",
     "teilmoment": "Zahl in den Kommentaren mit Freunden vergleichen",
-    "spannung": "Glas 5 s sichtbar, Countdown, Auflösung mit Zahl; Galton-Ochse als kurze Erklärung"
+    "spannung": "Glas 5 s sichtbar, Countdown, Auflösung mit Zahl; Galton-Ochse als kurze Erklärung",
+    "zentrale": true
    }
   },
   {
