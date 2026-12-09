@@ -71,6 +71,42 @@
     "quellen_antwort": "Quelle: J. K. F. Zöllner, Annalen der Physik und Chemie 1860 (Zöllner-Täuschung) – Überblick: https://www.britannica.com/topic/Zollner-illusion . Die vier Stangen im Video sind exakt parallel gezeichnet."
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "17:30",
+   "serie": "mythos",
+   "folge": 18,
+   "thema": "Mythos oder Fakt? #18: Der kürzeste Tag (21.12.) hat den frühesten Sonnenuntergang – MYTHOS. Frühester Sonnenuntergang schon um den 12.12., spätester Sonnenaufgang erst am 31.12.; Grund: Achsneigung + elliptische Bahn (Zeitgleichung) (TU Wien)",
+   "urteil": "MYTHOS",
+   "titel": "Mythos oder Fakt? #18: Der 21. Dezember hat deinen frühesten Abend. Mythos oder Fakt?",
+   "caption": "Mythos oder Fakt? #18: Der 21. Dezember hat deinen frühesten Abend. Mythos oder Fakt?\nKürzester Tag = frühester Sonnenuntergang?\nDer kürzeste Tag ist die Wintersonnenwende am 21. Dezember. Der früheste Sonnenuntergang kommt aber schon um den 12. Dezember, der späteste Sonnenaufgang erst an Silvester (TU Wien). Grund: Schiefe Erdachse (23,5°) und elliptische Umlaufbahn – die Sonne läuft nicht wie eine Uhr (Zeitgleichung). Urteil: Mythos. Heißt: Die Abende werden schon wieder länger.\nQuellen: TU Wien, heidelberg24\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n🏭 Fabrik-Crew: Welchen Fakt sollen wir als Nächstes prüfen?\n#faktenfabrik #mythosoderfakt #wintersonnenwende #wissen",
+   "quellen_antwort": "Quelle: TU Wien – kürzester Tag 21.12., frühester Sonnenuntergang schon am 12.12., spätester Sonnenaufgang erst am 31.12. (Zeitgleichung) – https://www.tuwien.at/alle-news/news/der-kuerzeste-tag-des-jahres",
+   "laenge": 39.82,
+   "hook": "Der 21. Dezember hat deinen frühesten Abend. Mythos oder Fakt?",
+   "hook_punkte": 95,
+   "originalitaet": "geprüft: kein Sonnenuntergangs-/Sonnenwende-Thema in themen_log; Fakt steht in vielen Wetter-/Uni-Artikeln, kein bestimmtes Video übernommen – eigener Hook (Datum + du), Uhr-gegen-Sonne-/Kurven-Aufbau, Auflösung erst am Ende",
+   "draft_id": "1800e550-7154-4463-aec5-f108aba74c37",
+   "ig_upload_id": "21f33824-b4f4-49dd-8db1-add73709464f",
+   "video": "2026-12-13/1730_IG.mp4",
+   "vorschau": "2026-12-13/1730_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-13",
+    "slot": "17:30",
+    "thema": "Mythos oder Fakt? #18: Der kürzeste Tag (21.12.) hat den frühesten Sonnenuntergang – MYTHOS. Frühester Sonnenuntergang schon um den 12.12., spätester Sonnenaufgang erst am 31.12.; Grund: Achsneigung + elliptische Bahn (Zeitgleichung) (TU Wien)",
+    "titel": "Mythos oder Fakt? #18: Der 21. Dezember hat deinen frühesten Abend. Mythos oder Fakt?",
+    "format": "standard",
+    "look": "flach",
+    "stil": "v3",
+    "saeule": "C",
+    "serie": "mythos",
+    "folge": 18,
+    "vorspann": false,
+    "hook_formel": "mythos",
+    "laenge": 39.82
+   },
+   "hinweis": "Vorproduktion vom 09.12. (Lukas in Manchester). Bild im STIL FLACH. Länge 39,8 s (über dem Ziel 34 s, unter der Grenze 42 s); Urteil bei ca. 70 % der Länge (Aufnahme-bedingt). Hook-Satz endet bei 3,5 s. Folgennummer 18 laut themen.json – bitte Nummerierung prüfen. Bänger-/Aktualitäts-Check: Anlass ist der früheste Sonnenuntergang um den 12.12. und die Sonnenwende am 21.12.; am Sendetag (13.12.) passt das noch („Abende werden schon wieder länger“).",
+   "status": "bereit"
   }
  ]
 }
