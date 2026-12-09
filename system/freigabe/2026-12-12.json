@@ -1,0 +1,40 @@
+{
+ "datum": "2026-12-12",
+ "videos": [
+  {
+   "kanal": "faktenfabrik",
+   "slot": "11:30",
+   "serie": "kleingedruckt",
+   "folge": 17,
+   "thema": "Kleingedruckt #17: Online bestellt – Widerruf 14 Tage ohne Begründung, Frist startet erst mit Lieferung (§ 355/356 BGB; Lieferung 23.12. → 6.1.); kommentarlos zurückschicken ist kein Widerruf (Verbraucherzentrale) – Widerruf per Mail erklären, Versandbeleg aufheben",
+   "titel": "Kleingedruckt #17: Nur zurücksenden reicht nicht – dein Widerruf hat 14 Tage.",
+   "caption": "Kleingedruckt #17: Nur zurücksenden reicht nicht – dein Widerruf hat 14 Tage.\nOnline bestellt (auch Weihnachtsgeschenke): 14 Tage Widerruf ohne Begründung – die Frist startet erst mit der Lieferung. Lieferung am 23.12. → Frist bis 6.1. Aber: Kommentarlos zurückschicken ist kein Widerruf – erklär ihn per Mail oder Formular und heb den Versandbeleg auf.\nQuellen: § 355/356 BGB; Verbraucherzentrale\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n🏭 Fabrik-Crew: Welchen Fakt sollen wir als Nächstes prüfen?\n#faktenfabrik #kleingedruckt #widerruf #onlineshopping",
+   "quellen_antwort": "Quelle: § 355 BGB (14 Tage, Erklärung nötig, keine Begründung) – https://www.gesetze-im-internet.de/bgb/__355.html · § 356 BGB (Fristbeginn mit Erhalt der Ware) – https://www.gesetze-im-internet.de/bgb/__356.html · Verbraucherzentrale („kommentarlos zurückschicken reicht nicht“) – https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/von-widerruf-bis-umtausch-wenn-sie-mit-der-ware-nicht-zufrieden-sind-5117",
+   "laenge": 33.3,
+   "hook": "Nur zurücksenden reicht nicht – dein Widerruf hat 14 Tage.",
+   "hook_punkte": 95,
+   "originalitaet": "Geprüft: Kleingedruckt #5 behandelte Umtausch im Laden (Online-Widerruf nur Nebensatz) – hier eigener Kern (Fristbeginn ab Lieferung + Falle „kommentarlos zurückschicken reicht nicht“); Ratgeber-Artikel zum Thema existieren, eigener Hook, eigene Kalender-Rechnung und eigener Aufbau.",
+   "draft_id": "4ed7d70b-36c8-4563-ae58-414112ffdc0f",
+   "ig_upload_id": "62cc77c3-d501-4c19-9a50-ef90c61a36e5",
+   "video": "2026-12-12/1130_IG.mp4",
+   "vorschau": "2026-12-12/1130_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-12",
+    "slot": "11:30",
+    "thema": "Kleingedruckt #17: Online bestellt – Widerruf 14 Tage ohne Begründung, Frist startet erst mit Lieferung (§ 355/356 BGB; Lieferung 23.12. → 6.1.); kommentarlos zurückschicken ist kein Widerruf (Verbraucherzentrale) – Widerruf per Mail erklären, Versandbeleg aufheben",
+    "titel": "Kleingedruckt #17: Nur zurücksenden reicht nicht – dein Widerruf hat 14 Tage.",
+    "format": "standard",
+    "look": "flach",
+    "stil": "v3",
+    "saeule": "A",
+    "serie": "kleingedruckt",
+    "folge": 17,
+    "vorspann": false,
+    "hook_formel": "falsch",
+    "laenge": 33.3
+   },
+   "status": "bereit",
+   "vorproduktion": true
+  }
+ ]
+}
