@@ -757,7 +757,7 @@
    },
    "17:30": {
     "serie": "mythos",
-    "folge": 10,
+    "folge": 17,
     "thema": "Goldfisch-Gedächtnis: 3 Sekunden? – Mythos oder Fakt?",
     "fertig": {
      "branch": "fertig-2026-12-05-1730",
@@ -767,7 +767,8 @@
      "texte": "texte.json"
     },
     "hinweis": "Von der Zentrale am 30.11. fertig gebaut (Stil A, vorhandene Aufnahme, keine Credits). Lauf baut NICHT neu, sondern übernimmt das Video – siehe WORKFLOW „ZUERST PRÜFEN“.",
-    "aufloesung": "erst am Ende (Regel 08.12.): Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts"
+    "aufloesung": "erst am Ende (Regel 08.12.): Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts",
+    "zentrale": true
    },
    "20:00": {
     "serie": "test",
