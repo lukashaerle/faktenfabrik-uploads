@@ -1,0 +1,40 @@
+{
+ "datum": "2026-12-13",
+ "videos": [
+  {
+   "kanal": "faktenfabrik",
+   "slot": "11:30",
+   "serie": "kleingedruckt",
+   "folge": 18,
+   "thema": "Kleingedruckt #18 (Das ändert sich 2027): Beitragsbemessungsgrenze Kranken-/Pflegeversicherung ab 1.1.2027 6.375 €/Monat (2026: 5.812,50 €) → bis zu 562,50 € mehr Gehalt beitragspflichtig; Rentenversicherung 8.850 € (2026: 8.450 €); unter der alten Grenze ändert sich nichts; Trick: Januar- neben Dezember-Abrechnung legen",
+   "titel": "Kleingedruckt #18: Ab Januar zahlst du auf mehr Gehalt Beiträge.",
+   "caption": "Kleingedruckt #18: Ab Januar zahlst du auf mehr Gehalt Beiträge.\nBeitragsbemessungsgrenze 2027: Ab 1.1.2027 zahlst du Kranken- und Pflegebeitrag auf bis zu 6.375 € Monatsgehalt (2026: 5.812,50 €). Rente: Grenze steigt auf 8.850 € (2026: 8.450 €). Verdienst du unter der alten Grenze, ändert sich nichts.\nQuellen: Bundesregierung (Rechengrößen 2027); Deutsche Rentenversicherung\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n🏭 Fabrik-Crew: Welchen Fakt sollen wir als Nächstes prüfen?\n#faktenfabrik #kleingedruckt #gehalt #geld",
+   "quellen_antwort": "Quelle: Bundesregierung „Beitragsbemessungsgrenzen 2027“ (Kabinett 12.10.2026, Bundesrat 20.11.2026): Kranken-/Pflegeversicherung 6.375 €/Monat (2026: 5.812,50 €), Rentenversicherung 8.850 € (2026: 8.450 €) – https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/beitragsbemessungsgrenzen-2027-2454638 · Deutsche Rentenversicherung – https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2026/260922-sv-rechengroessen-vo-2027",
+   "laenge": 39.85,
+   "hook": "Ab Januar zahlst du auf mehr Gehalt Beiträge.",
+   "hook_punkte": 100,
+   "originalitaet": "Geprüft: kein Thema zu Beitragsbemessungsgrenzen/Sozialversicherung in themen_log; Thema in Ratgeber-/Nachrichtenartikeln verbreitet, kein bestimmtes Video übernommen – eigener Hook, eigene Säulen-/Latten-Grafik, eigener Trick.",
+   "draft_id": "f6bd4e49-761a-42c6-aee9-988c03cf5661",
+   "ig_upload_id": "5bd8beb7-15e4-4c6a-9687-5cca348c7828",
+   "video": "2026-12-13/1130_IG.mp4",
+   "vorschau": "2026-12-13/1130_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-13",
+    "slot": "11:30",
+    "thema": "Kleingedruckt #18 (Das ändert sich 2027): Beitragsbemessungsgrenze Kranken-/Pflegeversicherung ab 1.1.2027 6.375 €/Monat (2026: 5.812,50 €) → bis zu 562,50 € mehr Gehalt beitragspflichtig; Rentenversicherung 8.850 € (2026: 8.450 €); unter der alten Grenze ändert sich nichts; Trick: Januar- neben Dezember-Abrechnung legen",
+    "titel": "Kleingedruckt #18: Ab Januar zahlst du auf mehr Gehalt Beiträge.",
+    "format": "standard",
+    "look": "flach",
+    "stil": "v3",
+    "saeule": "A",
+    "serie": "kleingedruckt",
+    "folge": 18,
+    "vorspann": false,
+    "hook_formel": "frist",
+    "laenge": 39.85
+   },
+   "vorproduktion": true,
+   "status": "bereit"
+  }
+ ]
+}
