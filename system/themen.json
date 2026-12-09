@@ -854,7 +854,8 @@
     "bitte": "kommentar: „Schreib, ob du sie schief gesehen hast“",
     "loop": "Also, noch mal prüfen:",
     "teilmoment": "Auflösung mit Lineal ist verblüffend",
-    "spannung": "Zwei Zuckerstangen, Streifen schräg, Timer 3 s, Linie legt sich darüber – parallel"
+    "spannung": "Zwei Zuckerstangen, Streifen schräg, Timer 3 s, Linie legt sich darüber – parallel",
+    "zentrale": true
    }
   },
   {
