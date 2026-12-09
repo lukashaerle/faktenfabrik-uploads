@@ -787,7 +787,8 @@
     "bitte": "kommentar: „Schreib, wie viele Zahlen du dir gemerkt hast“",
     "loop": "Also, noch mal merken:",
     "teilmoment": "Zahl gegen Freunde vergleichen",
-    "spannung": "Zahlenreihe wächst von 5 bis 9, Countdown, Wegblenden, Auflösung; Chunk-Trick"
+    "spannung": "Zahlenreihe wächst von 5 bis 9, Countdown, Wegblenden, Auflösung; Chunk-Trick",
+    "zentrale": true
    }
   },
   {
