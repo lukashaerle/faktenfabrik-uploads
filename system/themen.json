@@ -834,7 +834,8 @@
     "loop": "Also: Mythos oder …",
     "teilmoment": "„Es wird schon wieder heller!“ – Jeder schickt es in die Familiengruppe",
     "spannung": "Sonne sinkt, Kalender 12.12. / 21.12. / 31.12.; Stempel MYTHOS; Uhr mit Zeitgleichung",
-    "aufloesung": "erst am Ende (Regel 08.12.): Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts"
+    "aufloesung": "erst am Ende (Regel 08.12.): Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts",
+    "zentrale": true
    },
    "20:00": {
     "serie": "test",
