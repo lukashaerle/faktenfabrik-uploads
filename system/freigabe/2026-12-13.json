@@ -35,6 +35,42 @@
    },
    "vorproduktion": true,
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "20:00",
+   "serie": "test",
+   "folge": 17,
+   "thema": "Zuckerstangen-Test: Sind diese 4 Zuckerstangen parallel? (Zöllner-Täuschung, Zöllner 1860)",
+   "titel": "Mach den Test #17: Wetten, diese 4 Zuckerstangen sind für dich schief?",
+   "caption": "Mach den Test #17: Wetten, diese 4 Zuckerstangen sind für dich schief?\nLaufen die vier Zuckerstangen für dich auseinander?\nAuflösung: Alle vier sind exakt parallel. Die schrägen Querstreifen täuschen dein Gehirn – das ist die Zöllner-Täuschung, beschrieben 1860 vom Astrophysiker Friedrich Zöllner.\nQuellen: J. K. F. Zöllner, Annalen der Physik und Chemie (1860); Encyclopaedia Britannica „Zöllner illusion“\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n🏭 Fabrik-Crew: Welchen Fakt sollen wir als Nächstes prüfen?\n#faktenfabrik #machdentest #optischetäuschung #weihnachten",
+   "quellen_antwort": "Quelle: J. K. F. Zöllner, Annalen der Physik und Chemie 1860 (Zöllner-Täuschung) – Überblick: https://www.britannica.com/topic/Zollner-illusion . Die vier Stangen im Video sind exakt parallel gezeichnet.",
+   "laenge": 37.54,
+   "hook": "Wetten, diese vier Zuckerstangen sind für dich schief?",
+   "hook_punkte": 100,
+   "originalitaet": "geprüft: keine Zöllner-/Parallel-Linien-Folge in themen_log (frühere Täuschungen: Ebbinghaus 07.12., Helligkeit 09.12.); eigener Aufbau mit 4 exakt parallel gezeichneten Zuckerstangen, Lineal-Auflösung, kein fremdes Video übernommen",
+   "draft_id": "fc0bb1e7-c71a-4b16-9088-39ab750362a8",
+   "ig_upload_id": "a9ef100f-b6e5-44cf-bd5e-265cc9a41131",
+   "video": "2026-12-13/2000_IG.mp4",
+   "vorschau": "2026-12-13/2000_vorschau.png",
+   "vorproduktion": "09.12.2026 (Lukas in Manchester 11.–13.12.)",
+   "themen_log": {
+    "datum": "2026-12-13",
+    "slot": "20:00",
+    "thema": "Zuckerstangen-Test: Sind diese 4 Zuckerstangen parallel? (Zöllner-Täuschung, Zöllner 1860)",
+    "titel": "Mach den Test #17: Wetten, diese 4 Zuckerstangen sind für dich schief?",
+    "format": "standard",
+    "look": "flach",
+    "stil": "v3",
+    "saeule": "B",
+    "serie": "test",
+    "folge": 17,
+    "vorspann": false,
+    "hook_formel": "wette",
+    "laenge": 37.54,
+    "quellen_antwort": "Quelle: J. K. F. Zöllner, Annalen der Physik und Chemie 1860 (Zöllner-Täuschung) – Überblick: https://www.britannica.com/topic/Zollner-illusion . Die vier Stangen im Video sind exakt parallel gezeichnet."
+   },
+   "status": "bereit"
   }
  ]
 }
