@@ -879,5 +879,23 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7717342448757902631",
   "youtube_url": "https://youtube.com/shorts/Ysxrr2-7CIk",
   "instagram_url": "https://www.instagram.com/reel/DgvA13qPVFX/"
+ },
+ {
+  "datum": "2026-12-09",
+  "slot": "20:00",
+  "thema": "Mach den Test #10: Christbaumkugel-Test – zwei Kugeln im selben Grau, die untere im Schatten eines Zweigs wirkt heller; das Gehirn rechnet den Schatten heraus (Schatten-Täuschung nach E. H. Adelson, MIT, Schachbrett 1995)",
+  "titel": "Mach den Test #10: Wetten, du siehst diese 2 Kugeln verschieden hell?",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "B",
+  "serie": "test",
+  "folge": 10,
+  "vorspann": false,
+  "hook_formel": "wette",
+  "laenge": 39.3,
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7717381727898832161",
+  "youtube_url": "https://youtube.com/shorts/jzYOPAOOq4s",
+  "instagram_url": "https://www.instagram.com/reel/DgvSD2ORp5m/"
  }
 ]
