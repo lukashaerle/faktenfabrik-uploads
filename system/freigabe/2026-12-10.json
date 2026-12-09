@@ -1,0 +1,44 @@
+{
+ "datum": "2026-12-10",
+ "videos": [
+  {
+   "kanal": "faktenfabrik",
+   "slot": "11:30",
+   "serie": "kleingedruckt",
+   "folge": 13,
+   "thema": "Kleingedruckt #13: Gehweg nicht geräumt – Hamburg Bußgeld bis 50.000 € (§ 72 Abs. 2 HWG, Höchstrahmen); werktags meist ab 7 Uhr frei (test.de), Räumen erst um 7 beginnen reicht nicht; bei Stürzen haften meist Eigentümer (Schadensersatz); Mieter nur, wenn im Mietvertrag geregelt – Aushang im Hausflur genügt nicht",
+   "titel": "Kleingedruckt #13: Dein Gehweg nicht geräumt? Kann dich 50.000 Euro kosten.",
+   "caption": "Kleingedruckt #13: Dein Gehweg nicht geräumt? Kann dich 50.000 Euro kosten.\nWer muss bei Schnee räumen – Mieter oder Vermieter? In Hamburg reicht der Bußgeldrahmen bis 50.000 € (Höchstrahmen). Werktags muss der Gehweg meist um 7 Uhr schon frei sein. Mieter nur, wenn es im Mietvertrag steht – ein Zettel im Hausflur reicht nicht.\nQuellen: § 72 Hamburgisches Wegegesetz; Stiftung Warentest (Winterdienst)\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n🏭 Fabrik-Crew: Welchen Fakt sollen wir als Nächstes prüfen?\n#faktenfabrik #kleingedruckt #winterdienst #schnee",
+   "quellen_antwort": "Quelle: § 72 Abs. 2 Hamburgisches Wegegesetz (Geldbuße bis zu 50.000 €) – https://dokumente.hamburg.de/resource/blob/159732/abee3a02e166a0faf5afe09688f5d137/d-auszug-hwg-data.pdf · Stiftung Warentest, Winterdienst (7 Uhr, Mieter nur per Mietvertrag) – https://www.test.de/Winterdienst-Wann-Mieter-und-Eigentuemer-schippen-muessen-4780083-0/",
+   "laenge": 37.0,
+   "hook": "Dein Gehweg nicht geräumt? Kann dich 50.000 Euro kosten.",
+   "hook_punkte": 85,
+   "originalitaet": "geprüft: Räumpflicht nicht in themen_log; Presse nennt die 50.000 € (z. B. echo24), kein bestimmtes Creator-Video gefunden – eigener Hook, eigener Aufbau (Uhr 7:00, Mieter/Vermieter, Aushang-Trick)",
+   "draft_id": "80d7cc69-1b20-485f-acaf-f9ae3c4028a5",
+   "draft_revision": "36c548c5-80eca66e",
+   "ig_upload_id": "015292c7-1a9e-46ae-a226-23119e7bd3da",
+   "tiktok_youtube_upload_id": "9380fe0a-aa77-44a1-ad53-1e80803cdf5e",
+   "youtube_thumbnail_image_id": "a418da2b-3912-4a2d-8e22-d173ad244efe",
+   "video": "2026-12-10/1130_IG.mp4",
+   "vorschau": "2026-12-10/1130_vorschau.png",
+   "look": "flach",
+   "hinweis": "Gebaut im STIL FLACH (WORKFLOW.md: geht seit 08.12. allen Bild-Regeln vor), KI-Zeile daher 'Grafik per Code'. Hook-Tipp der Tagesreview (Zahl + Strafe) umgesetzt; Hamburg-Höchstbetrag in § 72 Abs. 2 HWG gegengelesen. Hook endete in der Aufnahme bei 4,01 s – zwei Sprechpausen im Hook um 0,16 s gekürzt (keine Silbe), jetzt 3,75 s.",
+   "themen_log": {
+    "datum": "2026-12-10",
+    "slot": "11:30",
+    "thema": "Kleingedruckt #13: Gehweg nicht geräumt – Hamburg Bußgeld bis 50.000 € (§ 72 Abs. 2 HWG, Höchstrahmen); werktags meist ab 7 Uhr frei (test.de), Räumen erst um 7 beginnen reicht nicht; bei Stürzen haften meist Eigentümer (Schadensersatz); Mieter nur, wenn im Mietvertrag geregelt – Aushang im Hausflur genügt nicht",
+    "titel": "Kleingedruckt #13: Dein Gehweg nicht geräumt? Kann dich 50.000 Euro kosten.",
+    "format": "standard",
+    "look": "flach",
+    "stil": "v3",
+    "saeule": "A",
+    "serie": "kleingedruckt",
+    "folge": 13,
+    "vorspann": false,
+    "hook_formel": "zahl",
+    "laenge": 37.0
+   },
+   "status": "bereit"
+  }
+ ]
+}
