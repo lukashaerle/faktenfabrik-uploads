@@ -1,6 +1,6 @@
 {
- "woche": "2026-11-30 bis 2026-12-13",
- "hinweis": "Erstellt am 29.11.2026 vom Wochenauftrag (Sicherheitsnetz hatte keine Tage dieser Woche belegt). Drei Reihen laut WORKFLOW.md „SERIEN“: 11:30 Kleingedruckt (Säule A), 17:30 Mythos oder Fakt? (Säule C), 20:00 Mach den Test (Säule B). Dezember-Reihe „Das ändert sich 2027“: Porto (1.12.), Mindestlohn (2.12.), Tankrabatt + Bargeld (3.12.), Handwerkerbonus (4.12.), Handy-Akku (5.12.), Frist Steuererklärung 2022 (6.12.). Hooks per hookcheck.py (Gewinner ≥ 70), ohne gesprochenen Vorspann (Lukas 28.11.). Angaben mit „vor Skript prüfen“ im Lauf gegenchecken. Originalitäts-Check gegen themen_log.json und themen.json gemacht; Coca-Cola-Weihnachtsmann ist bei anderen Creatorn verbreitet → eigener Zahlen-Blickwinkel (1902). Keine Reserve-Themen verwendet (Dune-Kängururatte/Geminiden passen in die Woche danach). 02.12.2026: 7 Tage vom Sicherheitsnetz ergänzt (07.–13.12.; Vorrat war 4 Tage bis 06.12.). Reserve: Dune-Kängururatte (07.12.) und Geminiden (12.12., als Mythos „Sternschnuppe = fallender Stern“) verwendet. Quellen mit „vor Skript prüfen“ im Lauf gegenchecken.",
+ "woche": "2026-11-30 bis 2026-12-20",
+ "hinweis": "Erstellt am 29.11.2026 vom Wochenauftrag (Sicherheitsnetz hatte keine Tage dieser Woche belegt). Drei Reihen laut WORKFLOW.md „SERIEN“: 11:30 Kleingedruckt (Säule A), 17:30 Mythos oder Fakt? (Säule C), 20:00 Mach den Test (Säule B). Dezember-Reihe „Das ändert sich 2027“: Porto (1.12.), Mindestlohn (2.12.), Tankrabatt + Bargeld (3.12.), Handwerkerbonus (4.12.), Handy-Akku (5.12.), Frist Steuererklärung 2022 (6.12.). Hooks per hookcheck.py (Gewinner ≥ 70), ohne gesprochenen Vorspann (Lukas 28.11.). Angaben mit „vor Skript prüfen“ im Lauf gegenchecken. Originalitäts-Check gegen themen_log.json und themen.json gemacht; Coca-Cola-Weihnachtsmann ist bei anderen Creatorn verbreitet → eigener Zahlen-Blickwinkel (1902). Keine Reserve-Themen verwendet (Dune-Kängururatte/Geminiden passen in die Woche danach). 02.12.2026: 7 Tage vom Sicherheitsnetz ergänzt (07.–13.12.; Vorrat war 4 Tage bis 06.12.). Reserve: Dune-Kängururatte (07.12.) und Geminiden (12.12., als Mythos „Sternschnuppe = fallender Stern“) verwendet. Quellen mit „vor Skript prüfen“ im Lauf gegenchecken. 09.12.2026: 7 Tage vom Sicherheitsnetz ergänzt (14.–20.12.; Vorrat war 4 Tage bis 13.12.). Reserve verwendet: Sternschnuppen/Geminiden, Alkohol beim Kochen, Zu kalt zum Schneien, Lichterketten-Test, Paket im Laden, Altersvorsorgedepot, Handy-Akku, Gas-Preiserhöhung (als Strom/Gas-Preisbrief).",
  "tage": [
   {
    "datum": "2026-11-30",
@@ -848,6 +848,503 @@
     "loop": "Also, noch mal prüfen:",
     "teilmoment": "Auflösung mit Lineal ist verblüffend",
     "spannung": "Zwei Zuckerstangen, Streifen schräg, Timer 3 s, Linie legt sich darüber – parallel"
+   }
+  },
+  {
+   "datum": "2026-12-14",
+   "11:30": {
+    "serie": "kleingedruckt",
+    "folge": 19,
+    "saeule": "A",
+    "thema": "Weihnachtspaket: Bis 21. Dezember aufgeben – und nur bis 500 € abgesichert",
+    "anlass": "Weihnachtsversand: letzter regulärer Aufgabetag DHL Paket/Päckchen Inland 21.12.2026 (dhz 26.11.2026)",
+    "titelidee": "Kleingedruckt #19: Bis wann dein Weihnachtspaket raus muss – und was es wert ist",
+    "kernfakt": "DHL Paket/Päckchen Inland: regulär aufgeben bis 21.12., Express bis 22.12. Hermes-Päckchen im Paketshop bis 19.12. 12 Uhr (Haustür-Abholung bis 18.12.); DPD und GLS bis 21.12. 12 Uhr im Paketshop. DHL-Pakete sind bis 500 € Warenwert abgesichert, darüber entfällt die Haftung; Päckchen und Standardbriefe sind nicht versichert; Transportversicherung gegen Aufpreis bis 2.500 bzw. 25.000 €. Trick: Warenwert über 500 € → Zusatzversicherung buchen oder Wert prüfen. Keine Anbieter bewerten, nur Fristen nennen.",
+    "quellen": "Deutsche Handwerks Zeitung „Fristen Weihnachten 2026“ 26.11.2026 https://www.deutsche-handwerks-zeitung.de/fristen-weihnachten-2026-post-147044/ ; Frist-Angaben vor Skript bei DHL/Hermes/DPD/GLS gegenprüfen",
+    "hooks": [
+     "Dein Paket ist nur bis 500 Euro abgesichert.",
+     "Dein Weihnachtspaket muss bis 21. Dezember raus.",
+     "Gib dein Geschenk bis 21. Dezember auf – sonst wird’s knapp."
+    ],
+    "hook": "Dein Paket ist nur bis 500 Euro abgesichert.",
+    "bitte": "teilen: „Schick das jemandem, der noch Geschenke verschickt“",
+    "loop": "Also, gib dein Paket rechtzeitig auf und:",
+    "teilmoment": "Jeder verschickt vor Weihnachten etwas – Frist + Summe sind sofort nützlich",
+    "spannung": "Kalender-Countdown 21, Paket auf dem Band, Stempel „500 €“ als Grenzbalken",
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
+    "visuell": "3D: Karton auf Förderband, Kalenderblatt 21. Dezember wird abgerissen, Packband-Makro, Waage, Hologramm-Siegel „500 €“ als Grenze; Schneeflocken-Partikel; Kamerafahrt entlang einer Paketreihe. Muster: Gegenstand den jeder hat + konkrete Summe."
+   },
+   "17:30": {
+    "serie": "mythos",
+    "folge": 19,
+    "saeule": "C",
+    "thema": "Sternschnuppen sind fallende Sterne – Mythos oder Fakt?",
+    "anlass": "Geminiden-Maximum am 14.12.2026 (aktiv 4.–20.12.), Mond nur ca. ein Viertel und gegen 22 Uhr untergegangen",
+    "titelidee": "Mythos oder Fakt? #19: Ist eine Sternschnuppe ein fallender Stern?",
+    "kernfakt": "MYTHOS. Sternschnuppen sind kleine Teilchen aus Gestein und Metall, die mit rund 35 km/s in die Atmosphäre eintreten und verglühen – kein Stern fällt. Geminiden: Ursprung ist der Asteroid 3200 Phaethon (Umlauf ca. 1,4 Jahre), aktiv 4.–20.12., Maximum 14.12., theoretisch bis 150 pro Stunde, unter dunklem Landhimmel etwa 60–100 pro Stunde (Sterngucker-Schätzung). Beste Zeit laut Quelle: Morgen des 14.12. und Nacht 14./15.12.; Mond stört kaum. Verglüh-Höhe nicht in der Quelle → weglassen oder bei NASA/ESA prüfen.",
+    "quellen": "Sonntagsblatt „Sternschnuppen im Dezember: Wann die Geminiden 2026 kommen“ 5.12.2026 https://www.sonntagsblatt.de/artikel/gesellschaft/sternschnuppen-im-dezember-wann-die-geminiden-2026-kommen",
+    "hooks": [
+     "Heute Nacht fallen Sterne vom Himmel. Mythos oder Fakt?",
+     "Bis zu 150 Sternschnuppen pro Stunde: Fallen da Sterne? Mythos oder Fakt?",
+     "Sternschnuppen sind fallende Sterne. Mythos oder Fakt?"
+    ],
+    "hook": "Heute Nacht fallen Sterne vom Himmel. Mythos oder Fakt?",
+    "bitte": "kommentar: „Schreib, wie viele du heute Nacht siehst“",
+    "loop": "Also: Mythos oder",
+    "teilmoment": "Heute Nacht rausgehen und zählen – perfekter Kommentar-Köder",
+    "spannung": "Staubkorn glüht auf, Sandkorn vs. Stern im Größenvergleich, Zähler 60–100 pro Stunde",
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
+    "visuell": "3D: Makro eines Staubkorns, das in der Atmosphäre aufglüht, Funkenspur im Zeitraffer-Nachthimmel, Größenvergleich Sandkorn gegen Sonne; Sternenfeld im Gegenlicht.",
+    "aufloesung": "erst am Ende (Regel 08.12.): Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts"
+   },
+   "20:00": {
+    "serie": "test",
+    "folge": 18,
+    "saeule": "B",
+    "thema": "Lichterketten-Test: Welche Lichterkette ist länger? (Müller-Lyer-Täuschung)",
+    "anlass": "Adventszeit – Lichterketten werden aufgehängt",
+    "titelidee": "Mach den Test #18: Wetten, du hältst die falsche Lichterkette für länger?",
+    "kernfakt": "Zwei gleich lange Lichterketten, die eine mit spitzen Winkeln (Pfeilspitzen) an den Enden, die andere mit stumpfen: Die mit stumpfen Winkeln wirkt länger (Spektrum Lexikon der Neurowissenschaft; Erklärung: stumpfe Winkel wirken wie die Ecke eines entfernten Raums, also weiter weg und „größer“). Auflösung: Lineal/Markierungen – beide exakt gleich lang. Die Täuschung wurde von Franz Carl Müller-Lyer 1889 beschrieben (Jahr vor Skript prüfen). Ob sie trotz Wissen bleibt: vor Skript prüfen oder weglassen.",
+    "quellen": "Spektrum Lexikon der Neurowissenschaft „Müller-Lyer-Täuschung“ https://www.spektrum.de/lexikon/neurowissenschaft/mueller-lyer-taeuschung/7991 ; Müller-Lyer, F. C. (1889) – vor Skript prüfen",
+    "hooks": [
+     "Wetten, diese zwei Lichterketten sind gleich lang?",
+     "Eine Lichterkette ist länger. Wetten, du irrst dich?",
+     "Welche Lichterkette ist länger? Du liegst falsch."
+    ],
+    "hook": "Wetten, diese zwei Lichterketten sind gleich lang?",
+    "bitte": "kommentar: „Schreib, welche Kette du länger gesehen hast – oben oder unten“",
+    "loop": "Also, noch mal hinschauen:",
+    "teilmoment": "Auflösung mit Lineal wirkt verblüffend",
+    "spannung": "Zwei Lichterketten übereinander, Timer 5 s, Lineal legt sich darüber",
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
+    "visuell": "3D: zwei glühende Lichterketten mit Bokeh vor dunklem Hintergrund, Lineal fährt über beide, Kamera zieht zurück; Rätsel-Karten 1–2.",
+    "rätsel": "oben länger / unten länger / gleich lang"
+   }
+  },
+  {
+   "datum": "2026-12-15",
+   "11:30": {
+    "serie": "kleingedruckt",
+    "folge": 20,
+    "saeule": "A",
+    "thema": "Das ändert sich 2027: Paket in der Filiale kostet ab Januar 60 Cent mehr als online",
+    "anlass": "Reihe „Das ändert sich 2027“; DHL-Pressemitteilung 13.11.2026 zu Paketpreisen ab 1.1.2027",
+    "titelidee": "Kleingedruckt #20: Dasselbe Paket – ab Januar im Laden 60 Cent teurer",
+    "kernfakt": "Ab 1.1.2027 (geplant, Bundesnetzagentur muss noch genehmigen – „vorläufige Entscheidung“): DHL Paket 2 kg online 6,19 € (bleibt), Filiale 6,79 € (= 60 ct mehr), Direktadressierung an Packstation 5,99 €. Paket 5 kg online 7,69 €. Päckchen: Sendungsverfolgung und Haftung bis 20 € automatisch dabei, Päckchen S online ab 4,49 €. Trick: online frankieren oder Packstation spart. Keine Wertung des Anbieters.",
+    "quellen": "DHL Group Pressemitteilung 13.11.2026 https://group.dhl.com/de/presse/pressemitteilungen/2026/deutsche-post-ag-passt-paketpreise-fuer-privatkunden-zum-1-januar-2027-moderat-an.html",
+    "hooks": [
+     "Dein Paket kostet ab Januar im Laden 60 Cent mehr.",
+     "Online 6,19 Euro, Filiale 6,79 Euro: Das ändert sich im Januar.",
+     "Spar ab Januar 60 Cent pro Paket – mach das online."
+    ],
+    "hook": "Dein Paket kostet ab Januar im Laden 60 Cent mehr.",
+    "bitte": "speichern: „Speicher das für deinen nächsten Paketversand“",
+    "loop": "Also, frankier online und:",
+    "teilmoment": "Preisunterschied online/Filiale ist eine Rechnung, die jeder nachrechnet",
+    "spannung": "Zwei Preisschilder 6,19 vs 6,79, Differenz-Stempel, Packstation 5,99",
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
+    "visuell": "3D: zwei identische Pakete nebeneinander, Preisschild-Zähler springt 6,19 → 6,79, Laser-Etikettendrucker im Makro, Packstation-Fächer öffnet sich; Kalender 1.1. Muster: Gegenstand + konkrete Summe."
+   },
+   "17:30": {
+    "serie": "mythos",
+    "folge": 20,
+    "saeule": "C",
+    "thema": "Über den Kopf verlierst du 40 Prozent Wärme – Mythos oder Fakt?",
+    "anlass": "Mützen- und Kälte-Saison im Dezember (Wetterlage vor Skript mit DWD prüfen)",
+    "titelidee": "Mythos oder Fakt? #20: Verlierst du die meiste Wärme über den Kopf?",
+    "kernfakt": "MYTHOS. Der Kopf macht rund 7 % der Körperoberfläche aus; der Wärmeverlust verläuft etwa proportional zur freiliegenden Hautfläche. Laut BMJ-Bericht 2008 verliert man über den Kopf höchstens 7–10 % der Körperwärme. Herkunft des Mythos: US-Militärexperimente der 1950er-Jahre – Körper eingepackt, Köpfe frei, deshalb ging dort über den Kopf mehr Wärme verloren. Keine Gesundheitsratschläge.",
+    "quellen": "LiveScience „Do We Really Lose Half our Body Heat From our Heads?“ https://www.livescience.com/34411-body-heat-loss-head.html ; BMJ 2008 (Vreeman & Carroll, Weihnachtsausgabe) – vor Skript im Original prüfen",
+    "hooks": [
+     "Ohne Mütze verlierst du 40 Prozent Wärme. Mythos oder Fakt?",
+     "Deine Mütze rettet 40 Prozent Wärme. Mythos oder Fakt?",
+     "40 Prozent Wärme verlierst du über den Kopf. Mythos oder Fakt?"
+    ],
+    "hook": "Ohne Mütze verlierst du 40 Prozent Wärme. Mythos oder Fakt?",
+    "bitte": "kommentar: „Mütze oder keine – schreib’s in die Kommentare“",
+    "loop": "Also: Mythos oder",
+    "teilmoment": "Jeder hat von Mama „Setz die Mütze auf“ gehört",
+    "spannung": "Wärmebild-Silhouette, Körperfläche 7 % als Balken, Armee-Testaufbau 1950er",
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
+    "visuell": "3D: Infrarot-Wärmebildkamera auf eine Person mit Strickmütze, Farbverlauf Gelb/Rot, Atemdampf im Gegenlicht, Prozentbalken Kopf vs. Körper. Muster: Mythos gegen verbreitete Gewissheit + Gegenstand.",
+    "aufloesung": "erst am Ende (Regel 08.12.): Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts"
+   },
+   "20:00": {
+    "serie": "test",
+    "folge": 19,
+    "saeule": "B",
+    "thema": "Prozent-Test: 20 % drauf, 20 % runter – wie viel kostet der Mantel?",
+    "anlass": "Weihnachtseinkauf und Rabattaktionen in den letzten Tagen vor dem Fest (Rechnung selbst nachprüfbar)",
+    "titelidee": "Mach den Test #19: Erst plus 20, dann minus 20 Prozent – wie viel kostet der Mantel?",
+    "kernfakt": "Rätsel 1–4: Mantel 100 €, erst +20 %, dann −20 %. 1: 100 €, 2: 96 €, 3: 104 €, 4: 120 €. Antwort: 96 € (100 × 1,2 = 120; 120 × 0,8 = 96). Warum: Die 20 % beziehen sich beim zweiten Schritt auf 120 €, nicht auf 100 € (20 % von 120 = 24, nicht 20). Alltag: Rabatt auf einen vorher erhöhten Preis spart weniger als gedacht – ohne jemanden anzuprangern, rein Rechenbeispiel.",
+    "quellen": "Rechnung im Bild prüfbar (100 × 1,2 × 0,8 = 96); kein externer Beleg nötig – Rechenweg im Video zeigen",
+    "hooks": [
+     "Erst 20 Prozent drauf, dann 20 runter: Wetten, du irrst?",
+     "Mantel 100 Euro: plus 20, minus 20 Prozent. Wetten, du irrst?",
+     "100 Euro, plus 20 Prozent, minus 20 Prozent: Wie viel?"
+    ],
+    "hook": "Erst 20 Prozent drauf, dann 20 runter: Wetten, du irrst?",
+    "bitte": "kommentar: „Schreib deine Zahl 1, 2, 3 oder 4 in die Kommentare“",
+    "loop": "Also, rechne noch mal nach:",
+    "teilmoment": "Jeder rechnet im Kopf mit – Streit in den Kommentaren",
+    "spannung": "Preisschild-Karussell 100 → 120 → 96, vier Geschenkanhänger 1–4, Timer 10 s",
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
+    "visuell": "3D: Mantel auf dem Bügel, Preisschild dreht sich 100 → 120 → 96, rote Rabattsticker, vier Anhänger 1–4 schweben ins Bild. Muster: Rätsel 1–4 + Gegenstand + konkrete Summe.",
+    "rätsel": "1: 100 € · 2: 96 € · 3: 104 € · 4: 120 €"
+   }
+  },
+  {
+   "datum": "2026-12-16",
+   "11:30": {
+    "serie": "kleingedruckt",
+    "folge": 21,
+    "saeule": "A",
+    "thema": "Das ändert sich 2027: Deutschlandticket kostet ab Januar 66,80 € – 801,60 € im Jahr",
+    "anlass": "Reihe „Das ändert sich 2027“; Preis laut zdfheute (30.09.2026) ab 1.1.2027",
+    "titelidee": "Kleingedruckt #21: Dein Deutschlandticket – ab Januar 3,80 € teurer",
+    "kernfakt": "Ab 1.1.2027: Deutschlandticket 66,80 € statt 63 € (+3,80 €/Monat, rund 6 %; im Jahr 801,60 € statt 756 € = +45,60 €, eigene Rechnung). Preis erstmals per Formel (Preisindex Personal und Energie), nicht per Verhandlung. Monatlich kündbar. Jobticket 63,46 €, Semesterticket 40,08 €. Verlauf: 49 € (2023), 58 € (2025), 63 € (2026). Rund 14,5 Mio. Nutzer.",
+    "quellen": "zdfheute „Deutschlandticket kostet ab Januar 66,80 Euro“ 30.09.2026 https://www.zdfheute.de/politik/deutschland/deutschlandticket-preis-2027-regionalverkehr-nahverkehr-100.html ; Verbraucherzentrale „Neue Gesetze 2027“ (Stand 04.12.2026) https://www.verbraucherzentrale.de/node/127791",
+    "hooks": [
+     "Dein Deutschlandticket kostet ab Januar 3,80 Euro mehr.",
+     "Ab Januar zahlst du 66,80 Euro fürs Deutschlandticket.",
+     "Dein Ticket kostet 2027 im Jahr 45,60 Euro mehr."
+    ],
+    "hook": "Dein Deutschlandticket kostet ab Januar 3,80 Euro mehr.",
+    "bitte": "teilen: „Schick das jemandem mit Deutschlandticket“",
+    "loop": "Also, check deine Abbuchung im Januar und:",
+    "teilmoment": "Über 14 Mio. Nutzer – jeder kennt jemanden mit Ticket",
+    "spannung": "Handy-Ticket mit QR-Code, Preiszähler 63 → 66,80, Jahreszahl 801,60",
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
+    "visuell": "3D: Smartphone mit Ticket-QR im Gegenlicht, Münzstapel wächst um 3,80 €, Preiszähler rollt, Zugfenster mit Schnee im Hintergrund. Muster: Gegenstand + konkrete Summe."
+   },
+   "17:30": {
+    "serie": "mythos",
+    "folge": 21,
+    "saeule": "C",
+    "thema": "Heißes Wasser auf die Eisscheibe – Mythos oder Fakt?",
+    "anlass": "Frostmorgen im Advent (Wetterlage vor Skript mit DWD prüfen)",
+    "titelidee": "Mythos oder Fakt? #21: Enteist heißes Wasser deine Autoscheibe am besten?",
+    "kernfakt": "MYTHOS (mit Risiko). Laut zdfheute/ADAC-Video lässt zu heißes Wasser die Scheibe springen; ideal sind etwa 40 °C, Faustregel: Ist das Wasser für die Hand zu heiß, ist es auch für die Scheibe zu heiß. Wenn Wasser: langsam Bahn für Bahn, am besten aus Gummi-Wärmflasche oder Plastikbeutel. Alternativen laut Quelle: Wasser + Isopropylalkohol 1:1 (taut in Sekunden, danach abziehen, unter −5 °C gefriert das Gemisch), Eiskratzer, Pappe über Nacht. Sicht muss vor Fahrtbeginn komplett frei sein (Guckloch = Bußgeld). Keine Marken.",
+    "quellen": "zdfheute „Eiskratzer und Enteisungsspray: Tipps gegen vereiste Autoscheiben“ 10.1.2026 https://www.zdfheute.de/ratgeber/autoscheiben-enteisen-tipps-eiskratzer-enteiserspray-100.html ; ADAC https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/eiskratzen/",
+    "hooks": [
+     "Dein Auto, eine Eisscheibe, 1 Kanne heißes Wasser: Mythos oder Fakt?",
+     "Heißes Wasser macht deine Scheibe in Sekunden frei. Mythos oder Fakt?",
+     "Mit heißem Wasser enteist du schneller. Mythos oder Fakt?"
+    ],
+    "hook": "Dein Auto, eine Eisscheibe, 1 Kanne heißes Wasser: Mythos oder Fakt?",
+    "bitte": "kommentar: „Kratzer, Spray oder Wasser – was nimmst du?“",
+    "loop": "Also: Mythos oder",
+    "teilmoment": "Jeder Autofahrer kennt den Frostmorgen",
+    "spannung": "Eisblumen-Makro, Wasserstrahl, Thermometer 40 °C",
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
+    "visuell": "3D: Makro der Eisblumen auf der Windschutzscheibe, Wasser läuft in Zeitlupe, Thermometer-Anzeige 40 °C, Gummi-Wärmflasche im Gegenlicht. Muster: Auto/Verkehr + Mythos + Gegenstand.",
+    "aufloesung": "erst am Ende (Regel 08.12.): Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts"
+   },
+   "20:00": {
+    "serie": "test",
+    "folge": 20,
+    "saeule": "B",
+    "thema": "Geschenke-Test: Drei Pakete, ein Gewinn – bleibst du oder wechselst du? (Ziegenproblem)",
+    "anlass": "Weihnachtszeit – Geschenkpakete als Rätsel-Setting",
+    "titelidee": "Mach den Test #20: Drei Geschenke, ein Gewinn – wechselst du?",
+    "kernfakt": "Ziegenproblem: Hinter einer von drei Türen steht ein Sportwagen, hinter den anderen zwei Ziegen; du wählst eine Tür, der Moderator (der es weiß) öffnet eine andere mit Ziege und bietet Wechsel an. Bleiben: ⅓ Gewinnchance, Wechseln: ⅔ – doppelt so hoch (Spektrum). Im Video als drei Geschenkpakete: eines mit Hauptgewinn, zwei leer. Herkunft: Problemform 1975 in „American Statistician“; Marilyn vos Savant antwortete korrekt, über 10.000 Leserbriefe (Spektrum). Regeln im Video klar nennen: Moderator weiß, wo es liegt, und öffnet immer ein leeres.",
+    "quellen": "Spektrum „Das Ziegenproblem: Erhöht ein Wechsel die Gewinnchance?“ https://www.spektrum.de/kolumne/das-ziegenproblem-erhoeht-ein-wechsel-die-gewinnchance/2011108",
+    "hooks": [
+     "Drei Pakete, ein Gewinn: Wetten, du wählst falsch?",
+     "Wechsel dein Geschenk oder bleib? Wetten, du irrst?",
+     "Drei Geschenke, eins gewinnt. Wetten, du wechselst falsch?"
+    ],
+    "hook": "Drei Pakete, ein Gewinn: Wetten, du wählst falsch?",
+    "bitte": "kommentar: „Schreib: bleiben oder wechseln?“",
+    "loop": "Also, wähl noch mal und:",
+    "teilmoment": "Streitfall: viele schwören auf 50:50",
+    "spannung": "Drei Geschenkboxen, eine öffnet leer, Wahrscheinlichkeitsbalken ⅓ vs. ⅔, Timer 5 s",
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
+    "visuell": "3D: drei Geschenkboxen mit Schleife, eine öffnet sich leer (Konfetti), Balken ⅓ gegen ⅔ wächst, Schnee-Partikel. Muster: Rätsel mit Auswahl.",
+    "rätsel": "bleiben (⅓) / wechseln (⅔)"
+   }
+  },
+  {
+   "datum": "2026-12-17",
+   "11:30": {
+    "serie": "kleingedruckt",
+    "folge": 22,
+    "saeule": "A",
+    "thema": "Das ändert sich 2027: Stromsteuer sinkt auf 0,1 Cent – aber die Umlagen steigen um 23 %",
+    "anlass": "Reihe „Das ändert sich 2027“; Verbraucherzentrale „Neue Gesetze 2027“ (Stand 04.12.2026)",
+    "titelidee": "Kleingedruckt #22: Strom ab Januar – Steuer runter, Umlagen rauf",
+    "kernfakt": "Ab 1.1.2027: Stromsteuer sinkt von 2,05 auf 0,1 ct/kWh (zunächst befristet bis Ende 2027). Entlastung bei 2.000 kWh/Jahr rund 46 €. Gleichzeitig steigen die Stromumlagen um 23 % auf zusammen 4,31 ct/kWh brutto – bei 3.000 kWh/Jahr rund 24 € mehr, sofern der Anbieter es weitergibt. Trick: In Preisbrief/Abrechnung prüfen, ob die Steuersenkung weitergegeben wird (Steuern/Abgaben alt/neu müssen gegenübergestellt sein). Keine Anbieter nennen.",
+    "quellen": "Verbraucherzentrale https://www.verbraucherzentrale.de/node/127791 (Stand 04.12.2026); Deutsche Handwerks Zeitung „Änderungen 2027“ https://www.deutsche-handwerks-zeitung.de/aenderungen-2027-neue-gesetze-und-pflichten-im-ueberblick-386549/",
+    "hooks": [
+     "Ab Januar sparst du rund 46 Euro Stromsteuer.",
+     "Deine Stromumlagen steigen im Januar um 23 Prozent.",
+     "Deine Stromsteuer sinkt im Januar – deine Rechnung vielleicht nicht."
+    ],
+    "hook": "Ab Januar sparst du rund 46 Euro Stromsteuer.",
+    "bitte": "speichern: „Speicher das und check deinen Preisbrief“",
+    "loop": "Also, schau auf deinen Preisbrief und:",
+    "teilmoment": "Jeder hat einen Stromvertrag – Steuer runter, Umlage rauf ist ein Aha",
+    "spannung": "Stromzähler-Makro, Waage Steuer ↓ / Umlage ↑, Brief mit Alt/Neu-Spalte",
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
+    "visuell": "3D: Stromzähler mit rollenden Ziffern im Makro, Steckdose, Waage mit zwei Schalen (Steuer fällt, Umlage steigt), Cent-Münzen als Partikel. Muster: Gegenstand + konkrete Summe."
+   },
+   "17:30": {
+    "serie": "mythos",
+    "folge": 22,
+    "saeule": "C",
+    "thema": "Bei minus 30 Grad schneit es nicht – Mythos oder Fakt?",
+    "anlass": "Winter/Dezember: Frost- und Schnee-Gespräche (Wetterlage vor Skript mit DWD prüfen)",
+    "titelidee": "Mythos oder Fakt? #22: Kann es zu kalt zum Schneien sein?",
+    "kernfakt": "MYTHOS (mit Haken). Laut The Weather Network gibt es keine Temperatur, bei der es nicht mehr schneien kann; die Chance sinkt aber, weil kalte Luft trockene Luft ist. Maximaler Wasserdampf (g/kg): 0 °C 3,83; −10 °C 1,79; −20 °C 0,78; −30 °C 0,32; −40 °C 0,12; −50 °C 0,04. Die stärksten Schneefälle entstehen knapp unter 0 °C. Beispiel: McMurdo Dry Valleys (Antarktis) – kalt, aber kaum Schnee, weil zu trocken. NWS: „It’s never too cold for snow, but perhaps too dry.“",
+    "quellen": "The Weather Network „Can it ever be too cold to snow?“ https://www.theweathernetwork.com/en/news/science/explainers/can-it-ever-be-too-cold-to-snow ; National Weather Service MythBuster Monday https://weather.gov/ctp/MythBusterMonday",
+    "hooks": [
+     "Bei minus 30 Grad schneit es nicht. Mythos oder Fakt?",
+     "Bei minus 40 Grad schneit es nie. Mythos oder Fakt?",
+     "Zu kalt zum Schneien? Mythos oder Fakt?"
+    ],
+    "hook": "Bei minus 30 Grad schneit es nicht. Mythos oder Fakt?",
+    "bitte": "kommentar: „Wie kalt war es bei dir, als es zuletzt geschneit hat?“",
+    "loop": "Also: Mythos oder",
+    "teilmoment": "Alle reden im Winter über Schnee – Mitrede-Köder",
+    "spannung": "Thermometer fällt, Wasserdampf-Balken schrumpft pro Grad, Schneekristall",
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
+    "visuell": "3D: Schneekristall im Gegenlicht (Makro), Thermometer fällt, Balkensäule Wasserdampf wird pro 10 Grad kleiner, Zeitraffer Schneefall. Muster: Mythos gegen Gewissheit.",
+    "aufloesung": "erst am Ende (Regel 08.12.): Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts"
+   },
+   "20:00": {
+    "serie": "test",
+    "folge": 21,
+    "saeule": "B",
+    "thema": "Veränderungs-Test: Was ändert sich im Weihnachtsbild? (Flicker-Test)",
+    "anlass": "Weihnachtsdeko-Saison – Wimmelbild mit Christbaum als Testbild",
+    "titelidee": "Mach den Test #21: Wetten, du findest den Unterschied nicht?",
+    "kernfakt": "Flicker-Test (Rensink, O’Regan & Clark 1997, Psychological Science 8, S. 368–373): Original und verändertes Bild wechseln sich ab, getrennt durch ein kurzes leeres Feld; die Veränderung ist schwer zu sehen, solange man das betreffende Objekt nicht beachtet – sobald die Aufmerksamkeit darauf liegt, ist sie leicht zu erkennen. Im Video: eigenes Weihnachtsbild (Christbaum mit Kugeln), eine Kugel/ein Geschenk ändert sich; Auflösung mit Kringel. Keine erfundenen Trefferquoten nennen.",
+    "quellen": "Rensink, O’Regan & Clark (1997), Psychological Science 8, 368–373; Rensink „The Need for Attention to See Change“ https://www.cs.ubc.ca/~rensink/flicker/",
+    "hooks": [
+     "Wetten, du findest diesen Unterschied nicht?",
+     "Ein Ding ändert sich in diesem Bild. Wetten, du siehst es nicht?",
+     "Finde den Unterschied in 10 Sekunden. Schaffst du es?"
+    ],
+    "hook": "Ein Ding ändert sich in diesem Bild. Wetten, du siehst es nicht?",
+    "bitte": "kommentar: „Schreib, was sich verändert hat“",
+    "loop": "Also, schau noch mal hin:",
+    "teilmoment": "Auflösung mit Kringel lässt jeden „Wie bitte?“ sagen",
+    "spannung": "Christbaum-Bild flackert zwischen A und B mit grauem Zwischenbild, Timer 10 s",
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
+    "visuell": "3D: reich geschmückter Christbaum, Lichter funkeln, Bild flackert zwischen zwei Versionen, Kamera schwenkt; Auflösung mit leuchtendem Kringel.",
+    "rätsel": "Was ändert sich? (Kommentar)"
+   }
+  },
+  {
+   "datum": "2026-12-18",
+   "11:30": {
+    "serie": "kleingedruckt",
+    "folge": 23,
+    "saeule": "A",
+    "thema": "Preiserhöhung vom Strom- oder Gasanbieter: Du darfst bis zum Stichtag kündigen",
+    "anlass": "Preisanpassungen zum Jahreswechsel; Fristen laut Verbraucherzentrale (BGH 21.10.2025, Stand Seite 19.11.2025 – Stand vor Skript prüfen)",
+    "titelidee": "Kleingedruckt #23: Preisbrief im Briefkasten? Das darfst du jetzt",
+    "kernfakt": "Bei Preiserhöhung besteht in der Regel ein Sonderkündigungsrecht – bis zu dem Tag, an dem die Erhöhung in Kraft tritt (Beispiel: Erhöhung 1.1. → Kündigung muss bis 31.12. beim Anbieter eingehen). Ankündigung: Grundversorgung 6 Wochen vorher per Brief + öffentliche Bekanntmachung; Sonderverträge meist mindestens 1 Monat vorher. Im Brief müssen Anlass konkret genannt und das Kündigungsrecht erwähnt sein („operative Gründe“ reicht laut BGH nicht); Ablage im Kundenportal reicht nicht. Kündigung selbst schreiben. Keine Rechtsberatung, keine Anbieter nennen.",
+    "quellen": "Verbraucherzentrale „Preiserhöhungen bei Strom und Gas“ https://www.verbraucherzentrale.de/aktuelle-meldungen/energie/preiserhoehung-strom-und-gasanbieter-muessen-exakt-informieren-41677 (Stand 19.11.2025; vor Skript auf Aktualität prüfen)",
+    "hooks": [
+     "Preis steigt am 1. Januar? Du kannst bis 31. Dezember kündigen.",
+     "Preiserhöhung im Briefkasten? Du darfst sofort kündigen.",
+     "Dein Gasbrief verrät dir ein Recht, das du nutzen kannst."
+    ],
+    "hook": "Preis steigt am 1. Januar? Du kannst bis 31. Dezember kündigen.",
+    "bitte": "teilen: „Schick das jemandem, der gerade einen Preisbrief bekommen hat“",
+    "loop": "Also, lies deinen Preisbrief und:",
+    "teilmoment": "Preisbriefe kommen jetzt bei vielen an – Eltern/WG teilen das",
+    "spannung": "Brief öffnen, Kalender 31.12. als Stichtag, Stempel „Kündigung bis …“",
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
+    "visuell": "3D: Briefumschlag wird aufgeschlitzt, Zähler und Gasflamme im Makro, Kalenderblatt 31.12. mit Rotstempel; Brief-Partikel. Muster: Du gegen Autorität (Anbieter) + Gegenstand."
+   },
+   "17:30": {
+    "serie": "mythos",
+    "folge": 23,
+    "saeule": "C",
+    "thema": "Beim Kochen verfliegt der Alkohol komplett – Mythos oder Fakt?",
+    "anlass": "Adventsmenü, Punsch und Soßen vor Weihnachten",
+    "titelidee": "Mythos oder Fakt? #23: Verfliegt Alkohol beim Kochen komplett?",
+    "kernfakt": "MYTHOS. USDA-Studie (laut Idaho State University 2019): Nach 15 Minuten Köcheln bleiben etwa 40 % des Alkohols, nach 30 Minuten ca. 35 %, nach 1 Stunde ca. 25 %, nach 2 Stunden ca. 10 %, nach 2,5 Stunden ca. 5 %. Soße aufgekocht und vom Herd genommen: ca. 85 %; flambiert: ca. 75 %; ungekochte Marinade: bis ca. 70 %. Nur Fakten nennen, keine Fahrtüchtigkeits- oder Gesundheitsratschläge außer „es bleibt Alkohol drin“. Studie Augustin u. a. 1992 vor Skript prüfen.",
+    "quellen": "Idaho State University „No worries, the alcohol burns off during cooking – but does it really?“ 2019 https://isu.edu/news/2019-fall/no-worries-the-alcohol-burns-off-during-cookingbut-does-it-really.html",
+    "hooks": [
+     "Deine Soße: Alkohol nach 15 Minuten weg? Mythos oder Fakt?",
+     "Nach 15 Minuten Kochen ist der Alkohol weg. Mythos oder Fakt?",
+     "Beim Kochen verfliegt der Alkohol komplett. Mythos oder Fakt?"
+    ],
+    "hook": "Deine Soße: Alkohol nach 15 Minuten weg? Mythos oder Fakt?",
+    "bitte": "kommentar: „Was kommt bei dir in die Weihnachtssoße?“",
+    "loop": "Also: Mythos oder",
+    "teilmoment": "Weihnachtsmenü – jeder kocht mit Wein",
+    "spannung": "Topf mit Soße, Zeitleiste 15/30/60/120/150 Minuten mit sinkendem Füllstand, Flambier-Flamme",
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
+    "visuell": "3D: dampfender Topf mit dunkler Soße im Gegenlicht, Zeitlupe Flambier-Flamme, Glasfüllstand sinkt in Stufen 40/35/25/10/5 %. Muster: Mythos gegen Gewissheit + Gegenstand.",
+    "aufloesung": "erst am Ende (Regel 08.12.): Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts"
+   },
+   "20:00": {
+    "serie": "test",
+    "folge": 22,
+    "saeule": "B",
+    "thema": "Stroop-Test: Nenn die Farbe, nicht das Wort – Weihnachtsfarben",
+    "anlass": "3. bis 4. Advent – Weihnachtsfarben als Testmaterial",
+    "titelidee": "Mach den Test #22: Wetten, du kannst diese Farben nicht fehlerfrei nennen?",
+    "kernfakt": "Stroop-Effekt (John Ridley Stroop 1935, Journal of Experimental Psychology): Farbwörter erscheinen in einer anderen Farbe gedruckt (z. B. das Wort „ROT“ in Grün). Aufgabe: die Schriftfarbe nennen. Lesen ist automatisch; das Lesen zu unterdrücken kostet Zeit und führt zu mehr Fehlern (Interferenzeffekt; APA). Im Video: 5 Wörter in Weihnachtsfarben (Rot, Grün, Gold, Silber, Blau) mit falscher Schriftfarbe, Timer.",
+    "quellen": "APA „Stroop effect“ https://www.apa.org/research-practice/conduct-research/stroop-effect ; Stroop, J. R. (1935), Journal of Experimental Psychology",
+    "hooks": [
+     "Wetten, du kannst diese 5 Farben nicht fehlerfrei nennen?",
+     "Nenn die Farbe, nicht das Wort. Wetten, du scheiterst?",
+     "Lies nicht das Wort – nenn nur die Farbe. Wetten, du scheiterst?"
+    ],
+    "hook": "Wetten, du kannst diese 5 Farben nicht fehlerfrei nennen?",
+    "bitte": "kommentar: „Schreib, wie viele Fehler du hattest“",
+    "loop": "Also, noch mal von vorn:",
+    "teilmoment": "Jeder versucht es sofort mit lautem Sprechen",
+    "spannung": "Fünf Farbwörter in falscher Schriftfarbe, Timer 10 s, Auflösungs-Haken",
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
+    "visuell": "3D: große Goldbuchstaben (ROT in Grün etc.) schweben vor Weihnachtsbaumlichtern, Timer-Ring läuft, Haken-Stempel bei Auflösung.",
+    "rätsel": "5 Farben nennen"
+   }
+  },
+  {
+   "datum": "2026-12-19",
+   "11:30": {
+    "serie": "kleingedruckt",
+    "folge": 24,
+    "saeule": "A",
+    "thema": "Altersvorsorgedepot: Du zahlst 1.800 € ein – der Staat legt bis zu 540 € drauf",
+    "anlass": "Reihe „Das ändert sich 2027“; Bundesrat beschloss die Riester-Nachfolge am 8.5.2026, neue Förderung ab Januar 2027",
+    "titelidee": "Kleingedruckt #24: Riester läuft aus – das gibt der Staat jetzt dazu",
+    "kernfakt": "Ab Januar 2027 neues gefördertes Modell statt Riester (Bundesrat 8.5.2026). Grundzulage: 50 ct je Euro bis 360 € Eigenbeitrag, 25 ct je Euro für weitere bis zu 1.440 € → maximal 540 € im Jahr (bei 1.800 € Eigenbeitrag). Kinderzulage: 1 € je gespartem Euro bis 300 € Eigenbeitrag pro Kind. Bestehende Riester-Verträge laufen weiter. Das Depot hat keine Garantien. Keine Anlageberatung, kein Anbieter.",
+    "quellen": "Deutsche Rentenversicherung „Reform der privaten Altersvorsorge: Bundesrat beschließt Riester-Nachfolge“ 8.5.2026 https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2026/260508-bundesrat-reform-private-altersvorsorge ; Deutsche Handwerks Zeitung (Start 1.1.2027) https://www.deutsche-handwerks-zeitung.de/aenderungen-2027-neue-gesetze-und-pflichten-im-ueberblick-386549/",
+    "hooks": [
+     "Du zahlst 1.800 Euro ein – der Staat gibt 540.",
+     "Ab Januar legt der Staat dir bis zu 540 Euro drauf.",
+     "Dein Riester wird abgelöst – der Staat zahlt 540 Euro."
+    ],
+    "hook": "Du zahlst 1.800 Euro ein – der Staat gibt 540.",
+    "bitte": "teilen: „Schick das jemandem, der noch Riester hat“",
+    "loop": "Also, rechne nach, was bei dir drin ist und:",
+    "teilmoment": "Eltern und Berufseinsteiger fragen genau das",
+    "spannung": "Sparschwein, Zulage als Münzregen, Rechenbalken 1.800 → +540",
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
+    "visuell": "3D: gläsernes Sparschwein, Münzen fallen ins Licht, zweiter Münzstrom (Zulage) füllt es auf, Rechenbalken in Staffeln 360/1.440. Muster: Gegenstand + konkrete Summe."
+   },
+   "17:30": {
+    "serie": "mythos",
+    "folge": 24,
+    "saeule": "C",
+    "thema": "Ab Februar tauschst du jeden Handy-Akku selbst – Mythos oder Fakt?",
+    "anlass": "Reihe „Das ändert sich 2027“; EU-Batterieverordnung greift am 18.2.2027 – passend zum Handy als Weihnachtsgeschenk",
+    "titelidee": "Mythos oder Fakt? #24: Tauschst du ab 2027 jeden Handy-Akku selbst?",
+    "kernfakt": "HALB WAHR. Ab 18.2.2027 müssen Akkus in neu auf den Markt gebrachten Smartphones, Laptops, Kopfhörern, E-Readern und Controllern ohne Spezialwerkzeug austauschbar sein (handelsübliche Werkzeuge; Spezialwerkzeug nur, wenn kostenlos beiliegend; kein Hitze/Lösungsmittel zum Lösen von Klebstoff). Ersatzakkus mindestens fünf Jahre nach Verkaufsende zu angemessenen Preisen. Aber: nur für neu in Verkehr gebrachte Geräte – dein altes Handy ist ausgenommen; Ausnahme für medizinische und wasserdichte Produkte, die regelmäßig gereinigt werden müssen (Austausch durch Fachkräfte). Smartphone-Ausnahmen vor Skript prüfen.",
+    "quellen": "Verbraucherzentrale NRW https://www.verbraucherzentrale.nrw/2027 (Stand 04.12.2026); Borncity „EU-Batterieverordnung: Smartphone-Akkus müssen ab 2027 austauschbar sein“ 26.11.2026 https://borncity.com/news/eu-batterieverordnung-smartphone-akkus-muessen-ab-2027-austauschbar-sein/",
+    "hooks": [
+     "Ab Februar tauschst du jeden Handy-Akku selbst. Mythos oder Fakt?",
+     "Dein Handy-Akku wechselst du ab 2027 selbst. Mythos oder Fakt?",
+     "Ab 18. Februar kannst du jeden Akku selbst tauschen. Mythos oder Fakt?"
+    ],
+    "hook": "Ab Februar tauschst du jeden Handy-Akku selbst. Mythos oder Fakt?",
+    "bitte": "kommentar: „Wie alt ist dein Handy-Akku? Schreib’s in die Kommentare“",
+    "loop": "Also: Mythos oder",
+    "teilmoment": "Handy-Akku nervt jeden – Mitrede-Köder",
+    "spannung": "Handy-Rückseite öffnet sich, Akku-Makro, Kalender 18.2., Schraubendreher",
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
+    "visuell": "3D: Smartphone-Rückseite wird aufgehebelt, Akku im Makro, Klebestreifen zieht sich ab, Kalenderblatt 18.2. Muster: Gegenstand den jeder besitzt + Du gegen Hersteller.",
+    "aufloesung": "erst am Ende (Regel 08.12.): Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts"
+   },
+   "20:00": {
+    "serie": "test",
+    "folge": 23,
+    "saeule": "B",
+    "thema": "Pässe-Test: Zähl die Pässe – was übersiehst du? (unsichtbarer Gorilla, Weihnachtsversion)",
+    "anlass": "Weihnachtsfeiern und Wichtelrunden am Wochenende – Zählaufgabe als Familienspiel",
+    "titelidee": "Mach den Test #23: Zähl 10 Pässe – wetten, du übersiehst etwas Großes?",
+    "kernfakt": "Aufmerksamkeitsblindheit (Simons & Chabris 1999): Beobachter zählen, wie oft ein Team den Ball passt; etwa die Hälfte (rund 50 %) bemerkt den Gorilla nicht (APA Monitor). Im Video: eigene Szene, nicht der Original-Clip – zwei Elfen-Teams passen Geschenke, ein Rentier läuft durchs Bild. Aufgabe: Pässe des Teams in Rot zählen (10). Auflösung: Rentier + richtige Zahl. Keine erfundenen Quoten: nur „etwa die Hälfte“ (APA).",
+    "quellen": "APA Monitor „Blindness“ 2001 https://www.apa.org/monitor/apr01/blindness ; Simons & Chabris (1999), Perception 28",
+    "hooks": [
+     "Zähl 10 Pässe – wetten, du übersiehst etwas Großes?",
+     "Zähl die Pässe: Wetten, du übersiehst etwas?",
+     "Wetten, du übersiehst in diesem Video etwas Großes?"
+    ],
+    "hook": "Zähl 10 Pässe – wetten, du übersiehst etwas Großes?",
+    "bitte": "kommentar: „Schreib, wie viele Pässe – und was du noch gesehen hast“",
+    "loop": "Also, zähl noch mal mit:",
+    "teilmoment": "Wer das Tier sieht, schreibt „Ich auch!“, wer nicht, „Echt jetzt?“",
+    "spannung": "Zwei Teams passen Geschenke, Rentier quert die Szene, Zähler im Bild",
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
+    "visuell": "3D: zwei Elfen-Teams in Rot und Grün passen Geschenkpakete, ein Rentier läuft ruhig durchs Bild, Auflösung mit Wiederholung in Zeitlupe.",
+    "rätsel": "Wie viele Pässe? Und was noch?"
+   }
+  },
+  {
+   "datum": "2026-12-20",
+   "11:30": {
+    "serie": "kleingedruckt",
+    "folge": 25,
+    "saeule": "A",
+    "thema": "Kfz-Versicherung: 2027 rund 7 % teurer – bei Beitragserhöhung hast du vier Wochen zum Kündigen",
+    "anlass": "Reihe „Das ändert sich 2027“; Verbraucherzentrale NRW „Neues Jahr, neue Gesetze“ (Stand 04.12.2026)",
+    "titelidee": "Kleingedruckt #25: Deine Autoversicherung wird teurer – das darfst du",
+    "kernfakt": "Für 2027 erwartet die Verbraucherzentrale eine Erhöhung der Kfz-Versicherung um rund 7 % (je nach Schutz); wegen harten Wettbewerbs soll es auch günstigere Angebote geben. Kündigung zum Jahresende ging bei den meisten Verträgen bis 30.11. (Ausnahme: Verträge, die sich am Abschlusstag erneuern). Bei einer Beitragserhöhung gilt ein Sonderkündigungsrecht von vier Wochen nach Erhalt der Mitteilung. Keine Anbieter nennen, keine Rechtsberatung.",
+    "quellen": "Verbraucherzentrale NRW https://www.verbraucherzentrale.nrw/2027 (Stand 04.12.2026); Verbraucherzentrale https://www.verbraucherzentrale.de/node/127791",
+    "hooks": [
+     "Versicherung erhöht den Beitrag? Du hast nur vier Wochen.",
+     "Dein Auto: Versicherung wird 2027 rund 7 Prozent teurer.",
+     "Dein Autobeitrag steigt 2027 um 7 Prozent."
+    ],
+    "hook": "Versicherung erhöht den Beitrag? Du hast nur vier Wochen.",
+    "bitte": "teilen: „Schick das jemandem mit Auto“",
+    "loop": "Also, check den Brief deiner Versicherung und:",
+    "teilmoment": "Autofahrer teilen jeden Spartipp",
+    "spannung": "Auto im Schneefall, Versicherungsbrief, vier Wochen als Kalenderkette",
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
+    "visuell": "3D: Auto im Schneefall von vorn, Scheinwerfer im Nebel, Brief fliegt auf die Windschutzscheibe, Kalender-Kette 4 Wochen; Prozentzeichen als Partikel. Muster: Auto/Verkehr + Du gegen Autorität."
+   },
+   "17:30": {
+    "serie": "mythos",
+    "folge": 25,
+    "saeule": "C",
+    "thema": "Rentiere haben wirklich eine rote Nase – Mythos oder Fakt?",
+    "anlass": "4. Advent (20.12.); BMJ-Weihnachtsausgabe 2012 „Why Rudolph’s nose is red“",
+    "titelidee": "Mythos oder Fakt? #25: Haben Rentiere wirklich eine rote Nase?",
+    "kernfakt": "FAKT (kleine Studie). BMJ 2012 (Ince u. a.): Die Rentiernase ist sehr stark durchblutet – bei fünf gesunden Menschen lag die Gefäßdichte bei 15 mm/mm², bei zwei Rentiernasen 25 % höher. Das schützt die Nase vor dem Erfrieren und hilft, die Gehirntemperatur zu regulieren; viele Schleimdrüsen kommen dazu. Infrarotaufnahmen zeigten, dass die Nasen tatsächlich rot sind. Stichprobe klein (2 Rentiere, 5 Menschen) – so sagen.",
+    "quellen": "ScienceDaily 17.12.2012 https://www.sciencedaily.com/releases/2012/12/121217190634.htm ; Ince et al., BMJ 2012;345:e8311 – vor Skript im Original prüfen",
+    "hooks": [
+     "Rentiere haben wirklich eine rote Nase. Mythos oder Fakt?",
+     "Rudolfs rote Nase gibt es wirklich. Mythos oder Fakt?",
+     "25 Prozent mehr Gefäße: Rentiernase wirklich rot? Mythos oder Fakt?"
+    ],
+    "hook": "Rentiere haben wirklich eine rote Nase. Mythos oder Fakt?",
+    "bitte": "kommentar: „Mythos oder Fakt? Schreib es in die Kommentare“",
+    "loop": "Also: Mythos oder",
+    "teilmoment": "Weihnachts-Wissen für die Familienrunde am 4. Advent",
+    "spannung": "Rentier im Schnee, Wärmebild der Nase, Gefäßdichte-Balken 15 vs. 18,75",
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
+    "visuell": "3D: Rentier-Kopf im Schnee, Nase im Infrarot-Wärmebild leuchtet rot, Blutgefäß-Netz im Makro, Atemdampf. Muster: Mythos gegen Gewissheit.",
+    "aufloesung": "erst am Ende (Regel 08.12.): Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts"
+   },
+   "20:00": {
+    "serie": "test",
+    "folge": 24,
+    "saeule": "B",
+    "thema": "Stern-Test: Siehst du einen weißen Stern, den es nicht gibt? (Kanizsa)",
+    "anlass": "4. Advent (20.12.) – Stern als Weihnachtsmotiv",
+    "titelidee": "Mach den Test #24: Wetten, du siehst einen Stern, der nicht da ist?",
+    "kernfakt": "Kanizsa-Figur (Gaetano Kanizsa, Arbeit von 1955): Ausgeschnittene Kreise („Pac-Man“-Formen) legen nahe, dass davor eine hellere Fläche liegt – du siehst sie, obwohl an den Kanten kein Helligkeits-, Farb- oder Texturunterschied existiert (modale Vervollständigung). Erklärungsansätze: Das Wahrnehmungssystem lehnt Zufall ab (Rock & Anson 1979); endgestoppte Neuronen im visuellen Kortex (Peterhans u. a. 1986). Im Video: Stern aus fünf ausgeschnittenen Kreisen/Kugelsegmenten. Auflösung: Kreise werden ergänzt, der Stern verschwindet.",
+    "quellen": "Illusions Index „Kanizsa Triangle“ https://www.illusionsindex.org/i/kanizsa-triangle ; Kanizsa, G. (1955) – vor Skript prüfen",
+    "hooks": [
+     "Wetten, du siehst hier einen Stern, den es nicht gibt?",
+     "Dieser weiße Stern existiert nicht. Wetten, du siehst ihn?",
+     "Wetten, du siehst diesen Stern, obwohl er gar nicht da ist?"
+    ],
+    "hook": "Wetten, du siehst hier einen Stern, den es nicht gibt?",
+    "bitte": "kommentar: „Schreib, ob du den Stern gesehen hast“",
+    "loop": "Also, noch mal hinschauen:",
+    "teilmoment": "Auflösung: Der Stern verschwindet, wenn man die Kreise ergänzt",
+    "spannung": "Fünf Kugelsegmente, Stern erscheint, Timer 3 s, Kreise werden ergänzt",
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
+    "visuell": "3D: fünf matte Kugelsegmente vor dunklem Grund mit warmen Lichtern, hellerer Stern erscheint scheinbar, Kamera fährt heran, Kugeln drehen sich zum Vollkreis.",
+    "rätsel": "Stern gesehen? Ja/Nein"
    }
   }
  ],
