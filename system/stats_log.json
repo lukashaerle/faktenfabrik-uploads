@@ -2298,6 +2298,237 @@
      "nachmessung": true
     }
    ]
+  },
+  {
+   "datum": "2026-12-09",
+   "stand": "21:05 Berlin (Tagesreview Mittwoch; Apify TikTok 15 Videos, Instagram 15 Reels, YouTube 10 Shorts + vidIQ user_channels; Gratisguthaben). Instagram-Follower nicht abrufbar. 20:00-Videos bei Messung erst ca. 1 h alt. Videos vom 08.12. als Nachmessung.",
+   "kanaele": {
+    "tiktok": {
+     "follower": 31,
+     "herzen_gesamt": 768,
+     "videos": 66,
+     "aufrufe_letzte15": 15260,
+     "likes_letzte15": 203,
+     "kommentare_letzte15": 8,
+     "shares_letzte15": 36,
+     "quelle": "Apify clockworks/tiktok-profile-scraper",
+     "hinweis": "inkl. Huss-Video vom 20.11. mit 12.700 Aufrufen"
+    },
+    "youtube": {
+     "abonnenten": 74,
+     "aufrufe_gesamt": 60352,
+     "videos": 63,
+     "aufrufe_letzte10_shorts": 9717,
+     "likes_letzte10_shorts": 157,
+     "kommentare_letzte10_shorts": 9,
+     "quelle": "vidIQ user_channels + Apify grow_media"
+    },
+    "instagram": {
+     "aufrufe_letzte15": 7310,
+     "likes_letzte15": 99,
+     "kommentare_letzte15": 8,
+     "hinweis": "Follower nicht abrufbar",
+     "quelle": "Apify apify/instagram-reel-scraper"
+    }
+   },
+   "videos": [
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "kleingedruckt",
+     "folge": 11,
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "laenge": 33.5,
+     "format": "standard",
+     "datum": "2026-12-08",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #11: Nur ein Guckloch frei? Das kostet dich zehn Euro.",
+     "tiktok": {
+      "id": "7716878618642681121",
+      "aufrufe": 190,
+      "likes": 18,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dgry217BOXj",
+      "aufrufe": 1069,
+      "likes": 17,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "PWi0MEeXkMk",
+      "aufrufe": 1341,
+      "likes": 16,
+      "kommentare": 0
+     },
+     "nachmessung": true
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "mythos",
+     "folge": 10,
+     "saeule": "C",
+     "hook_formel": "mythos",
+     "laenge": 37.8,
+     "format": "standard",
+     "datum": "2026-12-08",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #10: Schau: Eine Schneeflocke ist weiß. Mythos oder Fakt?",
+     "tiktok": {
+      "id": "7716971532727094561",
+      "aufrufe": 162,
+      "likes": 6,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgscCpAPdUj",
+      "aufrufe": 132,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "Cgmv5Vg4O4Q",
+      "aufrufe": 892,
+      "likes": 13,
+      "kommentare": 0
+     },
+     "nachmessung": true
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "test",
+     "folge": 9,
+     "saeule": "B",
+     "hook_formel": "Rätsel 1–4",
+     "laenge": 35.2,
+     "format": "standard",
+     "datum": "2026-12-08",
+     "slot": "20:00",
+     "thema": "Mach den Test #9: Tempo 50 auf Schnee – wie weit rutschst du?",
+     "tiktok": {
+      "id": "7717010812027555111",
+      "aufrufe": 175,
+      "likes": 15,
+      "kommentare": 1,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgstNBGNH7-",
+      "aufrufe": 1228,
+      "likes": 18,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "Qwy2nyhebgs",
+      "aufrufe": 1090,
+      "likes": 23,
+      "kommentare": 0
+     },
+     "nachmessung": true
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "kleingedruckt",
+     "folge": 12,
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "laenge": 36.4,
+     "format": "standard",
+     "datum": "2026-12-09",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #12: Dein Böller zu früh? Kann dich 50.000 Euro kosten.",
+     "tiktok": {
+      "id": "7717249635760262439",
+      "aufrufe": 156,
+      "likes": 11,
+      "kommentare": 1,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DguXrFVBMYm",
+      "aufrufe": 1920,
+      "likes": 38,
+      "kommentare": 8
+     },
+     "youtube": {
+      "id": "65tezqYLhHw",
+      "aufrufe": 1398,
+      "likes": 31,
+      "kommentare": 5
+     }
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "mythos",
+     "folge": 11,
+     "saeule": "B",
+     "hook_formel": "mythos",
+     "laenge": 34.75,
+     "format": "standard",
+     "datum": "2026-12-09",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #11: Zwei Kaffee machen dich schneller nüchtern. Mythos oder Fakt?",
+     "tiktok": {
+      "id": "7717342448757902631",
+      "aufrufe": 136,
+      "likes": 10,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgvA13qPVFX",
+      "aufrufe": 139,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "Ysxrr2-7CIk",
+      "aufrufe": 224,
+      "likes": 7,
+      "kommentare": 0
+     }
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "test",
+     "folge": 10,
+     "saeule": "B",
+     "hook_formel": "wette",
+     "laenge": 39.3,
+     "format": "standard",
+     "datum": "2026-12-09",
+     "slot": "20:00",
+     "thema": "Mach den Test #10: Wetten, du siehst diese 2 Kugeln verschieden hell?",
+     "tiktok": {
+      "id": "7717381727898832161",
+      "aufrufe": 126,
+      "likes": 9,
+      "kommentare": 1,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgvSD2ORp5m",
+      "aufrufe": 155,
+      "likes": 2,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "jzYOPAOOq4s",
+      "aufrufe": 4,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "hinweis": "bei Messung nur ca. 1 h alt, nicht gewertet"
+    }
+   ]
   }
  ]
 }
