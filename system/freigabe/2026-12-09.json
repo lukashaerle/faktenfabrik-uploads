@@ -70,6 +70,41 @@
    },
    "hinweis": "Bild im STIL FLACH gebaut (WORKFLOW: STIL FLACH geht seit 08.12. allen Bild-Regeln vor, auch STIL 3D). Urteil bei ca. 68 % der Länge (Aufnahme-bedingt).",
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "20:00",
+   "serie": "test",
+   "folge": 10,
+   "thema": "Mach den Test #10: Christbaumkugel-Test – zwei Kugeln im selben Grau, die untere im Schatten eines Zweigs wirkt heller; das Gehirn rechnet den Schatten heraus (Schatten-Täuschung nach E. H. Adelson, MIT, Schachbrett 1995)",
+   "titel": "Mach den Test #10: Wetten, du siehst diese 2 Kugeln verschieden hell?",
+   "caption": "Mach den Test #10: Wetten, du siehst diese 2 Kugeln verschieden hell?\nWelche Christbaumkugel war für dich heller – oben oder unten?\nAuflösung: Beide haben exakt dasselbe Grau. Die untere hängt im Schatten eines Zweigs – dein Gehirn rechnet den Schatten heraus und sieht sie deshalb heller. Berühmt gemacht hat diese Schatten-Täuschung Edward Adelson vom MIT mit seinem Schachbrett.\nQuellen: E. H. Adelson (MIT); M. Bach (Uni Freiburg)\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n🏭 Fabrik-Crew: Welchen Fakt sollen wir als Nächstes prüfen?\n#faktenfabrik #machdentest #optischetäuschung #weihnachten",
+   "quellen_antwort": "Quelle: E. H. Adelson (MIT), Checker Shadow Illusion – https://persci.mit.edu/gallery/checkershadow · Erklärung: M. Bach, Uni Freiburg – https://michaelbach.de/ot/lum-adelsonCheckShadow/",
+   "laenge": 39.3,
+   "hook": "Wetten, du siehst diese zwei Kugeln verschieden hell?",
+   "hook_punkte": 100,
+   "originalitaet": "geprüft: keine Schatten-/Adelson-Täuschung in themen_log (Hermann-Gitter #5, Ebbinghaus #9 sind andere Täuschungen); Adelson-Schachbrett ist bekannt, kein bestimmtes Video übernommen – eigener Christbaumkugel-Aufbau, eigener Hook",
+   "draft_id": "ed573449-9fa9-484c-8b3d-d036c0d85a52",
+   "ig_upload_id": "1cd7ec65-9a45-430e-99ec-eb4a487f5494",
+   "video": "2026-12-09/2000_IG.mp4",
+   "vorschau": "2026-12-09/2000_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-09",
+    "slot": "20:00",
+    "thema": "Mach den Test #10: Christbaumkugel-Test – zwei Kugeln im selben Grau, die untere im Schatten eines Zweigs wirkt heller; das Gehirn rechnet den Schatten heraus (Schatten-Täuschung nach E. H. Adelson, MIT, Schachbrett 1995)",
+    "titel": "Mach den Test #10: Wetten, du siehst diese 2 Kugeln verschieden hell?",
+    "format": "standard",
+    "look": "flach",
+    "stil": "v3",
+    "saeule": "B",
+    "serie": "test",
+    "folge": 10,
+    "vorspann": false,
+    "hook_formel": "wette",
+    "laenge": 39.3
+   },
+   "hinweis": "Bild im STIL FLACH gebaut (WORKFLOW: STIL FLACH geht seit 08.12. allen Bild-Regeln vor, auch STIL 3D; KI-Zeile daher „Grafik per Code“). Länge 39,3 s (über Ziel 36 s, unter Grenze 42 s): eine Aufnahme 36,8 s + 2,6 s Testpause. Beide Kugeln im fertigen Video pixelgleich geprüft.",
+   "status": "bereit"
   }
  ]
 }
