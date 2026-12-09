@@ -861,5 +861,23 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7717249635760262439",
   "youtube_url": "https://youtube.com/shorts/65tezqYLhHw",
   "instagram_url": "https://www.instagram.com/reel/DguXrFVBMYm/"
+ },
+ {
+  "datum": "2026-12-09",
+  "slot": "17:30",
+  "thema": "Mythos oder Fakt? #11: Kaffee macht schneller nüchtern – MYTHOS. Die Leber baut nur etwa 0,1 Promille pro Stunde ab; Kaffee, Schlaf und Schwitzen beschleunigen das nicht; 1,5 Promille um Mitternacht → um 9 Uhr rechnerisch etwa 0,6 Promille, über der 0,5-Grenze (ADAC)",
+  "titel": "Mythos oder Fakt? #11: Zwei Kaffee machen dich schneller nüchtern. Mythos oder Fakt?",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "B",
+  "serie": "mythos",
+  "folge": 11,
+  "vorspann": false,
+  "hook_formel": "mythos",
+  "laenge": 34.75,
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7717342448757902631",
+  "youtube_url": "https://youtube.com/shorts/Ysxrr2-7CIk",
+  "instagram_url": "https://www.instagram.com/reel/DgvA13qPVFX/"
  }
 ]
