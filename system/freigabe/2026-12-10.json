@@ -79,6 +79,41 @@
     "laenge": 37.2
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "20:00",
+   "serie": "test",
+   "folge": 11,
+   "thema": "Mach den Test #11: Blinder-Fleck-Test – linkes Auge zu, rechtes Auge fixiert den Baum links, Handy näher: der Stern rechts fällt auf den blinden Fleck (Sehnervpapille ohne Lichtsinneszellen) und verschwindet; das Gehirn füllt die Lücke mit dem Hintergrund (Britannica); entdeckt von Edme Mariotte 1668 (Museo Galileo)",
+   "titel": "Mach den Test #11: Wetten, dein Auge löscht diesen Stern in 5 Sekunden?",
+   "caption": "Mach den Test #11: Wetten, dein Auge löscht diesen Stern in 5 Sekunden?\nLinkes Auge zu, mit dem rechten auf den Baum schauen, Handy langsam näher – bei welchem Abstand war der Stern weg?\nAuflösung: Der Stern landet in deinem blinden Fleck. Dort verlässt der Sehnerv das Auge, dort gibt es keine Sinneszellen für Licht – dein Gehirn flickt die Lücke mit dem Hintergrund. Entdeckt hat das Edme Mariotte (1668).\nQuellen: Encyclopaedia Britannica; Museo Galileo\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n🏭 Fabrik-Crew: Welchen Fakt sollen wir als Nächstes prüfen?\n#faktenfabrik #machdentest #blinderfleck #augentest",
+   "quellen_antwort": "Quelle: Encyclopaedia Britannica, „Blind spot“ – https://www.britannica.com/science/blind-spot · Entdeckung 1668: Museo Galileo, Edme Mariotte – https://catalogue.museogalileo.it/biography/EdmeMariotte.html",
+   "laenge": 36.2,
+   "hook": "Wetten, dein Auge löscht diesen Stern in fünf Sekunden?",
+   "hook_punkte": 95,
+   "originalitaet": "geprüft: kein blinder Fleck/Mariotte in themen_log (bisherige Tests: Hermann-Gitter, Ebbinghaus, Adelson u. a.); Blinder-Fleck-Test ist ein Klassiker, kein bestimmtes Video übernommen – eigener Weihnachtsstern-Aufbau, eigener Hook",
+   "draft_id": "2d7a3c8e-1b15-4589-b7d2-2beea2264fdf",
+   "ig_upload_id": "703f0bd3-8415-4bef-bd88-5bbd92921795",
+   "video": "2026-12-10/2000_IG.mp4",
+   "vorschau": "2026-12-10/2000_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-10",
+    "slot": "20:00",
+    "thema": "Mach den Test #11: Blinder-Fleck-Test – linkes Auge zu, rechtes Auge fixiert den Baum links, Handy näher: der Stern rechts fällt auf den blinden Fleck (Sehnervpapille ohne Lichtsinneszellen) und verschwindet; das Gehirn füllt die Lücke mit dem Hintergrund (Britannica); entdeckt von Edme Mariotte 1668 (Museo Galileo)",
+    "titel": "Mach den Test #11: Wetten, dein Auge löscht diesen Stern in 5 Sekunden?",
+    "format": "standard",
+    "look": "flach",
+    "stil": "v3",
+    "saeule": "B",
+    "serie": "test",
+    "folge": 11,
+    "vorspann": false,
+    "hook_formel": "wette",
+    "laenge": 36.2
+   },
+   "hinweis": "Bild im STIL FLACH gebaut (WORKFLOW: STIL FLACH geht seit 08.12. allen Bild-Regeln vor, auch STIL 3D; KI-Zeile daher „Grafik per Code“, look „flach“). Kernfakt aus themen.json korrigiert: dort stand „rechtes Auge zu, linkes auf den Baum“ – damit verschwindet ein rechts stehender Stern nicht (blinder Fleck liegt schläfenseitig, Britannica). Im Video richtig: linkes Auge zu, rechtes Auge auf den Baum links. Testpause 3,5 s, Testkarte bleibt insgesamt ca. 10 s stehen (Kamera still). Länge 36,2 s.",
+   "status": "bereit"
   }
  ]
 }
