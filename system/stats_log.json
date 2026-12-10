@@ -1,1 +1,2765 @@
-{"beschreibung": "Tageszahlen aller Kanäle, ein Eintrag pro Tag (Tagesreview hängt jeden Abend an).", "tage": [{"datum": "2026-11-17", "stand": "21:05 (nachgetragen aus dem Tagesreview + vidIQ-Abfrage 23:00)", "kanaele": {"tiktok": {"follower": 14, "likes_gesamt": 113, "videos": 8, "hinweis": "Aufrufe pro Video nicht abgerufen (kostet Credits)"}, "youtube": {"abos": 27, "aufrufe_gesamt": 7210, "likes_gesamt": 153, "videos": 8, "hinweis": "Abos laut vidIQ-Kanalstatistik 23:00: 29"}, "instagram": {"follower": 3, "aufrufe_gesamt": 1044, "likes_gesamt": 14, "kommentare_gesamt": 0, "shares": 4, "speicherungen": 1, "videos": 8}}, "videos": [{"slot": "11:30", "thema": "Schrumpelfinger im Wasser", "youtube": {"aufrufe": 1214, "likes": 19}, "instagram": {"aufrufe": 132, "likes": 1, "kommentare": 0}}, {"slot": "17:30", "thema": "Venus: Tag länger als Jahr", "youtube": {"aufrufe": 363, "likes": 17}, "instagram": {"aufrufe": 132, "likes": 1, "kommentare": 0}}, {"slot": "20:00", "thema": "Wombats machen Würfel-Kot", "youtube": {"aufrufe": 5, "likes": 1}, "instagram": {"aufrufe": 128, "likes": 1, "kommentare": 0}}, {"slot": "IG nachgereicht 08:04", "thema": "Gähnen", "instagram": {"aufrufe": 115, "likes": 1, "kommentare": 0}}, {"slot": "IG nachgereicht 09:19", "thema": "Bärtierchen", "instagram": {"aufrufe": 114, "likes": 2, "kommentare": 0}}, {"slot": "IG nachgereicht 10:34", "thema": "Banane vs. Erdbeere", "instagram": {"aufrufe": 166, "likes": 3, "kommentare": 0}}]}, {"datum": "2026-11-23", "stand": "21:05 (Tagesreview; TikTok/YouTube aus öffentlichen Seiten/Feed, Instagram + YT-Abos über kostenlose vidIQ-Tools) – nachgetragen von der Zentrale aus #fehler, weil der Push des Laufs scheiterte", "kanaele": {"tiktok": {"follower": 26, "likes_gesamt": 415, "videos": 25, "hinweis": "Gesamtaufrufe nicht abrufbar"}, "youtube": {"abos": 53, "aufrufe_gesamt": 19387, "likes_15_neueste": 255, "videos": 25}, "instagram": {"follower": 18, "aufrufe_gesamt": 15025, "likes_gesamt": 363, "kommentare_gesamt": 15, "videos": 25}}, "videos": [{"slot": "11:30", "thema": "Heizlüfter: Was kostet er pro Stunde?", "format": "standard", "look": "v2", "tiktok": {"aufrufe": 246, "likes": 10, "kommentare": 0, "shares": 0}, "youtube": {"aufrufe": 202, "likes": 9}, "instagram": {"aufrufe": 405, "likes": 10, "kommentare": 0, "shares": 2, "speicherungen": 1}}, {"slot": "17:30", "thema": "Warum hat jede Schneeflocke 6 Arme?", "format": "standard", "look": "v2", "tiktok": {"aufrufe": 166, "likes": 3, "kommentare": 0, "shares": 0}, "youtube": {"aufrufe": 113, "likes": 6}, "instagram": {"aufrufe": 127, "likes": 1, "kommentare": 0, "shares": 1, "speicherungen": 0}}, {"slot": "20:00", "thema": "Motor warmlaufen lassen: 80 € Bußgeld", "format": "standard", "look": "v2", "tiktok": {"aufrufe": 85, "likes": 7, "kommentare": 0, "shares": 3}, "youtube": {"aufrufe": 0, "likes": 1}, "instagram": {"aufrufe": 756, "likes": 9, "kommentare": 1, "shares": 8, "speicherungen": 0}}]}, {"datum": "2026-11-24", "stand": "21:05 (Tagesreview; Instagram über kostenlose vidIQ-Insights; TikTok/YouTube nicht abrufbar: öffentliche Seiten per robots.txt gesperrt, vidIQ-Tools dafür kostenpflichtig)", "kanaele": {"tiktok": {"hinweis": "nicht abrufbar"}, "youtube": {"hinweis": "nicht abrufbar"}, "instagram": {"follower": 23, "aufrufe_gesamt": 17034, "likes_gesamt": 394, "kommentare_gesamt": 16, "shares": 96, "speicherungen": 62, "videos": 28}}, "videos": [{"slot": "11:30", "thema": "Deutschlandticket: Bis Montag (30.11.) zustimmen – sonst endet das DB-Abo", "format": "standard", "look": "v2", "stil": "v3", "saeule": "A", "hook_formel": "frist", "laenge": 27.9, "instagram": {"aufrufe": 218, "likes": 3, "kommentare": 0, "shares": 3, "speicherungen": 0, "wegwisch_quote": 59.5, "avg_wiedergabe_s": 6.6, "gesehen_anteil": 0.24, "shares_pro_1000": 13.8}}, {"slot": "17:30", "thema": "Supermond: Fingernagel-Test (Mondtäuschung, NASA)", "format": "standard", "look": "v2", "stil": "v3", "saeule": "B", "hook_formel": "wette", "laenge": 29.6, "instagram": {"aufrufe": 149, "likes": 0, "kommentare": 0, "shares": 0, "speicherungen": 0, "wegwisch_quote": 41.5, "avg_wiedergabe_s": 10.4, "gesehen_anteil": 0.35, "shares_pro_1000": 0.0}}, {"slot": "20:00", "thema": "Black Friday: im Schnitt nur 8 % Ersparnis (idealo), Streichpreis oft UVP", "format": "standard", "look": "v2", "stil": "v3", "saeule": "A", "hook_formel": "zahl", "laenge": 27.5, "instagram": {"aufrufe": 49, "likes": 0, "kommentare": 0, "shares": 0, "speicherungen": 0, "wegwisch_quote": 54.5, "avg_wiedergabe_s": 4.3, "gesehen_anteil": 0.16, "shares_pro_1000": 0.0, "hinweis": "erst ca. 1 h alt"}}]}, {"datum": "2026-11-25", "stand": "21:05 (Tagesreview; Instagram über kostenlose vidIQ-Insights; TikTok/YouTube nicht abrufbar: öffentliche Seiten gesperrt, vidIQ-Tools dafür kostenpflichtig)", "kanaele": {"tiktok": {"hinweis": "nicht abrufbar"}, "youtube": {"hinweis": "nicht abrufbar"}, "instagram": {"follower": 25, "aufrufe_gesamt": 17907, "likes_gesamt": 409, "kommentare_gesamt": 17, "shares": 103, "speicherungen": 64, "videos": 31, "reichweite_30_tage": 14644}}, "videos": [{"slot": "11:30", "thema": "„Später bezahlen\" ist jetzt ein Kredit (PayPal, Klarna)", "format": "standard", "look": "show", "stil": "v3", "saeule": "A", "hook_formel": "frist", "laenge": 36.4, "instagram": {"aufrufe": 198, "likes": 6, "kommentare": 0, "shares": 0, "speicherungen": 1, "wegwisch_quote": 60.5, "avg_wiedergabe_s": 9.1, "gesehen_anteil": 0.25, "shares_pro_1000": 0.0}}, {"slot": "17:30", "thema": "Steuerbescheid ab 2027 digital (ELSTER, gilt am 4. Tag als zugestellt)", "format": "standard", "look": "show", "stil": "v3", "saeule": "A", "hook_formel": "frist", "laenge": 33.6, "instagram": {"aufrufe": 113, "likes": 1, "kommentare": 1, "shares": 0, "speicherungen": 0, "wegwisch_quote": 61.9, "avg_wiedergabe_s": 5.3, "gesehen_anteil": 0.16, "shares_pro_1000": 0.0}}, {"slot": "20:00", "thema": "Amazon Prime: BGH kippt Preiserhöhung von 2022, Rückzahlung über Sammelklage", "format": "standard", "look": "show", "stil": "v3", "saeule": "A", "hook_formel": "zahl", "laenge": 39.8, "instagram": {"aufrufe": 114, "likes": 0, "kommentare": 0, "shares": 0, "speicherungen": 0, "wegwisch_quote": 51.9, "avg_wiedergabe_s": 4.6, "gesehen_anteil": 0.11, "shares_pro_1000": 0.0, "hinweis": "erst ca. 1 h alt"}}]}, {"datum": "2026-11-26", "stand": "21:20 (Tagesreview; Instagram über kostenlose vidIQ-Insights; TikTok/YouTube nicht abrufbar: öffentliche Seiten per robots gesperrt, vidIQ-Tools dafür kostenpflichtig; 20:00-Video bis 21:20 nicht veröffentlicht)", "kanaele": {"tiktok": {"hinweis": "nicht abrufbar"}, "youtube": {"hinweis": "nicht abrufbar"}, "instagram": {"follower": 28, "aufrufe_gesamt": 18453, "likes_gesamt": 425, "kommentare_gesamt": 17, "shares": 104, "speicherungen": 69, "videos": 33, "aufrufe_konto_25_11": 1050, "reichweite_konto_25_11": 819, "quelle": "vidIQ instagram_owner_insights (0 Credits)"}}, "videos": [{"slot": "11:30", "thema": "Kleingedruckt #1: Großpackung-Falle (Schokoriegel 65 % teurer pro Riegel)", "format": "standard", "look": "show", "stil": "v3", "saeule": "A", "hook_formel": "zahl", "serie": "kleingedruckt", "laenge": 35.6, "instagram": {"aufrufe": 277, "likes": 7, "kommentare": 0, "shares": 1, "speicherungen": 2, "wegwisch_quote": 42.0, "avg_wiedergabe_s": 13.2, "gesehen_anteil": 0.37, "shares_pro_1000": 3.6}}, {"slot": "17:30", "thema": "Mythos oder Fakt? #1: Kaugummi bleibt 7 Jahre im Magen – MYTHOS", "format": "standard", "look": "show", "stil": "v3", "saeule": "C", "hook_formel": "mythos", "serie": "mythos", "laenge": 33.3, "instagram": {"aufrufe": 116, "likes": 0, "kommentare": 0, "shares": 0, "speicherungen": 0, "wegwisch_quote": 60.7, "avg_wiedergabe_s": 6.8, "gesehen_anteil": 0.2, "shares_pro_1000": 0.0, "hinweis": "ca. 4,5 h alt"}}, {"slot": "20:00", "thema": "Kopfrechen-Falle (laut themen.json geplant)", "hinweis": "bis 21:20 auf keiner Plattform veröffentlicht (vidIQ-Postliste, Instagram-Insights)"}]}, {"datum": "2026-11-27", "stand": "21:10 (Tagesreview; Instagram vidIQ-Insights 0 Credits; TikTok Apify-Profil-Scraper (15 Videos, Gratisguthaben); YouTube öffentlicher RSS-Feed + Kanalseite; 20:00-Video bis 21:10 nicht veröffentlicht)", "kanaele": {"tiktok": {"follower": 30, "herzen_gesamt": 519, "videos": 36, "aufrufe_letzte15": 15647, "likes_letzte15": 175, "kommentare_letzte15": 6, "quelle": "Apify clockworks/tiktok-profile-scraper"}, "youtube": {"abonnenten": 62, "aufrufe_letzte15": 11506, "bewertungen_letzte15": 195, "hinweis": "Bewertungen = starRating count im RSS-Feed (≈ Likes); Kommentare nicht im Feed", "quelle": "YouTube RSS-Feed, Kanalseite"}, "instagram": {"follower": 28, "aufrufe_gesamt": 19709, "likes_gesamt": 441, "kommentare_gesamt": 17, "shares": 104, "speicherungen": 71, "videos": 36, "quelle": "vidIQ instagram_owner_insights (0 Credits), Summe aller Reels"}}, "videos": [{"datum": "2026-11-26", "slot": "20:00", "thema": "Mach den Test #1: Kopfrechen-Falle (4100)", "format": "standard", "look": "show", "stil": "v3", "saeule": "B", "hook_formel": "wette", "serie": "test", "vorspann": true, "laenge": 38.3, "tiktok": {"id": "7712608675218672935", "aufrufe": 214, "likes": 3, "kommentare": 1, "shares": 0}, "youtube": {"id": "YyMp6J29DHc", "aufrufe": 831, "bewertungen": 4}, "instagram": {"aufrufe": 692, "likes": 7, "kommentare": 0, "shares": 0, "speicherungen": 1, "wegwisch_quote": 51.3, "avg_wiedergabe_s": 23.2, "gesehen_anteil": 0.61, "shares_pro_1000": 0.0}, "hinweis": "Nachtrag (gestern noch nicht veröffentlicht); IG-Treffer 3,2× Median"}, {"slot": "11:30", "thema": "Kleingedruckt #2: Fake-Rabatt am Black Friday (§ 11 PAngV, BGH)", "format": "standard", "look": "show", "stil": "v3", "saeule": "A", "hook_formel": "fake", "serie": "kleingedruckt", "vorspann": true, "laenge": 38.9, "tiktok": {"id": "7712865397216791841", "aufrufe": 212, "likes": 7, "kommentare": 0, "shares": 0}, "youtube": {"id": "FXuo1oOLetQ", "aufrufe": 231, "bewertungen": 0}, "instagram": {"aufrufe": 129, "likes": 2, "kommentare": 0, "shares": 0, "speicherungen": 1, "wegwisch_quote": 57.5, "avg_wiedergabe_s": 8.7, "gesehen_anteil": 0.22, "shares_pro_1000": 0.0}, "hinweis": "laut Plattform-Zeitstempeln veröffentlicht ca. 15:57"}, {"slot": "17:30", "thema": "Mythos oder Fakt? #2: Wer friert, wird krank – HALB WAHR", "format": "standard", "look": "show", "stil": "v3", "saeule": "C", "hook_formel": "wenn", "serie": "mythos", "vorspann": true, "laenge": 38.0, "tiktok": {"id": "7712889421703531815", "aufrufe": 197, "likes": 2, "kommentare": 0, "shares": 0}, "youtube": {"id": "MwbcUFCN-4Q", "aufrufe": 99, "bewertungen": 4}, "instagram": {"aufrufe": 133, "likes": 2, "kommentare": 0, "shares": 0, "speicherungen": 0, "wegwisch_quote": 52.5, "avg_wiedergabe_s": 8.4, "gesehen_anteil": 0.22, "shares_pro_1000": 0.0}, "hinweis": "ca. 4,5 h alt"}, {"slot": "20:00", "hinweis": "bis 21:10 auf keiner Plattform veröffentlicht (YouTube-Feed, TikTok-Profil, IG-Insights)"}]}, {"datum": "2026-11-28", "stand": "21:05 (Tagesreview; Instagram vidIQ-Insights 0 Credits; TikTok Apify-Profil-Scraper (15 Videos, Gratisguthaben); YouTube: RSS-Feed per WebFetch gesperrt (robots) – keine Daten; 20:00-Video bis 21:05 nicht veröffentlicht)", "kanaele": {"tiktok": {"follower": 30, "herzen_gesamt": 531, "videos": 38, "aufrufe_letzte15": 15568, "likes_letzte15": 162, "kommentare_letzte15": 6, "quelle": "Apify clockworks/tiktok-profile-scraper"}, "youtube": {"hinweis": "keine Daten – RSS-Feed per WebFetch abgelehnt (robots_disallowed), vidIQ-YouTube-Tools kosten Credits"}, "instagram": {"follower": 28, "aufrufe_gesamt": 20112, "likes_gesamt": 444, "kommentare_gesamt": 17, "shares": 105, "speicherungen": 71, "videos": 38, "quelle": "vidIQ instagram_owner_insights (0 Credits), Summe aller Reels"}}, "videos": [{"slot": "11:30", "thema": "Kleingedruckt #3: 99-Cent-Falle (Linksziffer-Effekt)", "format": "standard", "look": "show", "stil": "v3", "saeule": "A", "hook_formel": "falle", "serie": "kleingedruckt", "vorspann": true, "laenge": 36.3, "tiktok": {"id": "7713167724142267681", "aufrufe": 215, "likes": 2, "kommentare": 0, "shares": 0}, "instagram": {"aufrufe": 151, "likes": 0, "kommentare": 0, "shares": 0, "speicherungen": 0, "wegwisch_quote": 56.7, "avg_wiedergabe_s": 8.7, "gesehen_anteil": 0.24, "shares_pro_1000": 0.0}, "hinweis": "YouTube Cjn1V5Q79uM ohne Zahlen"}, {"slot": "17:30", "thema": "Mythos oder Fakt? #3: Wärmeverlust über den Kopf – MYTHOS", "format": "standard", "look": "show", "stil": "v3", "saeule": "C", "hook_formel": "zahl", "serie": "mythos", "vorspann": true, "laenge": 35.4, "tiktok": {"id": "7713260504445160743", "aufrufe": 189, "likes": 4, "kommentare": 0, "shares": 0}, "instagram": {"aufrufe": 142, "likes": 3, "kommentare": 0, "shares": 0, "speicherungen": 0, "wegwisch_quote": 52.3, "avg_wiedergabe_s": 8.9, "gesehen_anteil": 0.25, "shares_pro_1000": 0.0}, "hinweis": "ca. 3,5 h alt; YouTube beuXluSWhbk ohne Zahlen"}, {"slot": "20:00", "thema": "Mach den Test #2: dominantes Auge (geplant)", "hinweis": "bis 21:05 auf TikTok und Instagram nicht veröffentlicht"}, {"datum": "2026-11-27", "slot": "11:30", "thema": "Kleingedruckt #2 (Nachstand)", "tiktok": {"aufrufe": 221, "likes": 8, "kommentare": 0}, "instagram": {"aufrufe": 148, "likes": 2, "shares": 0, "speicherungen": 1, "wegwisch_quote": 58.7, "gesehen_anteil": 0.21}}, {"datum": "2026-11-27", "slot": "17:30", "thema": "Mythos oder Fakt? #2 (Nachstand)", "tiktok": {"aufrufe": 209, "likes": 4, "kommentare": 0}, "instagram": {"aufrufe": 199, "likes": 2, "shares": 1, "speicherungen": 0, "wegwisch_quote": 54.1, "gesehen_anteil": 0.24, "shares_pro_1000": 5.0}}]}, {"datum": "2026-11-29", "stand": "21:15 (Tagesreview; Instagram vidIQ-Insights 0 Credits; TikTok Apify clockworks/tiktok-profile-scraper (15 Videos, Gratisguthaben); YouTube: RSS-Feed per WebFetch nicht freigegeben – keine Daten; 17:30 (Goldfisch) und 20:00 (Stroop) bis 21:15 auf TikTok/Instagram nicht veröffentlicht)", "kanaele": {"tiktok": {"follower": 30, "herzen_gesamt": 541, "videos": 39, "aufrufe_letzte15": 15679, "likes_letzte15": 157, "kommentare_letzte15": 6, "shares_letzte15": 38, "quelle": "Apify clockworks/tiktok-profile-scraper"}, "youtube": {"hinweis": "keine Daten – RSS-Feed per WebFetch nicht freigegeben, vidIQ-YouTube-Tools kosten Credits"}, "instagram": {"follower": 28, "aufrufe_30_tage": 20259, "aufrufe_letzte12": 3088, "likes_letzte12": 41, "kommentare_letzte12": 1, "shares_letzte12": 5, "speicherungen_letzte12": 8, "quelle": "vidIQ instagram_owner_insights (0 Credits), 12 neueste Reels + 30-Tage-Summe"}}, "videos": [{"slot": "11:30 (veröffentlicht 13:05)", "thema": "Kleingedruckt #4: Alter Gutschein noch gültig (3 Jahre ab Ende Kaufjahr)", "format": "standard", "look": "show", "stil": "v3", "saeule": "A", "hook_formel": null, "serie": "kleingedruckt", "vorspann": true, "laenge": 33, "tiktok": {"id": "7713563352022207777", "aufrufe": 216, "likes": 5, "kommentare": 0, "shares": 0}, "instagram": {"aufrufe": 148, "likes": 0, "kommentare": 0, "shares": 0, "speicherungen": 0, "wegwisch_quote": 49.2, "avg_wiedergabe_s": 9.96, "gesehen_anteil": 0.3, "shares_pro_1000": 0.0}, "hinweis": "Länge aus Insights (33 s), in themen_log fehlt sie; YouTube BS6EoV99Coo ohne Zahlen"}, {"slot": "17:30", "thema": "Mythos oder Fakt? #4: Goldfisch-Gedächtnis (geplant)", "hinweis": "bis 21:15 auf TikTok und Instagram nicht veröffentlicht"}, {"slot": "20:00", "thema": "Mach den Test #3: Stroop-Test (geplant)", "hinweis": "bis 21:15 auf TikTok und Instagram nicht veröffentlicht"}, {"datum": "2026-11-28", "slot": "11:30", "thema": "Kleingedruckt #3 (Nachstand)", "tiktok": {"aufrufe": 220, "likes": 3, "kommentare": 0}, "instagram": {"aufrufe": 192, "likes": 0, "shares": 0, "speicherungen": 0, "wegwisch_quote": 52.0, "avg_wiedergabe_s": 9.72, "gesehen_anteil": 0.27, "shares_pro_1000": 0.0}}, {"datum": "2026-11-28", "slot": "17:30", "thema": "Mythos oder Fakt? #3 (Nachstand)", "tiktok": {"aufrufe": 201, "likes": 5, "kommentare": 0}, "instagram": {"aufrufe": 209, "likes": 5, "shares": 0, "speicherungen": 0, "wegwisch_quote": 50.8, "avg_wiedergabe_s": 9.04, "gesehen_anteil": 0.26, "shares_pro_1000": 0.0}}], "vorspann_test": {"mit": {"n": 6, "wegwisch_quote": 52.8, "gesehen_anteil": 0.31}, "ohne": {"n": 6, "wegwisch_quote": 59.0, "gesehen_anteil": 0.23}}}, {"datum": "2026-11-30", "stand": "21:10 (Tagesreview; TikTok Apify clockworks/tiktok-profile-scraper (15 Videos, Gratisguthaben); Instagram: keine Daten – vidiq_instagram_owner_insights gibt es nicht mehr, Nachfolger vidiq_instagram_my_post_analytics kostet 5 Credits, Guthaben 0; YouTube: RSS-Feed per WebFetch gesperrt (robots) – keine Daten; 17:30 und 20:00 jünger als 3 h)", "kanaele": {"tiktok": {"follower": 31, "herzen_gesamt": 549, "videos": 42, "aufrufe_letzte15": 15333, "likes_letzte15": 142, "kommentare_letzte15": 5, "shares_letzte15": 37, "quelle": "Apify clockworks/tiktok-profile-scraper"}, "youtube": {"hinweis": "keine Daten – RSS-Feed per WebFetch gesperrt (robots_disallowed), vidIQ-YouTube-Tools kosten Credits"}, "instagram": {"hinweis": "keine Daten – Insights-Tool kostet jetzt 5 vidIQ-Credits, Guthaben 0 (Reset 15.12.2026)"}}, "videos": [{"slot": "11:30", "thema": "Kleingedruckt #5: Umtausch-Falle (Umtausch im Laden nur Kulanz, online 14 Tage Widerruf)", "format": "standard", "look": "show", "stil": "v3", "saeule": "A", "hook_formel": "zahl", "serie": "kleingedruckt", "vorspann": true, "laenge": 34.9, "tiktok": {"id": "7713909865864908065", "aufrufe": 224, "likes": 3, "kommentare": 0, "shares": 0, "speicherungen": 0}, "hinweis": "Instagram DgXMpySh5fM, YouTube 7L3KJAo9kyY ohne Zahlen"}, {"slot": "17:30 (veröffentlicht 19:40)", "thema": "Mythos oder Fakt? #5: Glühwein wärmt dich auf – MYTHOS", "format": "standard", "look": "show", "stil": "v3", "saeule": "C", "hook_formel": "mythos", "serie": "mythos", "vorspann": true, "laenge": 35.9, "tiktok": {"id": "7714036095939284257", "aufrufe": 82, "likes": 1, "kommentare": 0, "shares": 0, "speicherungen": 0}, "hinweis": "jünger als 3 h – nicht gewertet; Instagram DgYEbi_hgB3, YouTube LBzroDIzIm8 ohne Zahlen"}, {"slot": "20:00", "thema": "Mach den Test #4: Wichtel-Test (63 % ziehen sich selbst)", "format": "standard", "look": "show", "stil": "v3", "saeule": "B", "hook_formel": "wette", "serie": "test", "vorspann": true, "laenge": 37.3, "tiktok": {"id": "7714041880354295073", "aufrufe": 77, "likes": 3, "kommentare": 0, "shares": 0, "speicherungen": 0}, "hinweis": "jünger als 3 h – nicht gewertet; Instagram DgYG5WVBrTV, YouTube NcmriBCqRI4 ohne Zahlen"}, {"datum": "2026-11-29", "slot": "11:30", "thema": "Kleingedruckt #4: Gutschein (Nachstand)", "tiktok": {"aufrufe": 228, "likes": 5, "kommentare": 0, "shares": 0}}, {"datum": "2026-11-28", "slot": "11:30", "thema": "Kleingedruckt #3 (Nachstand)", "tiktok": {"aufrufe": 223, "likes": 3, "kommentare": 0}}, {"datum": "2026-11-28", "slot": "17:30", "thema": "Mythos oder Fakt? #3 (Nachstand)", "tiktok": {"aufrufe": 203, "likes": 5, "kommentare": 0, "speicherungen": 1}}], "tiktok_median_letzte10": 214.5}, {"datum": "2026-12-01", "stand": "21:05 Berlin (Tagesreview; TikTok Apify clockworks/tiktok-profile-scraper 15 Videos; Instagram Apify apify/instagram-reel-scraper 15 Reels, ohne Follower/Wegwisch-Quote; YouTube Apify grow_media/youtube-channel-video-scraper 10 Shorts + vidIQ user_channels; Gratisguthaben; 20:00-Slot jünger als 3 h)", "kanaele": {"tiktok": {"follower": 31, "herzen_gesamt": 571, "videos": 45, "aufrufe_letzte15": 15514, "quelle": "Apify clockworks/tiktok-profile-scraper", "hinweis": "inkl. Huss-Video vom 20.11. mit 12.600 Aufrufen; ohne dieses Video ca. 2.914"}, "youtube": {"abonnenten": 63, "aufrufe_gesamt": 41201, "videos": 45, "aufrufe_letzte10_shorts": 5384, "quelle": "vidIQ user_channels + Apify grow_media"}, "instagram": {"aufrufe_letzte10": 1599, "hinweis": "Follower nicht abrufbar (Reel-Scraper liefert sie nicht)", "quelle": "Apify apify/instagram-reel-scraper"}}, "videos": [{"slot": "11:30", "thema": "Kleingedruckt #6: Briefporto 2027 (1,15 € ab 1.1.2027)", "format": "standard", "look": "stil_a", "stil": "v3", "saeule": "A", "hook_formel": "zahl", "serie": "kleingedruckt", "folge": 6, "vorspann": false, "laenge": 35.5, "tiktok": {"id": "7714280963508899111", "aufrufe": 224, "likes": 5, "kommentare": 0, "shares": 0}, "instagram": {"shortcode": "DgZxRaFiVFq", "aufrufe": 143, "likes": 0, "kommentare": 0}, "youtube": {"id": "1TqpYNtWNAc", "aufrufe": 27, "likes": 1, "kommentare": 0}}, {"slot": "17:30", "thema": "Mythos oder Fakt? #6: Kippfenster vs. Stoßlüften", "format": "standard", "look": "stil_a", "stil": "v3", "saeule": "C", "hook_formel": "zahl", "serie": "mythos", "folge": 6, "vorspann": false, "laenge": 34.6, "tiktok": {"id": "7714373778511367463", "aufrufe": 202, "likes": 9, "kommentare": 1, "shares": 2}, "instagram": {"shortcode": "DgaacrTNIZt", "aufrufe": 137, "likes": 2, "kommentare": 0}, "youtube": {"id": "dQa_O3605IE", "aufrufe": 55, "likes": 2, "kommentare": 0}}, {"slot": "20:00", "thema": "Mach den Test #5: Hermann-Gitter (Adventskalender Türchen 1)", "format": "standard", "look": "stil_a", "stil": "v3", "saeule": "B", "hook_formel": "wette", "serie": "test", "folge": 5, "vorspann": false, "laenge": 37.9, "tiktok": {"id": "7714414742470692129", "aufrufe": 79, "likes": 2, "kommentare": 0, "shares": 0}, "instagram": {"shortcode": "DgarpD-zIQW", "aufrufe": 158, "likes": 1, "kommentare": 1}, "youtube": {"id": "3ht3dG9TLvk", "aufrufe": 0, "likes": 0, "kommentare": 0}, "hinweis": "jünger als 3 h – nicht gewertet; Instagram-Kommentar: 'alles weiß, nichts grau'"}, {"datum": "2026-11-30", "slot": "11:30", "thema": "Kleingedruckt #5 (Nachstand)", "tiktok": {"aufrufe": 225, "likes": 3, "kommentare": 0}, "instagram": {"aufrufe": 122, "likes": 0}, "youtube": {"aufrufe": 783, "likes": 15}}, {"datum": "2026-11-30", "slot": "17:30", "thema": "Mythos #5 (Nachstand)", "tiktok": {"aufrufe": 218, "likes": 3, "kommentare": 0}, "instagram": {"aufrufe": 149, "likes": 0}, "youtube": {"aufrufe": 183, "likes": 3}}, {"datum": "2026-11-30", "slot": "20:00", "thema": "Test #4 Wichtel (Nachstand)", "tiktok": {"aufrufe": 216, "likes": 7, "kommentare": 0}, "instagram": {"aufrufe": 131, "likes": 0}, "youtube": {"aufrufe": 326, "likes": 2}}]}, {"datum": "2026-12-02", "stand": "21:10 Berlin (Tagesreview; TikTok Apify clockworks/tiktok-profile-scraper 15 Videos; Instagram Apify apify/instagram-reel-scraper 15 Reels, ohne Follower/Wegwisch-Quote; YouTube Apify grow_media/youtube-channel-video-scraper 10 Shorts + vidIQ user_channels; Gratisguthaben; 20:00-Slot jünger als 3 h)", "kanaele": {"tiktok": {"follower": 31, "herzen_gesamt": 588, "videos": 48, "aufrufe_letzte15": 15543, "likes_letzte15": 142, "kommentare_letzte15": 4, "shares_letzte15": 35, "quelle": "Apify clockworks/tiktok-profile-scraper", "hinweis": "inkl. Huss-Video vom 20.11. mit 12.600 Aufrufen; ohne dieses Video ca. 2.943"}, "youtube": {"abonnenten": 63, "aufrufe_gesamt": 42654, "videos": 48, "aufrufe_letzte10_shorts": 4601, "likes_letzte10_shorts": 52, "quelle": "vidIQ user_channels + Apify grow_media"}, "instagram": {"aufrufe_letzte15": 3761, "likes_letzte15": 34, "kommentare_letzte15": 2, "hinweis": "Follower nicht abrufbar (Reel-Scraper liefert sie nicht)", "quelle": "Apify apify/instagram-reel-scraper"}}, "videos": [{"slot": "11:30", "thema": "Kleingedruckt #7: Dein Lohn von 13,90 Euro ist ab Januar illegal", "format": "standard", "look": "stil_a", "stil": "v3", "saeule": "A", "hook_formel": "zahl", "serie": "kleingedruckt", "folge": 7, "vorspann": false, "laenge": 37.0, "tiktok": {"id": "7714652062696459559", "aufrufe": 229, "likes": 4, "kommentare": 0, "shares": 1}, "instagram": {"shortcode": "DgcWJJHAlvd", "aufrufe": 716, "likes": 11, "kommentare": 0}, "youtube": {"id": "F3wwc4LZDls", "aufrufe": 506, "likes": 4, "kommentare": 0}}, {"slot": "17:30", "thema": "Mythos oder Fakt? #7: Wetten, dein Weihnachtsmann war schon 1902 rot?", "format": "standard", "look": "stil_a", "stil": "v3", "saeule": "C", "hook_formel": "wette", "serie": "mythos", "folge": 7, "vorspann": false, "laenge": 38.3, "tiktok": {"id": "7714744847382383911", "aufrufe": 201, "likes": 8, "kommentare": 0, "shares": 0}, "instagram": {"shortcode": "Dgc_Wm4O2Ba", "aufrufe": 136, "likes": 0, "kommentare": 0}, "youtube": {"id": "fByoMiOfwAE", "aufrufe": 10, "likes": 1, "kommentare": 0}, "hinweis": "YouTube-Zahl noch nicht belastbar (Vortag: 55 → 499 Aufrufe)"}, {"slot": "20:00", "thema": "Mach den Test #6: Glühwein plus Tasse: 6 Euro. Du rechnest falsch.", "format": "standard", "look": "stil_a", "stil": "v3", "saeule": "B", "hook_formel": "falsch", "serie": "test", "folge": 6, "vorspann": false, "laenge": 37.7, "tiktok": {"id": "7714784227987868967", "aufrufe": 98, "likes": 2, "kommentare": 0, "shares": 0}, "instagram": {"shortcode": "DgdQgELAB-o", "aufrufe": 19, "likes": 1, "kommentare": 0}, "youtube": {"id": "y2RR_5XsoIA", "aufrufe": 3, "likes": 1, "kommentare": 0}, "hinweis": "jünger als 3 h – nicht gewertet"}, {"datum": "2026-12-01", "slot": "11:30", "thema": "Kleingedruckt #6 (Nachstand)", "tiktok": {"aufrufe": 227, "likes": 5, "kommentare": 0, "shares": 0}, "instagram": {"aufrufe": 155, "likes": 0, "kommentare": 0}, "youtube": {"aufrufe": 418, "likes": 4, "kommentare": 0}}, {"datum": "2026-12-01", "slot": "17:30", "thema": "Mythos #6 (Nachstand)", "tiktok": {"aufrufe": 214, "likes": 9, "kommentare": 1, "shares": 2}, "instagram": {"aufrufe": 169, "likes": 2, "kommentare": 0}, "youtube": {"aufrufe": 499, "likes": 4, "kommentare": 0}}, {"datum": "2026-12-01", "slot": "20:00", "thema": "Test #5 Hermann-Gitter (Nachstand)", "tiktok": {"aufrufe": 209, "likes": 4, "kommentare": 0, "shares": 0}, "instagram": {"aufrufe": 540, "likes": 4, "kommentare": 2}, "youtube": {"aufrufe": 401, "likes": 3, "kommentare": 0}}]}, {"datum": "2026-12-03", "stand": "22:05 Berlin (Tagesreview; TikTok Apify clockworks/tiktok-profile-scraper 15 Videos; Instagram Apify apify/instagram-reel-scraper 15 Reels, ohne Follower/Wegwisch-Quote; YouTube Apify grow_media/youtube-channel-video-scraper 10 Shorts + vidIQ user_channels; Gratisguthaben; 20:00-Slot jünger als 3 h)", "kanaele": {"tiktok": {"follower": 31, "herzen_gesamt": 613, "videos": 51, "aufrufe_letzte15": 15697, "likes_letzte15": 152, "kommentare_letzte15": 4, "shares_letzte15": 35, "quelle": "Apify clockworks/tiktok-profile-scraper", "hinweis": "inkl. Huss-Video vom 20.11. mit 12.600 Aufrufen; ohne dieses Video ca. 3097"}, "youtube": {"abonnenten": 63, "aufrufe_gesamt": 45091, "videos": 51, "aufrufe_letzte10_shorts": 4161, "likes_letzte10_shorts": 51, "quelle": "vidIQ user_channels + Apify grow_media"}, "instagram": {"aufrufe_letzte15": 5036, "likes_letzte15": 36, "kommentare_letzte15": 2, "hinweis": "Follower nicht abrufbar (Reel-Scraper liefert sie nicht)", "quelle": "Apify apify/instagram-reel-scraper"}}, "videos": [{"slot": "11:30", "thema": "Kleingedruckt #8: Dein Tankrabatt von 17 Cent endet in 4 Wochen", "format": "standard", "look": "stil_a", "stil": "v3", "saeule": "A", "hook_formel": "frist", "serie": "kleingedruckt", "folge": 8, "vorspann": false, "laenge": 35.5, "tiktok": {"id": "7715023134847454503", "aufrufe": 326, "likes": 12, "kommentare": 0, "shares": 0}, "instagram": {"shortcode": "Dge67UeN93k", "aufrufe": 139, "likes": 1, "kommentare": 0}, "youtube": {"id": "NmJErX_V1nY", "aufrufe": 121, "likes": 4, "kommentare": 0}}, {"slot": "17:30", "thema": "Mythos oder Fakt? #8: Ab 2027 ist dein Bargeld verboten.", "format": "standard", "look": "stil_a", "stil": "v3", "saeule": "C", "hook_formel": "falsch", "serie": "mythos", "folge": 8, "vorspann": false, "laenge": 37.3, "tiktok": {"id": "7715115931671842081", "aufrufe": 260, "likes": 4, "kommentare": 0, "shares": 0}, "instagram": {"shortcode": "DgfkLxQP7_k", "aufrufe": 166, "likes": 1, "kommentare": 0}, "youtube": {"id": "r-IDMD0cA_0", "aufrufe": 25, "likes": 3, "kommentare": 0}, "hinweis": "YouTube-Zahl noch nicht belastbar (Vortag-Muster: Start niedrig)"}, {"slot": "20:00", "thema": "Mach den Test #7: Merk dir 10 Wörter – dein Gedächtnis lügt dich an.", "format": "standard", "look": "stil_a", "stil": "v3", "saeule": "B", "hook_formel": "befehl", "serie": "test", "folge": 7, "vorspann": false, "laenge": 38.6, "tiktok": {"id": "7715155149513100583", "aufrufe": 50, "likes": 1, "kommentare": 0, "shares": 0}, "instagram": {"shortcode": "Dgf1RKPByjD", "aufrufe": 115, "likes": 1, "kommentare": 0}, "youtube": {"id": "Lov1usmUnCw", "aufrufe": 1, "likes": 1, "kommentare": 0}, "hinweis": "jünger als 3 h – nicht gewertet"}, {"datum": "2026-12-02", "slot": "11:30", "thema": "Kleingedruckt #7 (Nachstand)", "tiktok": {"aufrufe": 233, "likes": 4, "kommentare": 0, "shares": 1}, "instagram": {"aufrufe": 2414, "likes": 19, "kommentare": 0}, "youtube": {"aufrufe": 997, "likes": 7, "kommentare": 0}}, {"datum": "2026-12-02", "slot": "17:30", "thema": "Mythos #7 (Nachstand)", "tiktok": {"aufrufe": 213, "likes": 8, "kommentare": 0, "shares": 0}, "instagram": {"aufrufe": 182, "likes": 2, "kommentare": 0}, "youtube": {"aufrufe": 14, "likes": 1, "kommentare": 0}}, {"datum": "2026-12-02", "slot": "20:00", "thema": "Test #6 (Nachstand)", "tiktok": {"aufrufe": 243, "likes": 10, "kommentare": 0, "shares": 0}, "instagram": {"aufrufe": 188, "likes": 1, "kommentare": 0}, "youtube": {"aufrufe": 912, "likes": 15, "kommentare": 0}}]}, {"datum": "2026-12-04", "stand": "21:05 Berlin (Tagesreview; Apify TikTok 15 Videos, Instagram 15 Reels, YouTube 10 Shorts + vidIQ user_channels; Gratisguthaben; 20:00-Slot jünger als 3 h)", "kanaele": {"tiktok": {"follower": 31, "herzen_gesamt": 647, "videos": 54, "aufrufe_letzte15": 16781, "likes_letzte15": 173, "kommentare_letzte15": 5, "shares_letzte15": 38, "quelle": "Apify clockworks/tiktok-profile-scraper", "hinweis": "inkl. Huss-Video vom 20.11. mit 12.600 Aufrufen"}, "youtube": {"abonnenten": 66, "aufrufe_gesamt": 48493, "videos": 54, "aufrufe_letzte10_shorts": 6531, "likes_letzte10_shorts": 84, "kommentare_letzte10_shorts": 4, "quelle": "vidIQ user_channels + Apify grow_media"}, "instagram": {"aufrufe_letzte15": 5789, "likes_letzte15": 44, "kommentare_letzte15": 2, "hinweis": "Follower nicht abrufbar (Reel-Scraper liefert sie nicht)", "quelle": "Apify apify/instagram-reel-scraper"}}, "videos": [{"slot": "11:30", "thema": "Kleingedruckt #9: Handwerker bar bezahlt? Dann sind deine 20 Prozent weg.", "saeule": "A", "hook_formel": "falsch", "serie": "kleingedruckt", "folge": 9, "laenge": 35.4, "format": "standard", "look": "stil_a", "stil": "v3", "vorspann": false, "tiktok": {"id": "7715394237008776487", "aufrufe": 187, "likes": 3, "kommentare": 0, "shares": 0}, "instagram": {"shortcode": "DghfrMxMNXB", "aufrufe": 144, "likes": 3, "kommentare": 0}, "youtube": {"id": "cRW3HJ3LNXw", "aufrufe": 265, "likes": 2, "kommentare": 0}}, {"slot": "17:30", "thema": "Heizung auf 5 heizt nicht schneller – der Beweis", "experiment_id": "E1", "video_id": "E1-T3-B", "experiment_format": "B", "format": "standard", "look": "stil_a", "stil": "v3", "vorspann": false, "tiktok": {"id": "7715487043173780769", "aufrufe": 169, "likes": 9, "kommentare": 0, "shares": 0}, "instagram": {"shortcode": "DgiI22VT3mq", "aufrufe": 138, "likes": 1, "kommentare": 0}, "youtube": {"id": "4fQgyUuyTXk", "aufrufe": 359, "likes": 4, "kommentare": 1}}, {"slot": "20:00", "thema": "Tannenbaum auf dem Autodach/aus dem Kofferraum – Fahne ab 1 m Überstand", "experiment_id": "E1", "video_id": "E1-T5-C", "experiment_format": "C", "hinweis": "jünger als 3 h – nicht gewertet", "format": "standard", "look": "stil_a", "stil": "v3", "vorspann": false, "tiktok": {"id": "7715526065401154855", "aufrufe": 66, "likes": 1, "kommentare": 0, "shares": 0}, "instagram": {"shortcode": "DgiaKRMzKFA", "aufrufe": 141, "likes": 2, "kommentare": 0}, "youtube": {"id": "4UhVo-Egw1g", "aufrufe": 1, "likes": 0, "kommentare": 0}}, {"datum": "2026-12-03", "slot": "11:30", "thema": "Kleingedruckt #8 (Nachstand)", "tiktok": {"aufrufe": 685, "likes": 23, "kommentare": 0, "shares": 0}, "instagram": {"aufrufe": 151, "likes": 1, "kommentare": 0}, "youtube": {"aufrufe": 919, "likes": 6, "kommentare": 1}}, {"datum": "2026-12-03", "slot": "17:30", "thema": "Mythos #8 (Nachstand)", "tiktok": {"aufrufe": 623, "likes": 9, "kommentare": 0, "shares": 0}, "instagram": {"aufrufe": 664, "likes": 5, "kommentare": 0}, "youtube": {"aufrufe": 1112, "likes": 21, "kommentare": 0}}, {"datum": "2026-12-03", "slot": "20:00", "thema": "Test #7 (Nachstand)", "tiktok": {"aufrufe": 651, "likes": 6, "kommentare": 1, "shares": 2}, "instagram": {"aufrufe": 410, "likes": 4, "kommentare": 0}, "youtube": {"aufrufe": 935, "likes": 15, "kommentare": 2}}]}, {"datum": "2026-12-06", "stand": "21:05 Berlin (Tagesreview Sonntag; Apify TikTok 15 Videos, Instagram 15 Reels, YouTube 10 Shorts + vidIQ user_channels; Gratisguthaben). Heute (06.12.) wurde auf keiner Plattform ein neues Video gefunden; Vortag (05.12.) nur auf TikTok, nicht auf Instagram/YouTube; kein stats_log-Eintrag für 05.12. vorhanden (Vergleich zum 04.12.)", "kanaele": {"tiktok": {"follower": 31, "herzen_gesamt": 682, "videos": 57, "aufrufe_letzte15": 17022, "likes_letzte15": 192, "kommentare_letzte15": 7, "shares_letzte15": 39, "quelle": "Apify clockworks/tiktok-profile-scraper", "hinweis": "inkl. Huss-Video vom 20.11. mit 12.700 Aufrufen"}, "youtube": {"abonnenten": 67, "aufrufe_gesamt": 53322, "videos": 54, "aufrufe_letzte10_shorts": 9904, "likes_letzte10_shorts": 104, "kommentare_letzte10_shorts": 7, "quelle": "vidIQ user_channels + Apify grow_media"}, "instagram": {"aufrufe_letzte15": 6210, "likes_letzte15": 48, "kommentare_letzte15": 3, "hinweis": "Follower nicht abrufbar (Reel-Scraper liefert sie nicht); neuester Reel vom 04.12.", "quelle": "Apify apify/instagram-reel-scraper"}}, "videos": [{"datum": "2026-12-05", "slot": "11:30", "thema": "Abgelaufen? Nur ein Datum heißt wirklich wegwerfen", "serie": "beweis", "experiment_id": "E1", "video_id": "E1-T4-B", "experiment_format": "B", "format": "standard", "look": "stil_3d", "vorspann": false, "tiktok": {"id": "7715765309663153441", "aufrufe": 173, "likes": 11, "kommentare": 0, "shares": 0}, "hinweis": "auf Instagram/YouTube nicht gefunden"}, {"datum": "2026-12-05", "slot": "17:30", "thema": "Mit Kleingeld zahlen: Ab wann darf die Kasse ablehnen?", "serie": "wenn-dann", "experiment_id": "E1", "video_id": "E1-T6-C", "experiment_format": "C", "format": "standard", "look": "stil_3d", "vorspann": false, "tiktok": {"id": "7715858088942685479", "aufrufe": 255, "likes": 8, "kommentare": 1, "shares": 0}, "hinweis": "auf Instagram/YouTube nicht gefunden"}, {"datum": "2026-12-05", "slot": "20:00", "thema": "Führerschein: Schau in Feld 4a – hier läuft eine Frist", "serie": "test", "experiment_id": "E1", "video_id": "E1-T2-A", "experiment_format": "A", "format": "standard", "look": "stil_3d", "vorspann": false, "tiktok": {"id": "7715897423796653345", "aufrufe": 191, "likes": 8, "kommentare": 0, "shares": 1}, "hinweis": "auf Instagram/YouTube nicht gefunden"}, {"datum": "2026-12-04", "slot": "11:30", "thema": "Kleingedruckt #9: Handwerker bar bezahlt?", "serie": "kleingedruckt", "format": "standard", "look": "stil_a", "vorspann": false, "tiktok": {"id": "7715394237008776487", "aufrufe": 191, "likes": 3, "kommentare": 0, "shares": 0}, "instagram": {"shortcode": "DghfrMxMNXB", "aufrufe": 170, "likes": 3, "kommentare": 0}, "youtube": {"id": "cRW3HJ3LNXw", "aufrufe": 1020, "likes": 2, "kommentare": 0}, "nachmessung": true}, {"datum": "2026-12-04", "slot": "17:30", "thema": "Heizung auf 5 heizt nicht schneller – der Beweis", "serie": "beweis", "experiment_id": "E1", "video_id": "E1-T3-B", "experiment_format": "B", "format": "standard", "look": "stil_a", "vorspann": false, "tiktok": {"id": "7715487043173780769", "aufrufe": 214, "likes": 11, "kommentare": 0, "shares": 0}, "instagram": {"shortcode": "DgiI22VT3mq", "aufrufe": 252, "likes": 3, "kommentare": 0}, "youtube": {"id": "4fQgyUuyTXk", "aufrufe": 1229, "likes": 9, "kommentare": 1}, "nachmessung": true}, {"datum": "2026-12-04", "slot": "20:00", "thema": "Tannenbaum auf dem Autodach – Fahne ab 1 m Überstand", "serie": "wenn-dann", "experiment_id": "E1", "video_id": "E1-T5-C", "experiment_format": "C", "format": "standard", "look": "stil_a", "vorspann": false, "tiktok": {"id": "7715526065401154855", "aufrufe": 201, "likes": 7, "kommentare": 0, "shares": 0}, "instagram": {"shortcode": "DgiaKRMzKFA", "aufrufe": 378, "likes": 4, "kommentare": 0}, "youtube": {"id": "4UhVo-Egw1g", "aufrufe": 1020, "likes": 10, "kommentare": 0}, "nachmessung": true}]}, {"datum": "2026-12-07", "stand": "21:05 Berlin (Tagesreview Montag; Apify TikTok 15 Videos, Instagram 15 Reels, YouTube 10 Shorts + vidIQ user_channels; Gratisguthaben). Instagram-Follower nicht abrufbar. Slots heute 13:30, 17:30, 20:00; 20:00-Videos bei Messung erst ca. 2 h alt, YouTube-20:00-Short zeigte noch 0 Aufrufe.", "kanaele": {"tiktok": {"follower": 31, "herzen_gesamt": 691, "videos": 60, "aufrufe_letzte15": 16790, "likes_letzte15": 184, "kommentare_letzte15": 7, "shares_letzte15": 36, "quelle": "Apify clockworks/tiktok-profile-scraper", "hinweis": "inkl. Huss-Video vom 20.11. mit 12.700 Aufrufen"}, "youtube": {"abonnenten": 67, "aufrufe_gesamt": 53741, "videos": 57, "aufrufe_letzte10_shorts": 8303, "likes_letzte10_shorts": 93, "kommentare_letzte10_shorts": 6, "quelle": "vidIQ user_channels + Apify grow_media"}, "instagram": {"aufrufe_letzte15": 6083, "likes_letzte15": 49, "kommentare_letzte15": 3, "hinweis": "Follower nicht abrufbar; neuester Reel vom 07.12.", "quelle": "Apify apify/instagram-reel-scraper"}}, "videos": [{"datum": "2026-12-07", "slot": "13:30", "thema": "Kleingedruckt #10: Steuererklärung 2022 – bis Silvester", "serie": "kleingedruckt", "folge": 10, "format": "standard", "look": "stil_3d", "laenge": 41.2, "vorspann": false, "tiktok": {"id": "7716538699554639143", "aufrufe": 165, "likes": 2, "kommentare": 0, "shares": 0}, "instagram": {"shortcode": "DgpbxlCgkqD", "aufrufe": 115, "likes": 0, "kommentare": 0}, "youtube": {"id": "o944NmRhX-M", "aufrufe": 168, "likes": 2, "kommentare": 0}}, {"datum": "2026-12-07", "slot": "17:30", "thema": "Mythos oder Fakt? #9: Weißer Belag auf Schokolade", "serie": "mythos", "folge": 9, "format": "standard", "look": "stil_3d", "vorspann": false, "tiktok": {"id": "7716600552926252321", "aufrufe": 164, "likes": 4, "kommentare": 0, "shares": 0}, "instagram": {"shortcode": "Dgp3QNhh9SY", "aufrufe": 13, "likes": 0, "kommentare": 0}, "youtube": {"id": "NQSknpmtKDA", "aufrufe": 99, "likes": 3, "kommentare": 0}}, {"datum": "2026-12-07", "slot": "20:00", "thema": "Mach den Test #8: Ebbinghaus-Plätzchen", "serie": "test", "folge": 8, "format": "standard", "look": "stil_3d", "vorspann": false, "tiktok": {"id": "7716639663435287841", "aufrufe": 70, "likes": 1, "kommentare": 0, "shares": 0}, "instagram": {"shortcode": "DgqIVA-zypq", "aufrufe": 141, "likes": 1, "kommentare": 0}, "youtube": {"id": "WHYDNE-iYT8", "aufrufe": 0, "likes": 0, "kommentare": 0}, "hinweis": "bei Messung nur ca. 2 h alt, nicht gewertet"}, {"datum": "2026-12-05", "slot": "11:30", "thema": "Abgelaufen? Nur ein Datum heißt wirklich wegwerfen", "serie": "beweis", "format": "standard", "look": "stil_3d", "tiktok": {"id": "7715765309663153441", "aufrufe": 178, "likes": 11, "kommentare": 0, "shares": 0}, "nachmessung": true}, {"datum": "2026-12-05", "slot": "17:30", "thema": "Mit Kleingeld zahlen: Ab wann darf die Kasse ablehnen?", "serie": "wenn-dann", "format": "standard", "look": "stil_3d", "tiktok": {"id": "7715858088942685479", "aufrufe": 264, "likes": 9, "kommentare": 2, "shares": 0}, "nachmessung": true}, {"datum": "2026-12-05", "slot": "20:00", "thema": "Führerschein: Schau in Feld 4a – hier läuft eine Frist", "serie": "test", "format": "standard", "look": "stil_3d", "tiktok": {"id": "7715897423796653345", "aufrufe": 201, "likes": 9, "kommentare": 0, "shares": 1}, "nachmessung": true}]}, {"datum": "2026-12-08", "stand": "21:05 Berlin (Tagesreview Dienstag; Apify TikTok 15 Videos, Instagram 15 Reels, YouTube 10 Shorts + vidIQ user_channels; Gratisguthaben). Instagram-Follower nicht abrufbar. 20:00-Videos bei Messung erst ca. 2 h alt; erster Tag im Look flach/V3.", "kanaele": {"tiktok": {"follower": 31, "herzen_gesamt": 721, "videos": 63, "aufrufe_letzte15": 16175, "likes_letzte15": 173, "kommentare_letzte15": 7, "shares_letzte15": 36, "quelle": "Apify clockworks/tiktok-profile-scraper", "hinweis": "inkl. Huss-Video vom 20.11. mit 12.700 Aufrufen"}, "youtube": {"abonnenten": 71, "aufrufe_gesamt": 56475, "videos": 60, "aufrufe_letzte10_shorts": 9464, "likes_letzte10_shorts": 112, "kommentare_letzte10_shorts": 7, "quelle": "vidIQ user_channels + Apify grow_media"}, "instagram": {"aufrufe_letzte15": 6312, "likes_letzte15": 58, "kommentare_letzte15": 0, "hinweis": "Follower nicht abrufbar", "quelle": "Apify apify/instagram-reel-scraper"}}, "videos": [{"stil": "v3", "look": "flach", "serie": "kleingedruckt", "folge": 11, "saeule": "A", "hook_formel": "zahl", "laenge": 33.5, "format": "standard", "datum": "2026-12-08", "slot": "11:30", "thema": "Kleingedruckt #11: Nur ein Guckloch frei? Das kostet dich zehn Euro", "tiktok": {"id": "7716878618642681121", "aufrufe": 184, "likes": 16, "kommentare": 0, "shares": 0}, "instagram": {"shortcode": "Dgry217BOXj", "aufrufe": 484, "likes": 11, "kommentare": 0}, "youtube": {"id": "PWi0MEeXkMk", "aufrufe": 1038, "likes": 15, "kommentare": 0}}, {"stil": "v3", "look": "flach", "serie": "mythos", "folge": 10, "saeule": "C", "hook_formel": "mythos", "laenge": 37.8, "format": "standard", "datum": "2026-12-08", "slot": "17:30", "thema": "Mythos oder Fakt? #10: Ist eine Schneeflocke weiß?", "tiktok": {"id": "7716971532727094561", "aufrufe": 150, "likes": 6, "kommentare": 0, "shares": 0}, "instagram": {"shortcode": "DgscCpAPdUj", "aufrufe": 123, "likes": 1, "kommentare": 0}, "youtube": {"id": "Cgmv5Vg4O4Q", "aufrufe": 407, "likes": 7, "kommentare": 0}}, {"stil": "v3", "look": "flach", "serie": "test", "folge": 9, "saeule": "B", "hook_formel": "Rätsel 1–4", "laenge": 35.2, "format": "standard", "datum": "2026-12-08", "slot": "20:00", "thema": "Mach den Test #9: Tempo 50 auf Schnee", "tiktok": {"id": "7717010812027555111", "aufrufe": 66, "likes": 0, "kommentare": 0, "shares": 0}, "instagram": {"shortcode": "DgstNBGNH7-", "aufrufe": 142, "likes": 2, "kommentare": 0}, "youtube": {"id": "Qwy2nyhebgs", "aufrufe": 1, "likes": 0, "kommentare": 0}, "hinweis": "bei Messung nur ca. 2 h alt, nicht gewertet"}, {"datum": "2026-12-07", "slot": "13:30", "thema": "Kleingedruckt #10: Steuererklärung 2022", "format": "standard", "look": "stil_3d", "tiktok": {"aufrufe": 168, "likes": 2, "kommentare": 0, "shares": 0}, "instagram": {"shortcode": "DgpbxlCgkqD", "aufrufe": 115, "likes": 0, "kommentare": 0}, "youtube": {"id": "o944NmRhX-M", "aufrufe": 949, "likes": 6, "kommentare": 0}, "nachmessung": true}, {"datum": "2026-12-07", "slot": "17:30", "thema": "Mythos oder Fakt? #9: Weißer Belag auf Schokolade", "format": "standard", "look": "stil_3d", "tiktok": {"aufrufe": 170, "likes": 4, "kommentare": 0, "shares": 0}, "instagram": {"shortcode": "Dgp3QNhh9SY", "aufrufe": 111, "likes": 0, "kommentare": 0}, "youtube": {"id": "NQSknpmtKDA", "aufrufe": 1031, "likes": 9, "kommentare": 0}, "nachmessung": true}, {"datum": "2026-12-07", "slot": "20:00", "thema": "Mach den Test #8: Ebbinghaus-Plätzchen", "format": "standard", "look": "stil_3d", "tiktok": {"aufrufe": 179, "likes": 8, "kommentare": 0, "shares": 0}, "instagram": {"shortcode": "DgqIVA-zypq", "aufrufe": 395, "likes": 2, "kommentare": 0}, "youtube": {"id": "WHYDNE-iYT8", "aufrufe": 1612, "likes": 37, "kommentare": 2}, "nachmessung": true}]}, {"datum": "2026-12-09", "stand": "21:05 Berlin (Tagesreview Mittwoch; Apify TikTok 15 Videos, Instagram 15 Reels, YouTube 10 Shorts + vidIQ user_channels; Gratisguthaben). Instagram-Follower nicht abrufbar. 20:00-Videos bei Messung erst ca. 1 h alt. Videos vom 08.12. als Nachmessung.", "kanaele": {"tiktok": {"follower": 31, "herzen_gesamt": 768, "videos": 66, "aufrufe_letzte15": 15260, "likes_letzte15": 203, "kommentare_letzte15": 8, "shares_letzte15": 36, "quelle": "Apify clockworks/tiktok-profile-scraper", "hinweis": "inkl. Huss-Video vom 20.11. mit 12.700 Aufrufen"}, "youtube": {"abonnenten": 74, "aufrufe_gesamt": 60352, "videos": 63, "aufrufe_letzte10_shorts": 9717, "likes_letzte10_shorts": 157, "kommentare_letzte10_shorts": 9, "quelle": "vidIQ user_channels + Apify grow_media"}, "instagram": {"aufrufe_letzte15": 7310, "likes_letzte15": 99, "kommentare_letzte15": 8, "hinweis": "Follower nicht abrufbar", "quelle": "Apify apify/instagram-reel-scraper"}}, "videos": [{"stil": "v3", "look": "flach", "serie": "kleingedruckt", "folge": 11, "saeule": "A", "hook_formel": "zahl", "laenge": 33.5, "format": "standard", "datum": "2026-12-08", "slot": "11:30", "thema": "Kleingedruckt #11: Nur ein Guckloch frei? Das kostet dich zehn Euro.", "tiktok": {"id": "7716878618642681121", "aufrufe": 190, "likes": 18, "kommentare": 0, "shares": 0}, "instagram": {"shortcode": "Dgry217BOXj", "aufrufe": 1069, "likes": 17, "kommentare": 0}, "youtube": {"id": "PWi0MEeXkMk", "aufrufe": 1341, "likes": 16, "kommentare": 0}, "nachmessung": true}, {"stil": "v3", "look": "flach", "serie": "mythos", "folge": 10, "saeule": "C", "hook_formel": "mythos", "laenge": 37.8, "format": "standard", "datum": "2026-12-08", "slot": "17:30", "thema": "Mythos oder Fakt? #10: Schau: Eine Schneeflocke ist weiß. Mythos oder Fakt?", "tiktok": {"id": "7716971532727094561", "aufrufe": 162, "likes": 6, "kommentare": 0, "shares": 0}, "instagram": {"shortcode": "DgscCpAPdUj", "aufrufe": 132, "likes": 1, "kommentare": 0}, "youtube": {"id": "Cgmv5Vg4O4Q", "aufrufe": 892, "likes": 13, "kommentare": 0}, "nachmessung": true}, {"stil": "v3", "look": "flach", "serie": "test", "folge": 9, "saeule": "B", "hook_formel": "Rätsel 1–4", "laenge": 35.2, "format": "standard", "datum": "2026-12-08", "slot": "20:00", "thema": "Mach den Test #9: Tempo 50 auf Schnee – wie weit rutschst du?", "tiktok": {"id": "7717010812027555111", "aufrufe": 175, "likes": 15, "kommentare": 1, "shares": 0}, "instagram": {"shortcode": "DgstNBGNH7-", "aufrufe": 1228, "likes": 18, "kommentare": 0}, "youtube": {"id": "Qwy2nyhebgs", "aufrufe": 1090, "likes": 23, "kommentare": 0}, "nachmessung": true}, {"stil": "v3", "look": "flach", "serie": "kleingedruckt", "folge": 12, "saeule": "A", "hook_formel": "zahl", "laenge": 36.4, "format": "standard", "datum": "2026-12-09", "slot": "11:30", "thema": "Kleingedruckt #12: Dein Böller zu früh? Kann dich 50.000 Euro kosten.", "tiktok": {"id": "7717249635760262439", "aufrufe": 156, "likes": 11, "kommentare": 1, "shares": 0}, "instagram": {"shortcode": "DguXrFVBMYm", "aufrufe": 1920, "likes": 38, "kommentare": 8}, "youtube": {"id": "65tezqYLhHw", "aufrufe": 1398, "likes": 31, "kommentare": 5}}, {"stil": "v3", "look": "flach", "serie": "mythos", "folge": 11, "saeule": "B", "hook_formel": "mythos", "laenge": 34.75, "format": "standard", "datum": "2026-12-09", "slot": "17:30", "thema": "Mythos oder Fakt? #11: Zwei Kaffee machen dich schneller nüchtern. Mythos oder Fakt?", "tiktok": {"id": "7717342448757902631", "aufrufe": 136, "likes": 10, "kommentare": 0, "shares": 0}, "instagram": {"shortcode": "DgvA13qPVFX", "aufrufe": 139, "likes": 1, "kommentare": 0}, "youtube": {"id": "Ysxrr2-7CIk", "aufrufe": 224, "likes": 7, "kommentare": 0}}, {"stil": "v3", "look": "flach", "serie": "test", "folge": 10, "saeule": "B", "hook_formel": "wette", "laenge": 39.3, "format": "standard", "datum": "2026-12-09", "slot": "20:00", "thema": "Mach den Test #10: Wetten, du siehst diese 2 Kugeln verschieden hell?", "tiktok": {"id": "7717381727898832161", "aufrufe": 126, "likes": 9, "kommentare": 1, "shares": 0}, "instagram": {"shortcode": "DgvSD2ORp5m", "aufrufe": 155, "likes": 2, "kommentare": 0}, "youtube": {"id": "jzYOPAOOq4s", "aufrufe": 4, "likes": 1, "kommentare": 0}, "hinweis": "bei Messung nur ca. 1 h alt, nicht gewertet"}]}, {"datum": "2026-12-10", "stand": "21:05 Berlin (Tagesreview Donnerstag; Apify TikTok 15 Videos, Instagram 15 Reels, YouTube 10 Shorts + vidIQ user_channels; Gratisguthaben). Instagram-Follower nicht abrufbar. 20:00-Videos bei Messung erst ca. 1 h alt. Videos vom 09.12. als Nachmessung.", "kanaele": {"tiktok": {"follower": 31, "herzen_gesamt": 784, "videos": 69, "aufrufe_letzte15": 15163, "likes_letzte15": 189, "kommentare_letzte15": 14, "shares_letzte15": 34, "quelle": "Apify clockworks/tiktok-profile-scraper", "hinweis": "inkl. Huss-Video vom 20.11. mit 12.700 Aufrufen"}, "youtube": {"abonnenten": 78, "aufrufe_gesamt": 66382, "videos": 66, "aufrufe_letzte10_shorts": 11846, "likes_letzte10_shorts": 197, "kommentare_letzte10_shorts": 23, "quelle": "vidIQ user_channels + Apify grow_media"}, "instagram": {"aufrufe_letzte15": 7080, "likes_letzte15": 96, "kommentare_letzte15": 8, "hinweis": "Follower nicht abrufbar", "quelle": "Apify apify/instagram-reel-scraper"}}, "videos": [{"stil": "v3", "look": "flach", "serie": "kleingedruckt", "folge": 12, "saeule": "A", "hook_formel": "zahl", "laenge": 36.4, "format": "standard", "datum": "2026-12-09", "slot": "11:30", "thema": "Kleingedruckt #12: Dein Böller zu früh? Kann dich 50.000 Euro kosten.", "tiktok": {"id": "7717249635760262439", "aufrufe": 202, "likes": 12, "kommentare": 3, "shares": 0}, "instagram": {"shortcode": "DguXrFVBMYm", "aufrufe": 2114, "likes": 40, "kommentare": 8}, "youtube": {"id": "65tezqYLhHw", "aufrufe": 3242, "likes": 55, "kommentare": 18}, "nachmessung": true}, {"stil": "v3", "look": "flach", "serie": "mythos", "folge": 11, "saeule": "B", "hook_formel": "mythos", "laenge": 34.75, "format": "standard", "datum": "2026-12-09", "slot": "17:30", "thema": "Mythos oder Fakt? #11: Zwei Kaffee machen dich schneller nüchtern. Mythos oder Fakt?", "tiktok": {"id": "7717342448757902631", "aufrufe": 172, "likes": 10, "kommentare": 0, "shares": 0}, "instagram": {"shortcode": "DgvA13qPVFX", "aufrufe": 176, "likes": 1, "kommentare": 0}, "youtube": {"id": "Ysxrr2-7CIk", "aufrufe": 1287, "likes": 24, "kommentare": 0}, "nachmessung": true}, {"stil": "v3", "look": "flach", "serie": "test", "folge": 10, "saeule": "B", "hook_formel": "wette", "laenge": 39.3, "format": "standard", "datum": "2026-12-09", "slot": "20:00", "thema": "Mach den Test #10: Wetten, du siehst diese 2 Kugeln verschieden hell?", "tiktok": {"id": "7717381727898832161", "aufrufe": 154, "likes": 10, "kommentare": 3, "shares": 0}, "instagram": {"shortcode": "DgvSD2ORp5m", "aufrufe": 540, "likes": 5, "kommentare": 0}, "youtube": {"id": "jzYOPAOOq4s", "aufrufe": 1375, "likes": 12, "kommentare": 0}, "nachmessung": true}, {"stil": "v3", "look": "flach", "serie": "kleingedruckt", "folge": 13, "saeule": "A", "hook_formel": "zahl", "laenge": 37.0, "format": "standard", "datum": "2026-12-10", "slot": "11:30", "thema": "Kleingedruckt #13: Dein Gehweg nicht geräumt? Kann dich 50.000 Euro kosten.", "tiktok": {"id": "7717620636922760481", "aufrufe": 157, "likes": 8, "kommentare": 0, "shares": 0}, "instagram": {"shortcode": "Dgw8dUCJl9F", "aufrufe": 124, "likes": 0, "kommentare": 0}, "youtube": {"id": "c1cJgHFw5Pc", "aufrufe": 233, "likes": 4, "kommentare": 0}}, {"stil": "v3", "look": "flach", "serie": "mythos", "folge": 12, "saeule": "B", "hook_formel": "mythos", "laenge": 37.2, "format": "standard", "datum": "2026-12-10", "slot": "17:30", "thema": "Mythos oder Fakt? #12: Ab Oktober brauchst du Winterreifen. Mythos oder Fakt?", "tiktok": {"id": "7717713721027480871", "aufrufe": 165, "likes": 3, "kommentare": 0, "shares": 0}, "instagram": {"shortcode": "Dgxlojyhhnl", "aufrufe": 145, "likes": 2, "kommentare": 0}, "youtube": {"id": "rEHnTtH5TYE", "aufrufe": 128, "likes": 2, "kommentare": 0}}, {"stil": "v3", "look": "flach", "serie": "test", "folge": 11, "saeule": "B", "hook_formel": "wette", "laenge": 36.2, "format": "standard", "datum": "2026-12-10", "slot": "20:00", "thema": "Mach den Test #11: Wetten, dein Auge löscht diesen Stern in 5 Sekunden?", "tiktok": {"id": "7717753196462066977", "aufrufe": 71, "likes": 1, "kommentare": 0, "shares": 0}, "instagram": {"shortcode": "Dgx2xrLtYY7", "aufrufe": 121, "likes": 0, "kommentare": 0}, "youtube": {"id": "HnaDO4FqNKM", "aufrufe": 6, "likes": 1, "kommentare": 0}, "hinweis": "bei Messung nur ca. 1 h alt, nicht gewertet"}]}]}
+{
+ "beschreibung": "Tageszahlen aller Kanäle, ein Eintrag pro Tag (Tagesreview hängt jeden Abend an).",
+ "tage": [
+  {
+   "datum": "2026-11-17",
+   "stand": "21:05 (nachgetragen aus dem Tagesreview + vidIQ-Abfrage 23:00)",
+   "kanaele": {
+    "tiktok": {
+     "follower": 14,
+     "likes_gesamt": 113,
+     "videos": 8,
+     "hinweis": "Aufrufe pro Video nicht abgerufen (kostet Credits)"
+    },
+    "youtube": {
+     "abos": 27,
+     "aufrufe_gesamt": 7210,
+     "likes_gesamt": 153,
+     "videos": 8,
+     "hinweis": "Abos laut vidIQ-Kanalstatistik 23:00: 29"
+    },
+    "instagram": {
+     "follower": 3,
+     "aufrufe_gesamt": 1044,
+     "likes_gesamt": 14,
+     "kommentare_gesamt": 0,
+     "shares": 4,
+     "speicherungen": 1,
+     "videos": 8
+    }
+   },
+   "videos": [
+    {
+     "slot": "11:30",
+     "thema": "Schrumpelfinger im Wasser",
+     "youtube": {
+      "aufrufe": 1214,
+      "likes": 19
+     },
+     "instagram": {
+      "aufrufe": 132,
+      "likes": 1,
+      "kommentare": 0
+     }
+    },
+    {
+     "slot": "17:30",
+     "thema": "Venus: Tag länger als Jahr",
+     "youtube": {
+      "aufrufe": 363,
+      "likes": 17
+     },
+     "instagram": {
+      "aufrufe": 132,
+      "likes": 1,
+      "kommentare": 0
+     }
+    },
+    {
+     "slot": "20:00",
+     "thema": "Wombats machen Würfel-Kot",
+     "youtube": {
+      "aufrufe": 5,
+      "likes": 1
+     },
+     "instagram": {
+      "aufrufe": 128,
+      "likes": 1,
+      "kommentare": 0
+     }
+    },
+    {
+     "slot": "IG nachgereicht 08:04",
+     "thema": "Gähnen",
+     "instagram": {
+      "aufrufe": 115,
+      "likes": 1,
+      "kommentare": 0
+     }
+    },
+    {
+     "slot": "IG nachgereicht 09:19",
+     "thema": "Bärtierchen",
+     "instagram": {
+      "aufrufe": 114,
+      "likes": 2,
+      "kommentare": 0
+     }
+    },
+    {
+     "slot": "IG nachgereicht 10:34",
+     "thema": "Banane vs. Erdbeere",
+     "instagram": {
+      "aufrufe": 166,
+      "likes": 3,
+      "kommentare": 0
+     }
+    }
+   ]
+  },
+  {
+   "datum": "2026-11-23",
+   "stand": "21:05 (Tagesreview; TikTok/YouTube aus öffentlichen Seiten/Feed, Instagram + YT-Abos über kostenlose vidIQ-Tools) – nachgetragen von der Zentrale aus #fehler, weil der Push des Laufs scheiterte",
+   "kanaele": {
+    "tiktok": {
+     "follower": 26,
+     "likes_gesamt": 415,
+     "videos": 25,
+     "hinweis": "Gesamtaufrufe nicht abrufbar"
+    },
+    "youtube": {
+     "abos": 53,
+     "aufrufe_gesamt": 19387,
+     "likes_15_neueste": 255,
+     "videos": 25
+    },
+    "instagram": {
+     "follower": 18,
+     "aufrufe_gesamt": 15025,
+     "likes_gesamt": 363,
+     "kommentare_gesamt": 15,
+     "videos": 25
+    }
+   },
+   "videos": [
+    {
+     "slot": "11:30",
+     "thema": "Heizlüfter: Was kostet er pro Stunde?",
+     "format": "standard",
+     "look": "v2",
+     "tiktok": {
+      "aufrufe": 246,
+      "likes": 10,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "youtube": {
+      "aufrufe": 202,
+      "likes": 9
+     },
+     "instagram": {
+      "aufrufe": 405,
+      "likes": 10,
+      "kommentare": 0,
+      "shares": 2,
+      "speicherungen": 1
+     }
+    },
+    {
+     "slot": "17:30",
+     "thema": "Warum hat jede Schneeflocke 6 Arme?",
+     "format": "standard",
+     "look": "v2",
+     "tiktok": {
+      "aufrufe": 166,
+      "likes": 3,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "youtube": {
+      "aufrufe": 113,
+      "likes": 6
+     },
+     "instagram": {
+      "aufrufe": 127,
+      "likes": 1,
+      "kommentare": 0,
+      "shares": 1,
+      "speicherungen": 0
+     }
+    },
+    {
+     "slot": "20:00",
+     "thema": "Motor warmlaufen lassen: 80 € Bußgeld",
+     "format": "standard",
+     "look": "v2",
+     "tiktok": {
+      "aufrufe": 85,
+      "likes": 7,
+      "kommentare": 0,
+      "shares": 3
+     },
+     "youtube": {
+      "aufrufe": 0,
+      "likes": 1
+     },
+     "instagram": {
+      "aufrufe": 756,
+      "likes": 9,
+      "kommentare": 1,
+      "shares": 8,
+      "speicherungen": 0
+     }
+    }
+   ]
+  },
+  {
+   "datum": "2026-11-24",
+   "stand": "21:05 (Tagesreview; Instagram über kostenlose vidIQ-Insights; TikTok/YouTube nicht abrufbar: öffentliche Seiten per robots.txt gesperrt, vidIQ-Tools dafür kostenpflichtig)",
+   "kanaele": {
+    "tiktok": {
+     "hinweis": "nicht abrufbar"
+    },
+    "youtube": {
+     "hinweis": "nicht abrufbar"
+    },
+    "instagram": {
+     "follower": 23,
+     "aufrufe_gesamt": 17034,
+     "likes_gesamt": 394,
+     "kommentare_gesamt": 16,
+     "shares": 96,
+     "speicherungen": 62,
+     "videos": 28
+    }
+   },
+   "videos": [
+    {
+     "slot": "11:30",
+     "thema": "Deutschlandticket: Bis Montag (30.11.) zustimmen – sonst endet das DB-Abo",
+     "format": "standard",
+     "look": "v2",
+     "stil": "v3",
+     "saeule": "A",
+     "hook_formel": "frist",
+     "laenge": 27.9,
+     "instagram": {
+      "aufrufe": 218,
+      "likes": 3,
+      "kommentare": 0,
+      "shares": 3,
+      "speicherungen": 0,
+      "wegwisch_quote": 59.5,
+      "avg_wiedergabe_s": 6.6,
+      "gesehen_anteil": 0.24,
+      "shares_pro_1000": 13.8
+     }
+    },
+    {
+     "slot": "17:30",
+     "thema": "Supermond: Fingernagel-Test (Mondtäuschung, NASA)",
+     "format": "standard",
+     "look": "v2",
+     "stil": "v3",
+     "saeule": "B",
+     "hook_formel": "wette",
+     "laenge": 29.6,
+     "instagram": {
+      "aufrufe": 149,
+      "likes": 0,
+      "kommentare": 0,
+      "shares": 0,
+      "speicherungen": 0,
+      "wegwisch_quote": 41.5,
+      "avg_wiedergabe_s": 10.4,
+      "gesehen_anteil": 0.35,
+      "shares_pro_1000": 0.0
+     }
+    },
+    {
+     "slot": "20:00",
+     "thema": "Black Friday: im Schnitt nur 8 % Ersparnis (idealo), Streichpreis oft UVP",
+     "format": "standard",
+     "look": "v2",
+     "stil": "v3",
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "laenge": 27.5,
+     "instagram": {
+      "aufrufe": 49,
+      "likes": 0,
+      "kommentare": 0,
+      "shares": 0,
+      "speicherungen": 0,
+      "wegwisch_quote": 54.5,
+      "avg_wiedergabe_s": 4.3,
+      "gesehen_anteil": 0.16,
+      "shares_pro_1000": 0.0,
+      "hinweis": "erst ca. 1 h alt"
+     }
+    }
+   ]
+  },
+  {
+   "datum": "2026-11-25",
+   "stand": "21:05 (Tagesreview; Instagram über kostenlose vidIQ-Insights; TikTok/YouTube nicht abrufbar: öffentliche Seiten gesperrt, vidIQ-Tools dafür kostenpflichtig)",
+   "kanaele": {
+    "tiktok": {
+     "hinweis": "nicht abrufbar"
+    },
+    "youtube": {
+     "hinweis": "nicht abrufbar"
+    },
+    "instagram": {
+     "follower": 25,
+     "aufrufe_gesamt": 17907,
+     "likes_gesamt": 409,
+     "kommentare_gesamt": 17,
+     "shares": 103,
+     "speicherungen": 64,
+     "videos": 31,
+     "reichweite_30_tage": 14644
+    }
+   },
+   "videos": [
+    {
+     "slot": "11:30",
+     "thema": "„Später bezahlen\" ist jetzt ein Kredit (PayPal, Klarna)",
+     "format": "standard",
+     "look": "show",
+     "stil": "v3",
+     "saeule": "A",
+     "hook_formel": "frist",
+     "laenge": 36.4,
+     "instagram": {
+      "aufrufe": 198,
+      "likes": 6,
+      "kommentare": 0,
+      "shares": 0,
+      "speicherungen": 1,
+      "wegwisch_quote": 60.5,
+      "avg_wiedergabe_s": 9.1,
+      "gesehen_anteil": 0.25,
+      "shares_pro_1000": 0.0
+     }
+    },
+    {
+     "slot": "17:30",
+     "thema": "Steuerbescheid ab 2027 digital (ELSTER, gilt am 4. Tag als zugestellt)",
+     "format": "standard",
+     "look": "show",
+     "stil": "v3",
+     "saeule": "A",
+     "hook_formel": "frist",
+     "laenge": 33.6,
+     "instagram": {
+      "aufrufe": 113,
+      "likes": 1,
+      "kommentare": 1,
+      "shares": 0,
+      "speicherungen": 0,
+      "wegwisch_quote": 61.9,
+      "avg_wiedergabe_s": 5.3,
+      "gesehen_anteil": 0.16,
+      "shares_pro_1000": 0.0
+     }
+    },
+    {
+     "slot": "20:00",
+     "thema": "Amazon Prime: BGH kippt Preiserhöhung von 2022, Rückzahlung über Sammelklage",
+     "format": "standard",
+     "look": "show",
+     "stil": "v3",
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "laenge": 39.8,
+     "instagram": {
+      "aufrufe": 114,
+      "likes": 0,
+      "kommentare": 0,
+      "shares": 0,
+      "speicherungen": 0,
+      "wegwisch_quote": 51.9,
+      "avg_wiedergabe_s": 4.6,
+      "gesehen_anteil": 0.11,
+      "shares_pro_1000": 0.0,
+      "hinweis": "erst ca. 1 h alt"
+     }
+    }
+   ]
+  },
+  {
+   "datum": "2026-11-26",
+   "stand": "21:20 (Tagesreview; Instagram über kostenlose vidIQ-Insights; TikTok/YouTube nicht abrufbar: öffentliche Seiten per robots gesperrt, vidIQ-Tools dafür kostenpflichtig; 20:00-Video bis 21:20 nicht veröffentlicht)",
+   "kanaele": {
+    "tiktok": {
+     "hinweis": "nicht abrufbar"
+    },
+    "youtube": {
+     "hinweis": "nicht abrufbar"
+    },
+    "instagram": {
+     "follower": 28,
+     "aufrufe_gesamt": 18453,
+     "likes_gesamt": 425,
+     "kommentare_gesamt": 17,
+     "shares": 104,
+     "speicherungen": 69,
+     "videos": 33,
+     "aufrufe_konto_25_11": 1050,
+     "reichweite_konto_25_11": 819,
+     "quelle": "vidIQ instagram_owner_insights (0 Credits)"
+    }
+   },
+   "videos": [
+    {
+     "slot": "11:30",
+     "thema": "Kleingedruckt #1: Großpackung-Falle (Schokoriegel 65 % teurer pro Riegel)",
+     "format": "standard",
+     "look": "show",
+     "stil": "v3",
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "serie": "kleingedruckt",
+     "laenge": 35.6,
+     "instagram": {
+      "aufrufe": 277,
+      "likes": 7,
+      "kommentare": 0,
+      "shares": 1,
+      "speicherungen": 2,
+      "wegwisch_quote": 42.0,
+      "avg_wiedergabe_s": 13.2,
+      "gesehen_anteil": 0.37,
+      "shares_pro_1000": 3.6
+     }
+    },
+    {
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #1: Kaugummi bleibt 7 Jahre im Magen – MYTHOS",
+     "format": "standard",
+     "look": "show",
+     "stil": "v3",
+     "saeule": "C",
+     "hook_formel": "mythos",
+     "serie": "mythos",
+     "laenge": 33.3,
+     "instagram": {
+      "aufrufe": 116,
+      "likes": 0,
+      "kommentare": 0,
+      "shares": 0,
+      "speicherungen": 0,
+      "wegwisch_quote": 60.7,
+      "avg_wiedergabe_s": 6.8,
+      "gesehen_anteil": 0.2,
+      "shares_pro_1000": 0.0,
+      "hinweis": "ca. 4,5 h alt"
+     }
+    },
+    {
+     "slot": "20:00",
+     "thema": "Kopfrechen-Falle (laut themen.json geplant)",
+     "hinweis": "bis 21:20 auf keiner Plattform veröffentlicht (vidIQ-Postliste, Instagram-Insights)"
+    }
+   ]
+  },
+  {
+   "datum": "2026-11-27",
+   "stand": "21:10 (Tagesreview; Instagram vidIQ-Insights 0 Credits; TikTok Apify-Profil-Scraper (15 Videos, Gratisguthaben); YouTube öffentlicher RSS-Feed + Kanalseite; 20:00-Video bis 21:10 nicht veröffentlicht)",
+   "kanaele": {
+    "tiktok": {
+     "follower": 30,
+     "herzen_gesamt": 519,
+     "videos": 36,
+     "aufrufe_letzte15": 15647,
+     "likes_letzte15": 175,
+     "kommentare_letzte15": 6,
+     "quelle": "Apify clockworks/tiktok-profile-scraper"
+    },
+    "youtube": {
+     "abonnenten": 62,
+     "aufrufe_letzte15": 11506,
+     "bewertungen_letzte15": 195,
+     "hinweis": "Bewertungen = starRating count im RSS-Feed (≈ Likes); Kommentare nicht im Feed",
+     "quelle": "YouTube RSS-Feed, Kanalseite"
+    },
+    "instagram": {
+     "follower": 28,
+     "aufrufe_gesamt": 19709,
+     "likes_gesamt": 441,
+     "kommentare_gesamt": 17,
+     "shares": 104,
+     "speicherungen": 71,
+     "videos": 36,
+     "quelle": "vidIQ instagram_owner_insights (0 Credits), Summe aller Reels"
+    }
+   },
+   "videos": [
+    {
+     "datum": "2026-11-26",
+     "slot": "20:00",
+     "thema": "Mach den Test #1: Kopfrechen-Falle (4100)",
+     "format": "standard",
+     "look": "show",
+     "stil": "v3",
+     "saeule": "B",
+     "hook_formel": "wette",
+     "serie": "test",
+     "vorspann": true,
+     "laenge": 38.3,
+     "tiktok": {
+      "id": "7712608675218672935",
+      "aufrufe": 214,
+      "likes": 3,
+      "kommentare": 1,
+      "shares": 0
+     },
+     "youtube": {
+      "id": "YyMp6J29DHc",
+      "aufrufe": 831,
+      "bewertungen": 4
+     },
+     "instagram": {
+      "aufrufe": 692,
+      "likes": 7,
+      "kommentare": 0,
+      "shares": 0,
+      "speicherungen": 1,
+      "wegwisch_quote": 51.3,
+      "avg_wiedergabe_s": 23.2,
+      "gesehen_anteil": 0.61,
+      "shares_pro_1000": 0.0
+     },
+     "hinweis": "Nachtrag (gestern noch nicht veröffentlicht); IG-Treffer 3,2× Median"
+    },
+    {
+     "slot": "11:30",
+     "thema": "Kleingedruckt #2: Fake-Rabatt am Black Friday (§ 11 PAngV, BGH)",
+     "format": "standard",
+     "look": "show",
+     "stil": "v3",
+     "saeule": "A",
+     "hook_formel": "fake",
+     "serie": "kleingedruckt",
+     "vorspann": true,
+     "laenge": 38.9,
+     "tiktok": {
+      "id": "7712865397216791841",
+      "aufrufe": 212,
+      "likes": 7,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "youtube": {
+      "id": "FXuo1oOLetQ",
+      "aufrufe": 231,
+      "bewertungen": 0
+     },
+     "instagram": {
+      "aufrufe": 129,
+      "likes": 2,
+      "kommentare": 0,
+      "shares": 0,
+      "speicherungen": 1,
+      "wegwisch_quote": 57.5,
+      "avg_wiedergabe_s": 8.7,
+      "gesehen_anteil": 0.22,
+      "shares_pro_1000": 0.0
+     },
+     "hinweis": "laut Plattform-Zeitstempeln veröffentlicht ca. 15:57"
+    },
+    {
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #2: Wer friert, wird krank – HALB WAHR",
+     "format": "standard",
+     "look": "show",
+     "stil": "v3",
+     "saeule": "C",
+     "hook_formel": "wenn",
+     "serie": "mythos",
+     "vorspann": true,
+     "laenge": 38.0,
+     "tiktok": {
+      "id": "7712889421703531815",
+      "aufrufe": 197,
+      "likes": 2,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "youtube": {
+      "id": "MwbcUFCN-4Q",
+      "aufrufe": 99,
+      "bewertungen": 4
+     },
+     "instagram": {
+      "aufrufe": 133,
+      "likes": 2,
+      "kommentare": 0,
+      "shares": 0,
+      "speicherungen": 0,
+      "wegwisch_quote": 52.5,
+      "avg_wiedergabe_s": 8.4,
+      "gesehen_anteil": 0.22,
+      "shares_pro_1000": 0.0
+     },
+     "hinweis": "ca. 4,5 h alt"
+    },
+    {
+     "slot": "20:00",
+     "hinweis": "bis 21:10 auf keiner Plattform veröffentlicht (YouTube-Feed, TikTok-Profil, IG-Insights)"
+    }
+   ]
+  },
+  {
+   "datum": "2026-11-28",
+   "stand": "21:05 (Tagesreview; Instagram vidIQ-Insights 0 Credits; TikTok Apify-Profil-Scraper (15 Videos, Gratisguthaben); YouTube: RSS-Feed per WebFetch gesperrt (robots) – keine Daten; 20:00-Video bis 21:05 nicht veröffentlicht)",
+   "kanaele": {
+    "tiktok": {
+     "follower": 30,
+     "herzen_gesamt": 531,
+     "videos": 38,
+     "aufrufe_letzte15": 15568,
+     "likes_letzte15": 162,
+     "kommentare_letzte15": 6,
+     "quelle": "Apify clockworks/tiktok-profile-scraper"
+    },
+    "youtube": {
+     "hinweis": "keine Daten – RSS-Feed per WebFetch abgelehnt (robots_disallowed), vidIQ-YouTube-Tools kosten Credits"
+    },
+    "instagram": {
+     "follower": 28,
+     "aufrufe_gesamt": 20112,
+     "likes_gesamt": 444,
+     "kommentare_gesamt": 17,
+     "shares": 105,
+     "speicherungen": 71,
+     "videos": 38,
+     "quelle": "vidIQ instagram_owner_insights (0 Credits), Summe aller Reels"
+    }
+   },
+   "videos": [
+    {
+     "slot": "11:30",
+     "thema": "Kleingedruckt #3: 99-Cent-Falle (Linksziffer-Effekt)",
+     "format": "standard",
+     "look": "show",
+     "stil": "v3",
+     "saeule": "A",
+     "hook_formel": "falle",
+     "serie": "kleingedruckt",
+     "vorspann": true,
+     "laenge": 36.3,
+     "tiktok": {
+      "id": "7713167724142267681",
+      "aufrufe": 215,
+      "likes": 2,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "aufrufe": 151,
+      "likes": 0,
+      "kommentare": 0,
+      "shares": 0,
+      "speicherungen": 0,
+      "wegwisch_quote": 56.7,
+      "avg_wiedergabe_s": 8.7,
+      "gesehen_anteil": 0.24,
+      "shares_pro_1000": 0.0
+     },
+     "hinweis": "YouTube Cjn1V5Q79uM ohne Zahlen"
+    },
+    {
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #3: Wärmeverlust über den Kopf – MYTHOS",
+     "format": "standard",
+     "look": "show",
+     "stil": "v3",
+     "saeule": "C",
+     "hook_formel": "zahl",
+     "serie": "mythos",
+     "vorspann": true,
+     "laenge": 35.4,
+     "tiktok": {
+      "id": "7713260504445160743",
+      "aufrufe": 189,
+      "likes": 4,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "aufrufe": 142,
+      "likes": 3,
+      "kommentare": 0,
+      "shares": 0,
+      "speicherungen": 0,
+      "wegwisch_quote": 52.3,
+      "avg_wiedergabe_s": 8.9,
+      "gesehen_anteil": 0.25,
+      "shares_pro_1000": 0.0
+     },
+     "hinweis": "ca. 3,5 h alt; YouTube beuXluSWhbk ohne Zahlen"
+    },
+    {
+     "slot": "20:00",
+     "thema": "Mach den Test #2: dominantes Auge (geplant)",
+     "hinweis": "bis 21:05 auf TikTok und Instagram nicht veröffentlicht"
+    },
+    {
+     "datum": "2026-11-27",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #2 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 221,
+      "likes": 8,
+      "kommentare": 0
+     },
+     "instagram": {
+      "aufrufe": 148,
+      "likes": 2,
+      "shares": 0,
+      "speicherungen": 1,
+      "wegwisch_quote": 58.7,
+      "gesehen_anteil": 0.21
+     }
+    },
+    {
+     "datum": "2026-11-27",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #2 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 209,
+      "likes": 4,
+      "kommentare": 0
+     },
+     "instagram": {
+      "aufrufe": 199,
+      "likes": 2,
+      "shares": 1,
+      "speicherungen": 0,
+      "wegwisch_quote": 54.1,
+      "gesehen_anteil": 0.24,
+      "shares_pro_1000": 5.0
+     }
+    }
+   ]
+  },
+  {
+   "datum": "2026-11-29",
+   "stand": "21:15 (Tagesreview; Instagram vidIQ-Insights 0 Credits; TikTok Apify clockworks/tiktok-profile-scraper (15 Videos, Gratisguthaben); YouTube: RSS-Feed per WebFetch nicht freigegeben – keine Daten; 17:30 (Goldfisch) und 20:00 (Stroop) bis 21:15 auf TikTok/Instagram nicht veröffentlicht)",
+   "kanaele": {
+    "tiktok": {
+     "follower": 30,
+     "herzen_gesamt": 541,
+     "videos": 39,
+     "aufrufe_letzte15": 15679,
+     "likes_letzte15": 157,
+     "kommentare_letzte15": 6,
+     "shares_letzte15": 38,
+     "quelle": "Apify clockworks/tiktok-profile-scraper"
+    },
+    "youtube": {
+     "hinweis": "keine Daten – RSS-Feed per WebFetch nicht freigegeben, vidIQ-YouTube-Tools kosten Credits"
+    },
+    "instagram": {
+     "follower": 28,
+     "aufrufe_30_tage": 20259,
+     "aufrufe_letzte12": 3088,
+     "likes_letzte12": 41,
+     "kommentare_letzte12": 1,
+     "shares_letzte12": 5,
+     "speicherungen_letzte12": 8,
+     "quelle": "vidIQ instagram_owner_insights (0 Credits), 12 neueste Reels + 30-Tage-Summe"
+    }
+   },
+   "videos": [
+    {
+     "slot": "11:30 (veröffentlicht 13:05)",
+     "thema": "Kleingedruckt #4: Alter Gutschein noch gültig (3 Jahre ab Ende Kaufjahr)",
+     "format": "standard",
+     "look": "show",
+     "stil": "v3",
+     "saeule": "A",
+     "hook_formel": null,
+     "serie": "kleingedruckt",
+     "vorspann": true,
+     "laenge": 33,
+     "tiktok": {
+      "id": "7713563352022207777",
+      "aufrufe": 216,
+      "likes": 5,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "aufrufe": 148,
+      "likes": 0,
+      "kommentare": 0,
+      "shares": 0,
+      "speicherungen": 0,
+      "wegwisch_quote": 49.2,
+      "avg_wiedergabe_s": 9.96,
+      "gesehen_anteil": 0.3,
+      "shares_pro_1000": 0.0
+     },
+     "hinweis": "Länge aus Insights (33 s), in themen_log fehlt sie; YouTube BS6EoV99Coo ohne Zahlen"
+    },
+    {
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #4: Goldfisch-Gedächtnis (geplant)",
+     "hinweis": "bis 21:15 auf TikTok und Instagram nicht veröffentlicht"
+    },
+    {
+     "slot": "20:00",
+     "thema": "Mach den Test #3: Stroop-Test (geplant)",
+     "hinweis": "bis 21:15 auf TikTok und Instagram nicht veröffentlicht"
+    },
+    {
+     "datum": "2026-11-28",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #3 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 220,
+      "likes": 3,
+      "kommentare": 0
+     },
+     "instagram": {
+      "aufrufe": 192,
+      "likes": 0,
+      "shares": 0,
+      "speicherungen": 0,
+      "wegwisch_quote": 52.0,
+      "avg_wiedergabe_s": 9.72,
+      "gesehen_anteil": 0.27,
+      "shares_pro_1000": 0.0
+     }
+    },
+    {
+     "datum": "2026-11-28",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #3 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 201,
+      "likes": 5,
+      "kommentare": 0
+     },
+     "instagram": {
+      "aufrufe": 209,
+      "likes": 5,
+      "shares": 0,
+      "speicherungen": 0,
+      "wegwisch_quote": 50.8,
+      "avg_wiedergabe_s": 9.04,
+      "gesehen_anteil": 0.26,
+      "shares_pro_1000": 0.0
+     }
+    }
+   ],
+   "vorspann_test": {
+    "mit": {
+     "n": 6,
+     "wegwisch_quote": 52.8,
+     "gesehen_anteil": 0.31
+    },
+    "ohne": {
+     "n": 6,
+     "wegwisch_quote": 59.0,
+     "gesehen_anteil": 0.23
+    }
+   }
+  },
+  {
+   "datum": "2026-11-30",
+   "stand": "21:10 (Tagesreview; TikTok Apify clockworks/tiktok-profile-scraper (15 Videos, Gratisguthaben); Instagram: keine Daten – vidiq_instagram_owner_insights gibt es nicht mehr, Nachfolger vidiq_instagram_my_post_analytics kostet 5 Credits, Guthaben 0; YouTube: RSS-Feed per WebFetch gesperrt (robots) – keine Daten; 17:30 und 20:00 jünger als 3 h)",
+   "kanaele": {
+    "tiktok": {
+     "follower": 31,
+     "herzen_gesamt": 549,
+     "videos": 42,
+     "aufrufe_letzte15": 15333,
+     "likes_letzte15": 142,
+     "kommentare_letzte15": 5,
+     "shares_letzte15": 37,
+     "quelle": "Apify clockworks/tiktok-profile-scraper"
+    },
+    "youtube": {
+     "hinweis": "keine Daten – RSS-Feed per WebFetch gesperrt (robots_disallowed), vidIQ-YouTube-Tools kosten Credits"
+    },
+    "instagram": {
+     "hinweis": "keine Daten – Insights-Tool kostet jetzt 5 vidIQ-Credits, Guthaben 0 (Reset 15.12.2026)"
+    }
+   },
+   "videos": [
+    {
+     "slot": "11:30",
+     "thema": "Kleingedruckt #5: Umtausch-Falle (Umtausch im Laden nur Kulanz, online 14 Tage Widerruf)",
+     "format": "standard",
+     "look": "show",
+     "stil": "v3",
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "serie": "kleingedruckt",
+     "vorspann": true,
+     "laenge": 34.9,
+     "tiktok": {
+      "id": "7713909865864908065",
+      "aufrufe": 224,
+      "likes": 3,
+      "kommentare": 0,
+      "shares": 0,
+      "speicherungen": 0
+     },
+     "hinweis": "Instagram DgXMpySh5fM, YouTube 7L3KJAo9kyY ohne Zahlen"
+    },
+    {
+     "slot": "17:30 (veröffentlicht 19:40)",
+     "thema": "Mythos oder Fakt? #5: Glühwein wärmt dich auf – MYTHOS",
+     "format": "standard",
+     "look": "show",
+     "stil": "v3",
+     "saeule": "C",
+     "hook_formel": "mythos",
+     "serie": "mythos",
+     "vorspann": true,
+     "laenge": 35.9,
+     "tiktok": {
+      "id": "7714036095939284257",
+      "aufrufe": 82,
+      "likes": 1,
+      "kommentare": 0,
+      "shares": 0,
+      "speicherungen": 0
+     },
+     "hinweis": "jünger als 3 h – nicht gewertet; Instagram DgYEbi_hgB3, YouTube LBzroDIzIm8 ohne Zahlen"
+    },
+    {
+     "slot": "20:00",
+     "thema": "Mach den Test #4: Wichtel-Test (63 % ziehen sich selbst)",
+     "format": "standard",
+     "look": "show",
+     "stil": "v3",
+     "saeule": "B",
+     "hook_formel": "wette",
+     "serie": "test",
+     "vorspann": true,
+     "laenge": 37.3,
+     "tiktok": {
+      "id": "7714041880354295073",
+      "aufrufe": 77,
+      "likes": 3,
+      "kommentare": 0,
+      "shares": 0,
+      "speicherungen": 0
+     },
+     "hinweis": "jünger als 3 h – nicht gewertet; Instagram DgYG5WVBrTV, YouTube NcmriBCqRI4 ohne Zahlen"
+    },
+    {
+     "datum": "2026-11-29",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #4: Gutschein (Nachstand)",
+     "tiktok": {
+      "aufrufe": 228,
+      "likes": 5,
+      "kommentare": 0,
+      "shares": 0
+     }
+    },
+    {
+     "datum": "2026-11-28",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #3 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 223,
+      "likes": 3,
+      "kommentare": 0
+     }
+    },
+    {
+     "datum": "2026-11-28",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #3 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 203,
+      "likes": 5,
+      "kommentare": 0,
+      "speicherungen": 1
+     }
+    }
+   ],
+   "tiktok_median_letzte10": 214.5
+  },
+  {
+   "datum": "2026-12-01",
+   "stand": "21:05 Berlin (Tagesreview; TikTok Apify clockworks/tiktok-profile-scraper 15 Videos; Instagram Apify apify/instagram-reel-scraper 15 Reels, ohne Follower/Wegwisch-Quote; YouTube Apify grow_media/youtube-channel-video-scraper 10 Shorts + vidIQ user_channels; Gratisguthaben; 20:00-Slot jünger als 3 h)",
+   "kanaele": {
+    "tiktok": {
+     "follower": 31,
+     "herzen_gesamt": 571,
+     "videos": 45,
+     "aufrufe_letzte15": 15514,
+     "quelle": "Apify clockworks/tiktok-profile-scraper",
+     "hinweis": "inkl. Huss-Video vom 20.11. mit 12.600 Aufrufen; ohne dieses Video ca. 2.914"
+    },
+    "youtube": {
+     "abonnenten": 63,
+     "aufrufe_gesamt": 41201,
+     "videos": 45,
+     "aufrufe_letzte10_shorts": 5384,
+     "quelle": "vidIQ user_channels + Apify grow_media"
+    },
+    "instagram": {
+     "aufrufe_letzte10": 1599,
+     "hinweis": "Follower nicht abrufbar (Reel-Scraper liefert sie nicht)",
+     "quelle": "Apify apify/instagram-reel-scraper"
+    }
+   },
+   "videos": [
+    {
+     "slot": "11:30",
+     "thema": "Kleingedruckt #6: Briefporto 2027 (1,15 € ab 1.1.2027)",
+     "format": "standard",
+     "look": "stil_a",
+     "stil": "v3",
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "serie": "kleingedruckt",
+     "folge": 6,
+     "vorspann": false,
+     "laenge": 35.5,
+     "tiktok": {
+      "id": "7714280963508899111",
+      "aufrufe": 224,
+      "likes": 5,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgZxRaFiVFq",
+      "aufrufe": 143,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "1TqpYNtWNAc",
+      "aufrufe": 27,
+      "likes": 1,
+      "kommentare": 0
+     }
+    },
+    {
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #6: Kippfenster vs. Stoßlüften",
+     "format": "standard",
+     "look": "stil_a",
+     "stil": "v3",
+     "saeule": "C",
+     "hook_formel": "zahl",
+     "serie": "mythos",
+     "folge": 6,
+     "vorspann": false,
+     "laenge": 34.6,
+     "tiktok": {
+      "id": "7714373778511367463",
+      "aufrufe": 202,
+      "likes": 9,
+      "kommentare": 1,
+      "shares": 2
+     },
+     "instagram": {
+      "shortcode": "DgaacrTNIZt",
+      "aufrufe": 137,
+      "likes": 2,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "dQa_O3605IE",
+      "aufrufe": 55,
+      "likes": 2,
+      "kommentare": 0
+     }
+    },
+    {
+     "slot": "20:00",
+     "thema": "Mach den Test #5: Hermann-Gitter (Adventskalender Türchen 1)",
+     "format": "standard",
+     "look": "stil_a",
+     "stil": "v3",
+     "saeule": "B",
+     "hook_formel": "wette",
+     "serie": "test",
+     "folge": 5,
+     "vorspann": false,
+     "laenge": 37.9,
+     "tiktok": {
+      "id": "7714414742470692129",
+      "aufrufe": 79,
+      "likes": 2,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgarpD-zIQW",
+      "aufrufe": 158,
+      "likes": 1,
+      "kommentare": 1
+     },
+     "youtube": {
+      "id": "3ht3dG9TLvk",
+      "aufrufe": 0,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "hinweis": "jünger als 3 h – nicht gewertet; Instagram-Kommentar: 'alles weiß, nichts grau'"
+    },
+    {
+     "datum": "2026-11-30",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #5 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 225,
+      "likes": 3,
+      "kommentare": 0
+     },
+     "instagram": {
+      "aufrufe": 122,
+      "likes": 0
+     },
+     "youtube": {
+      "aufrufe": 783,
+      "likes": 15
+     }
+    },
+    {
+     "datum": "2026-11-30",
+     "slot": "17:30",
+     "thema": "Mythos #5 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 218,
+      "likes": 3,
+      "kommentare": 0
+     },
+     "instagram": {
+      "aufrufe": 149,
+      "likes": 0
+     },
+     "youtube": {
+      "aufrufe": 183,
+      "likes": 3
+     }
+    },
+    {
+     "datum": "2026-11-30",
+     "slot": "20:00",
+     "thema": "Test #4 Wichtel (Nachstand)",
+     "tiktok": {
+      "aufrufe": 216,
+      "likes": 7,
+      "kommentare": 0
+     },
+     "instagram": {
+      "aufrufe": 131,
+      "likes": 0
+     },
+     "youtube": {
+      "aufrufe": 326,
+      "likes": 2
+     }
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-02",
+   "stand": "21:10 Berlin (Tagesreview; TikTok Apify clockworks/tiktok-profile-scraper 15 Videos; Instagram Apify apify/instagram-reel-scraper 15 Reels, ohne Follower/Wegwisch-Quote; YouTube Apify grow_media/youtube-channel-video-scraper 10 Shorts + vidIQ user_channels; Gratisguthaben; 20:00-Slot jünger als 3 h)",
+   "kanaele": {
+    "tiktok": {
+     "follower": 31,
+     "herzen_gesamt": 588,
+     "videos": 48,
+     "aufrufe_letzte15": 15543,
+     "likes_letzte15": 142,
+     "kommentare_letzte15": 4,
+     "shares_letzte15": 35,
+     "quelle": "Apify clockworks/tiktok-profile-scraper",
+     "hinweis": "inkl. Huss-Video vom 20.11. mit 12.600 Aufrufen; ohne dieses Video ca. 2.943"
+    },
+    "youtube": {
+     "abonnenten": 63,
+     "aufrufe_gesamt": 42654,
+     "videos": 48,
+     "aufrufe_letzte10_shorts": 4601,
+     "likes_letzte10_shorts": 52,
+     "quelle": "vidIQ user_channels + Apify grow_media"
+    },
+    "instagram": {
+     "aufrufe_letzte15": 3761,
+     "likes_letzte15": 34,
+     "kommentare_letzte15": 2,
+     "hinweis": "Follower nicht abrufbar (Reel-Scraper liefert sie nicht)",
+     "quelle": "Apify apify/instagram-reel-scraper"
+    }
+   },
+   "videos": [
+    {
+     "slot": "11:30",
+     "thema": "Kleingedruckt #7: Dein Lohn von 13,90 Euro ist ab Januar illegal",
+     "format": "standard",
+     "look": "stil_a",
+     "stil": "v3",
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "serie": "kleingedruckt",
+     "folge": 7,
+     "vorspann": false,
+     "laenge": 37.0,
+     "tiktok": {
+      "id": "7714652062696459559",
+      "aufrufe": 229,
+      "likes": 4,
+      "kommentare": 0,
+      "shares": 1
+     },
+     "instagram": {
+      "shortcode": "DgcWJJHAlvd",
+      "aufrufe": 716,
+      "likes": 11,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "F3wwc4LZDls",
+      "aufrufe": 506,
+      "likes": 4,
+      "kommentare": 0
+     }
+    },
+    {
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #7: Wetten, dein Weihnachtsmann war schon 1902 rot?",
+     "format": "standard",
+     "look": "stil_a",
+     "stil": "v3",
+     "saeule": "C",
+     "hook_formel": "wette",
+     "serie": "mythos",
+     "folge": 7,
+     "vorspann": false,
+     "laenge": 38.3,
+     "tiktok": {
+      "id": "7714744847382383911",
+      "aufrufe": 201,
+      "likes": 8,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dgc_Wm4O2Ba",
+      "aufrufe": 136,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "fByoMiOfwAE",
+      "aufrufe": 10,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "hinweis": "YouTube-Zahl noch nicht belastbar (Vortag: 55 → 499 Aufrufe)"
+    },
+    {
+     "slot": "20:00",
+     "thema": "Mach den Test #6: Glühwein plus Tasse: 6 Euro. Du rechnest falsch.",
+     "format": "standard",
+     "look": "stil_a",
+     "stil": "v3",
+     "saeule": "B",
+     "hook_formel": "falsch",
+     "serie": "test",
+     "folge": 6,
+     "vorspann": false,
+     "laenge": 37.7,
+     "tiktok": {
+      "id": "7714784227987868967",
+      "aufrufe": 98,
+      "likes": 2,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgdQgELAB-o",
+      "aufrufe": 19,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "y2RR_5XsoIA",
+      "aufrufe": 3,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "hinweis": "jünger als 3 h – nicht gewertet"
+    },
+    {
+     "datum": "2026-12-01",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #6 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 227,
+      "likes": 5,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "aufrufe": 155,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "youtube": {
+      "aufrufe": 418,
+      "likes": 4,
+      "kommentare": 0
+     }
+    },
+    {
+     "datum": "2026-12-01",
+     "slot": "17:30",
+     "thema": "Mythos #6 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 214,
+      "likes": 9,
+      "kommentare": 1,
+      "shares": 2
+     },
+     "instagram": {
+      "aufrufe": 169,
+      "likes": 2,
+      "kommentare": 0
+     },
+     "youtube": {
+      "aufrufe": 499,
+      "likes": 4,
+      "kommentare": 0
+     }
+    },
+    {
+     "datum": "2026-12-01",
+     "slot": "20:00",
+     "thema": "Test #5 Hermann-Gitter (Nachstand)",
+     "tiktok": {
+      "aufrufe": 209,
+      "likes": 4,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "aufrufe": 540,
+      "likes": 4,
+      "kommentare": 2
+     },
+     "youtube": {
+      "aufrufe": 401,
+      "likes": 3,
+      "kommentare": 0
+     }
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-03",
+   "stand": "22:05 Berlin (Tagesreview; TikTok Apify clockworks/tiktok-profile-scraper 15 Videos; Instagram Apify apify/instagram-reel-scraper 15 Reels, ohne Follower/Wegwisch-Quote; YouTube Apify grow_media/youtube-channel-video-scraper 10 Shorts + vidIQ user_channels; Gratisguthaben; 20:00-Slot jünger als 3 h)",
+   "kanaele": {
+    "tiktok": {
+     "follower": 31,
+     "herzen_gesamt": 613,
+     "videos": 51,
+     "aufrufe_letzte15": 15697,
+     "likes_letzte15": 152,
+     "kommentare_letzte15": 4,
+     "shares_letzte15": 35,
+     "quelle": "Apify clockworks/tiktok-profile-scraper",
+     "hinweis": "inkl. Huss-Video vom 20.11. mit 12.600 Aufrufen; ohne dieses Video ca. 3097"
+    },
+    "youtube": {
+     "abonnenten": 63,
+     "aufrufe_gesamt": 45091,
+     "videos": 51,
+     "aufrufe_letzte10_shorts": 4161,
+     "likes_letzte10_shorts": 51,
+     "quelle": "vidIQ user_channels + Apify grow_media"
+    },
+    "instagram": {
+     "aufrufe_letzte15": 5036,
+     "likes_letzte15": 36,
+     "kommentare_letzte15": 2,
+     "hinweis": "Follower nicht abrufbar (Reel-Scraper liefert sie nicht)",
+     "quelle": "Apify apify/instagram-reel-scraper"
+    }
+   },
+   "videos": [
+    {
+     "slot": "11:30",
+     "thema": "Kleingedruckt #8: Dein Tankrabatt von 17 Cent endet in 4 Wochen",
+     "format": "standard",
+     "look": "stil_a",
+     "stil": "v3",
+     "saeule": "A",
+     "hook_formel": "frist",
+     "serie": "kleingedruckt",
+     "folge": 8,
+     "vorspann": false,
+     "laenge": 35.5,
+     "tiktok": {
+      "id": "7715023134847454503",
+      "aufrufe": 326,
+      "likes": 12,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dge67UeN93k",
+      "aufrufe": 139,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "NmJErX_V1nY",
+      "aufrufe": 121,
+      "likes": 4,
+      "kommentare": 0
+     }
+    },
+    {
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #8: Ab 2027 ist dein Bargeld verboten.",
+     "format": "standard",
+     "look": "stil_a",
+     "stil": "v3",
+     "saeule": "C",
+     "hook_formel": "falsch",
+     "serie": "mythos",
+     "folge": 8,
+     "vorspann": false,
+     "laenge": 37.3,
+     "tiktok": {
+      "id": "7715115931671842081",
+      "aufrufe": 260,
+      "likes": 4,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgfkLxQP7_k",
+      "aufrufe": 166,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "r-IDMD0cA_0",
+      "aufrufe": 25,
+      "likes": 3,
+      "kommentare": 0
+     },
+     "hinweis": "YouTube-Zahl noch nicht belastbar (Vortag-Muster: Start niedrig)"
+    },
+    {
+     "slot": "20:00",
+     "thema": "Mach den Test #7: Merk dir 10 Wörter – dein Gedächtnis lügt dich an.",
+     "format": "standard",
+     "look": "stil_a",
+     "stil": "v3",
+     "saeule": "B",
+     "hook_formel": "befehl",
+     "serie": "test",
+     "folge": 7,
+     "vorspann": false,
+     "laenge": 38.6,
+     "tiktok": {
+      "id": "7715155149513100583",
+      "aufrufe": 50,
+      "likes": 1,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dgf1RKPByjD",
+      "aufrufe": 115,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "Lov1usmUnCw",
+      "aufrufe": 1,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "hinweis": "jünger als 3 h – nicht gewertet"
+    },
+    {
+     "datum": "2026-12-02",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #7 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 233,
+      "likes": 4,
+      "kommentare": 0,
+      "shares": 1
+     },
+     "instagram": {
+      "aufrufe": 2414,
+      "likes": 19,
+      "kommentare": 0
+     },
+     "youtube": {
+      "aufrufe": 997,
+      "likes": 7,
+      "kommentare": 0
+     }
+    },
+    {
+     "datum": "2026-12-02",
+     "slot": "17:30",
+     "thema": "Mythos #7 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 213,
+      "likes": 8,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "aufrufe": 182,
+      "likes": 2,
+      "kommentare": 0
+     },
+     "youtube": {
+      "aufrufe": 14,
+      "likes": 1,
+      "kommentare": 0
+     }
+    },
+    {
+     "datum": "2026-12-02",
+     "slot": "20:00",
+     "thema": "Test #6 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 243,
+      "likes": 10,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "aufrufe": 188,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "youtube": {
+      "aufrufe": 912,
+      "likes": 15,
+      "kommentare": 0
+     }
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-04",
+   "stand": "21:05 Berlin (Tagesreview; Apify TikTok 15 Videos, Instagram 15 Reels, YouTube 10 Shorts + vidIQ user_channels; Gratisguthaben; 20:00-Slot jünger als 3 h)",
+   "kanaele": {
+    "tiktok": {
+     "follower": 31,
+     "herzen_gesamt": 647,
+     "videos": 54,
+     "aufrufe_letzte15": 16781,
+     "likes_letzte15": 173,
+     "kommentare_letzte15": 5,
+     "shares_letzte15": 38,
+     "quelle": "Apify clockworks/tiktok-profile-scraper",
+     "hinweis": "inkl. Huss-Video vom 20.11. mit 12.600 Aufrufen"
+    },
+    "youtube": {
+     "abonnenten": 66,
+     "aufrufe_gesamt": 48493,
+     "videos": 54,
+     "aufrufe_letzte10_shorts": 6531,
+     "likes_letzte10_shorts": 84,
+     "kommentare_letzte10_shorts": 4,
+     "quelle": "vidIQ user_channels + Apify grow_media"
+    },
+    "instagram": {
+     "aufrufe_letzte15": 5789,
+     "likes_letzte15": 44,
+     "kommentare_letzte15": 2,
+     "hinweis": "Follower nicht abrufbar (Reel-Scraper liefert sie nicht)",
+     "quelle": "Apify apify/instagram-reel-scraper"
+    }
+   },
+   "videos": [
+    {
+     "slot": "11:30",
+     "thema": "Kleingedruckt #9: Handwerker bar bezahlt? Dann sind deine 20 Prozent weg.",
+     "saeule": "A",
+     "hook_formel": "falsch",
+     "serie": "kleingedruckt",
+     "folge": 9,
+     "laenge": 35.4,
+     "format": "standard",
+     "look": "stil_a",
+     "stil": "v3",
+     "vorspann": false,
+     "tiktok": {
+      "id": "7715394237008776487",
+      "aufrufe": 187,
+      "likes": 3,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DghfrMxMNXB",
+      "aufrufe": 144,
+      "likes": 3,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "cRW3HJ3LNXw",
+      "aufrufe": 265,
+      "likes": 2,
+      "kommentare": 0
+     }
+    },
+    {
+     "slot": "17:30",
+     "thema": "Heizung auf 5 heizt nicht schneller – der Beweis",
+     "experiment_id": "E1",
+     "video_id": "E1-T3-B",
+     "experiment_format": "B",
+     "format": "standard",
+     "look": "stil_a",
+     "stil": "v3",
+     "vorspann": false,
+     "tiktok": {
+      "id": "7715487043173780769",
+      "aufrufe": 169,
+      "likes": 9,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgiI22VT3mq",
+      "aufrufe": 138,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "4fQgyUuyTXk",
+      "aufrufe": 359,
+      "likes": 4,
+      "kommentare": 1
+     }
+    },
+    {
+     "slot": "20:00",
+     "thema": "Tannenbaum auf dem Autodach/aus dem Kofferraum – Fahne ab 1 m Überstand",
+     "experiment_id": "E1",
+     "video_id": "E1-T5-C",
+     "experiment_format": "C",
+     "hinweis": "jünger als 3 h – nicht gewertet",
+     "format": "standard",
+     "look": "stil_a",
+     "stil": "v3",
+     "vorspann": false,
+     "tiktok": {
+      "id": "7715526065401154855",
+      "aufrufe": 66,
+      "likes": 1,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgiaKRMzKFA",
+      "aufrufe": 141,
+      "likes": 2,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "4UhVo-Egw1g",
+      "aufrufe": 1,
+      "likes": 0,
+      "kommentare": 0
+     }
+    },
+    {
+     "datum": "2026-12-03",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #8 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 685,
+      "likes": 23,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "aufrufe": 151,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "youtube": {
+      "aufrufe": 919,
+      "likes": 6,
+      "kommentare": 1
+     }
+    },
+    {
+     "datum": "2026-12-03",
+     "slot": "17:30",
+     "thema": "Mythos #8 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 623,
+      "likes": 9,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "aufrufe": 664,
+      "likes": 5,
+      "kommentare": 0
+     },
+     "youtube": {
+      "aufrufe": 1112,
+      "likes": 21,
+      "kommentare": 0
+     }
+    },
+    {
+     "datum": "2026-12-03",
+     "slot": "20:00",
+     "thema": "Test #7 (Nachstand)",
+     "tiktok": {
+      "aufrufe": 651,
+      "likes": 6,
+      "kommentare": 1,
+      "shares": 2
+     },
+     "instagram": {
+      "aufrufe": 410,
+      "likes": 4,
+      "kommentare": 0
+     },
+     "youtube": {
+      "aufrufe": 935,
+      "likes": 15,
+      "kommentare": 2
+     }
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-06",
+   "stand": "21:05 Berlin (Tagesreview Sonntag; Apify TikTok 15 Videos, Instagram 15 Reels, YouTube 10 Shorts + vidIQ user_channels; Gratisguthaben). Heute (06.12.) wurde auf keiner Plattform ein neues Video gefunden; Vortag (05.12.) nur auf TikTok, nicht auf Instagram/YouTube; kein stats_log-Eintrag für 05.12. vorhanden (Vergleich zum 04.12.)",
+   "kanaele": {
+    "tiktok": {
+     "follower": 31,
+     "herzen_gesamt": 682,
+     "videos": 57,
+     "aufrufe_letzte15": 17022,
+     "likes_letzte15": 192,
+     "kommentare_letzte15": 7,
+     "shares_letzte15": 39,
+     "quelle": "Apify clockworks/tiktok-profile-scraper",
+     "hinweis": "inkl. Huss-Video vom 20.11. mit 12.700 Aufrufen"
+    },
+    "youtube": {
+     "abonnenten": 67,
+     "aufrufe_gesamt": 53322,
+     "videos": 54,
+     "aufrufe_letzte10_shorts": 9904,
+     "likes_letzte10_shorts": 104,
+     "kommentare_letzte10_shorts": 7,
+     "quelle": "vidIQ user_channels + Apify grow_media"
+    },
+    "instagram": {
+     "aufrufe_letzte15": 6210,
+     "likes_letzte15": 48,
+     "kommentare_letzte15": 3,
+     "hinweis": "Follower nicht abrufbar (Reel-Scraper liefert sie nicht); neuester Reel vom 04.12.",
+     "quelle": "Apify apify/instagram-reel-scraper"
+    }
+   },
+   "videos": [
+    {
+     "datum": "2026-12-05",
+     "slot": "11:30",
+     "thema": "Abgelaufen? Nur ein Datum heißt wirklich wegwerfen",
+     "serie": "beweis",
+     "experiment_id": "E1",
+     "video_id": "E1-T4-B",
+     "experiment_format": "B",
+     "format": "standard",
+     "look": "stil_3d",
+     "vorspann": false,
+     "tiktok": {
+      "id": "7715765309663153441",
+      "aufrufe": 173,
+      "likes": 11,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "hinweis": "auf Instagram/YouTube nicht gefunden"
+    },
+    {
+     "datum": "2026-12-05",
+     "slot": "17:30",
+     "thema": "Mit Kleingeld zahlen: Ab wann darf die Kasse ablehnen?",
+     "serie": "wenn-dann",
+     "experiment_id": "E1",
+     "video_id": "E1-T6-C",
+     "experiment_format": "C",
+     "format": "standard",
+     "look": "stil_3d",
+     "vorspann": false,
+     "tiktok": {
+      "id": "7715858088942685479",
+      "aufrufe": 255,
+      "likes": 8,
+      "kommentare": 1,
+      "shares": 0
+     },
+     "hinweis": "auf Instagram/YouTube nicht gefunden"
+    },
+    {
+     "datum": "2026-12-05",
+     "slot": "20:00",
+     "thema": "Führerschein: Schau in Feld 4a – hier läuft eine Frist",
+     "serie": "test",
+     "experiment_id": "E1",
+     "video_id": "E1-T2-A",
+     "experiment_format": "A",
+     "format": "standard",
+     "look": "stil_3d",
+     "vorspann": false,
+     "tiktok": {
+      "id": "7715897423796653345",
+      "aufrufe": 191,
+      "likes": 8,
+      "kommentare": 0,
+      "shares": 1
+     },
+     "hinweis": "auf Instagram/YouTube nicht gefunden"
+    },
+    {
+     "datum": "2026-12-04",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #9: Handwerker bar bezahlt?",
+     "serie": "kleingedruckt",
+     "format": "standard",
+     "look": "stil_a",
+     "vorspann": false,
+     "tiktok": {
+      "id": "7715394237008776487",
+      "aufrufe": 191,
+      "likes": 3,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DghfrMxMNXB",
+      "aufrufe": 170,
+      "likes": 3,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "cRW3HJ3LNXw",
+      "aufrufe": 1020,
+      "likes": 2,
+      "kommentare": 0
+     },
+     "nachmessung": true
+    },
+    {
+     "datum": "2026-12-04",
+     "slot": "17:30",
+     "thema": "Heizung auf 5 heizt nicht schneller – der Beweis",
+     "serie": "beweis",
+     "experiment_id": "E1",
+     "video_id": "E1-T3-B",
+     "experiment_format": "B",
+     "format": "standard",
+     "look": "stil_a",
+     "vorspann": false,
+     "tiktok": {
+      "id": "7715487043173780769",
+      "aufrufe": 214,
+      "likes": 11,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgiI22VT3mq",
+      "aufrufe": 252,
+      "likes": 3,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "4fQgyUuyTXk",
+      "aufrufe": 1229,
+      "likes": 9,
+      "kommentare": 1
+     },
+     "nachmessung": true
+    },
+    {
+     "datum": "2026-12-04",
+     "slot": "20:00",
+     "thema": "Tannenbaum auf dem Autodach – Fahne ab 1 m Überstand",
+     "serie": "wenn-dann",
+     "experiment_id": "E1",
+     "video_id": "E1-T5-C",
+     "experiment_format": "C",
+     "format": "standard",
+     "look": "stil_a",
+     "vorspann": false,
+     "tiktok": {
+      "id": "7715526065401154855",
+      "aufrufe": 201,
+      "likes": 7,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgiaKRMzKFA",
+      "aufrufe": 378,
+      "likes": 4,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "4UhVo-Egw1g",
+      "aufrufe": 1020,
+      "likes": 10,
+      "kommentare": 0
+     },
+     "nachmessung": true
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-07",
+   "stand": "21:05 Berlin (Tagesreview Montag; Apify TikTok 15 Videos, Instagram 15 Reels, YouTube 10 Shorts + vidIQ user_channels; Gratisguthaben). Instagram-Follower nicht abrufbar. Slots heute 13:30, 17:30, 20:00; 20:00-Videos bei Messung erst ca. 2 h alt, YouTube-20:00-Short zeigte noch 0 Aufrufe.",
+   "kanaele": {
+    "tiktok": {
+     "follower": 31,
+     "herzen_gesamt": 691,
+     "videos": 60,
+     "aufrufe_letzte15": 16790,
+     "likes_letzte15": 184,
+     "kommentare_letzte15": 7,
+     "shares_letzte15": 36,
+     "quelle": "Apify clockworks/tiktok-profile-scraper",
+     "hinweis": "inkl. Huss-Video vom 20.11. mit 12.700 Aufrufen"
+    },
+    "youtube": {
+     "abonnenten": 67,
+     "aufrufe_gesamt": 53741,
+     "videos": 57,
+     "aufrufe_letzte10_shorts": 8303,
+     "likes_letzte10_shorts": 93,
+     "kommentare_letzte10_shorts": 6,
+     "quelle": "vidIQ user_channels + Apify grow_media"
+    },
+    "instagram": {
+     "aufrufe_letzte15": 6083,
+     "likes_letzte15": 49,
+     "kommentare_letzte15": 3,
+     "hinweis": "Follower nicht abrufbar; neuester Reel vom 07.12.",
+     "quelle": "Apify apify/instagram-reel-scraper"
+    }
+   },
+   "videos": [
+    {
+     "datum": "2026-12-07",
+     "slot": "13:30",
+     "thema": "Kleingedruckt #10: Steuererklärung 2022 – bis Silvester",
+     "serie": "kleingedruckt",
+     "folge": 10,
+     "format": "standard",
+     "look": "stil_3d",
+     "laenge": 41.2,
+     "vorspann": false,
+     "tiktok": {
+      "id": "7716538699554639143",
+      "aufrufe": 165,
+      "likes": 2,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgpbxlCgkqD",
+      "aufrufe": 115,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "o944NmRhX-M",
+      "aufrufe": 168,
+      "likes": 2,
+      "kommentare": 0
+     }
+    },
+    {
+     "datum": "2026-12-07",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #9: Weißer Belag auf Schokolade",
+     "serie": "mythos",
+     "folge": 9,
+     "format": "standard",
+     "look": "stil_3d",
+     "vorspann": false,
+     "tiktok": {
+      "id": "7716600552926252321",
+      "aufrufe": 164,
+      "likes": 4,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dgp3QNhh9SY",
+      "aufrufe": 13,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "NQSknpmtKDA",
+      "aufrufe": 99,
+      "likes": 3,
+      "kommentare": 0
+     }
+    },
+    {
+     "datum": "2026-12-07",
+     "slot": "20:00",
+     "thema": "Mach den Test #8: Ebbinghaus-Plätzchen",
+     "serie": "test",
+     "folge": 8,
+     "format": "standard",
+     "look": "stil_3d",
+     "vorspann": false,
+     "tiktok": {
+      "id": "7716639663435287841",
+      "aufrufe": 70,
+      "likes": 1,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgqIVA-zypq",
+      "aufrufe": 141,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "WHYDNE-iYT8",
+      "aufrufe": 0,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "hinweis": "bei Messung nur ca. 2 h alt, nicht gewertet"
+    },
+    {
+     "datum": "2026-12-05",
+     "slot": "11:30",
+     "thema": "Abgelaufen? Nur ein Datum heißt wirklich wegwerfen",
+     "serie": "beweis",
+     "format": "standard",
+     "look": "stil_3d",
+     "tiktok": {
+      "id": "7715765309663153441",
+      "aufrufe": 178,
+      "likes": 11,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "nachmessung": true
+    },
+    {
+     "datum": "2026-12-05",
+     "slot": "17:30",
+     "thema": "Mit Kleingeld zahlen: Ab wann darf die Kasse ablehnen?",
+     "serie": "wenn-dann",
+     "format": "standard",
+     "look": "stil_3d",
+     "tiktok": {
+      "id": "7715858088942685479",
+      "aufrufe": 264,
+      "likes": 9,
+      "kommentare": 2,
+      "shares": 0
+     },
+     "nachmessung": true
+    },
+    {
+     "datum": "2026-12-05",
+     "slot": "20:00",
+     "thema": "Führerschein: Schau in Feld 4a – hier läuft eine Frist",
+     "serie": "test",
+     "format": "standard",
+     "look": "stil_3d",
+     "tiktok": {
+      "id": "7715897423796653345",
+      "aufrufe": 201,
+      "likes": 9,
+      "kommentare": 0,
+      "shares": 1
+     },
+     "nachmessung": true
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-08",
+   "stand": "21:05 Berlin (Tagesreview Dienstag; Apify TikTok 15 Videos, Instagram 15 Reels, YouTube 10 Shorts + vidIQ user_channels; Gratisguthaben). Instagram-Follower nicht abrufbar. 20:00-Videos bei Messung erst ca. 2 h alt; erster Tag im Look flach/V3.",
+   "kanaele": {
+    "tiktok": {
+     "follower": 31,
+     "herzen_gesamt": 721,
+     "videos": 63,
+     "aufrufe_letzte15": 16175,
+     "likes_letzte15": 173,
+     "kommentare_letzte15": 7,
+     "shares_letzte15": 36,
+     "quelle": "Apify clockworks/tiktok-profile-scraper",
+     "hinweis": "inkl. Huss-Video vom 20.11. mit 12.700 Aufrufen"
+    },
+    "youtube": {
+     "abonnenten": 71,
+     "aufrufe_gesamt": 56475,
+     "videos": 60,
+     "aufrufe_letzte10_shorts": 9464,
+     "likes_letzte10_shorts": 112,
+     "kommentare_letzte10_shorts": 7,
+     "quelle": "vidIQ user_channels + Apify grow_media"
+    },
+    "instagram": {
+     "aufrufe_letzte15": 6312,
+     "likes_letzte15": 58,
+     "kommentare_letzte15": 0,
+     "hinweis": "Follower nicht abrufbar",
+     "quelle": "Apify apify/instagram-reel-scraper"
+    }
+   },
+   "videos": [
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "kleingedruckt",
+     "folge": 11,
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "laenge": 33.5,
+     "format": "standard",
+     "datum": "2026-12-08",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #11: Nur ein Guckloch frei? Das kostet dich zehn Euro",
+     "tiktok": {
+      "id": "7716878618642681121",
+      "aufrufe": 184,
+      "likes": 16,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dgry217BOXj",
+      "aufrufe": 484,
+      "likes": 11,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "PWi0MEeXkMk",
+      "aufrufe": 1038,
+      "likes": 15,
+      "kommentare": 0
+     }
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "mythos",
+     "folge": 10,
+     "saeule": "C",
+     "hook_formel": "mythos",
+     "laenge": 37.8,
+     "format": "standard",
+     "datum": "2026-12-08",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #10: Ist eine Schneeflocke weiß?",
+     "tiktok": {
+      "id": "7716971532727094561",
+      "aufrufe": 150,
+      "likes": 6,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgscCpAPdUj",
+      "aufrufe": 123,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "Cgmv5Vg4O4Q",
+      "aufrufe": 407,
+      "likes": 7,
+      "kommentare": 0
+     }
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "test",
+     "folge": 9,
+     "saeule": "B",
+     "hook_formel": "Rätsel 1–4",
+     "laenge": 35.2,
+     "format": "standard",
+     "datum": "2026-12-08",
+     "slot": "20:00",
+     "thema": "Mach den Test #9: Tempo 50 auf Schnee",
+     "tiktok": {
+      "id": "7717010812027555111",
+      "aufrufe": 66,
+      "likes": 0,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgstNBGNH7-",
+      "aufrufe": 142,
+      "likes": 2,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "Qwy2nyhebgs",
+      "aufrufe": 1,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "hinweis": "bei Messung nur ca. 2 h alt, nicht gewertet"
+    },
+    {
+     "datum": "2026-12-07",
+     "slot": "13:30",
+     "thema": "Kleingedruckt #10: Steuererklärung 2022",
+     "format": "standard",
+     "look": "stil_3d",
+     "tiktok": {
+      "aufrufe": 168,
+      "likes": 2,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgpbxlCgkqD",
+      "aufrufe": 115,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "o944NmRhX-M",
+      "aufrufe": 949,
+      "likes": 6,
+      "kommentare": 0
+     },
+     "nachmessung": true
+    },
+    {
+     "datum": "2026-12-07",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #9: Weißer Belag auf Schokolade",
+     "format": "standard",
+     "look": "stil_3d",
+     "tiktok": {
+      "aufrufe": 170,
+      "likes": 4,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dgp3QNhh9SY",
+      "aufrufe": 111,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "NQSknpmtKDA",
+      "aufrufe": 1031,
+      "likes": 9,
+      "kommentare": 0
+     },
+     "nachmessung": true
+    },
+    {
+     "datum": "2026-12-07",
+     "slot": "20:00",
+     "thema": "Mach den Test #8: Ebbinghaus-Plätzchen",
+     "format": "standard",
+     "look": "stil_3d",
+     "tiktok": {
+      "aufrufe": 179,
+      "likes": 8,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgqIVA-zypq",
+      "aufrufe": 395,
+      "likes": 2,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "WHYDNE-iYT8",
+      "aufrufe": 1612,
+      "likes": 37,
+      "kommentare": 2
+     },
+     "nachmessung": true
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-09",
+   "stand": "21:05 Berlin (Tagesreview Mittwoch; Apify TikTok 15 Videos, Instagram 15 Reels, YouTube 10 Shorts + vidIQ user_channels; Gratisguthaben). Instagram-Follower nicht abrufbar. 20:00-Videos bei Messung erst ca. 1 h alt. Videos vom 08.12. als Nachmessung.",
+   "kanaele": {
+    "tiktok": {
+     "follower": 31,
+     "herzen_gesamt": 768,
+     "videos": 66,
+     "aufrufe_letzte15": 15260,
+     "likes_letzte15": 203,
+     "kommentare_letzte15": 8,
+     "shares_letzte15": 36,
+     "quelle": "Apify clockworks/tiktok-profile-scraper",
+     "hinweis": "inkl. Huss-Video vom 20.11. mit 12.700 Aufrufen"
+    },
+    "youtube": {
+     "abonnenten": 74,
+     "aufrufe_gesamt": 60352,
+     "videos": 63,
+     "aufrufe_letzte10_shorts": 9717,
+     "likes_letzte10_shorts": 157,
+     "kommentare_letzte10_shorts": 9,
+     "quelle": "vidIQ user_channels + Apify grow_media"
+    },
+    "instagram": {
+     "aufrufe_letzte15": 7310,
+     "likes_letzte15": 99,
+     "kommentare_letzte15": 8,
+     "hinweis": "Follower nicht abrufbar",
+     "quelle": "Apify apify/instagram-reel-scraper"
+    }
+   },
+   "videos": [
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "kleingedruckt",
+     "folge": 11,
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "laenge": 33.5,
+     "format": "standard",
+     "datum": "2026-12-08",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #11: Nur ein Guckloch frei? Das kostet dich zehn Euro.",
+     "tiktok": {
+      "id": "7716878618642681121",
+      "aufrufe": 190,
+      "likes": 18,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dgry217BOXj",
+      "aufrufe": 1069,
+      "likes": 17,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "PWi0MEeXkMk",
+      "aufrufe": 1341,
+      "likes": 16,
+      "kommentare": 0
+     },
+     "nachmessung": true
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "mythos",
+     "folge": 10,
+     "saeule": "C",
+     "hook_formel": "mythos",
+     "laenge": 37.8,
+     "format": "standard",
+     "datum": "2026-12-08",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #10: Schau: Eine Schneeflocke ist weiß. Mythos oder Fakt?",
+     "tiktok": {
+      "id": "7716971532727094561",
+      "aufrufe": 162,
+      "likes": 6,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgscCpAPdUj",
+      "aufrufe": 132,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "Cgmv5Vg4O4Q",
+      "aufrufe": 892,
+      "likes": 13,
+      "kommentare": 0
+     },
+     "nachmessung": true
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "test",
+     "folge": 9,
+     "saeule": "B",
+     "hook_formel": "Rätsel 1–4",
+     "laenge": 35.2,
+     "format": "standard",
+     "datum": "2026-12-08",
+     "slot": "20:00",
+     "thema": "Mach den Test #9: Tempo 50 auf Schnee – wie weit rutschst du?",
+     "tiktok": {
+      "id": "7717010812027555111",
+      "aufrufe": 175,
+      "likes": 15,
+      "kommentare": 1,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgstNBGNH7-",
+      "aufrufe": 1228,
+      "likes": 18,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "Qwy2nyhebgs",
+      "aufrufe": 1090,
+      "likes": 23,
+      "kommentare": 0
+     },
+     "nachmessung": true
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "kleingedruckt",
+     "folge": 12,
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "laenge": 36.4,
+     "format": "standard",
+     "datum": "2026-12-09",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #12: Dein Böller zu früh? Kann dich 50.000 Euro kosten.",
+     "tiktok": {
+      "id": "7717249635760262439",
+      "aufrufe": 156,
+      "likes": 11,
+      "kommentare": 1,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DguXrFVBMYm",
+      "aufrufe": 1920,
+      "likes": 38,
+      "kommentare": 8
+     },
+     "youtube": {
+      "id": "65tezqYLhHw",
+      "aufrufe": 1398,
+      "likes": 31,
+      "kommentare": 5
+     }
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "mythos",
+     "folge": 11,
+     "saeule": "B",
+     "hook_formel": "mythos",
+     "laenge": 34.75,
+     "format": "standard",
+     "datum": "2026-12-09",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #11: Zwei Kaffee machen dich schneller nüchtern. Mythos oder Fakt?",
+     "tiktok": {
+      "id": "7717342448757902631",
+      "aufrufe": 136,
+      "likes": 10,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgvA13qPVFX",
+      "aufrufe": 139,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "Ysxrr2-7CIk",
+      "aufrufe": 224,
+      "likes": 7,
+      "kommentare": 0
+     }
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "test",
+     "folge": 10,
+     "saeule": "B",
+     "hook_formel": "wette",
+     "laenge": 39.3,
+     "format": "standard",
+     "datum": "2026-12-09",
+     "slot": "20:00",
+     "thema": "Mach den Test #10: Wetten, du siehst diese 2 Kugeln verschieden hell?",
+     "tiktok": {
+      "id": "7717381727898832161",
+      "aufrufe": 126,
+      "likes": 9,
+      "kommentare": 1,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgvSD2ORp5m",
+      "aufrufe": 155,
+      "likes": 2,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "jzYOPAOOq4s",
+      "aufrufe": 4,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "hinweis": "bei Messung nur ca. 1 h alt, nicht gewertet"
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-10",
+   "stand": "21:05 Berlin (Tagesreview Donnerstag; Apify TikTok 15 Videos, Instagram 15 Reels, YouTube 10 Shorts + vidIQ user_channels; Gratisguthaben). Instagram-Follower nicht abrufbar. 20:00-Videos bei Messung erst ca. 1 h alt. Videos vom 09.12. als Nachmessung.",
+   "kanaele": {
+    "tiktok": {
+     "follower": 31,
+     "herzen_gesamt": 784,
+     "videos": 69,
+     "aufrufe_letzte15": 15163,
+     "likes_letzte15": 189,
+     "kommentare_letzte15": 14,
+     "shares_letzte15": 34,
+     "quelle": "Apify clockworks/tiktok-profile-scraper",
+     "hinweis": "inkl. Huss-Video vom 20.11. mit 12.700 Aufrufen"
+    },
+    "youtube": {
+     "abonnenten": 78,
+     "aufrufe_gesamt": 66382,
+     "videos": 66,
+     "aufrufe_letzte10_shorts": 11846,
+     "likes_letzte10_shorts": 197,
+     "kommentare_letzte10_shorts": 23,
+     "quelle": "vidIQ user_channels + Apify grow_media"
+    },
+    "instagram": {
+     "aufrufe_letzte15": 7080,
+     "likes_letzte15": 96,
+     "kommentare_letzte15": 8,
+     "hinweis": "Follower nicht abrufbar",
+     "quelle": "Apify apify/instagram-reel-scraper"
+    }
+   },
+   "videos": [
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "kleingedruckt",
+     "folge": 12,
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "laenge": 36.4,
+     "format": "standard",
+     "datum": "2026-12-09",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #12: Dein Böller zu früh? Kann dich 50.000 Euro kosten.",
+     "tiktok": {
+      "id": "7717249635760262439",
+      "aufrufe": 202,
+      "likes": 12,
+      "kommentare": 3,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DguXrFVBMYm",
+      "aufrufe": 2114,
+      "likes": 40,
+      "kommentare": 8
+     },
+     "youtube": {
+      "id": "65tezqYLhHw",
+      "aufrufe": 3242,
+      "likes": 55,
+      "kommentare": 18
+     },
+     "nachmessung": true
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "mythos",
+     "folge": 11,
+     "saeule": "B",
+     "hook_formel": "mythos",
+     "laenge": 34.75,
+     "format": "standard",
+     "datum": "2026-12-09",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #11: Zwei Kaffee machen dich schneller nüchtern. Mythos oder Fakt?",
+     "tiktok": {
+      "id": "7717342448757902631",
+      "aufrufe": 172,
+      "likes": 10,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgvA13qPVFX",
+      "aufrufe": 176,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "Ysxrr2-7CIk",
+      "aufrufe": 1287,
+      "likes": 24,
+      "kommentare": 0
+     },
+     "nachmessung": true
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "test",
+     "folge": 10,
+     "saeule": "B",
+     "hook_formel": "wette",
+     "laenge": 39.3,
+     "format": "standard",
+     "datum": "2026-12-09",
+     "slot": "20:00",
+     "thema": "Mach den Test #10: Wetten, du siehst diese 2 Kugeln verschieden hell?",
+     "tiktok": {
+      "id": "7717381727898832161",
+      "aufrufe": 154,
+      "likes": 10,
+      "kommentare": 3,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgvSD2ORp5m",
+      "aufrufe": 540,
+      "likes": 5,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "jzYOPAOOq4s",
+      "aufrufe": 1375,
+      "likes": 12,
+      "kommentare": 0
+     },
+     "nachmessung": true
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "kleingedruckt",
+     "folge": 13,
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "laenge": 37.0,
+     "format": "standard",
+     "datum": "2026-12-10",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #13: Dein Gehweg nicht geräumt? Kann dich 50.000 Euro kosten.",
+     "tiktok": {
+      "id": "7717620636922760481",
+      "aufrufe": 157,
+      "likes": 8,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dgw8dUCJl9F",
+      "aufrufe": 124,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "c1cJgHFw5Pc",
+      "aufrufe": 233,
+      "likes": 4,
+      "kommentare": 0
+     }
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "mythos",
+     "folge": 12,
+     "saeule": "B",
+     "hook_formel": "mythos",
+     "laenge": 37.2,
+     "format": "standard",
+     "datum": "2026-12-10",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #12: Ab Oktober brauchst du Winterreifen. Mythos oder Fakt?",
+     "tiktok": {
+      "id": "7717713721027480871",
+      "aufrufe": 165,
+      "likes": 3,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dgxlojyhhnl",
+      "aufrufe": 145,
+      "likes": 2,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "rEHnTtH5TYE",
+      "aufrufe": 128,
+      "likes": 2,
+      "kommentare": 0
+     }
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "test",
+     "folge": 11,
+     "saeule": "B",
+     "hook_formel": "wette",
+     "laenge": 36.2,
+     "format": "standard",
+     "datum": "2026-12-10",
+     "slot": "20:00",
+     "thema": "Mach den Test #11: Wetten, dein Auge löscht diesen Stern in 5 Sekunden?",
+     "tiktok": {
+      "id": "7717753196462066977",
+      "aufrufe": 71,
+      "likes": 1,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dgx2xrLtYY7",
+      "aufrufe": 121,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "HnaDO4FqNKM",
+      "aufrufe": 6,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "hinweis": "bei Messung nur ca. 1 h alt, nicht gewertet"
+    }
+   ]
+  }
+ ]
+}
