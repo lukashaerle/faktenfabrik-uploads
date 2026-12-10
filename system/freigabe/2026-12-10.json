@@ -39,6 +39,46 @@
     "laenge": 37.0
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "17:30",
+   "serie": "mythos",
+   "folge": 12,
+   "thema": "Mythos oder Fakt? #12: Winterreifen ab Oktober Pflicht? – MYTHOS. Keine Kalender-, sondern situative Pflicht (§ 2 Abs. 3a StVO: Glatteis, Schneeglätte, Schneematsch, Eis-/Reifglätte), „O bis O“ nur Faustregel; seit 1.10.2024 nur Reifen mit Alpine-Symbol (M+S allein reicht nicht); Verstoß mind. 60 € + 1 Punkt (ADAC)",
+   "urteil": "MYTHOS",
+   "titel": "Mythos oder Fakt? #12: Ab Oktober brauchst du Winterreifen. Mythos oder Fakt?",
+   "caption": "Mythos oder Fakt? #12: Ab Oktober brauchst du Winterreifen. Mythos oder Fakt?\nGilt die Winterreifenpflicht wirklich ab Oktober?\nDie Auflösung: In der StVO (§ 2 Abs. 3a) steht kein Datum. Winterreifen sind Pflicht bei Glatteis, Schneeglätte, Schneematsch, Eis- oder Reifglätte – egal ob im Oktober oder im April. „Von O bis O“ ist nur eine Faustregel. Seit 1.10.2024 zählen nur Reifen mit Alpine-Symbol (Berg mit Schneeflocke), M+S allein reicht nicht. Verstoß: mindestens 60 € und 1 Punkt (ADAC).\nQuellen: ADAC\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n🏭 Fabrik-Crew: Welchen Fakt sollen wir als Nächstes prüfen?\n#faktenfabrik #mythosoderfakt #winterreifen #autofahren",
+   "quellen_antwort": "Quelle: ADAC – keine feste Winterreifen-Frist, Pflicht nur bei winterlichen Straßenverhältnissen (§ 2 Abs. 3a StVO); seit 1.10.2024 nur mit Alpine-Symbol – https://www.adac.de/der-adac/regionalclubs/suedbayern/news/umstieg-winterreifen/",
+   "laenge": 37.2,
+   "hook": "Ab Oktober brauchst du Winterreifen. Mythos oder Fakt?",
+   "hook_punkte": 100,
+   "originalitaet": "geprüft: kein Winterreifen-Thema in themen_log; O-bis-O-Irrtum in vielen Ratgeber-Artikeln, kein bestimmtes Creator-Video übernommen – eigener Hook (Mythos-Formel), eigener Aufbau (Kalender O bis O, Rutsch-Auto, Bergsymbol-Makro, Auflösung erst am Ende)",
+   "draft_id": "fab5c912-42eb-468f-b608-2b6e9f54722c",
+   "draft_revision": "719b3ee5-e6dad9f4",
+   "ig_upload_id": "2194e458-182e-4583-a89e-c74548c04559",
+   "tiktok_youtube_upload_id": "90e80cbe-4e98-4e84-94c2-5bd2e423fbad",
+   "youtube_thumbnail_image_id": "bff0f8f3-f874-4678-93fb-5cc7178d0a25",
+   "video": "2026-12-10/1730_IG.mp4",
+   "vorschau": "2026-12-10/1730_vorschau.png",
+   "look": "flach",
+   "hinweis": "Bild im STIL FLACH gebaut (WORKFLOW.md: STIL FLACH geht seit 08.12. allen Bild-Regeln vor, auch STIL 3D), KI-Zeile daher 'Grafik per Code'. Urteil bei ca. 69 % der Länge (Aufnahme-bedingt). Länge 37,2 s (eine Aufnahme, Tempo 2,3 W/s) – etwas über dem Ziel 28–36 s, unter der Grenze 42 s. Kernfakt gegen ADAC gelesen; Halter-/Gefährdungs-Bußgelder aus themen.json nicht verwendet (in den ADAC-Quellen nicht bestätigt).",
+   "themen_log": {
+    "datum": "2026-12-10",
+    "slot": "17:30",
+    "thema": "Mythos oder Fakt? #12: Winterreifen ab Oktober Pflicht? – MYTHOS. Keine Kalender-, sondern situative Pflicht (§ 2 Abs. 3a StVO: Glatteis, Schneeglätte, Schneematsch, Eis-/Reifglätte), „O bis O“ nur Faustregel; seit 1.10.2024 nur Reifen mit Alpine-Symbol (M+S allein reicht nicht); Verstoß mind. 60 € + 1 Punkt (ADAC)",
+    "titel": "Mythos oder Fakt? #12: Ab Oktober brauchst du Winterreifen. Mythos oder Fakt?",
+    "format": "standard",
+    "look": "flach",
+    "stil": "v3",
+    "saeule": "B",
+    "serie": "mythos",
+    "folge": 12,
+    "vorspann": false,
+    "hook_formel": "mythos",
+    "laenge": 37.2
+   },
+   "status": "bereit"
   }
  ]
 }
