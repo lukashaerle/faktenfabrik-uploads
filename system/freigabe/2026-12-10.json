@@ -113,7 +113,7 @@
     "laenge": 36.2
    },
    "hinweis": "Bild im STIL FLACH gebaut (WORKFLOW: STIL FLACH geht seit 08.12. allen Bild-Regeln vor, auch STIL 3D; KI-Zeile daher „Grafik per Code“, look „flach“). Kernfakt aus themen.json korrigiert: dort stand „rechtes Auge zu, linkes auf den Baum“ – damit verschwindet ein rechts stehender Stern nicht (blinder Fleck liegt schläfenseitig, Britannica). Im Video richtig: linkes Auge zu, rechtes Auge auf den Baum links. Testpause 3,5 s, Testkarte bleibt insgesamt ca. 10 s stehen (Kamera still). Länge 36,2 s.",
-   "status": "bereit"
+   "status": "online"
   }
  ]
 }

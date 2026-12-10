@@ -933,5 +933,23 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7717713721027480871",
   "youtube_url": "https://youtube.com/shorts/rEHnTtH5TYE",
   "instagram_url": "https://www.instagram.com/reel/Dgxlojyhhnl/"
+ },
+ {
+  "datum": "2026-12-10",
+  "slot": "20:00",
+  "thema": "Mach den Test #11: Blinder-Fleck-Test – linkes Auge zu, rechtes Auge fixiert den Baum links, Handy näher: der Stern rechts fällt auf den blinden Fleck (Sehnervpapille ohne Lichtsinneszellen) und verschwindet; das Gehirn füllt die Lücke mit dem Hintergrund (Britannica); entdeckt von Edme Mariotte 1668 (Museo Galileo)",
+  "titel": "Mach den Test #11: Wetten, dein Auge löscht diesen Stern in 5 Sekunden?",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "B",
+  "serie": "test",
+  "folge": 11,
+  "vorspann": false,
+  "hook_formel": "wette",
+  "laenge": 36.2,
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7717753196462066977",
+  "youtube_url": "https://youtube.com/shorts/HnaDO4FqNKM",
+  "instagram_url": "https://www.instagram.com/reel/Dgx2xrLtYY7/"
  }
 ]
