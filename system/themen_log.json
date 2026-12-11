@@ -969,5 +969,23 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7717991811335097639",
   "youtube_url": "https://youtube.com/shorts/erx1zW7hQOA",
   "instagram_url": "https://www.instagram.com/reel/DgzhVEwB9Em/"
+ },
+ {
+  "datum": "2026-12-11",
+  "slot": "17:30",
+  "thema": "Mythos oder Fakt? #16: Handy über Nacht laden killt den Akku – HALB WAHR. Die Ladung stoppt bei 100 %, Laden über Nacht gilt als sicher; den Akku stresst lange voll geladen + Wärme, über 35 °C kann die Kapazität dauerhaft leiden (Apple, Battery University BU-808)",
+  "titel": "Mythos oder Fakt? #16: Über Nacht laden killt deinen Akku. Mythos oder Fakt?",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "C",
+  "serie": "mythos",
+  "folge": 16,
+  "vorspann": false,
+  "hook_formel": "mythos",
+  "laenge": 36.62,
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7718084831766220071",
+  "youtube_url": "https://youtube.com/shorts/mpL58ZW4zKk",
+  "instagram_url": "https://www.instagram.com/reel/Dg0KZtZv1ai/"
  }
 ]
