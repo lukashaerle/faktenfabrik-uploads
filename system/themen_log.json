@@ -987,5 +987,24 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7718084831766220071",
   "youtube_url": "https://youtube.com/shorts/mpL58ZW4zKk",
   "instagram_url": "https://www.instagram.com/reel/Dg0KZtZv1ai/"
+ },
+ {
+  "datum": "2026-12-11",
+  "slot": "20:00",
+  "thema": "Plätzchen-Glas-Test: Wie viele Plätzchen sind im Glas? (Weisheit der Vielen, Galton 1907)",
+  "titel": "Mach den Test #15: Wetten, du verschätzt dich bei diesem Glas in 5 Sekunden?",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "B",
+  "serie": "test",
+  "folge": 15,
+  "vorspann": false,
+  "hook_formel": "wette",
+  "laenge": 42.1,
+  "quellen_antwort": "Quelle: F. Galton, „Vox Populi“, Nature 1907 – https://doi.org/10.1038/075450a0 (Mittelwert 1.197 Pfund im Folgebrief „The Ballot-Box“, Nature 1907). Im Glas sind genau 63 Plätzchen gezeichnet.",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7718124225831210279",
+  "youtube_url": "https://youtube.com/shorts/2lrX_rF90aM",
+  "instagram_url": "https://www.instagram.com/reel/Dg0blasMQgy/"
  }
 ]
