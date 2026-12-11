@@ -2760,6 +2760,236 @@
      "hinweis": "bei Messung nur ca. 1 h alt, nicht gewertet"
     }
    ]
+  },
+  {
+   "datum": "2026-12-11",
+   "stand": "21:10 Berlin (Tagesreview Freitag; Apify TikTok 15 Videos, Instagram 15 Reels, YouTube 10 Shorts + vidIQ user_channels; Gratisguthaben). Instagram-Follower nicht abrufbar. 20:00-Video bei Messung erst ca. 1 h alt. Videos vom 10.12. als Nachmessung.",
+   "kanaele": {
+    "tiktok": {
+     "follower": 33,
+     "herzen_gesamt": 818,
+     "videos": 72,
+     "aufrufe_letzte15": 15127,
+     "likes_letzte15": 202,
+     "kommentare_letzte15": 13,
+     "shares_letzte15": 33,
+     "quelle": "Apify clockworks/tiktok-profile-scraper",
+     "hinweis": "inkl. Huss-Video vom 20.11. mit 12.700 Aufrufen"
+    },
+    "youtube": {
+     "abonnenten": 87,
+     "aufrufe_gesamt": 69894,
+     "videos": 69,
+     "aufrufe_letzte10_shorts": 11618,
+     "likes_letzte10_shorts": 181,
+     "kommentare_letzte10_shorts": 25,
+     "quelle": "vidIQ user_channels + Apify grow_media"
+    },
+    "instagram": {
+     "aufrufe_letzte15": 7006,
+     "likes_letzte15": 95,
+     "kommentare_letzte15": 9,
+     "hinweis": "Follower nicht abrufbar",
+     "quelle": "Apify apify/instagram-reel-scraper"
+    }
+   },
+   "videos": [
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "kleingedruckt",
+     "folge": 13,
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "laenge": 37.0,
+     "format": "standard",
+     "datum": "2026-12-10",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #13: Dein Gehweg nicht geräumt? Kann dich 50.000 Euro kosten.",
+     "tiktok": {
+      "id": "7717620636922760481",
+      "aufrufe": 159,
+      "likes": 8,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dgw8dUCJl9F",
+      "aufrufe": 133,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "c1cJgHFw5Pc",
+      "aufrufe": 945,
+      "likes": 16,
+      "kommentare": 2
+     },
+     "nachmessung": true
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "mythos",
+     "folge": 12,
+     "saeule": "B",
+     "hook_formel": "mythos",
+     "laenge": 37.2,
+     "format": "standard",
+     "datum": "2026-12-10",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #12: Ab Oktober brauchst du Winterreifen. Mythos oder Fakt?",
+     "tiktok": {
+      "id": "7717713721027480871",
+      "aufrufe": 171,
+      "likes": 3,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dgxlojyhhnl",
+      "aufrufe": 325,
+      "likes": 7,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "rEHnTtH5TYE",
+      "aufrufe": 971,
+      "likes": 14,
+      "kommentare": 2
+     },
+     "nachmessung": true
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "test",
+     "folge": 11,
+     "saeule": "B",
+     "hook_formel": "wette",
+     "laenge": 36.2,
+     "format": "standard",
+     "datum": "2026-12-10",
+     "slot": "20:00",
+     "thema": "Mach den Test #11: Wetten, dein Auge löscht diesen Stern in 5 Sekunden?",
+     "tiktok": {
+      "id": "7717753196462066977",
+      "aufrufe": 219,
+      "likes": 5,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dgx2xrLtYY7",
+      "aufrufe": 159,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "HnaDO4FqNKM",
+      "aufrufe": 958,
+      "likes": 11,
+      "kommentare": 0
+     },
+     "nachmessung": true
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "kleingedruckt",
+     "folge": 14,
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "laenge": 37.68,
+     "format": "standard",
+     "datum": "2026-12-11",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #14: Zwei Urteile: Deine Lichterkette kostet dich nicht die Wohnung.",
+     "tiktok": {
+      "id": "7717991811335097639",
+      "aufrufe": 179,
+      "likes": 10,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgzhVEwB9Em",
+      "aufrufe": 217,
+      "likes": 4,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "erx1zW7hQOA",
+      "aufrufe": 680,
+      "likes": 6,
+      "kommentare": 0
+     }
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "mythos",
+     "folge": 16,
+     "saeule": "C",
+     "hook_formel": "mythos",
+     "laenge": 36.62,
+     "format": "standard",
+     "datum": "2026-12-11",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #16: Über Nacht laden killt deinen Akku. Mythos oder Fakt?",
+     "tiktok": {
+      "id": "7718084831766220071",
+      "aufrufe": 187,
+      "likes": 18,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dg0KZtZv1ai",
+      "aufrufe": 121,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "mpL58ZW4zKk",
+      "aufrufe": 276,
+      "likes": 7,
+      "kommentare": 0
+     }
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "test",
+     "folge": 15,
+     "saeule": "B",
+     "hook_formel": "wette",
+     "laenge": 42.1,
+     "format": "standard",
+     "datum": "2026-12-11",
+     "slot": "20:00",
+     "thema": "Mach den Test #15: Wetten, du verschätzt dich bei diesem Glas in 5 Sekunden?",
+     "tiktok": {
+      "id": "7718124225831210279",
+      "aufrufe": 63,
+      "likes": 2,
+      "kommentare": 1,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dg0blasMQgy",
+      "aufrufe": 141,
+      "likes": 0,
+      "kommentare": 1
+     },
+     "youtube": {
+      "id": "2lrX_rF90aM",
+      "aufrufe": 1,
+      "likes": 0,
+      "kommentare": 0
+     }
+    }
+   ]
   }
  ]
 }
