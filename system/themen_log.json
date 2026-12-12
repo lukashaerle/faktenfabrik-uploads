@@ -1044,5 +1044,24 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7718455764381207847",
   "youtube_url": "https://youtube.com/shorts/HMr0Ca4xAjU",
   "instagram_url": "https://www.instagram.com/reel/Dg2vMy0Bwo3/"
+ },
+ {
+  "datum": "2026-12-12",
+  "slot": "20:00",
+  "thema": "Mach den Test #16: Merk-Test – 9 Ziffern 3 Sekunden merken; Kurzzeitgedächtnis fasst ca. 7 ± 2 Einheiten (Miller, Psychological Review 1956), neuere Forschung eher ca. 4 Chunks (Cowan 2001); Trick: in Dreierblöcke gruppieren (Chunking) wie eine Telefonnummer",
+  "titel": "Mach den Test #16: Wetten, du merkst dir nur sieben Zahlen?",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "B",
+  "serie": "test",
+  "folge": 16,
+  "vorspann": false,
+  "hook_formel": "wette",
+  "laenge": 36.31,
+  "quellen_antwort": "Quelle: G. A. Miller, Psychological Review 1956 (7 ± 2) – https://doi.org/10.1037/h0043158 · N. Cowan, Behavioral and Brain Sciences 2001 (eher ca. 4 Chunks) – https://pubmed.ncbi.nlm.nih.gov/11515286/",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7718495337903623463",
+  "youtube_url": "https://youtube.com/shorts/QtHNjbjnJB0",
+  "instagram_url": "https://www.instagram.com/reel/Dg3AWomzA2y/"
  }
 ]
