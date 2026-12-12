@@ -2990,6 +2990,236 @@
      }
     }
    ]
+  },
+  {
+   "datum": "2026-12-12",
+   "stand": "21:05 Berlin (Tagesreview Samstag; Apify TikTok 15 Videos, Instagram 15 Reels, YouTube 10 Shorts + vidIQ user_channels; Gratisguthaben). Instagram-Follower nicht abrufbar. 20:00-Video bei Messung erst ca. 1 h alt. Videos vom 11.12. als Nachmessung.",
+   "kanaele": {
+    "tiktok": {
+     "follower": 35,
+     "herzen_gesamt": 842,
+     "videos": 75,
+     "aufrufe_letzte15": 15331,
+     "likes_letzte15": 195,
+     "kommentare_letzte15": 15,
+     "shares_letzte15": 33,
+     "quelle": "Apify clockworks/tiktok-profile-scraper",
+     "hinweis": "inkl. Huss-Video vom 20.11. mit 12.700 Aufrufen"
+    },
+    "youtube": {
+     "abonnenten": 91,
+     "aufrufe_gesamt": 74534,
+     "videos": 72,
+     "aufrufe_letzte10_shorts": 8453,
+     "likes_letzte10_shorts": 97,
+     "kommentare_letzte10_shorts": 15,
+     "quelle": "vidIQ user_channels + Apify grow_media"
+    },
+    "instagram": {
+     "aufrufe_letzte15": 8265,
+     "likes_letzte15": 109,
+     "kommentare_letzte15": 15,
+     "hinweis": "Follower nicht abrufbar",
+     "quelle": "Apify apify/instagram-reel-scraper"
+    }
+   },
+   "videos": [
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "kleingedruckt",
+     "folge": 17,
+     "saeule": "A",
+     "hook_formel": "falsch",
+     "laenge": 33.3,
+     "format": "standard",
+     "datum": "2026-12-12",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #17: Nur zurücksenden reicht nicht – dein Widerruf hat 14 Tage.",
+     "tiktok": {
+      "id": "7718362887500156193",
+      "aufrufe": 153,
+      "likes": 1,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dg2GF8JtcoK",
+      "aufrufe": 182,
+      "likes": 4,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "L76F9mbNiAM",
+      "aufrufe": 291,
+      "likes": 1,
+      "kommentare": 0
+     }
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "mythos",
+     "folge": 17,
+     "saeule": "C",
+     "hook_formel": "mythos",
+     "laenge": 37.05,
+     "format": "standard",
+     "datum": "2026-12-12",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #17: Nach drei Sekunden vergisst dein Goldfisch alles. Mythos oder Fakt?",
+     "tiktok": {
+      "id": "7718455764381207847",
+      "aufrufe": 165,
+      "likes": 3,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dg2vMy0Bwo3",
+      "aufrufe": 133,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "HMr0Ca4xAjU",
+      "aufrufe": 525,
+      "likes": 10,
+      "kommentare": 1
+     }
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "test",
+     "folge": 16,
+     "saeule": "B",
+     "hook_formel": "wette",
+     "laenge": 36.31,
+     "format": "standard",
+     "datum": "2026-12-12",
+     "slot": "20:00",
+     "thema": "Mach den Test #16: Wetten, du merkst dir nur sieben Zahlen?",
+     "tiktok": {
+      "id": "7718495337903623463",
+      "aufrufe": 72,
+      "likes": 1,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dg3AWomzA2y",
+      "aufrufe": 142,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "QtHNjbjnJB0",
+      "aufrufe": 4,
+      "likes": 0,
+      "kommentare": 0
+     }
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "kleingedruckt",
+     "folge": 14,
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "laenge": 37.68,
+     "format": "standard",
+     "datum": "2026-12-11",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #14: Zwei Urteile: Deine Lichterkette kostet dich nicht die Wohnung.",
+     "tiktok": {
+      "id": "7717991811335097639",
+      "aufrufe": 270,
+      "likes": 14,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DgzhVEwB9Em",
+      "aufrufe": 414,
+      "likes": 5,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "erx1zW7hQOA",
+      "aufrufe": 974,
+      "likes": 5,
+      "kommentare": 0
+     },
+     "nachmessung": true
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "mythos",
+     "folge": 16,
+     "saeule": "C",
+     "hook_formel": "mythos",
+     "laenge": 36.62,
+     "format": "standard",
+     "datum": "2026-12-11",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #16: Über Nacht laden killt deinen Akku. Mythos oder Fakt?",
+     "tiktok": {
+      "id": "7718084831766220071",
+      "aufrufe": 228,
+      "likes": 22,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dg0KZtZv1ai",
+      "aufrufe": 171,
+      "likes": 2,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "mpL58ZW4zKk",
+      "aufrufe": 1219,
+      "likes": 19,
+      "kommentare": 0
+     },
+     "nachmessung": true
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "test",
+     "folge": 15,
+     "saeule": "B",
+     "hook_formel": "wette",
+     "laenge": 42.1,
+     "format": "standard",
+     "datum": "2026-12-11",
+     "slot": "20:00",
+     "thema": "Mach den Test #15: Wetten, du verschätzt dich bei diesem Glas in 5 Sekunden?",
+     "tiktok": {
+      "id": "7718124225831210279",
+      "aufrufe": 201,
+      "likes": 13,
+      "kommentare": 3,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dg0blasMQgy",
+      "aufrufe": 1313,
+      "likes": 9,
+      "kommentare": 7
+     },
+     "youtube": {
+      "id": "2lrX_rF90aM",
+      "aufrufe": 1100,
+      "likes": 9,
+      "kommentare": 10
+     },
+     "nachmessung": true
+    }
+   ]
   }
  ]
 }
