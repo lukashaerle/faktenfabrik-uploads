@@ -1099,5 +1099,24 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7718826974264692001",
   "youtube_url": "https://youtube.com/shorts/5IZowdbNhMU",
   "instagram_url": "https://www.instagram.com/reel/Dg5UAkds9Wg/"
+ },
+ {
+  "datum": "2026-12-13",
+  "slot": "20:00",
+  "thema": "Zuckerstangen-Test: Sind diese 4 Zuckerstangen parallel? (Zöllner-Täuschung, Zöllner 1860)",
+  "titel": "Mach den Test #17: Wetten, diese 4 Zuckerstangen sind für dich schief?",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "B",
+  "serie": "test",
+  "folge": 17,
+  "vorspann": false,
+  "hook_formel": "wette",
+  "laenge": 37.54,
+  "quellen_antwort": "Quelle: J. K. F. Zöllner, Annalen der Physik und Chemie 1860 (Zöllner-Täuschung) – Überblick: https://www.britannica.com/topic/Zollner-illusion . Die vier Stangen im Video sind exakt parallel gezeichnet.",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7718866352718581031",
+  "youtube_url": "https://youtube.com/shorts/BtynQ7-OPH0",
+  "instagram_url": "https://www.instagram.com/reel/Dg5lJTNzu9F/"
  }
 ]
