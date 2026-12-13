@@ -1081,5 +1081,23 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7718733967716928807",
   "youtube_url": "https://youtube.com/shorts/h-h3pPWDzeU",
   "instagram_url": "https://www.instagram.com/reel/Dg4qy8-JRxZ/"
+ },
+ {
+  "datum": "2026-12-13",
+  "slot": "17:30",
+  "thema": "Mythos oder Fakt? #18: Der kürzeste Tag (21.12.) hat den frühesten Sonnenuntergang – MYTHOS. Frühester Sonnenuntergang schon um den 12.12., spätester Sonnenaufgang erst am 31.12.; Grund: Achsneigung + elliptische Bahn (Zeitgleichung) (TU Wien)",
+  "titel": "Mythos oder Fakt? #18: Der 21. Dezember hat deinen frühesten Abend. Mythos oder Fakt?",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "C",
+  "serie": "mythos",
+  "folge": 18,
+  "vorspann": false,
+  "hook_formel": "mythos",
+  "laenge": 39.82,
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7718826974264692001",
+  "youtube_url": "https://youtube.com/shorts/5IZowdbNhMU",
+  "instagram_url": "https://www.instagram.com/reel/Dg5UAkds9Wg/"
  }
 ]
