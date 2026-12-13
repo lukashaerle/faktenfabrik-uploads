@@ -1,0 +1,40 @@
+{
+ "datum": "2026-12-14",
+ "videos": [
+  {
+   "kanal": "faktenfabrik",
+   "slot": "11:30",
+   "serie": "kleingedruckt",
+   "folge": 19,
+   "thema": "Kleingedruckt #19: Weihnachtspaket – DHL-Pakete nur bis 500 € abgesichert (Päckchen gar nicht, darüber kann die Haftung entfallen); Abgabe bis 21.12. (DHL/DPD/GLS), Hermes-Paketshop bis 19.12. 12 Uhr; Trick: Transportversicherung bis 2.500 € für +6,99 € (DHL, dhz 26.11.2026)",
+   "titel": "Kleingedruckt #19: Dein Paket ist nur bis 500 Euro abgesichert.",
+   "caption": "Kleingedruckt #19: Dein Paket ist nur bis 500 Euro abgesichert.\nWeihnachtspaket 2026: DHL haftet bei Paketen bis 500 €, Päckchen sind nicht versichert. Abgabe bis 21.12. (DHL, DPD, GLS), Hermes-Paketshop bis 19.12., 12 Uhr. Transportversicherung bis 2.500 €: +6,99 €.\nQuellen: DHL (Transportversicherung); Deutsche Handwerks Zeitung (Fristen Weihnachten 2026)\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n🏭 Fabrik-Crew: Welchen Fakt sollen wir als Nächstes prüfen?\n#faktenfabrik #kleingedruckt #weihnachten #paket",
+   "quellen_antwort": "Quelle: DHL – Haftung bei Paketen national bis 500 €, Transportversicherung bis 2.500 € für 6,99 € / bis 25.000 € für 19,99 € pro Paket: https://www.dhl.de/de/privatkunden/information/service-transportversicherung.html · Fristen Weihnachten 2026 (DHL/DPD/GLS 21.12., Hermes-Paketshop 19.12. 12 Uhr; Päckchen nicht versichert): Deutsche Handwerks Zeitung 26.11.2026 – https://www.deutsche-handwerks-zeitung.de/fristen-weihnachten-2026-post-147044/",
+   "laenge": 34.59,
+   "hook": "Dein Paket ist nur bis 500 Euro abgesichert.",
+   "hook_punkte": 100,
+   "originalitaet": "Geprüft: kein Versand-/Paket-Thema in themen_log (nur Briefporto 2027 und Widerruf); Fristen/500-€-Haftung stehen in vielen Ratgeberartikeln, kein bestimmtes Video gefunden oder übernommen – eigener Hook (Zahl), eigene Wert-Säulen-/Förderband-Grafik, eigener Trick.",
+   "draft_id": "28213bec-e01d-4eb7-bb1f-114673dc26c0",
+   "ig_upload_id": "dbe254db-87bc-4c99-9c40-d0a8ba680b8f",
+   "video": "2026-12-14/1130_IG.mp4",
+   "vorschau": "2026-12-14/1130_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-14",
+    "slot": "11:30",
+    "thema": "Kleingedruckt #19: Weihnachtspaket – DHL-Pakete nur bis 500 € abgesichert (Päckchen gar nicht, darüber kann die Haftung entfallen); Abgabe bis 21.12. (DHL/DPD/GLS), Hermes-Paketshop bis 19.12. 12 Uhr; Trick: Transportversicherung bis 2.500 € für +6,99 € (DHL, dhz 26.11.2026)",
+    "titel": "Kleingedruckt #19: Dein Paket ist nur bis 500 Euro abgesichert.",
+    "format": "standard",
+    "look": "flach",
+    "stil": "v3",
+    "saeule": "A",
+    "serie": "kleingedruckt",
+    "folge": 19,
+    "vorspann": false,
+    "hook_formel": "zahl",
+    "laenge": 34.59,
+    "quellen_antwort": "Quelle: DHL – Haftung bei Paketen national bis 500 €, Transportversicherung bis 2.500 € für 6,99 € / bis 25.000 € für 19,99 € pro Paket: https://www.dhl.de/de/privatkunden/information/service-transportversicherung.html · Fristen Weihnachten 2026 (DHL/DPD/GLS 21.12., Hermes-Paketshop 19.12. 12 Uhr; Päckchen nicht versichert): Deutsche Handwerks Zeitung 26.11.2026 – https://www.deutsche-handwerks-zeitung.de/fristen-weihnachten-2026-post-147044/"
+   },
+   "status": "bereit"
+  }
+ ]
+}
