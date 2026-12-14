@@ -1137,5 +1137,24 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7719105015008267553",
   "youtube_url": "https://youtube.com/shorts/DQI5G1YNQ60",
   "instagram_url": "https://www.instagram.com/reel/Dg7Ppq3x4vh/"
+ },
+ {
+  "datum": "2026-12-14",
+  "slot": "17:30",
+  "thema": "Mythos oder Fakt? #19: Sternschnuppen sind fallende Sterne – MYTHOS. Sternschnuppen sind winzige Körnchen aus Gestein und Metall, die mit ca. 35 km/s eintreten (NASA) und in 110 bis 60 km Höhe verglühen (DLR); Geminiden vom Asteroiden 3200 Phaethon, Maximum 14.12.2026, realistisch 60–100 pro Stunde unter dunklem Landhimmel (Sonntagsblatt/Sterngucker)",
+  "titel": "Mythos oder Fakt? #19: Heute Nacht siehst du Sterne fallen. Mythos oder Fakt?",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "C",
+  "serie": "mythos",
+  "folge": 19,
+  "vorspann": false,
+  "hook_formel": "mythos",
+  "laenge": 39.4,
+  "quellen_antwort": "Quelle: DLR – Meteoroide verglühen in 110 bis 60 km Höhe (https://www.dlr.de/de/aktuelles/nachrichten/2026/meteor-meteorit-meteorid-leuchtphaenomen-am-abendhimmel) · NASA – Geminiden vom Asteroiden 3200 Phaethon, ca. 35 km/s (https://science.nasa.gov/solar-system/meteors-meteorites/geminids)",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7719198052153691431",
+  "youtube_url": "https://youtube.com/shorts/LN6QaV7Ms4Y",
+  "instagram_url": "https://www.instagram.com/reel/Dg74y4RyVAX/"
  }
 ]
