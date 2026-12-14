@@ -3450,6 +3450,237 @@
      "nachmessung": true
     }
    ]
+  },
+  {
+   "datum": "2026-12-14",
+   "stand": "21:05 Berlin (Tagesreview Montag; Apify TikTok 15 Videos, Instagram 15 Reels, YouTube 10 Shorts + vidIQ user_channels; Gratisguthaben, Apify-Monatsguthaben zu ca. 80 % verbraucht). Instagram-Follower nicht abrufbar. 20:00-Video bei Messung erst ca. 1 h alt. Videos vom 13.12. als Nachmessung.",
+   "kanaele": {
+    "tiktok": {
+     "follower": 37,
+     "herzen_gesamt": 881,
+     "videos": 81,
+     "aufrufe_letzte15": 15768,
+     "likes_letzte15": 171,
+     "kommentare_letzte15": 11,
+     "shares_letzte15": 34,
+     "quelle": "Apify clockworks/tiktok-profile-scraper",
+     "hinweis": "inkl. Huss-Video vom 20.11. mit 12.800 Aufrufen"
+    },
+    "youtube": {
+     "abonnenten": 98,
+     "aufrufe_gesamt": 81784,
+     "videos": 78,
+     "aufrufe_letzte10_shorts": 8678,
+     "likes_letzte10_shorts": 92,
+     "kommentare_letzte10_shorts": 19,
+     "quelle": "vidIQ user_channels + Apify grow_media"
+    },
+    "instagram": {
+     "aufrufe_letzte15": 8549,
+     "likes_letzte15": 69,
+     "kommentare_letzte15": 13,
+     "hinweis": "Follower nicht abrufbar",
+     "quelle": "Apify apify/instagram-reel-scraper"
+    }
+   },
+   "videos": [
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "kleingedruckt",
+     "folge": 19,
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "laenge": 34.59,
+     "format": "standard",
+     "datum": "2026-12-14",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #19: Dein Paket ist nur bis 500 Euro abgesichert.",
+     "tiktok": {
+      "id": "7719105015008267553",
+      "aufrufe": 246,
+      "likes": 8,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dg7Ppq3x4vh",
+      "aufrufe": 172,
+      "likes": 2,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "DQI5G1YNQ60",
+      "aufrufe": 826,
+      "likes": 9,
+      "kommentare": 0
+     }
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "mythos",
+     "folge": 19,
+     "saeule": "C",
+     "hook_formel": "mythos",
+     "laenge": 39.4,
+     "format": "standard",
+     "datum": "2026-12-14",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #19: Heute Nacht siehst du Sterne fallen. Mythos oder Fakt?",
+     "tiktok": {
+      "id": "7719198052153691431",
+      "aufrufe": 219,
+      "likes": 6,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dg74y4RyVAX",
+      "aufrufe": 76,
+      "likes": 2,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "LN6QaV7Ms4Y",
+      "aufrufe": 249,
+      "likes": 5,
+      "kommentare": 0
+     }
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "test",
+     "folge": 18,
+     "saeule": "B",
+     "hook_formel": "wette",
+     "laenge": 40.13,
+     "format": "standard",
+     "datum": "2026-12-14",
+     "slot": "20:00",
+     "thema": "Mach den Test #18: Wetten, diese 2 Lichterketten sind für dich verschieden lang?",
+     "tiktok": {
+      "id": "7719237314618182945",
+      "aufrufe": 106,
+      "likes": 3,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dg8J9Z7ACY1",
+      "aufrufe": 125,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "C-Kh9QSJuGo",
+      "aufrufe": 4,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "hinweis": "bei Messung erst ca. 1 h alt"
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "kleingedruckt",
+     "folge": 18,
+     "saeule": "A",
+     "hook_formel": "frist",
+     "laenge": 39.85,
+     "format": "standard",
+     "datum": "2026-12-13",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #18: Ab Januar zahlst du auf mehr Gehalt Beiträge.",
+     "tiktok": {
+      "id": "7718733967716928807",
+      "aufrufe": 223,
+      "likes": 4,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dg4qy8-JRxZ",
+      "aufrufe": 1280,
+      "likes": 6,
+      "kommentare": 2
+     },
+     "youtube": {
+      "id": "h-h3pPWDzeU",
+      "aufrufe": 1463,
+      "likes": 13,
+      "kommentare": 3
+     },
+     "nachmessung": true
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "mythos",
+     "folge": 18,
+     "saeule": "C",
+     "hook_formel": "mythos",
+     "laenge": 39.82,
+     "format": "standard",
+     "datum": "2026-12-13",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #18: Der 21. Dezember hat deinen frühesten Abend. Mythos oder Fakt?",
+     "tiktok": {
+      "id": "7718826974264692001",
+      "aufrufe": 260,
+      "likes": 7,
+      "kommentare": 0,
+      "shares": 1
+     },
+     "instagram": {
+      "shortcode": "Dg5UAkds9Wg",
+      "aufrufe": 1214,
+      "likes": 19,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "5IZowdbNhMU",
+      "aufrufe": 905,
+      "likes": 18,
+      "kommentare": 0
+     },
+     "nachmessung": true
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "test",
+     "folge": 17,
+     "saeule": "B",
+     "hook_formel": "wette",
+     "laenge": 37.54,
+     "format": "standard",
+     "datum": "2026-12-13",
+     "slot": "20:00",
+     "thema": "Mach den Test #17: Wetten, diese 4 Zuckerstangen sind für dich schief?",
+     "tiktok": {
+      "id": "7718866352718581031",
+      "aufrufe": 260,
+      "likes": 5,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "Dg5lJTNzu9F",
+      "aufrufe": 1362,
+      "likes": 7,
+      "kommentare": 3
+     },
+     "youtube": {
+      "id": "BtynQ7-OPH0",
+      "aufrufe": 969,
+      "likes": 10,
+      "kommentare": 0
+     },
+     "nachmessung": true
+    }
+   ]
   }
  ]
 }
