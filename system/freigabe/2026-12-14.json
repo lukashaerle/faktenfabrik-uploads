@@ -71,6 +71,42 @@
     "quellen_antwort": "Quelle: DLR – Meteoroide verglühen in 110 bis 60 km Höhe (https://www.dlr.de/de/aktuelles/nachrichten/2026/meteor-meteorit-meteorid-leuchtphaenomen-am-abendhimmel) · NASA – Geminiden vom Asteroiden 3200 Phaethon, ca. 35 km/s (https://science.nasa.gov/solar-system/meteors-meteorites/geminids)"
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "20:00",
+   "serie": "test",
+   "folge": 18,
+   "thema": "Mach den Test #18: Lichterketten-Test – zwei gleich lange Lichterketten, oben mit gespreizten Zacken (>—<), unten mit Pfeilspitzen (<—>); die obere wirkt länger, beide sind exakt gleich lang (Müller-Lyer-Täuschung, F. C. Müller-Lyer 1889; stumpfe Winkel wirken wie eine entfernte Raumecke – Spektrum Lexikon der Neurowissenschaft)",
+   "titel": "Mach den Test #18: Wetten, diese 2 Lichterketten sind für dich verschieden lang?",
+   "caption": "Mach den Test #18: Wetten, diese 2 Lichterketten sind für dich verschieden lang?\nWelche Lichterkette ist für dich länger – oben oder unten?\nAuflösung: Beide sind exakt gleich lang. Die gespreizten Zacken wirken wie eine ferne Raumecke – darum wirkt die obere Kette länger. Das ist die Müller-Lyer-Täuschung, beschrieben 1889 von Franz Carl Müller-Lyer.\nQuellen: Spektrum Lexikon der Neurowissenschaft „Müller-Lyer-Täuschung“; Michael Bach, Optische Täuschungen „Müller-Lyer Illusion“\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n🏭 Fabrik-Crew: Welchen Fakt sollen wir als Nächstes prüfen?\n#faktenfabrik #machdentest #optischetäuschung #weihnachten",
+   "quellen_antwort": "Quelle: Spektrum Lexikon der Neurowissenschaft – Müller-Lyer-Täuschung: https://www.spektrum.de/lexikon/neurowissenschaft/mueller-lyer-taeuschung/7991 · beschrieben 1889 von F. C. Müller-Lyer (https://michaelbach.de/ot/sze-muelue/). Die Schäfte beider Ketten im Video sind exakt gleich lang gezeichnet.",
+   "laenge": 40.13,
+   "hook": "Wetten, diese zwei Lichterketten sind für dich verschieden lang?",
+   "hook_punkte": 95,
+   "originalitaet": "Geprüft: keine Müller-Lyer-Folge in themen_log (Vortag Zöllner-Täuschung, andere Täuschung); Müller-Lyer ist ein Klassiker, kein bestimmtes Creator-Video übernommen – eigener Hook „Wetten, diese 2 Lichterketten …“, eigener Aufbau (Lichterketten, Funkenregen, Lineal, Zimmerecke, Feder 1889).",
+   "draft_id": "72707c70-fed1-4ef6-b5b3-a2edd8b42760",
+   "ig_upload_id": "f90841ab-6e62-4193-baa7-0f0ad128b895",
+   "video": "2026-12-14/2000_IG.mp4",
+   "vorschau": "2026-12-14/2000_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-14",
+    "slot": "20:00",
+    "thema": "Mach den Test #18: Lichterketten-Test – zwei gleich lange Lichterketten, oben mit gespreizten Zacken (>—<), unten mit Pfeilspitzen (<—>); die obere wirkt länger, beide sind exakt gleich lang (Müller-Lyer-Täuschung, F. C. Müller-Lyer 1889; stumpfe Winkel wirken wie eine entfernte Raumecke – Spektrum Lexikon der Neurowissenschaft)",
+    "titel": "Mach den Test #18: Wetten, diese 2 Lichterketten sind für dich verschieden lang?",
+    "format": "standard",
+    "look": "flach",
+    "stil": "v3",
+    "saeule": "B",
+    "serie": "test",
+    "folge": 18,
+    "vorspann": false,
+    "hook_formel": "wette",
+    "laenge": 40.13,
+    "quellen_antwort": "Quelle: Spektrum Lexikon der Neurowissenschaft – Müller-Lyer-Täuschung: https://www.spektrum.de/lexikon/neurowissenschaft/mueller-lyer-taeuschung/7991 · beschrieben 1889 von F. C. Müller-Lyer (https://michaelbach.de/ot/sze-muelue/). Die Schäfte beider Ketten im Video sind exakt gleich lang gezeichnet."
+   },
+   "status": "bereit",
+   "hinweis": "Gebaut im STIL FLACH (WORKFLOW: gilt seit 08.12. für jede Folge und geht STIL 3D vor), look „flach“ wie die Vortage. YouTube-Titelbild thumb.png gesetzt. Länge 40,1 s (Testpause 3 s)."
   }
  ]
 }
