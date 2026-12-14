@@ -1156,5 +1156,24 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7719198052153691431",
   "youtube_url": "https://youtube.com/shorts/LN6QaV7Ms4Y",
   "instagram_url": "https://www.instagram.com/reel/Dg74y4RyVAX/"
+ },
+ {
+  "datum": "2026-12-14",
+  "slot": "20:00",
+  "thema": "Mach den Test #18: Lichterketten-Test – zwei gleich lange Lichterketten, oben mit gespreizten Zacken (>—<), unten mit Pfeilspitzen (<—>); die obere wirkt länger, beide sind exakt gleich lang (Müller-Lyer-Täuschung, F. C. Müller-Lyer 1889; stumpfe Winkel wirken wie eine entfernte Raumecke – Spektrum Lexikon der Neurowissenschaft)",
+  "titel": "Mach den Test #18: Wetten, diese 2 Lichterketten sind für dich verschieden lang?",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "B",
+  "serie": "test",
+  "folge": 18,
+  "vorspann": false,
+  "hook_formel": "wette",
+  "laenge": 40.13,
+  "quellen_antwort": "Quelle: Spektrum Lexikon der Neurowissenschaft – Müller-Lyer-Täuschung: https://www.spektrum.de/lexikon/neurowissenschaft/mueller-lyer-taeuschung/7991 · beschrieben 1889 von F. C. Müller-Lyer (https://michaelbach.de/ot/sze-muelue/). Die Schäfte beider Ketten im Video sind exakt gleich lang gezeichnet.",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7719237314618182945",
+  "youtube_url": "https://youtube.com/shorts/C-Kh9QSJuGo",
+  "instagram_url": "https://www.instagram.com/reel/Dg8J9Z7ACY1/"
  }
 ]
