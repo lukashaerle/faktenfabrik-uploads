@@ -1175,5 +1175,24 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7719237314618182945",
   "youtube_url": "https://youtube.com/shorts/C-Kh9QSJuGo",
   "instagram_url": "https://www.instagram.com/reel/Dg8J9Z7ACY1/"
+ },
+ {
+  "datum": "2026-12-15",
+  "slot": "11:30",
+  "thema": "Kleingedruckt #20: Paketpreise 2027 – ab 1.1.2027 (geplant, Genehmigung steht aus) kostet das Paket am Schalter 60 ct mehr als online: bis 2 kg online 6,19 €, Filiale 6,79 €; bis 5 kg online 7,69 €, Filiale 8,29 €; Trick: online/per App frankieren, direkt an die Packstation bis 2 kg 5,99 € (DHL-PM 13.11.2026, ÖKO-TEST)",
+  "titel": "Kleingedruckt #20: Ab Januar kostet dein Paket im Laden 60 Cent extra.",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "A",
+  "serie": "kleingedruckt",
+  "folge": 20,
+  "vorspann": false,
+  "hook_formel": "zahl",
+  "laenge": 37.63,
+  "quellen_antwort": "Quelle: DHL Group, Pressemitteilung 13.11.2026 – ab 1.1.2027 geplant (Genehmigung steht noch aus): Paket bis 2 kg online 6,19 €, Filiale 6,79 €, direkt an die Packstation 5,99 €; bis 5 kg online 7,69 €: https://group.dhl.com/de/presse/pressemitteilungen/2026/deutsche-post-ag-passt-paketpreise-fuer-privatkunden-zum-1-januar-2027-moderat-an.html · Filialpreis 5 kg 8,29 €: ÖKO-TEST https://www.oekotest.de/geld-versicherungen/dhl-zieht-die-preise-an-so-teuer-wird-der-paketversand-2027_602283_1.html",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7719476399014169889",
+  "youtube_url": "https://youtube.com/shorts/A0JZwa7bLQA",
+  "instagram_url": "https://www.instagram.com/reel/Dg90fQ_tZmR/"
  }
 ]
