@@ -72,6 +72,50 @@
    "slot": "20:00",
    "verschoben_von": "2026-11-19",
    "grund": "durch GTA-6-Themen ersetzt; GTA-Aufhänger im Hook/Titel weglassen und neu formulieren"
+  },
+  {
+   "serie": "kleingedruckt",
+   "folge": 22,
+   "saeule": "A",
+   "thema": "Das ändert sich 2027: Stromsteuer sinkt auf 0,1 Cent – aber die Umlagen steigen um 23 %",
+   "anlass": "Reihe „Das ändert sich 2027“; Verbraucherzentrale „Neue Gesetze 2027“ (Stand 04.12.2026)",
+   "titelidee": "Kleingedruckt #22: Strom ab Januar – Steuer runter, Umlagen rauf",
+   "kernfakt": "Ab 1.1.2027: Stromsteuer sinkt von 2,05 auf 0,1 ct/kWh (zunächst befristet bis Ende 2027). Entlastung bei 2.000 kWh/Jahr rund 46 €. Gleichzeitig steigen die Stromumlagen um 23 % auf zusammen 4,31 ct/kWh brutto – bei 3.000 kWh/Jahr rund 24 € mehr, sofern der Anbieter es weitergibt. Trick: In Preisbrief/Abrechnung prüfen, ob die Steuersenkung weitergegeben wird (Steuern/Abgaben alt/neu müssen gegenübergestellt sein). Keine Anbieter nennen.",
+   "quellen": "Verbraucherzentrale https://www.verbraucherzentrale.de/node/127791 (Stand 04.12.2026); Deutsche Handwerks Zeitung „Änderungen 2027“ https://www.deutsche-handwerks-zeitung.de/aenderungen-2027-neue-gesetze-und-pflichten-im-ueberblick-386549/",
+   "hooks": [
+    "Ab Januar sparst du rund 46 Euro Stromsteuer.",
+    "Deine Stromumlagen steigen im Januar um 23 Prozent.",
+    "Deine Stromsteuer sinkt im Januar – deine Rechnung vielleicht nicht."
+   ],
+   "hook": "Ab Januar sparst du rund 46 Euro Stromsteuer.",
+   "bitte": "speichern: „Speicher das und check deinen Preisbrief“",
+   "loop": "Also, schau auf deinen Preisbrief und:",
+   "teilmoment": "Jeder hat einen Stromvertrag – Steuer runter, Umlage rauf ist ein Aha",
+   "spannung": "Stromzähler-Makro, Waage Steuer ↓ / Umlage ↑, Brief mit Alt/Neu-Spalte",
+   "hinweis": "Am 15.12.2026 aus dem Plan genommen (Head-of-Content-Plan: Preis-Themen höchstens 2× pro Woche). Für die erste Januarwoche vormerken, vorher Zahlen prüfen.",
+   "visuell": "3D: Stromzähler mit rollenden Ziffern im Makro, Steckdose, Waage mit zwei Schalen (Steuer fällt, Umlage steigt), Cent-Münzen als Partikel. Muster: Gegenstand + konkrete Summe."
+  },
+  {
+   "serie": "kleingedruckt",
+   "folge": 24,
+   "saeule": "A",
+   "thema": "Altersvorsorgedepot: Du zahlst 1.800 € ein – der Staat legt bis zu 540 € drauf",
+   "anlass": "Reihe „Das ändert sich 2027“; Bundesrat beschloss die Riester-Nachfolge am 8.5.2026, neue Förderung ab Januar 2027",
+   "titelidee": "Kleingedruckt #24: Riester läuft aus – das gibt der Staat jetzt dazu",
+   "kernfakt": "Ab Januar 2027 neues gefördertes Modell statt Riester (Bundesrat 8.5.2026). Grundzulage: 50 ct je Euro bis 360 € Eigenbeitrag, 25 ct je Euro für weitere bis zu 1.440 € → maximal 540 € im Jahr (bei 1.800 € Eigenbeitrag). Kinderzulage: 1 € je gespartem Euro bis 300 € Eigenbeitrag pro Kind. Bestehende Riester-Verträge laufen weiter. Das Depot hat keine Garantien. Keine Anlageberatung, kein Anbieter.",
+   "quellen": "Deutsche Rentenversicherung „Reform der privaten Altersvorsorge: Bundesrat beschließt Riester-Nachfolge“ 8.5.2026 https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2026/260508-bundesrat-reform-private-altersvorsorge ; Deutsche Handwerks Zeitung (Start 1.1.2027) https://www.deutsche-handwerks-zeitung.de/aenderungen-2027-neue-gesetze-und-pflichten-im-ueberblick-386549/",
+   "hooks": [
+    "Du zahlst 1.800 Euro ein – der Staat gibt 540.",
+    "Ab Januar legt der Staat dir bis zu 540 Euro drauf.",
+    "Dein Riester wird abgelöst – der Staat zahlt 540 Euro."
+   ],
+   "hook": "Du zahlst 1.800 Euro ein – der Staat gibt 540.",
+   "bitte": "teilen: „Schick das jemandem, der noch Riester hat“",
+   "loop": "Also, rechne nach, was bei dir drin ist und:",
+   "teilmoment": "Eltern und Berufseinsteiger fragen genau das",
+   "spannung": "Sparschwein, Zulage als Münzregen, Rechenbalken 1.800 → +540",
+   "hinweis": "Am 15.12.2026 aus dem Plan genommen (Head-of-Content-Plan K2.4: keine Geldanlage-Empfehlung; Preis-/Geld-Themen höchstens 2× pro Woche). Nur wieder einplanen, wenn es als reine Information ohne Anlage-Tipp erzählt wird.",
+   "visuell": "3D: gläsernes Sparschwein, Münzen fallen ins Licht, zweiter Münzstrom (Zulage) füllt es auf, Rechenbalken in Staffeln 360/1.440. Muster: Gegenstand + konkrete Summe."
   }
  ],
  "aktuell": [
@@ -81,6 +125,336 @@
    "slot": "17:30",
    "kernfakt": "Vor ca. 125.000 Jahren See (~340 km², fast 30 m tief) in der Rub al-Chali; über 500 Tierfossilien inkl. Nilpferd; Giftspuren (Acokanthera) an Steinspitzen – Spitzen selbst nicht direkt datiert, vorsichtig formulieren",
    "quellen": "https://www.smithsonianmag.com/smart-news/ancient-humans-may-have-hunted-hippos-with-poisoned-spear-tips-on-the-arabian-peninsula-125000-years-ago-180989880/"
+  },
+  {
+   "termin": "2026-12-21",
+   "slot": "11:30",
+   "serie": "kleingedruckt",
+   "thema": "Weihnachtstrinkgeld für Postboten und Müllabfuhr: Was dürfen sie annehmen?",
+   "suchfrage": "Darf der Postbote Trinkgeld annehmen?",
+   "titelidee": "Trinkgeld für den Postboten: erlaubt? | Kleingedruckt",
+   "rahmen": "strafe",
+   "hoc": true,
+   "kernfakt_vorab": "Zusteller dürfen kleine Aufmerksamkeiten nur im Rahmen der Regeln ihres Unternehmens annehmen (Grenzen je Unternehmen prüfen). Beschäftigte im öffentlichen Dienst, etwa bei der kommunalen Müllabfuhr, dürfen Geschenke nur mit Zustimmung des Arbeitgebers annehmen (§ 3 Abs. 2 TVöD); viele Städte erlauben nur geringwertige Aufmerksamkeiten oder verbieten Bargeld. Nur bauen, wenn mindestens zwei konkrete, belegte Regeln vorliegen (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+  },
+  {
+   "termin": "2026-12-21",
+   "slot": "17:30",
+   "serie": "erklaert",
+   "thema": "Warum gibt es fast nie weiße Weihnachten?",
+   "suchfrage": "Warum gibt es fast nie weiße Weihnachten?",
+   "titelidee": "Warum gibt es fast nie weiße Weihnachten? | Kurz erklärt",
+   "rahmen": "warum",
+   "hoc": true,
+   "kernfakt_vorab": "„Weihnachtstauwetter“: Um den 24. bis 29.12. stellt sich häufig eine milde Westwetterlage ein (DWD, Witterungsregelfall). Die Wahrscheinlichkeit für Schnee an allen drei Feiertagen ist im Flachland gering – Zahl nur mit DWD-Statistik nennen (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+  },
+  {
+   "termin": "2026-12-21",
+   "slot": "20:00",
+   "serie": "test",
+   "thema": "Nachbild-Test: 15 Sekunden auf den Stern starren",
+   "suchfrage": "Nachbild-Test optische Täuschung",
+   "titelidee": "Nachbild-Test: 15 Sekunden auf den Stern | Mach den Test",
+   "rahmen": "wette",
+   "hoc": true,
+   "kernfakt_vorab": "Negatives Nachbild: Nach längerem Fixieren ermüden die Farbrezeptoren, auf weißer Fläche erscheint die Gegenfarbe. Im Video: Baum in Gegenfarben mit Fixierpunkt, 15 s Countdown, dann weiße Fläche. Der Test muss auf dem Handy wirklich funktionieren (selbst prüfen) (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+  },
+  {
+   "termin": "2026-12-22",
+   "slot": "11:30",
+   "serie": "kleingedruckt",
+   "thema": "Heiligabend: Feiertag oder Arbeitstag?",
+   "suchfrage": "Ist Heiligabend ein Feiertag?",
+   "titelidee": "Ist Heiligabend ein Feiertag? | Kleingedruckt",
+   "rahmen": "strafe",
+   "hoc": true,
+   "kernfakt_vorab": "Der 24.12. und der 31.12. sind keine gesetzlichen Feiertage, sondern Werktage. Frei oder ein halber Urlaubstag gibt es nur über Arbeits- oder Tarifvertrag, Betriebsvereinbarung oder betriebliche Übung (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+  },
+  {
+   "termin": "2026-12-22",
+   "slot": "17:30",
+   "serie": "mythos",
+   "thema": "Mit Jacke schmilzt ein Schneemann schneller – Mythos oder Fakt?",
+   "suchfrage": "Schmilzt ein Schneemann mit Jacke schneller?",
+   "titelidee": "Schmilzt ein Schneemann mit Jacke eher? | Mythos oder Fakt?",
+   "rahmen": "mythos",
+   "hoc": true,
+   "kernfakt_vorab": "Mythos: Eine Jacke erzeugt keine Wärme, sie bremst den Wärmefluss in beide Richtungen. Der Schneemann mit Jacke schmilzt langsamer. Bekanntes Schulexperiment – naturwissenschaftliche Primärquelle suchen (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+  },
+  {
+   "termin": "2026-12-22",
+   "slot": "20:00",
+   "serie": "test",
+   "thema": "Schätz-Test: Wie viele Nadeln hat ein Weihnachtsbaum?",
+   "suchfrage": "Wie viele Nadeln hat ein Weihnachtsbaum?",
+   "titelidee": "Wie viele Nadeln hat ein Weihnachtsbaum? | Mach den Test",
+   "rahmen": "wette",
+   "hoc": true,
+   "kernfakt_vorab": "Oft zitierte Zählung: eine 1,63 m hohe Nordmanntanne mit 187.333 Nadeln. Nur mit belegter Zahl und Quelle bauen, sonst anderes Schätzobjekt mit belegter Zahl (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+  },
+  {
+   "termin": "2026-12-23",
+   "slot": "11:30",
+   "serie": "kleingedruckt",
+   "thema": "Rettungsgasse nicht gebildet: Was kostet das?",
+   "suchfrage": "Rettungsgasse nicht gebildet Strafe",
+   "titelidee": "Keine Rettungsgasse gebildet: Was droht? | Kleingedruckt",
+   "rahmen": "strafe",
+   "hoc": true,
+   "kernfakt_vorab": "Bußgeldkatalog: keine Rettungsgasse gebildet 200 €, 2 Punkte, 1 Monat Fahrverbot; mit Behinderung, Gefährdung oder Sachbeschädigung mehr (ADAC/Bußgeldkatalog prüfen). Regel nach § 11 Abs. 2 StVO: linke Spur nach links, alle anderen nach rechts, sobald der Verkehr stockt. Anlass: Reiseverkehr vor Weihnachten (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+  },
+  {
+   "termin": "2026-12-23",
+   "slot": "17:30",
+   "serie": "mythos",
+   "thema": "Streusalz taut jedes Eis – Mythos oder Fakt?",
+   "suchfrage": "Bis wie viel Grad wirkt Streusalz?",
+   "titelidee": "Bis wie viel Grad wirkt Streusalz? | Mythos oder Fakt?",
+   "rahmen": "mythos",
+   "hoc": true,
+   "kernfakt_vorab": "Mythos: Kochsalz senkt den Gefrierpunkt nur begrenzt. Es wirkt gut bis etwa minus 10 Grad, bei rund minus 21 Grad ist Schluss (eutektischer Punkt). Quelle: Umweltbundesamt oder Chemie-Fachquelle prüfen (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+  },
+  {
+   "termin": "2026-12-23",
+   "slot": "20:00",
+   "serie": "test",
+   "thema": "Geschenkband-Test: Welche Linie gehört zusammen? (Poggendorff-Täuschung)",
+   "suchfrage": "Poggendorff-Täuschung",
+   "titelidee": "Optische Täuschung: Welche Linie passt? | Mach den Test",
+   "rahmen": "wette",
+   "hoc": true,
+   "kernfakt_vorab": "Poggendorff-Täuschung: Eine schräge Linie hinter einem Balken wirkt versetzt. Im Video: Geschenkband hinter einem Paket, drei mögliche Fortsetzungen, Auflösung mit Lineal im Bild (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+  },
+  {
+   "termin": "2026-12-24",
+   "slot": "11:30",
+   "serie": "kleingedruckt",
+   "thema": "Heiligabend: Bis wann haben Läden offen?",
+   "suchfrage": "Wie lange haben Geschäfte an Heiligabend offen?",
+   "titelidee": "Heiligabend: Bis wann haben Läden offen? | Kleingedruckt",
+   "rahmen": "frist",
+   "hoc": true,
+   "kernfakt_vorab": "Fällt der 24.12. auf einen Werktag, schließen Verkaufsstellen um 14 Uhr (§ 3 Ladenschlussgesetz; Länder mit eigenem Gesetz regeln es ähnlich – Landesrecht prüfen). Ausnahmen wie Tankstellen und Bahnhöfe. 2026 ist der 24.12. ein Donnerstag (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+  },
+  {
+   "termin": "2026-12-24",
+   "slot": "17:30",
+   "serie": "erklaert",
+   "thema": "Wie schnell müsste der Weihnachtsmann fliegen?",
+   "suchfrage": "Wie schnell müsste der Weihnachtsmann fliegen?",
+   "titelidee": "Wie schnell wäre der Weihnachtsmann? | Kurz erklärt",
+   "rahmen": "warum",
+   "hoc": true,
+   "kernfakt_vorab": "Rechenbeispiel: Zahl der Haushalte, Zeitfenster dank Zeitzonen, daraus die nötige Geschwindigkeit. Nur mit einer nachrechenbaren Quelle (Uni oder Forschungseinrichtung) bauen und die Annahmen im Video nennen (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+  },
+  {
+   "termin": "2026-12-24",
+   "slot": "20:00",
+   "serie": "test",
+   "thema": "Kerzen-Test: Starr auf die Flamme – die Lichter verschwinden (Troxler-Effekt)",
+   "suchfrage": "Troxler-Effekt Test",
+   "titelidee": "Starr auf die Flamme: Was verschwindet? | Mach den Test",
+   "rahmen": "wette",
+   "hoc": true,
+   "kernfakt_vorab": "Troxler-Effekt: Fixiert man einen Punkt, verblassen unveränderte Reize am Rand des Blickfelds nach einigen Sekunden. Der Test muss auf dem Handy wirklich funktionieren (weiche, blasse Farbflecken; selbst prüfen) (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+  },
+  {
+   "termin": "2026-12-25",
+   "slot": "11:30",
+   "serie": "kleingedruckt",
+   "thema": "Drohne geschenkt: Was ist vor dem ersten Flug Pflicht?",
+   "suchfrage": "Drohne fliegen: Was brauche ich?",
+   "titelidee": "Drohne geschenkt: Was ist Pflicht? | Kleingedruckt",
+   "rahmen": "strafe",
+   "hoc": true,
+   "kernfakt_vorab": "EU-Regeln: Registrierung als Betreiber beim Luftfahrt-Bundesamt für Drohnen ab 250 g oder mit Kamera, Kennzeichnung am Gerät, Kompetenznachweis ab 250 g; in Deutschland Haftpflichtversicherung für jede Drohne (§ 43 LuftVG); hohe Bußgelder möglich. Alles bei LBA und dipul.de prüfen (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+  },
+  {
+   "termin": "2026-12-25",
+   "slot": "17:30",
+   "serie": "erklaert",
+   "thema": "Warum heißt es „zwischen den Jahren“?",
+   "suchfrage": "Warum heißt es zwischen den Jahren?",
+   "titelidee": "Warum heißt es „zwischen den Jahren“? | Kurz erklärt",
+   "rahmen": "warum",
+   "hoc": true,
+   "kernfakt_vorab": "Wahrscheinlichste Erklärung: Früher begann das Jahr je nach Region an verschiedenen Tagen (25.12., 1.1., 6.1.); die Tage dazwischen lagen „zwischen den Jahren“. Als wahrscheinlichste Erklärung formulieren, Fachquelle (z. B. Gesellschaft für deutsche Sprache) prüfen (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+  },
+  {
+   "termin": "2026-12-25",
+   "slot": "20:00",
+   "serie": "test",
+   "thema": "Geburtstags-Wette am Festessen: 23 Gäste – zwei am selben Tag?",
+   "suchfrage": "Geburtstagsparadoxon",
+   "titelidee": "Geburtstagsparadoxon: 23 Gäste, ein Tag? | Mach den Test",
+   "rahmen": "wette",
+   "hoc": true,
+   "kernfakt_vorab": "Bei 23 Personen liegt die Wahrscheinlichkeit, dass mindestens zwei am selben Tag Geburtstag haben, bei rund 50,7 % (365 Tage, gleich verteilt). Rechnung im Skript nachvollziehen (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+  },
+  {
+   "termin": "2026-12-26",
+   "slot": "11:30",
+   "serie": "kleingedruckt",
+   "thema": "Geschenk kaputt, Kassenbon weg: Reklamation trotzdem?",
+   "suchfrage": "Reklamation ohne Kassenbon möglich?",
+   "titelidee": "Reklamation ohne Kassenbon: Geht das? | Kleingedruckt",
+   "rahmen": "strafe",
+   "hoc": true,
+   "kernfakt_vorab": "Die gesetzliche Gewährleistung hängt nicht am Kassenbon; der Kauf muss nur nachgewiesen werden, etwa per Kontoauszug oder Zeuge (Verbraucherzentrale prüfen). Nur DEFEKTE Ware behandeln – der Umtausch mangelfreier Ware lief schon am 30.11. (sonst Dublette) (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+  },
+  {
+   "termin": "2026-12-26",
+   "slot": "17:30",
+   "serie": "erklaert",
+   "thema": "Was sind die Raunächte?",
+   "suchfrage": "Was sind die Raunächte?",
+   "titelidee": "Was sind die Raunächte? | Kurz erklärt",
+   "rahmen": "warum",
+   "hoc": true,
+   "kernfakt_vorab": "Zwölf Nächte zwischen Weihnachten und dem 6. Januar (regional anders gezählt); eine Deutung führt sie auf die Differenz von Mondjahr (354 Tage) und Sonnenjahr (365 Tage) zurück. Bräuche als Brauch darstellen, nicht als Tatsache; volkskundliche Fachquelle prüfen (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+  },
+  {
+   "termin": "2026-12-26",
+   "slot": "20:00",
+   "serie": "test",
+   "thema": "Lineal-Test: Fängst du den Zimtstern?",
+   "suchfrage": "Reaktionstest Lineal",
+   "titelidee": "Reaktionstest: Fängst du den Zimtstern? | Mach den Test",
+   "rahmen": "wette",
+   "hoc": true,
+   "kernfakt_vorab": "Thema liegt ausgearbeitet im Vorrat (themen_reserve.json → verschoben_durch_E1). Von dort übernehmen und an den flachen Stil anpassen (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+  },
+  {
+   "termin": "2026-12-27",
+   "slot": "11:30",
+   "serie": "kleingedruckt",
+   "thema": "Resturlaub: Verfällt er an Silvester?",
+   "suchfrage": "Verfällt Resturlaub am 31.12.?",
+   "titelidee": "Verfällt dein Resturlaub am 31.12.? | Kleingedruckt",
+   "rahmen": "frist",
+   "hoc": true,
+   "kernfakt_vorab": "Urlaub verfällt nur, wenn der Arbeitgeber rechtzeitig und klar auf den drohenden Verfall hingewiesen und zum Urlaubnehmen aufgefordert hat (EuGH 6.11.2018, C-684/16; BAG 19.2.2019, 9 AZR 423/16). Grundsatz und Übertragung bis 31.3.: § 7 Abs. 3 BUrlG (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+  },
+  {
+   "termin": "2026-12-27",
+   "slot": "17:30",
+   "serie": "erklaert",
+   "thema": "Warum heißt Silvester Silvester?",
+   "suchfrage": "Warum heißt Silvester Silvester?",
+   "titelidee": "Warum heißt Silvester Silvester? | Kurz erklärt",
+   "rahmen": "warum",
+   "hoc": true,
+   "kernfakt_vorab": "Benannt nach Papst Silvester I., der am 31.12.335 starb; sein Gedenktag fiel später auf den letzten Tag des Jahres. Fachquelle prüfen (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+  },
+  {
+   "termin": "2026-12-27",
+   "slot": "20:00",
+   "serie": "test",
+   "thema": "Zähl-Test: Wie viele Sterne sind im Bild?",
+   "suchfrage": "Wie viele siehst du Test",
+   "titelidee": "Zähl-Test: Wie viele Sterne siehst du? | Mach den Test",
+   "rahmen": "wette",
+   "hoc": true,
+   "kernfakt_vorab": "Eigene Zählgrafik mit überlappenden und versteckten Sternen. Die Lösung muss eindeutig sein und im Video nachgezählt werden (Kringel je Stern) (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+  },
+  {
+   "termin": "2026-12-28",
+   "slot": "11:30",
+   "serie": "kleingedruckt",
+   "thema": "Böller aus Polen oder Tschechien: Was ist erlaubt?",
+   "suchfrage": "Böller aus Polen mitbringen erlaubt?",
+   "titelidee": "Böller aus Polen mitbringen: erlaubt? | Kleingedruckt",
+   "rahmen": "strafe",
+   "hoc": true,
+   "kernfakt_vorab": "Erlaubt ist nur Feuerwerk mit CE-Zeichen und Registriernummer der Prüfstelle (z. B. 0589 für die BAM) in den Kategorien F1/F2. Einfuhr und Zünden von nicht zugelassenem Feuerwerk ist strafbar (laut Zoll bis zu drei Jahre Freiheitsstrafe). Bei zoll.de und BAM prüfen. Abgrenzung zur Folge vom 09.12. (WANN zünden): hier geht es um die HERKUNFT (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+  },
+  {
+   "termin": "2026-12-28",
+   "slot": "17:30",
+   "serie": "erklaert",
+   "thema": "Warum knallt es an Silvester?",
+   "suchfrage": "Warum knallt es an Silvester?",
+   "titelidee": "Warum knallt es an Silvester? | Kurz erklärt",
+   "rahmen": "warum",
+   "hoc": true,
+   "kernfakt_vorab": "Brauch: Lärm sollte zum Jahreswechsel böse Geister vertreiben (früher Peitschen, Glocken, Schüsse, später Feuerwerk). Als Brauch darstellen, volkskundliche Fachquelle prüfen (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+  },
+  {
+   "termin": "2026-12-28",
+   "slot": "20:00",
+   "serie": "test",
+   "thema": "Sekt-Test: Wie schnell fliegt der Korken?",
+   "suchfrage": "Wie schnell fliegt ein Sektkorken?",
+   "titelidee": "Wie schnell fliegt ein Sektkorken? | Mach den Test",
+   "rahmen": "wette",
+   "hoc": true,
+   "kernfakt_vorab": "Messung an der TU Clausthal (Prof. Friedrich Balck): rund 40 km/h. Quelle vor dem Skript prüfen, sonst andere belegte Schätzfrage zu Silvester (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+  },
+  {
+   "termin": "2026-12-29",
+   "slot": "11:30",
+   "serie": "kleingedruckt",
+   "thema": "Wo ist Böllern verboten?",
+   "suchfrage": "Wo ist Böllern verboten?",
+   "titelidee": "Wo ist Böllern verboten? | Kleingedruckt",
+   "rahmen": "strafe",
+   "hoc": true,
+   "kernfakt_vorab": "§ 23 Abs. 1 der 1. SprengV: verboten in unmittelbarer Nähe von Kirchen, Krankenhäusern, Kinder- und Altersheimen sowie besonders brandempfindlichen Gebäuden wie Fachwerk- und Reetdachhäusern; dazu örtliche Verbotszonen der Städte. Verkaufsstart 2026: Dienstag, 29.12. Abgrenzung zur Folge vom 09.12. (WANN): hier WO (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+  },
+  {
+   "termin": "2026-12-29",
+   "slot": "17:30",
+   "serie": "mythos",
+   "thema": "Bleigießen ist verboten – Mythos oder Fakt?",
+   "suchfrage": "Ist Bleigießen verboten?",
+   "titelidee": "Ist Bleigießen verboten? | Mythos oder Fakt?",
+   "rahmen": "mythos",
+   "hoc": true,
+   "kernfakt_vorab": "Fakt (genauer: der Verkauf): Seit April 2018 dürfen in der EU Produkte mit mehr als 0,3 % Blei nicht mehr an Verbraucher verkauft werden; klassische Sets enthielten weit mehr. Alternativen: Wachs- oder Zinngießen. Bei BfR oder Umweltbundesamt prüfen (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+  },
+  {
+   "termin": "2026-12-29",
+   "slot": "20:00",
+   "serie": "test",
+   "thema": "Countdown-Test: Triffst du 10 Sekunden ohne Uhr?",
+   "suchfrage": "Zeitgefühl Test 10 Sekunden",
+   "titelidee": "Zeitgefühl-Test: Triffst du 10 Sekunden? | Mach den Test",
+   "rahmen": "wette",
+   "hoc": true,
+   "kernfakt_vorab": "Zeitschätzung: Die Uhr läuft 3 s sichtbar, verschwindet, der Zuschauer tippt bei gefühlten 10 s; die Auflösung blendet die echte Uhr ein. Erklärung zur Zeitwahrnehmung nur mit Fachquelle (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+  },
+  {
+   "termin": "2026-12-30",
+   "slot": "11:30",
+   "serie": "kleingedruckt",
+   "thema": "Rakete trifft Auto oder Balkon: Wer zahlt?",
+   "suchfrage": "Feuerwerk Schaden am Auto: Wer zahlt?",
+   "titelidee": "Rakete trifft dein Auto: Wer zahlt? | Kleingedruckt",
+   "rahmen": "strafe",
+   "hoc": true,
+   "kernfakt_vorab": "Der Verursacher haftet. Ist er unbekannt, zahlt am Auto die Teilkasko Brand- und Explosionsschäden, mutwillige Schäden nur die Vollkasko; am Haus die Wohngebäude-, in der Wohnung die Hausratversicherung (GDV oder ADAC prüfen). Nur informieren, keine Tarifempfehlung (K2.4) (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+  },
+  {
+   "termin": "2026-12-30",
+   "slot": "17:30",
+   "serie": "erklaert",
+   "thema": "Woher kommt „Guten Rutsch“?",
+   "suchfrage": "Woher kommt Guten Rutsch?",
+   "titelidee": "Woher kommt „Guten Rutsch“? | Kurz erklärt",
+   "rahmen": "warum",
+   "hoc": true,
+   "kernfakt_vorab": "Zwei Erklärungen: „Rutsch“ im alten Sinn von Reise oder Fahrt, oder eine Ableitung aus dem Jiddischen (umstritten). Beide nennen und die Fachquelle (z. B. Gesellschaft für deutsche Sprache) prüfen (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+  },
+  {
+   "termin": "2026-12-30",
+   "slot": "20:00",
+   "serie": "test",
+   "thema": "Hut-Test: Ist der Zylinder höher als breit?",
+   "suchfrage": "Optische Täuschung Zylinderhut",
+   "titelidee": "Optische Täuschung: höher oder breiter? | Mach den Test",
+   "rahmen": "wette",
+   "hoc": true,
+   "kernfakt_vorab": "Vertikalen-Täuschung: Senkrechte Strecken wirken länger als gleich lange waagerechte. Im Video: Zylinderhut, dessen Höhe genau der Krempenbreite entspricht, Auflösung mit Maßband im Bild (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
   }
  ],
  "verschoben_durch_umstellung_20_11": [
@@ -368,5 +742,6 @@
    "hinweis": "Ersetzt E1-Slot (E1 am 07.12. beendet, Lukas: keine Wiederholungen)"
   }
  ],
- "verschoben_visuell_07_12_hinweis": "Am 07.12. aus 08.–11.12. verschoben, weil visuell schwächer; bei Bedarf wieder einplanen, aber nur mit starker 3D-Idee."
+ "verschoben_visuell_07_12_hinweis": "Am 07.12. aus 08.–11.12. verschoben, weil visuell schwächer; bei Bedarf wieder einplanen, aber nur mit starker 3D-Idee.",
+ "aktuell_hinweis": "Einträge mit \"hoc\": true stammen aus dem Head-of-Content-Plan vom 15.12.2026 (WORKFLOW „KURS AB 16.12.2026“, K7): auf den Termin legen, Kernfakt prüfen, vervollständigen, dann hier löschen. Für Do 31.12. vorgesehen: 11:30 „Mit dem E-Scooter von der Party: Promillegrenze wie beim Auto“ (Suchfrage „E-Scooter Promillegrenze“)."
 }

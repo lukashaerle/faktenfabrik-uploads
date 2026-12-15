@@ -1078,23 +1078,26 @@
     "serie": "kleingedruckt",
     "folge": 22,
     "saeule": "A",
-    "thema": "Das ändert sich 2027: Stromsteuer sinkt auf 0,1 Cent – aber die Umlagen steigen um 23 %",
-    "anlass": "Reihe „Das ändert sich 2027“; Verbraucherzentrale „Neue Gesetze 2027“ (Stand 04.12.2026)",
-    "titelidee": "Kleingedruckt #22: Strom ab Januar – Steuer runter, Umlagen rauf",
-    "kernfakt": "Ab 1.1.2027: Stromsteuer sinkt von 2,05 auf 0,1 ct/kWh (zunächst befristet bis Ende 2027). Entlastung bei 2.000 kWh/Jahr rund 46 €. Gleichzeitig steigen die Stromumlagen um 23 % auf zusammen 4,31 ct/kWh brutto – bei 3.000 kWh/Jahr rund 24 € mehr, sofern der Anbieter es weitergibt. Trick: In Preisbrief/Abrechnung prüfen, ob die Steuersenkung weitergegeben wird (Steuern/Abgaben alt/neu müssen gegenübergestellt sein). Keine Anbieter nennen.",
-    "quellen": "Verbraucherzentrale https://www.verbraucherzentrale.de/node/127791 (Stand 04.12.2026); Deutsche Handwerks Zeitung „Änderungen 2027“ https://www.deutsche-handwerks-zeitung.de/aenderungen-2027-neue-gesetze-und-pflichten-im-ueberblick-386549/",
+    "thema": "Tannenbaum selbst im Wald schlagen: Was droht?",
+    "anlass": "Woche vor Weihnachten: Viele kaufen jetzt ihren Baum; Forstämter und Höfe bieten „Selbst schlagen“ an",
+    "kernfakt": "Jeder Wald hat einen Eigentümer (Land, Gemeinde oder privat). Wer dort ohne Erlaubnis einen Baum schlägt und mitnimmt, begeht Diebstahl (§ 242 StGB: Geldstrafe oder Freiheitsstrafe bis zu fünf Jahren). Bei geringem Wert wird nur auf Strafantrag oder bei besonderem öffentlichem Interesse verfolgt (§ 248a StGB). Dazu kommen Schadensersatz an den Waldbesitzer und je nach Bundesland ein Bußgeld nach Wald- oder Naturschutzrecht – Beträge nur nennen, wenn sie für ein konkretes Land in der Landesquelle belegt sind (keine pauschale Spanne). Erlaubt: Selbstschlagen auf ausgewiesenen Flächen von Forstämtern und Weihnachtsbaumhöfen gegen Bezahlung. Informieren, nicht beraten (K2.4).",
+    "quellen": "§ 242 StGB https://www.gesetze-im-internet.de/stgb/__242.html ; § 248a StGB https://www.gesetze-im-internet.de/stgb/__248a.html ; Berliner Zeitung „Gutes Recht“ (Rechtsanwalt E. Khazaeli) https://www.berliner-zeitung.de/article/darf-ich-mir-einen-weihnachtsbaum-aus-dem-koepenicker-forst-schlagen-300467 ; Bußgeldkatalog.org (Länderübersicht, nur zur Orientierung) https://www.bussgeldkatalog.org/umwelt-weihnachtsbaum-selber-schlagen/",
     "hooks": [
-     "Ab Januar sparst du rund 46 Euro Stromsteuer.",
-     "Deine Stromumlagen steigen im Januar um 23 Prozent.",
-     "Deine Stromsteuer sinkt im Januar – deine Rechnung vielleicht nicht."
+     "Dein Weihnachtsbaum aus dem Wald? Das ist Diebstahl.",
+     "Einen Baum im Wald absägen: Was droht dir wirklich?",
+     "Du sägst im Wald einen Tannenbaum ab. Darfst du das?"
     ],
-    "hook": "Ab Januar sparst du rund 46 Euro Stromsteuer.",
-    "bitte": "speichern: „Speicher das und check deinen Preisbrief“",
-    "loop": "Also, schau auf deinen Preisbrief und:",
-    "teilmoment": "Jeder hat einen Stromvertrag – Steuer runter, Umlage rauf ist ein Aha",
-    "spannung": "Stromzähler-Makro, Waage Steuer ↓ / Umlage ↑, Brief mit Alt/Neu-Spalte",
-    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
-    "visuell": "3D: Stromzähler mit rollenden Ziffern im Makro, Steckdose, Waage mit zwei Schalen (Steuer fällt, Umlage steigt), Cent-Münzen als Partikel. Muster: Gegenstand + konkrete Summe."
+    "hook": "Dein Weihnachtsbaum aus dem Wald? Das ist Diebstahl.",
+    "bitte": "teilen: „Schick das dem, der jedes Jahr sagt: Ich hol ihn einfach aus dem Wald“",
+    "loop": "Also: Dein Baum aus dem Wald –",
+    "teilmoment": "Fast jeder kennt jemanden, der damit prahlt – die Einordnung als Diebstahl überrascht",
+    "spannung": "Säge am Stamm, Baum kippt in den Schnee, Lichtkegel einer Taschenlampe, Stempel erst im letzten Drittel; Gegenbild: Schild „Selbst schlagen“ am Hof",
+    "visuell": "Flach: verschneiter Tannenwald mit Parallaxe, Figur mit Säge, Baum fällt (Schneestaub als Wow-Moment), Förster-Silhouette mit Taschenlampe, Paragrafen-Schild, zum Schluss heller Weihnachtsbaumhof mit Preisschild. Muster: Du gegen Autorität + Gegenstand, den jeder kennt.",
+    "suchfrage": "Darf man einen Weihnachtsbaum im Wald schlagen?",
+    "titelidee": "Weihnachtsbaum im Wald schlagen: Was droht? | Kleingedruckt",
+    "hoc": true,
+    "rahmen": "strafe",
+    "hinweis": "Head-of-Content-Plan 15.12.2026 (KURS AB 16.12.2026): Suchfrage, Titel nach K4, Auflösung im letzten Drittel, Schleife. Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen."
    },
    "17:30": {
     "serie": "mythos",
@@ -1102,7 +1105,7 @@
     "saeule": "C",
     "thema": "Bei minus 30 Grad schneit es nicht – Mythos oder Fakt?",
     "anlass": "Winter/Dezember: Frost- und Schnee-Gespräche (Wetterlage vor Skript mit DWD prüfen)",
-    "titelidee": "Mythos oder Fakt? #22: Kann es zu kalt zum Schneien sein?",
+    "titelidee": "Kann es zu kalt zum Schneien sein? | Mythos oder Fakt?",
     "kernfakt": "MYTHOS (mit Haken). Laut The Weather Network gibt es keine Temperatur, bei der es nicht mehr schneien kann; die Chance sinkt aber, weil kalte Luft trockene Luft ist. Maximaler Wasserdampf (g/kg): 0 °C 3,83; −10 °C 1,79; −20 °C 0,78; −30 °C 0,32; −40 °C 0,12; −50 °C 0,04. Die stärksten Schneefälle entstehen knapp unter 0 °C. Beispiel: McMurdo Dry Valleys (Antarktis) – kalt, aber kaum Schnee, weil zu trocken. NWS: „It’s never too cold for snow, but perhaps too dry.“",
     "quellen": "The Weather Network „Can it ever be too cold to snow?“ https://www.theweathernetwork.com/en/news/science/explainers/can-it-ever-be-too-cold-to-snow ; National Weather Service MythBuster Monday https://weather.gov/ctp/MythBusterMonday",
     "hooks": [
@@ -1115,9 +1118,12 @@
     "loop": "Also: Mythos oder",
     "teilmoment": "Alle reden im Winter über Schnee – Mitrede-Köder",
     "spannung": "Thermometer fällt, Wasserdampf-Balken schrumpft pro Grad, Schneekristall",
-    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck. | Head-of-Content-Plan 15.12.2026 (KURS AB 16.12.2026): Suchfrage, Titel nach K4, Auflösung im letzten Drittel, Schleife. Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen.",
     "visuell": "3D: Schneekristall im Gegenlicht (Makro), Thermometer fällt, Balkensäule Wasserdampf wird pro 10 Grad kleiner, Zeitraffer Schneefall. Muster: Mythos gegen Gewissheit.",
-    "aufloesung": "erst am Ende (Regel 08.12.): Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts"
+    "aufloesung": "erst am Ende (Regel 08.12.): Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts",
+    "suchfrage": "Kann es zu kalt zum Schneien sein?",
+    "hoc": true,
+    "rahmen": "mythos"
    },
    "20:00": {
     "serie": "test",
@@ -1125,7 +1131,7 @@
     "saeule": "B",
     "thema": "Veränderungs-Test: Was ändert sich im Weihnachtsbild? (Flicker-Test)",
     "anlass": "Weihnachtsdeko-Saison – Wimmelbild mit Christbaum als Testbild",
-    "titelidee": "Mach den Test #21: Wetten, du findest den Unterschied nicht?",
+    "titelidee": "Finde den Unterschied in 10 Sekunden | Mach den Test",
     "kernfakt": "Flicker-Test (Rensink, O’Regan & Clark 1997, Psychological Science 8, S. 368–373): Original und verändertes Bild wechseln sich ab, getrennt durch ein kurzes leeres Feld; die Veränderung ist schwer zu sehen, solange man das betreffende Objekt nicht beachtet – sobald die Aufmerksamkeit darauf liegt, ist sie leicht zu erkennen. Im Video: eigenes Weihnachtsbild (Christbaum mit Kugeln), eine Kugel/ein Geschenk ändert sich; Auflösung mit Kringel. Keine erfundenen Trefferquoten nennen.",
     "quellen": "Rensink, O’Regan & Clark (1997), Psychological Science 8, 368–373; Rensink „The Need for Attention to See Change“ https://www.cs.ubc.ca/~rensink/flicker/",
     "hooks": [
@@ -1138,9 +1144,12 @@
     "loop": "Also, schau noch mal hin:",
     "teilmoment": "Auflösung mit Kringel lässt jeden „Wie bitte?“ sagen",
     "spannung": "Christbaum-Bild flackert zwischen A und B mit grauem Zwischenbild, Timer 10 s",
-    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck. | Head-of-Content-Plan 15.12.2026 (KURS AB 16.12.2026): Suchfrage, Titel nach K4, Auflösung im letzten Drittel, Schleife. Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen.",
     "visuell": "3D: reich geschmückter Christbaum, Lichter funkeln, Bild flackert zwischen zwei Versionen, Kamera schwenkt; Auflösung mit leuchtendem Kringel.",
-    "rätsel": "Was ändert sich? (Kommentar)"
+    "rätsel": "Was ändert sich? (Kommentar)",
+    "suchfrage": "Finde den Unterschied: Was ändert sich im Bild?",
+    "hoc": true,
+    "rahmen": "wette"
    }
   },
   {
@@ -1151,7 +1160,7 @@
     "saeule": "A",
     "thema": "Preiserhöhung vom Strom- oder Gasanbieter: Du darfst bis zum Stichtag kündigen",
     "anlass": "Preisanpassungen zum Jahreswechsel; Fristen laut Verbraucherzentrale (BGH 21.10.2025, Stand Seite 19.11.2025 – Stand vor Skript prüfen)",
-    "titelidee": "Kleingedruckt #23: Preisbrief im Briefkasten? Das darfst du jetzt",
+    "titelidee": "Strompreis steigt: Bis wann kündigen? | Kleingedruckt",
     "kernfakt": "Bei Preiserhöhung besteht in der Regel ein Sonderkündigungsrecht – bis zu dem Tag, an dem die Erhöhung in Kraft tritt (Beispiel: Erhöhung 1.1. → Kündigung muss bis 31.12. beim Anbieter eingehen). Ankündigung: Grundversorgung 6 Wochen vorher per Brief + öffentliche Bekanntmachung; Sonderverträge meist mindestens 1 Monat vorher. Im Brief müssen Anlass konkret genannt und das Kündigungsrecht erwähnt sein („operative Gründe“ reicht laut BGH nicht); Ablage im Kundenportal reicht nicht. Kündigung selbst schreiben. Keine Rechtsberatung, keine Anbieter nennen.",
     "quellen": "Verbraucherzentrale „Preiserhöhungen bei Strom und Gas“ https://www.verbraucherzentrale.de/aktuelle-meldungen/energie/preiserhoehung-strom-und-gasanbieter-muessen-exakt-informieren-41677 (Stand 19.11.2025; vor Skript auf Aktualität prüfen)",
     "hooks": [
@@ -1164,8 +1173,11 @@
     "loop": "Also, lies deinen Preisbrief und:",
     "teilmoment": "Preisbriefe kommen jetzt bei vielen an – Eltern/WG teilen das",
     "spannung": "Brief öffnen, Kalender 31.12. als Stichtag, Stempel „Kündigung bis …“",
-    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
-    "visuell": "3D: Briefumschlag wird aufgeschlitzt, Zähler und Gasflamme im Makro, Kalenderblatt 31.12. mit Rotstempel; Brief-Partikel. Muster: Du gegen Autorität (Anbieter) + Gegenstand."
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck. | Head-of-Content-Plan 15.12.2026 (KURS AB 16.12.2026): Suchfrage, Titel nach K4, Auflösung im letzten Drittel, Schleife. Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen.",
+    "visuell": "3D: Briefumschlag wird aufgeschlitzt, Zähler und Gasflamme im Makro, Kalenderblatt 31.12. mit Rotstempel; Brief-Partikel. Muster: Du gegen Autorität (Anbieter) + Gegenstand.",
+    "suchfrage": "Strom oder Gas wird teurer: Bis wann darf ich kündigen?",
+    "hoc": true,
+    "rahmen": "frist"
    },
    "17:30": {
     "serie": "mythos",
@@ -1173,7 +1185,7 @@
     "saeule": "C",
     "thema": "Beim Kochen verfliegt der Alkohol komplett – Mythos oder Fakt?",
     "anlass": "Adventsmenü, Punsch und Soßen vor Weihnachten",
-    "titelidee": "Mythos oder Fakt? #23: Verfliegt Alkohol beim Kochen komplett?",
+    "titelidee": "Verkocht Alkohol beim Kochen komplett? | Mythos oder Fakt?",
     "kernfakt": "MYTHOS. USDA-Studie (laut Idaho State University 2019): Nach 15 Minuten Köcheln bleiben etwa 40 % des Alkohols, nach 30 Minuten ca. 35 %, nach 1 Stunde ca. 25 %, nach 2 Stunden ca. 10 %, nach 2,5 Stunden ca. 5 %. Soße aufgekocht und vom Herd genommen: ca. 85 %; flambiert: ca. 75 %; ungekochte Marinade: bis ca. 70 %. Nur Fakten nennen, keine Fahrtüchtigkeits- oder Gesundheitsratschläge außer „es bleibt Alkohol drin“. Studie Augustin u. a. 1992 vor Skript prüfen.",
     "quellen": "Idaho State University „No worries, the alcohol burns off during cooking – but does it really?“ 2019 https://isu.edu/news/2019-fall/no-worries-the-alcohol-burns-off-during-cookingbut-does-it-really.html",
     "hooks": [
@@ -1186,9 +1198,12 @@
     "loop": "Also: Mythos oder",
     "teilmoment": "Weihnachtsmenü – jeder kocht mit Wein",
     "spannung": "Topf mit Soße, Zeitleiste 15/30/60/120/150 Minuten mit sinkendem Füllstand, Flambier-Flamme",
-    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck. | Head-of-Content-Plan 15.12.2026 (KURS AB 16.12.2026): Suchfrage, Titel nach K4, Auflösung im letzten Drittel, Schleife. Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen.",
     "visuell": "3D: dampfender Topf mit dunkler Soße im Gegenlicht, Zeitlupe Flambier-Flamme, Glasfüllstand sinkt in Stufen 40/35/25/10/5 %. Muster: Mythos gegen Gewissheit + Gegenstand.",
-    "aufloesung": "erst am Ende (Regel 08.12.): Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts"
+    "aufloesung": "erst am Ende (Regel 08.12.): Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts",
+    "suchfrage": "Verkocht Alkohol beim Kochen komplett?",
+    "hoc": true,
+    "rahmen": "mythos"
    },
    "20:00": {
     "serie": "test",
@@ -1196,7 +1211,7 @@
     "saeule": "B",
     "thema": "Stroop-Test: Nenn die Farbe, nicht das Wort – Weihnachtsfarben",
     "anlass": "3. bis 4. Advent – Weihnachtsfarben als Testmaterial",
-    "titelidee": "Mach den Test #22: Wetten, du kannst diese Farben nicht fehlerfrei nennen?",
+    "titelidee": "Stroop-Test: Nenn die Farbe, nicht das Wort | Mach den Test",
     "kernfakt": "Stroop-Effekt (John Ridley Stroop 1935, Journal of Experimental Psychology): Farbwörter erscheinen in einer anderen Farbe gedruckt (z. B. das Wort „ROT“ in Grün). Aufgabe: die Schriftfarbe nennen. Lesen ist automatisch; das Lesen zu unterdrücken kostet Zeit und führt zu mehr Fehlern (Interferenzeffekt; APA). Im Video: 5 Wörter in Weihnachtsfarben (Rot, Grün, Gold, Silber, Blau) mit falscher Schriftfarbe, Timer.",
     "quellen": "APA „Stroop effect“ https://www.apa.org/research-practice/conduct-research/stroop-effect ; Stroop, J. R. (1935), Journal of Experimental Psychology",
     "hooks": [
@@ -1209,9 +1224,12 @@
     "loop": "Also, noch mal von vorn:",
     "teilmoment": "Jeder versucht es sofort mit lautem Sprechen",
     "spannung": "Fünf Farbwörter in falscher Schriftfarbe, Timer 10 s, Auflösungs-Haken",
-    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck. | Head-of-Content-Plan 15.12.2026 (KURS AB 16.12.2026): Suchfrage, Titel nach K4, Auflösung im letzten Drittel, Schleife. Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen.",
     "visuell": "3D: große Goldbuchstaben (ROT in Grün etc.) schweben vor Weihnachtsbaumlichtern, Timer-Ring läuft, Haken-Stempel bei Auflösung.",
-    "rätsel": "5 Farben nennen"
+    "rätsel": "5 Farben nennen",
+    "suchfrage": "Stroop-Test: Farbe nennen, nicht das Wort lesen",
+    "hoc": true,
+    "rahmen": "wette"
    }
   },
   {
@@ -1220,23 +1238,26 @@
     "serie": "kleingedruckt",
     "folge": 24,
     "saeule": "A",
-    "thema": "Altersvorsorgedepot: Du zahlst 1.800 € ein – der Staat legt bis zu 540 € drauf",
-    "anlass": "Reihe „Das ändert sich 2027“; Bundesrat beschloss die Riester-Nachfolge am 8.5.2026, neue Förderung ab Januar 2027",
-    "titelidee": "Kleingedruckt #24: Riester läuft aus – das gibt der Staat jetzt dazu",
-    "kernfakt": "Ab Januar 2027 neues gefördertes Modell statt Riester (Bundesrat 8.5.2026). Grundzulage: 50 ct je Euro bis 360 € Eigenbeitrag, 25 ct je Euro für weitere bis zu 1.440 € → maximal 540 € im Jahr (bei 1.800 € Eigenbeitrag). Kinderzulage: 1 € je gespartem Euro bis 300 € Eigenbeitrag pro Kind. Bestehende Riester-Verträge laufen weiter. Das Depot hat keine Garantien. Keine Anlageberatung, kein Anbieter.",
-    "quellen": "Deutsche Rentenversicherung „Reform der privaten Altersvorsorge: Bundesrat beschließt Riester-Nachfolge“ 8.5.2026 https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2026/260508-bundesrat-reform-private-altersvorsorge ; Deutsche Handwerks Zeitung (Start 1.1.2027) https://www.deutsche-handwerks-zeitung.de/aenderungen-2027-neue-gesetze-und-pflichten-im-ueberblick-386549/",
+    "thema": "Kerze brennt, du gehst kurz raus: Zahlt die Versicherung den Brand?",
+    "anlass": "Samstag vor dem 4. Advent: vier Kerzen am Kranz, trockenes Tannengrün; laut GDV brennt es rund um Weihnachten deutlich häufiger",
+    "kernfakt": "Fängt die Wohnung durch eine unbeaufsichtigte Kerze Feuer, kann das grobe Fahrlässigkeit sein. Dann darf der Versicherer die Leistung entsprechend der Schwere des Verschuldens kürzen (§ 81 Abs. 2 VVG). Gerichte haben zum Beispiel eine halbe Stunde beim Nachbarn als grob fahrlässig gewertet, einen etwas längeren Gang zur Toilette nicht (ERGO-Rechtsportal – Urteile vor dem Skript an der Quelle prüfen). Viele Verträge verzichten auf den Einwand der groben Fahrlässigkeit; ob das gilt, steht in den Bedingungen. GDV: Rund um Weihnachten und Silvester liegt die Zahl der Brände 35 bis 50 % über dem Rest des Jahres (aktuellste GDV-Zahl vor dem Skript holen). Nur informieren: keine Tarif- oder Anbieterempfehlung, kein „schließ ab“ (K2.4).",
+    "quellen": "§ 81 VVG https://www.gesetze-im-internet.de/vvg_2008/__81.html ; ERGO Rechtsportal https://www.ergo.de/de/rechtsportal/oft-nachgefragt/adventskranz ; Die Versicherer (GDV) https://www.dieversicherer.de/versicherer/wohnen/news/weihnachtsbraende-194620 ; Versicherungsbote mit GDV-Zahlen https://www.versicherungsbote.de/id/4912866/Hausratversicherung-Zahl-der-Braende-in-Adventszeit-hoch/",
     "hooks": [
-     "Du zahlst 1.800 Euro ein – der Staat gibt 540.",
-     "Ab Januar legt der Staat dir bis zu 540 Euro drauf.",
-     "Dein Riester wird abgelöst – der Staat zahlt 540 Euro."
+     "Kerze an und kurz zum Nachbarn? Das kann teuer werden.",
+     "Dein Adventskranz brennt. Zahlt die Versicherung?",
+     "Dreißig Minuten ohne Aufsicht – und die Versicherung kürzt."
     ],
-    "hook": "Du zahlst 1.800 Euro ein – der Staat gibt 540.",
-    "bitte": "teilen: „Schick das jemandem, der noch Riester hat“",
-    "loop": "Also, rechne nach, was bei dir drin ist und:",
-    "teilmoment": "Eltern und Berufseinsteiger fragen genau das",
-    "spannung": "Sparschwein, Zulage als Münzregen, Rechenbalken 1.800 → +540",
-    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
-    "visuell": "3D: gläsernes Sparschwein, Münzen fallen ins Licht, zweiter Münzstrom (Zulage) füllt es auf, Rechenbalken in Staffeln 360/1.440. Muster: Gegenstand + konkrete Summe."
+    "hook": "Kerze an und kurz zum Nachbarn? Das kann teuer werden.",
+    "bitte": "teilen: „Schick das jemandem, der die Kerzen immer brennen lässt“",
+    "loop": "Also: Kerze an und",
+    "teilmoment": "Jeder hat schon mal mit brennender Kerze kurz den Raum verlassen",
+    "spannung": "Tür fällt zu, Uhr läuft, Flamme springt auf das Tannengrün; die Antwort (kürzen ja oder nein) erst im letzten Drittel",
+    "visuell": "Flach: Adventskranz mit vier Kerzen groß im Bild, Figur geht aus dem Zimmer (Tür schließt), Uhr läuft auf 30 Minuten, Funkenflug und Rauch als Wow-Moment, Balken „Leistung“ schrumpft; Gegenbild: kurze Uhr, Balken bleibt voll. Muster: Gegenstand, den jeder besitzt + konkrete Folge.",
+    "suchfrage": "Adventskranz brennt: Zahlt die Versicherung?",
+    "titelidee": "Adventskranz brennt: Zahlt die Versicherung? | Kleingedruckt",
+    "hoc": true,
+    "rahmen": "strafe",
+    "hinweis": "Head-of-Content-Plan 15.12.2026 (KURS AB 16.12.2026): Suchfrage, Titel nach K4, Auflösung im letzten Drittel, Schleife. Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen."
    },
    "17:30": {
     "serie": "mythos",
@@ -1244,7 +1265,7 @@
     "saeule": "C",
     "thema": "Ab Februar tauschst du jeden Handy-Akku selbst – Mythos oder Fakt?",
     "anlass": "Reihe „Das ändert sich 2027“; EU-Batterieverordnung greift am 18.2.2027 – passend zum Handy als Weihnachtsgeschenk",
-    "titelidee": "Mythos oder Fakt? #24: Tauschst du ab 2027 jeden Handy-Akku selbst?",
+    "titelidee": "Handy-Akku selbst tauschen ab 2027? | Mythos oder Fakt?",
     "kernfakt": "HALB WAHR. Ab 18.2.2027 müssen Akkus in neu auf den Markt gebrachten Smartphones, Laptops, Kopfhörern, E-Readern und Controllern ohne Spezialwerkzeug austauschbar sein (handelsübliche Werkzeuge; Spezialwerkzeug nur, wenn kostenlos beiliegend; kein Hitze/Lösungsmittel zum Lösen von Klebstoff). Ersatzakkus mindestens fünf Jahre nach Verkaufsende zu angemessenen Preisen. Aber: nur für neu in Verkehr gebrachte Geräte – dein altes Handy ist ausgenommen; Ausnahme für medizinische und wasserdichte Produkte, die regelmäßig gereinigt werden müssen (Austausch durch Fachkräfte). Smartphone-Ausnahmen vor Skript prüfen.",
     "quellen": "Verbraucherzentrale NRW https://www.verbraucherzentrale.nrw/2027 (Stand 04.12.2026); Borncity „EU-Batterieverordnung: Smartphone-Akkus müssen ab 2027 austauschbar sein“ 26.11.2026 https://borncity.com/news/eu-batterieverordnung-smartphone-akkus-muessen-ab-2027-austauschbar-sein/",
     "hooks": [
@@ -1257,9 +1278,12 @@
     "loop": "Also: Mythos oder",
     "teilmoment": "Handy-Akku nervt jeden – Mitrede-Köder",
     "spannung": "Handy-Rückseite öffnet sich, Akku-Makro, Kalender 18.2., Schraubendreher",
-    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck. | Head-of-Content-Plan 15.12.2026 (KURS AB 16.12.2026): Suchfrage, Titel nach K4, Auflösung im letzten Drittel, Schleife. Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen.",
     "visuell": "3D: Smartphone-Rückseite wird aufgehebelt, Akku im Makro, Klebestreifen zieht sich ab, Kalenderblatt 18.2. Muster: Gegenstand den jeder besitzt + Du gegen Hersteller.",
-    "aufloesung": "erst am Ende (Regel 08.12.): Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts"
+    "aufloesung": "erst am Ende (Regel 08.12.): Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts",
+    "suchfrage": "Handy-Akku selbst tauschen: Was gilt ab 2027?",
+    "hoc": true,
+    "rahmen": "mythos"
    },
    "20:00": {
     "serie": "test",
@@ -1267,7 +1291,7 @@
     "saeule": "B",
     "thema": "Pässe-Test: Zähl die Pässe – was übersiehst du? (unsichtbarer Gorilla, Weihnachtsversion)",
     "anlass": "Weihnachtsfeiern und Wichtelrunden am Wochenende – Zählaufgabe als Familienspiel",
-    "titelidee": "Mach den Test #23: Zähl 10 Pässe – wetten, du übersiehst etwas Großes?",
+    "titelidee": "Aufmerksamkeitstest: Zähl die Pässe | Mach den Test",
     "kernfakt": "Aufmerksamkeitsblindheit (Simons & Chabris 1999): Beobachter zählen, wie oft ein Team den Ball passt; etwa die Hälfte (rund 50 %) bemerkt den Gorilla nicht (APA Monitor). Im Video: eigene Szene, nicht der Original-Clip – zwei Elfen-Teams passen Geschenke, ein Rentier läuft durchs Bild. Aufgabe: Pässe des Teams in Rot zählen (10). Auflösung: Rentier + richtige Zahl. Keine erfundenen Quoten: nur „etwa die Hälfte“ (APA).",
     "quellen": "APA Monitor „Blindness“ 2001 https://www.apa.org/monitor/apr01/blindness ; Simons & Chabris (1999), Perception 28",
     "hooks": [
@@ -1280,9 +1304,12 @@
     "loop": "Also, zähl noch mal mit:",
     "teilmoment": "Wer das Tier sieht, schreibt „Ich auch!“, wer nicht, „Echt jetzt?“",
     "spannung": "Zwei Teams passen Geschenke, Rentier quert die Szene, Zähler im Bild",
-    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck. | Head-of-Content-Plan 15.12.2026 (KURS AB 16.12.2026): Suchfrage, Titel nach K4, Auflösung im letzten Drittel, Schleife. Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen.",
     "visuell": "3D: zwei Elfen-Teams in Rot und Grün passen Geschenkpakete, ein Rentier läuft ruhig durchs Bild, Auflösung mit Wiederholung in Zeitlupe.",
-    "rätsel": "Wie viele Pässe? Und was noch?"
+    "rätsel": "Wie viele Pässe? Und was noch?",
+    "suchfrage": "Aufmerksamkeitstest: Zähl die Pässe",
+    "hoc": true,
+    "rahmen": "wette"
    }
   },
   {
@@ -1293,7 +1320,7 @@
     "saeule": "A",
     "thema": "Kfz-Versicherung: 2027 rund 7 % teurer – bei Beitragserhöhung hast du vier Wochen zum Kündigen",
     "anlass": "Reihe „Das ändert sich 2027“; Verbraucherzentrale NRW „Neues Jahr, neue Gesetze“ (Stand 04.12.2026)",
-    "titelidee": "Kleingedruckt #25: Deine Autoversicherung wird teurer – das darfst du",
+    "titelidee": "Kfz-Versicherung teurer: Wie lange kündigen? | Kleingedruckt",
     "kernfakt": "Für 2027 erwartet die Verbraucherzentrale eine Erhöhung der Kfz-Versicherung um rund 7 % (je nach Schutz); wegen harten Wettbewerbs soll es auch günstigere Angebote geben. Kündigung zum Jahresende ging bei den meisten Verträgen bis 30.11. (Ausnahme: Verträge, die sich am Abschlusstag erneuern). Bei einer Beitragserhöhung gilt ein Sonderkündigungsrecht von vier Wochen nach Erhalt der Mitteilung. Keine Anbieter nennen, keine Rechtsberatung.",
     "quellen": "Verbraucherzentrale NRW https://www.verbraucherzentrale.nrw/2027 (Stand 04.12.2026); Verbraucherzentrale https://www.verbraucherzentrale.de/node/127791",
     "hooks": [
@@ -1306,8 +1333,11 @@
     "loop": "Also, check den Brief deiner Versicherung und:",
     "teilmoment": "Autofahrer teilen jeden Spartipp",
     "spannung": "Auto im Schneefall, Versicherungsbrief, vier Wochen als Kalenderkette",
-    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
-    "visuell": "3D: Auto im Schneefall von vorn, Scheinwerfer im Nebel, Brief fliegt auf die Windschutzscheibe, Kalender-Kette 4 Wochen; Prozentzeichen als Partikel. Muster: Auto/Verkehr + Du gegen Autorität."
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck. | Head-of-Content-Plan 15.12.2026 (KURS AB 16.12.2026): Suchfrage, Titel nach K4, Auflösung im letzten Drittel, Schleife. Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen.",
+    "visuell": "3D: Auto im Schneefall von vorn, Scheinwerfer im Nebel, Brief fliegt auf die Windschutzscheibe, Kalender-Kette 4 Wochen; Prozentzeichen als Partikel. Muster: Auto/Verkehr + Du gegen Autorität.",
+    "suchfrage": "Kfz-Versicherung wird teurer: Wie lange darf ich kündigen?",
+    "hoc": true,
+    "rahmen": "frist"
    },
    "17:30": {
     "serie": "mythos",
@@ -1315,7 +1345,7 @@
     "saeule": "C",
     "thema": "Rentiere haben wirklich eine rote Nase – Mythos oder Fakt?",
     "anlass": "4. Advent (20.12.); BMJ-Weihnachtsausgabe 2012 „Why Rudolph’s nose is red“",
-    "titelidee": "Mythos oder Fakt? #25: Haben Rentiere wirklich eine rote Nase?",
+    "titelidee": "Haben Rentiere wirklich eine rote Nase? | Mythos oder Fakt?",
     "kernfakt": "FAKT (kleine Studie). BMJ 2012 (Ince u. a.): Die Rentiernase ist sehr stark durchblutet – bei fünf gesunden Menschen lag die Gefäßdichte bei 15 mm/mm², bei zwei Rentiernasen 25 % höher. Das schützt die Nase vor dem Erfrieren und hilft, die Gehirntemperatur zu regulieren; viele Schleimdrüsen kommen dazu. Infrarotaufnahmen zeigten, dass die Nasen tatsächlich rot sind. Stichprobe klein (2 Rentiere, 5 Menschen) – so sagen.",
     "quellen": "ScienceDaily 17.12.2012 https://www.sciencedaily.com/releases/2012/12/121217190634.htm ; Ince et al., BMJ 2012;345:e8311 – vor Skript im Original prüfen",
     "hooks": [
@@ -1328,9 +1358,12 @@
     "loop": "Also: Mythos oder",
     "teilmoment": "Weihnachts-Wissen für die Familienrunde am 4. Advent",
     "spannung": "Rentier im Schnee, Wärmebild der Nase, Gefäßdichte-Balken 15 vs. 18,75",
-    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck. | Head-of-Content-Plan 15.12.2026 (KURS AB 16.12.2026): Suchfrage, Titel nach K4, Auflösung im letzten Drittel, Schleife. Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen.",
     "visuell": "3D: Rentier-Kopf im Schnee, Nase im Infrarot-Wärmebild leuchtet rot, Blutgefäß-Netz im Makro, Atemdampf. Muster: Mythos gegen Gewissheit.",
-    "aufloesung": "erst am Ende (Regel 08.12.): Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts"
+    "aufloesung": "erst am Ende (Regel 08.12.): Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts",
+    "suchfrage": "Haben Rentiere wirklich eine rote Nase?",
+    "hoc": true,
+    "rahmen": "mythos"
    },
    "20:00": {
     "serie": "test",
@@ -1338,7 +1371,7 @@
     "saeule": "B",
     "thema": "Stern-Test: Siehst du einen weißen Stern, den es nicht gibt? (Kanizsa)",
     "anlass": "4. Advent (20.12.) – Stern als Weihnachtsmotiv",
-    "titelidee": "Mach den Test #24: Wetten, du siehst einen Stern, der nicht da ist?",
+    "titelidee": "Optische Täuschung: Stern, der nicht da ist | Mach den Test",
     "kernfakt": "Kanizsa-Figur (Gaetano Kanizsa, Arbeit von 1955): Ausgeschnittene Kreise („Pac-Man“-Formen) legen nahe, dass davor eine hellere Fläche liegt – du siehst sie, obwohl an den Kanten kein Helligkeits-, Farb- oder Texturunterschied existiert (modale Vervollständigung). Erklärungsansätze: Das Wahrnehmungssystem lehnt Zufall ab (Rock & Anson 1979); endgestoppte Neuronen im visuellen Kortex (Peterhans u. a. 1986). Im Video: Stern aus fünf ausgeschnittenen Kreisen/Kugelsegmenten. Auflösung: Kreise werden ergänzt, der Stern verschwindet.",
     "quellen": "Illusions Index „Kanizsa Triangle“ https://www.illusionsindex.org/i/kanizsa-triangle ; Kanizsa, G. (1955) – vor Skript prüfen",
     "hooks": [
@@ -1351,9 +1384,12 @@
     "loop": "Also, noch mal hinschauen:",
     "teilmoment": "Auflösung: Der Stern verschwindet, wenn man die Kreise ergänzt",
     "spannung": "Fünf Kugelsegmente, Stern erscheint, Timer 3 s, Kreise werden ergänzt",
-    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck.",
+    "hinweis": "Neu vom Sicherheitsnetz (09.12.2026). Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen; Reihenfolge der 3 Hook-Varianten nach hookcheck. | Head-of-Content-Plan 15.12.2026 (KURS AB 16.12.2026): Suchfrage, Titel nach K4, Auflösung im letzten Drittel, Schleife. Alle Zahlen vor dem Skript in der Primärquelle gegenprüfen.",
     "visuell": "3D: fünf matte Kugelsegmente vor dunklem Grund mit warmen Lichtern, hellerer Stern erscheint scheinbar, Kamera fährt heran, Kugeln drehen sich zum Vollkreis.",
-    "rätsel": "Stern gesehen? Ja/Nein"
+    "rätsel": "Stern gesehen? Ja/Nein",
+    "suchfrage": "Optische Täuschung: Stern, den es nicht gibt",
+    "hoc": true,
+    "rahmen": "wette"
    }
   }
  ],

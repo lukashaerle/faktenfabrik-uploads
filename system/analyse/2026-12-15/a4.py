@@ -1,0 +1,26 @@
+import json, pandas as pd, numpy as np
+from scipy import stats
+pd.set_option('display.width',250); pd.set_option('display.max_columns',40); pd.set_option('display.max_rows',200)
+df=pd.DataFrame(json.load(open('df.json')))
+Y=df[df.yt_ok].copy()
+Y['ig2']=np.where(Y.ig_ok,(Y.ig>=900),np.nan)
+def tab(col,d=Y):
+    g=d.groupby(col).agg(n=('yt','size'),yt_med=('yt','median'),yt_mean=('yt','mean'),yt_max=('yt','max'),stay=('yt_stay','median'),avgpct=('yt_avgpct','median'),subs=('yt_subs','sum'),likes=('yt_likes','mean'),ig_med=('ig','median'),ig2=('ig2','sum'),ig_n=('ig2','count'))
+    g['über1300']=d[d.yt>=1300].groupby(col).size(); g['über1300']=g['über1300'].fillna(0).astype(int)
+    return g.round(1).sort_values('stay',ascending=False)
+print('K) THEMENFELD (alle Phasen, YouTube auswertbar n=%d)'%len(Y)); print(tab('feld').to_string())
+print(); print('L) HOOK-RAHMEN'); print(tab('rahmen').to_string())
+print(); print('   nur kurze Videos seit 24.11.:'); K=Y[Y.dauer<45]; print(tab('feld',K).to_string()); print(tab('rahmen',K).to_string())
+print()
+print('M) TOP 10 % nach Summe aller Plattformen (nur Videos mit allen drei Plattformen, n=%d)'%len(df[df.yt_ok&df.ig_ok&df.tt_ok]))
+A=df[df.yt_ok&df.ig_ok&df.tt_ok].copy().sort_values('gesamt',ascending=False)
+n10=int(round(len(A)*0.1)); top=A.head(n10); rest=A.iloc[n10:]; bottom=A.tail(int(len(A)*0.3))
+print(top[['datum','slot3','phase','serie','feld','rahmen','dauer','gesamt','yt','tt','ig','yt_stay','yt_avgpct','hook']].to_string(index=False,max_colwidth=52))
+print('   Top-10%% vs Rest: stay %.1f vs %.1f | Ø-Anteil %.1f vs %.1f | Dauer %.0f vs %.0f'%(top.yt_stay.median(),rest.yt_stay.median(),top.yt_avgpct.median(),rest.yt_avgpct.median(),top.dauer.median(),rest.dauer.median()))
+for col in('feld','rahmen','serie','slot3','phase'):
+    print('  ',col,'Top:',dict(top[col].value_counts()),'| unteres Drittel:',dict(bottom[col].value_counts()))
+print()
+print('N) ABOS: Videos mit den meisten gewonnenen Abos (YouTube)')
+print(Y.sort_values('yt_subs',ascending=False).head(12)[['datum','phase','feld','yt','yt_subs','yt_stay','hook']].to_string(index=False,max_colwidth=60))
+print('   Abos je 1.000 Aufrufe nach Feld:'); g=Y.groupby('feld').agg(subs=('yt_subs','sum'),views=('yt','sum'),n=('yt','size')); g['je1000']=(g.subs/g.views*1000).round(2); print(g.sort_values('je1000',ascending=False).to_string())
+print('   Spearman Abos ~ Aufrufe: %.2f | Abos ~ stay: %.2f | Abos ~ Dauer: %.2f'%(stats.spearmanr(Y.yt_subs.fillna(0),Y.yt).statistic,stats.spearmanr(Y.yt_subs.fillna(0),Y.yt_stay).statistic,stats.spearmanr(Y.yt_subs.fillna(0),Y.dauer).statistic))
