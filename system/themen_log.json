@@ -1213,5 +1213,24 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7719569108567706919",
   "youtube_url": "https://youtube.com/shorts/vIxVi9wme-I",
   "instagram_url": "https://www.instagram.com/reel/Dg-dra2Ne82/"
+ },
+ {
+  "datum": "2026-12-15",
+  "slot": "20:00",
+  "thema": "Mach den Test #19: Prozent-Test – Mantel 100 €, erst +20 %, dann −20 %: kostet 96 € (100 × 1,2 = 120; 20 % von 120 = 24; 120 − 24 = 96). Rätsel 1–4 (100/96/104/120 €), Testpause 3 s; gleiche Prozente rauf und runter enden immer unter dem Start (1 − p²)",
+  "titel": "Mach den Test #19: Wetten, du rechnest diesen 100-Euro-Mantel falsch?",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "B",
+  "serie": "test",
+  "folge": 19,
+  "vorspann": false,
+  "hook_formel": "wette",
+  "laenge": 41.76,
+  "quellen_antwort": "Quelle: Rechnung zum Nachprüfen – 100 € × 1,2 = 120 €; 20 % von 120 € = 24 €; 120 € − 24 € = 96 € (also 100 × 1,2 × 0,8 = 96). Prozentuale Veränderung erklärt: https://studyflix.de/mathematik/prozentuale-veranderung-berechnen-5610",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7719608239242890535",
+  "youtube_url": "https://youtube.com/shorts/tSyas5oUoeU",
+  "instagram_url": "https://www.instagram.com/reel/Dg-uvrRzMMU/"
  }
 ]
