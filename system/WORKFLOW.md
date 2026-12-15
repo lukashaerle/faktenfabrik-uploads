@@ -1,5 +1,7 @@
 # FAKTENFABRIK – Arbeitsanleitung für die automatischen Aufträge
 
+> **⚠️ SENDEPLAN SEIT DO 17.12.2026 (Lukas, 15.12.): nur noch 2 Videos pro Tag – 11:30 „Kleingedruckt“ und 20:00 „Mach den Test“.** Der Slot 17:30 mit der Reihe „Mythos oder Fakt?“ entfällt (schwächster Slot: Median 451 Aufrufe gegenüber 827 um 11:30; auf YouTube nur halb so viel). Ab dem 17.12. nichts mehr für 17:30 planen, bauen oder posten; themen.json braucht pro Tag nur noch die Slots „11:30“ und „20:00“ (ein Tag gilt als vollständig belegt, wenn diese beiden belegt sind). Wochenplan = 14 Themen. Das geht allen älteren Angaben mit drei Slots in dieser Datei vor.
+
 Diese Anleitung liest jeder geplante Auftrag zuerst. Sie beschreibt, wie ein Video von der Idee bis zum Upload entsteht.
 Kanal: TikTok @faktenfabrik.tv und YouTube Shorts „Faktenfabrik“ (@faktenfabrik-tv). Inhaber: Lukas.
 
