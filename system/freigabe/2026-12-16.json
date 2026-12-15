@@ -1,0 +1,40 @@
+{
+ "datum": "2026-12-16",
+ "videos": [
+  {
+   "kanal": "faktenfabrik",
+   "slot": "11:30",
+   "serie": "kleingedruckt",
+   "folge": 21,
+   "thema": "Kleingedruckt #21: Deutschlandticket 2027 – ab 1.1.2027 66,80 € statt 63 € im Monat (+3,80 €, 801,60 € im Jahr), Preis erstmals per Kostenindex; Kündigung nur bis zum 10. eines Monats, sonst zahlt man den nächsten Monat mit, nächster Stichtag 10.01.2027 (ZDFheute 30.09.2026, ADAC 01.10.2026, DB Regio)",
+   "titel": "Kleingedruckt #21: Dein Deutschlandticket kostet ab Januar 3,80 Euro mehr.",
+   "caption": "Kleingedruckt #21: Dein Deutschlandticket kostet ab Januar 3,80 Euro mehr.\nDeutschlandticket 2027: ab 1.1.2027 66,80 € statt 63 € im Monat, also 801,60 € im Jahr. Den Preis bestimmt erstmals ein Kostenindex. Kündigen geht bis zum 10. eines Monats, danach läuft das Abo noch einen Monat weiter. Ausnahme Deutsche Bahn: Wer der Änderung bis 30.11. nicht zugestimmt hat, dessen Abo endet am 31.12.\nQuellen: ZDFheute (30.09.2026); ADAC (01.10.2026); Deutsche Bahn Regio; Verbraucherzentrale\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n🏭 Fabrik-Crew: Welchen Fakt sollen wir als Nächstes prüfen?\n#faktenfabrik #kleingedruckt #deutschlandticket #sparen",
+   "quellen_antwort": "Quelle: ZDFheute, 30.09.2026 – ab 1.1.2027 66,80 € statt 63 € im Monat, Preis erstmals per Index: https://www.zdfheute.de/politik/deutschland/deutschlandticket-preis-2027-regionalverkehr-nahverkehr-100.html · Kündigung bis zum 10. eines Monats: ADAC https://www.adac.de/news/deutschlandticket/ und Deutsche Bahn https://regional.bahn.de/tickets/Deutschlandticket",
+   "laenge": 39.46,
+   "hook": "Dein Deutschlandticket kostet ab Januar 3,80 Euro mehr.",
+   "hook_punkte": 95,
+   "originalitaet": "Geprüft: themen_check OK; am 24.11. lief nur die DB-Zustimmungsfrist (30.11.), Preis 2027 und 10er-Kündigungsfrist sind neu. Viele Nachrichtenartikel zur Preiserhöhung, kein bestimmtes Creator-Video gefunden oder übernommen – eigener Hook (Zahl), eigener Aufbau (Fallblatt-Anzeige, Münz-Zug, Preis-Maschine, Bahnübergang).",
+   "draft_id": "1af35480-38bd-4ba5-bb7b-ab102a82c258",
+   "ig_upload_id": "15bebc68-eef1-435f-8d9c-380d6b366507",
+   "video": "2026-12-16/1130_IG.mp4",
+   "vorschau": "2026-12-16/1130_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-16",
+    "slot": "11:30",
+    "thema": "Kleingedruckt #21: Deutschlandticket 2027 – ab 1.1.2027 66,80 € statt 63 € im Monat (+3,80 €, 801,60 € im Jahr), Preis erstmals per Kostenindex; Kündigung nur bis zum 10. eines Monats, sonst zahlt man den nächsten Monat mit, nächster Stichtag 10.01.2027 (ZDFheute 30.09.2026, ADAC 01.10.2026, DB Regio)",
+    "titel": "Kleingedruckt #21: Dein Deutschlandticket kostet ab Januar 3,80 Euro mehr.",
+    "format": "standard",
+    "look": "flach",
+    "stil": "v3",
+    "saeule": "A",
+    "serie": "kleingedruckt",
+    "folge": 21,
+    "vorspann": false,
+    "hook_formel": "zahl",
+    "laenge": 39.46,
+    "quellen_antwort": "Quelle: ZDFheute, 30.09.2026 – ab 1.1.2027 66,80 € statt 63 € im Monat, Preis erstmals per Index: https://www.zdfheute.de/politik/deutschland/deutschlandticket-preis-2027-regionalverkehr-nahverkehr-100.html · Kündigung bis zum 10. eines Monats: ADAC https://www.adac.de/news/deutschlandticket/ und Deutsche Bahn https://regional.bahn.de/tickets/Deutschlandticket"
+   },
+   "status": "bereit"
+  }
+ ]
+}
