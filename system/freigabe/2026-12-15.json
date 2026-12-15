@@ -71,6 +71,42 @@
     "quellen_antwort": "Quelle: Krenzelok u. a., Am J Emerg Med 1996 – 22.793 Weihnachtsstern-Fälle bei US-Giftnotrufzentralen, kein Todesfall (https://pubmed.ncbi.nlm.nih.gov/8906768/) · 92 % ohne Symptome: University of Illinois Extension (https://extension.illinois.edu/blogs/garden-scoop/2020-12-19-poinsettia-myths)"
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "20:00",
+   "serie": "test",
+   "folge": 19,
+   "thema": "Mach den Test #19: Prozent-Test – Mantel 100 €, erst +20 %, dann −20 %: kostet 96 € (100 × 1,2 = 120; 20 % von 120 = 24; 120 − 24 = 96). Rätsel 1–4 (100/96/104/120 €), Testpause 3 s; gleiche Prozente rauf und runter enden immer unter dem Start (1 − p²)",
+   "titel": "Mach den Test #19: Wetten, du rechnest diesen 100-Euro-Mantel falsch?",
+   "caption": "Mach den Test #19: Wetten, du rechnest diesen 100-Euro-Mantel falsch?\nErst 20 % teurer, dann 20 % Rabatt – kostet der Mantel wieder 100 €?\nAuflösung: 96 €. 100 € + 20 % = 120 €. Der Rabatt rechnet von 120 €: 20 % davon sind 24 €, bleiben 96 € (100 × 1,2 × 0,8). Gleiche Prozente rauf und runter enden immer unter dem Start.\nQuelle: eigene Rechnung, im Video Schritt für Schritt nachprüfbar (Grundlagen Prozentrechnung: Studyflix „Prozentuale Veränderung berechnen“)\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\nMehr Fakten frisch aus der Fabrik. 🏭 Fabrik-Crew: Welchen Fakt sollen wir als Nächstes prüfen?\n#faktenfabrik #machdentest #prozentrechnung #mathe",
+   "quellen_antwort": "Quelle: Rechnung zum Nachprüfen – 100 € × 1,2 = 120 €; 20 % von 120 € = 24 €; 120 € − 24 € = 96 € (also 100 × 1,2 × 0,8 = 96). Prozentuale Veränderung erklärt: https://studyflix.de/mathematik/prozentuale-veranderung-berechnen-5610",
+   "laenge": 41.76,
+   "hook": "Wetten, du rechnest diesen 100-Euro-Mantel falsch?",
+   "hook_punkte": 100,
+   "originalitaet": "Geprüft: themen_log hat Kleingedruckt #2 (Fake-Rabatt/Streichpreis-Regel) und Glühwein-Rechentest #6 – Prozent-Asymmetrie (+20/−20) als Mitmach-Rätsel ist neu; Prozent-Rätsel gibt es als Zeitungs-Quiz (z. B. Butterpreis +20 %), kein bestimmtes Creator-Video übernommen – eigener Hook (Wette, 100-€-Mantel), eigener Aufbau (Kacheln 1–4, Schein-Säule 25→30→24 Scheine, Kurven ±10/20/50 %).",
+   "draft_id": "6b742289-3be8-4e58-9873-ddc62e6acb8d",
+   "ig_upload_id": "e85aa409-0268-470a-b5f3-a921654a5a8b",
+   "video": "2026-12-15/2000_IG.mp4",
+   "vorschau": "2026-12-15/2000_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-15",
+    "slot": "20:00",
+    "thema": "Mach den Test #19: Prozent-Test – Mantel 100 €, erst +20 %, dann −20 %: kostet 96 € (100 × 1,2 = 120; 20 % von 120 = 24; 120 − 24 = 96). Rätsel 1–4 (100/96/104/120 €), Testpause 3 s; gleiche Prozente rauf und runter enden immer unter dem Start (1 − p²)",
+    "titel": "Mach den Test #19: Wetten, du rechnest diesen 100-Euro-Mantel falsch?",
+    "format": "standard",
+    "look": "flach",
+    "stil": "v3",
+    "saeule": "B",
+    "serie": "test",
+    "folge": 19,
+    "vorspann": false,
+    "hook_formel": "wette",
+    "laenge": 41.76,
+    "quellen_antwort": "Quelle: Rechnung zum Nachprüfen – 100 € × 1,2 = 120 €; 20 % von 120 € = 24 €; 120 € − 24 € = 96 € (also 100 × 1,2 × 0,8 = 96). Prozentuale Veränderung erklärt: https://studyflix.de/mathematik/prozentuale-veranderung-berechnen-5610"
+   },
+   "hinweis": "Look STIL FLACH (WORKFLOW: gilt seit 08.12. für jede Folge, geht STIL 3D vor). „Mehr Fakten frisch aus der Fabrik.“ aus der Aufnahme geschnitten (Länge 41,8 s), steht in der Caption. Testpause 3 s (Sprechpause per recut).",
+   "status": "bereit"
   }
  ]
 }
