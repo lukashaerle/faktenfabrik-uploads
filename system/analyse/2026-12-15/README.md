@@ -28,3 +28,7 @@ Grundlage des Abschnitts „KURS AB 16.12.2026“ in `system/WORKFLOW.md`. Der B
 - Im flachen Stil: Aufrufe steigen mit dem Ø-Anteil angesehen (rho 0,60).
 - Abos je 1.000 Aufrufe: Wissen 1,81, Strafe/Verbot 1,26, Fristen und Preise 0,43, Mach den Test 0,61.
 - Bildbewegung, Gegenstandsgröße, Frage oder Zahl im Hook: kein messbarer Zusammenhang mit der Bleibequote (18 flache Videos).
+
+## Kaltstart-Beispiel (K8, nicht aktiv)
+
+`kaltstart_beispiel.patch` zeigt die Bauweise an der Folge vom 10.12.2026, 11:30 („Gehweg nicht geräumt“): Die bisherige `frame`-Funktion heißt `frameSzene(t, c, tEcht)`, eine neue `frame` zeigt in den ersten 0,8 s das stärkste Bild der Folge (hier der Sturz aus Szene E) und läuft danach normal weiter. Titel und Untertitel bleiben in echter Zeit, die Stimme startet unverändert bei 0,0 s. Das Vergleichsvideo alt gegen neu ging am 15.12.2026 an Lukas. Der Test startet erst nach seinem Ok (WORKFLOW, K8).

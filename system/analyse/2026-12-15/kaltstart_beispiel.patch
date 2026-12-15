@@ -1,0 +1,36 @@
+--- system/ep_2026-12-10_1130/episode.js	2026-12-15 13:59:27.177237048 +0100
++++ system/ep_kalt_neu/episode.js	2026-12-15 17:44:22.215808622 +0100
+@@ -72,6 +72,7 @@
+ ton(tG - 0.12, 'whoosh', 0.6); ton(tTrick, 'pop', 0.5); ton(tZettel, 'pop', 0.45); ton(tNicht, 'swipe', 0.6);
+ ton(tH - 0.12, 'whoosh', 0.6); ton(tWer, 'pop', 0.6); ton(tMieter, 'pop', 0.6); ton(tVerm, 'pop', 0.6);
+ ton(tI - 0.12, 'whoosh', 0.6); ton(tI + 0.34, 'pop', 0.5); ton(tJ - 0.12, 'whoosh', 0.6);
++ton(0.16, 'swipe', 0.5); ton(0.5, 'hit', 0.5); // Kaltstart: Sturz in den ersten 0,8 s
+ window.__ffSchnitte = [tGer, t50, tB, tRahmen, tWege, tC, tLaeuft, tWerk, tSieben, tD, tAnf, tDann, tSicher, tE, tRutscht, tHaftet, tEig,
+   tF, tAuf, tVertrag, tDran, tG, tZettel, tFlur, tNicht, tH, tWer, tVerm, tI, tFakten + 0.8, tJ, DUR - 1.4];
+ 
+@@ -333,7 +334,7 @@
+ 
+ const fmt = (n) => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+ 
+-function frame(t, c) {
++function frameSzene(t, c, tEcht) {
+   const s = szene(t), tau = t >= tJ ? t - DUR : t, A = c.AN;
+   zeig(c.As, s === 'A'); zeig(c.Bs, s === 'B'); zeig(c.Cs, s === 'C'); zeig(c.Ds, s === 'D'); zeig(c.Es, s === 'E'); zeig(c.Fs, s === 'F'); zeig(c.Gs, s === 'G'); zeig(c.Hs, s === 'H');
+   zeig(c.fab.g, s === 'I'); if (s === 'I') c.fab.update(t);
+@@ -412,7 +413,15 @@
+   c.blitz.setAttribute('opacity', bl.toFixed(3)); zeig(c.blitz, bl > 0.002);
+   let fk = 0, ff = FLUTEN[0]; for (const f of FLUTEN) { const k = (t - (f[0] - 0.2)) / 0.4; if (k > 0 && k < 1) { fk = k; ff = f; } }
+   c.fl(fk, ff[1], ff[2]);
+-  c.ov.update(t, null, KAM2D);
++  c.ov.update(tEcht, null, KAM2D);
++}
++
++// KALTSTART (Test, Head-of-Content-Plan K8): Die ersten 0,8 s zeigen das stärkste Bild der Folge (Sturz aus Szene E),
++// Titel und Untertitel laufen in echter Zeit weiter. Danach harter Schnitt mit kurzem Blitz zurück in Szene A.
++const KALT = 0.8;
++function frame(t, c) {
++  frameSzene(t < KALT ? tRutscht + 0.2 + t : t, c, t);
++  if (t >= KALT && t < KALT + 0.2) { c.blitz.setAttribute('opacity', (0.75 * (1 - (t - KALT) / 0.2)).toFixed(3)); c.blitz.style.display = ''; }
+ }
+ 
+ boot({ DUR, build, frame });
