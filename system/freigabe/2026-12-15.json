@@ -35,6 +35,42 @@
     "quellen_antwort": "Quelle: DHL Group, Pressemitteilung 13.11.2026 – ab 1.1.2027 geplant (Genehmigung steht noch aus): Paket bis 2 kg online 6,19 €, Filiale 6,79 €, direkt an die Packstation 5,99 €; bis 5 kg online 7,69 €: https://group.dhl.com/de/presse/pressemitteilungen/2026/deutsche-post-ag-passt-paketpreise-fuer-privatkunden-zum-1-januar-2027-moderat-an.html · Filialpreis 5 kg 8,29 €: ÖKO-TEST https://www.oekotest.de/geld-versicherungen/dhl-zieht-die-preise-an-so-teuer-wird-der-paketversand-2027_602283_1.html"
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "17:30",
+   "serie": "mythos",
+   "folge": 20,
+   "thema": "Mythos oder Fakt? #20: Ein Blatt Weihnachtsstern ist tödlich – MYTHOS. US-Giftnotrufe: 22.793 Fälle, kein Todesfall, 92 % ohne Symptome (Krenzelok u. a., Am J Emerg Med 1996); Mythos aus unbelegtem Fall 1919 (Hawaii); Ohio-State-Rattenversuch 1970er ohne Wirkung; Giftinformationszentrale Bonn: Zuchtformen gering giftig, Milchsaft reizt (Ersatz für Kopf-Wärme-Thema = Wiederholung von #3)",
+   "urteil": "MYTHOS",
+   "titel": "Mythos oder Fakt? #20: Ein Blatt Weihnachtsstern tötet dich. Mythos oder Fakt?",
+   "caption": "Mythos oder Fakt? #20: Ein Blatt Weihnachtsstern tötet dich. Mythos oder Fakt?\nIst der Weihnachtsstern giftig? Im Dezember steht er überall – und alle warnen.\nUrteil: Mythos. US-Giftnotrufe zählten 22.793 Weihnachtsstern-Fälle: kein Todesfall, rund 92 % ohne Beschwerden. Die Giftinformationszentrale Bonn stuft Zuchtformen als gering giftig ein – der Milchsaft kann Haut und Magen reizen. Für Katzen kann viel davon gefährlich werden.\nQuellen: Am J Emerg Med 1996, Uni Illinois, NYBG, Giftinformationszentrale Bonn\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n🏭 Fabrik-Crew: Welchen Fakt sollen wir als Nächstes prüfen?\n#faktenfabrik #mythosoderfakt #weihnachtsstern #wissen",
+   "quellen_antwort": "Quelle: Krenzelok u. a., Am J Emerg Med 1996 – 22.793 Weihnachtsstern-Fälle bei US-Giftnotrufzentralen, kein Todesfall (https://pubmed.ncbi.nlm.nih.gov/8906768/) · 92 % ohne Symptome: University of Illinois Extension (https://extension.illinois.edu/blogs/garden-scoop/2020-12-19-poinsettia-myths)",
+   "laenge": 41.39,
+   "hook": "Ein Blatt Weihnachtsstern tötet dich. Mythos oder Fakt?",
+   "hook_punkte": 100,
+   "originalitaet": "Geplantes Thema (Wärmeverlust über den Kopf) war Wiederholung von Mythos #3 (28.11.) → Ersatz Weihnachtsstern-Giftigkeit, nicht in themen_log; deutsche Medien warnen meist nur, kein bestimmtes Creator-Video übernommen – eigener Hook (Zahl „Ein Blatt“), eigener Aufbau (Fensterbank, 1919-Kalender, Rattenversuch, Notruf-Zähler, Milchsaft-Makro).",
+   "draft_id": "154bd741-021f-4733-9b3a-c36f0b3e00f9",
+   "ig_upload_id": "29018855-deff-4ff3-b06a-57dd9c509ff0",
+   "video": "2026-12-15/1730_IG.mp4",
+   "vorschau": "2026-12-15/1730_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-15",
+    "slot": "17:30",
+    "thema": "Mythos oder Fakt? #20: Ein Blatt Weihnachtsstern ist tödlich – MYTHOS. US-Giftnotrufe: 22.793 Fälle, kein Todesfall, 92 % ohne Symptome (Krenzelok u. a., Am J Emerg Med 1996); Mythos aus unbelegtem Fall 1919 (Hawaii); Ohio-State-Rattenversuch 1970er ohne Wirkung; Giftinformationszentrale Bonn: Zuchtformen gering giftig, Milchsaft reizt (Ersatz für Kopf-Wärme-Thema = Wiederholung von #3)",
+    "titel": "Mythos oder Fakt? #20: Ein Blatt Weihnachtsstern tötet dich. Mythos oder Fakt?",
+    "format": "standard",
+    "look": "flach",
+    "stil": "v3",
+    "saeule": "C",
+    "serie": "mythos",
+    "folge": 20,
+    "vorspann": false,
+    "hook_formel": "mythos",
+    "laenge": 41.39,
+    "quellen_antwort": "Quelle: Krenzelok u. a., Am J Emerg Med 1996 – 22.793 Weihnachtsstern-Fälle bei US-Giftnotrufzentralen, kein Todesfall (https://pubmed.ncbi.nlm.nih.gov/8906768/) · 92 % ohne Symptome: University of Illinois Extension (https://extension.illinois.edu/blogs/garden-scoop/2020-12-19-poinsettia-myths)"
+   },
+   "status": "bereit"
   }
  ]
 }
