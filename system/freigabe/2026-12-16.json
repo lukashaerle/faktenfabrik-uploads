@@ -35,6 +35,42 @@
     "quellen_antwort": "Quelle: ZDFheute, 30.09.2026 – ab 1.1.2027 66,80 € statt 63 € im Monat, Preis erstmals per Index: https://www.zdfheute.de/politik/deutschland/deutschlandticket-preis-2027-regionalverkehr-nahverkehr-100.html · Kündigung bis zum 10. eines Monats: ADAC https://www.adac.de/news/deutschlandticket/ und Deutsche Bahn https://regional.bahn.de/tickets/Deutschlandticket"
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "17:30",
+   "serie": "mythos",
+   "folge": 21,
+   "thema": "Mythos oder Fakt? #21: Heißes Wasser auf die vereiste Autoscheibe – MYTHOS. Starke Temperaturwechsel verursachen oft Spannungsrisse, lauwarmes/kaltes Wasser friert wieder fest (ADAC); besser ca. 40 °C warmes Wasser in Gummi-Wärmflasche, Bahn für Bahn (ADAC-Experte, ZDFheute 10.01.2026)",
+   "urteil": "MYTHOS",
+   "titel": "Mythos oder Fakt? #21: Eine Kanne heißes Wasser rettet deine Eisscheibe. Mythos oder Fakt?",
+   "caption": "Mythos oder Fakt? #21: Eine Kanne heißes Wasser rettet deine Eisscheibe. Mythos oder Fakt?\nAutoscheibe vereist: Hilft heißes Wasser? Der Trick kursiert jeden Winter im Netz.\nUrteil: Mythos. Der ADAC rät klar ab: Starke Temperaturwechsel verursachen oft Spannungsrisse im Glas, und lauwarmes Wasser direkt auf der Scheibe friert sofort wieder fest. Besser: etwa 40 °C warmes Wasser in eine Gummi-Wärmflasche füllen und Bahn für Bahn über das Eis streichen. Vor dem Losfahren muss die ganze Scheibe frei sein.\nQuellen: ADAC; ZDFheute (10.01.2026)\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n🏭 Fabrik-Crew: Welchen Fakt sollen wir als Nächstes prüfen?\n#faktenfabrik #mythosoderfakt #autotipps #wissen",
+   "quellen_antwort": "Quelle: ADAC – heißes Wasser auf die Scheibe „auf keinen Fall“, Gefahr von Spannungsrissen: https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/eiskratzen/ · Wärmflasche mit etwa 40 °C: ADAC-Experte bei ZDFheute, 10.01.2026: https://www.zdfheute.de/ratgeber/autoscheiben-enteisen-tipps-eiskratzer-enteiserspray-100.html",
+   "laenge": 40.5,
+   "hook": "Eine Kanne heißes Wasser rettet deine Eisscheibe. Mythos oder Fakt?",
+   "hook_punkte": 95,
+   "originalitaet": "Geprüft: themen_check OK; am 08.12. lief nur das Guckloch-Bußgeld, heißes Wasser ist neu. Viele Ratgeber-Artikel zum Trick, kein bestimmtes Creator-Video übernommen – eigener Hook (Zahl „Eine Kanne“), eigener Aufbau (Kessel, Auto im Eisblock, Glas-Querschnitt, Eiszapfen, Riss, Wärmflasche).",
+   "draft_id": "ccc2d1b2-e724-45dc-b492-703751f4b1d0",
+   "ig_upload_id": "5b99f0d3-865b-4d0c-bdb6-1dfc55cfb744",
+   "video": "2026-12-16/1730_IG.mp4",
+   "vorschau": "2026-12-16/1730_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-16",
+    "slot": "17:30",
+    "thema": "Mythos oder Fakt? #21: Heißes Wasser auf die vereiste Autoscheibe – MYTHOS. Starke Temperaturwechsel verursachen oft Spannungsrisse, lauwarmes/kaltes Wasser friert wieder fest (ADAC); besser ca. 40 °C warmes Wasser in Gummi-Wärmflasche, Bahn für Bahn (ADAC-Experte, ZDFheute 10.01.2026)",
+    "titel": "Mythos oder Fakt? #21: Eine Kanne heißes Wasser rettet deine Eisscheibe. Mythos oder Fakt?",
+    "format": "standard",
+    "look": "flach",
+    "stil": "v3",
+    "saeule": "C",
+    "serie": "mythos",
+    "folge": 21,
+    "vorspann": false,
+    "hook_formel": "mythos",
+    "laenge": 40.5,
+    "quellen_antwort": "Quelle: ADAC – heißes Wasser auf die Scheibe „auf keinen Fall“, Gefahr von Spannungsrissen: https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/eiskratzen/ · Wärmflasche mit etwa 40 °C: ADAC-Experte bei ZDFheute, 10.01.2026: https://www.zdfheute.de/ratgeber/autoscheiben-enteisen-tipps-eiskratzer-enteiserspray-100.html"
+   },
+   "status": "bereit"
   }
  ]
 }
