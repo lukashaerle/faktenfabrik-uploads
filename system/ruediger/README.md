@@ -19,7 +19,14 @@ Reihe „Rüdiger“ (Lukas, 16.12.2026): Die erfundene Figur Rüdiger (Glatze, 
 
 - Jede Folge zeigt oben links ein Abzeichen **„CHAOS-LEVEL <n>“** (orange, gleiche Schrift wie die Kopfzeile; nicht über der Kopfzeile, nicht im Untertitel-Band).
 - **Level berechnen – nur wahrheitsgemäß** (Lukas, 16.12., 14:18: „das muss wahrheitsgetreu sein“): Das Level steigt NIE automatisch. Es ergibt sich ausschließlich aus echten, gerade abgelesenen Zahlen:
-  - Punkte = Summe über ALLE bisher erschienenen Rüdiger-Folgen auf allen drei Plattformen: Likes + 3 × Kommentare, dazu 10 × Abos/Follower, die seit dem Start von Rüdiger (16.12.2026, 20:00) dazugekommen sind. Level = 1 + floor(Punkte / 150), höchstens 10. Weil die Summe nur wachsen kann, fällt das Level nie, ohne dass etwas geschönt wird.
+  - Punkte = Summe über ALLE bisher erschienenen Rüdiger-Folgen auf allen drei Plattformen: Likes + 3 × Kommentare, dazu 10 × Abos/Follower, die seit dem Start von Rüdiger (16.12.2026, 20:00) dazugekommen sind. Die Schwellen steigen steil (Lukas, 16.12., 14:19). Punkte, die insgesamt erreicht sein müssen:
+
+    | Level | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+    | Punkte | 150 | 500 | 1.500 | 4.000 | 10.000 | 25.000 | 60.000 | 150.000 | 400.000 |
+
+  - Geprüft wird einmal pro Tag beim Bau der Folge. Ist die nächste Schwelle erreicht, steigt Rüdiger um GENAU EIN Level (auch wenn die Punkte für mehr reichen würden – der Rest zählt für die nächsten Tage). Ist sie nicht erreicht, bleibt das Level des Vortags stehen.
+  - Das Video sagt ehrlich, was fehlt: Einblendung „Noch <Schwelle − Punkte> Punkte bis Level <n+1>“ (echte Zahl, Stand-Uhrzeit). Bei einem Aufstieg: „Level <n> geschafft!“
+  - Weil die Summe nur wachsen kann, fällt das Level nie, ohne dass etwas geschönt wird.
   - Zahlen frisch beim Bau ablesen (vidIQ-Werkzeuge, YouTube Studio über Chrome, `stats_log.json` nur, wenn der Eintrag vom selben Tag ist) und mit Uhrzeit in `themen_log.json` speichern (`"chaos_level"`, `"chaos_punkte"`, `"chaos_zahlen": {likes, kommentare, neue_abos, stand}`).
   - Fehlt eine Zahl oder ist sie nicht sicher: Level bleibt, wie es war, und im Video wird KEINE Zahl gezeigt. Nie schätzen, nie runden nach oben, nie „vorziehen“.
   - Die Einblendung „… Likes · … Kommentare · … neue Abos → Level n“ zeigt genau diese Zahlen, mit „Stand <Uhrzeit>“.
