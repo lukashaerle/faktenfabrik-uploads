@@ -1,0 +1,47 @@
+# Rüdiger – Bauanleitung (Slot 20:00 ab 17.12.2026)
+
+Reihe „Rüdiger“ (Lukas, 16.12.2026): Die erfundene Figur Rüdiger (Glatze, grauer Haarkranz, Schnauzer, orange Warnweste, blaues Shirt, olivgrüner Kombi) bricht mit voller Überzeugung eine echte Alltags- oder Verkehrsregel. Die Folge eskaliert absurd, am Ende kommt eine Prüfungsfrage mit A, B, C oder D. Pilot: `ep_2026-12-16/` (Warnblinker in zweiter Reihe) – das ist das Vorbild für Aufbau, Kamera, Untertitel und Einblendungen.
+
+## Feste Regeln (Lukas' Entscheidungen vom 16.12.2026)
+
+1. **Erster Satz immer „Das ist Rüdiger.“** Kein Kaltstart (K8 gilt nicht für Rüdiger).
+2. **„Scheiß Rüdiger“ kommt mehrmals vor** (3–5×), z. B. „[sighs] Scheiß Rüdiger.“, „Und Scheiß Rüdiger macht seinen scheiß …“, „Wegen Scheiß Rüdiger.“. Nie im YouTube-Titel, nie im Titelbild, nie in der Kopfzeile (kostet Werbeeinnahmen).
+3. **Rüdigers fester Spruch: „Merkt doch keiner.“** – einmal pro Folge, bevor es eskaliert (als Sprechblase/Einblendung und vom Erzähler zitiert).
+4. **Länge 30–35 Sekunden** gesprochener Text (rund 70–80 Wörter), plus 2,5 s Halt auf der Frage.
+5. **Lösung wird nicht verraten** – weder im Video noch in Caption/Beschreibung. Die Quelle steht in der Beschreibung (die Leute dürfen selbst nachlesen).
+6. **Kein fester Schluss-Gag**, jede Eskalation ist neu (die Raumstation war nur in Folge 1).
+7. **Kein Begleiter**, Rüdiger allein.
+8. **Themen-Mix** aus Verkehr (mit echter Führerschein-Prüfungsfrage) und Alltagsrecht (Nachbarn, Müll, Silvester, Einkaufen). Nicht dasselbe Thema wie Kleingedruckt am selben Tag. `python3 system/lib/themen_check.py` Pflicht.
+9. **Fakten:** Regel und richtige Antwort mit seriöser Quelle (Gesetz, ADAC, Bußgeldkatalog-Seiten mit Datum) belegen; die Eskalation ist erkennbar erfunden. Beträge nur, wenn belegt.
+10. **Kommentar-Bot:** Fragt jemand nach der Lösung, antwortet der Bot witzig, ohne Lösung (z. B. „Rüdiger tippt auf D. Merkt doch keiner.“).
+
+## Skript-Aufbau
+
+Absatz 1: „[deadpan] Das ist Rüdiger. [sighs] Scheiß Rüdiger.“ → Absatz 2: was Rüdiger will → Absatz 3: die Regel, die er bricht + „Merkt doch keiner.“ → Absätze 4–6: Eskalation in 3–4 Stufen, jede größer (Straße → Stadt → Land …), dazwischen „Scheiß Rüdiger“ → Absatz 7: Folge für Rüdiger (Strafe mit belegtem Betrag) → Absatz 8: „[calm] Prüfungsfrage: <Frage>? A, B, C oder D?“
+Antworten (im Bild, nicht gesprochen): eine richtige, zwei plausible falsche, eine Rüdiger-Antwort (z. B. „Immer, wenn Rüdiger …“).
+
+## Stimme
+
+Erzähler **Enno** (`0ZCNS8ylUzwSNXteStas`), Modell `eleven_v4`, genau EINE Aufnahme mit `creative_generate_speech` (generations_count 1), Ton-Tags auf Englisch in eckigen Klammern: `[deadpan]`, `[sighs]`, `[annoyed]`, `[exasperated]`, `[building intensity]`, `[calm]`. Wortzeiten kommen mit `creative_get_flow_run_status` (Feld `words`) – damit die Zeiten in `scene.js` setzen. Kosten rund 300 Credits.
+
+## Bauen
+
+```
+cd system/ruediger && npm ci --no-audit --no-fund     # einmal
+cp -r ep_2026-12-16 ep_<datum>                          # Vorlage
+# vo.mp3 ablegen, scene.js anpassen: Zeitplan T, Fahrzeuge/Figuren/Orte der Eskalation, shots, caps, drawLabels, Kopfzeile „RÜDIGER #<n>“
+EP=ep_<datum> PORT=8781 node render.mjs stills 1 5 12 20 27 33 40      # Standbilder ANSEHEN (Kamera nie in einem Haus: über Fahrbahn |x|/|z|<4 oder über Dächern y>18)
+EP=ep_<datum> PORT=8781 node render.mjs seg a 0 <hälfte> &               # zwei Abschnitte parallel, je ~10–20 min
+EP=ep_<datum> PORT=8782 node render.mjs seg b <hälfte> <dauer>
+python3 mix.py ep_<datum> <dauer> --ticks <von>,<bis> --dings <A>,<B>,<C>,<D>
+# zusammenfügen: concat segs/a.mp4 segs/b.mp4 (-c copy), Ton mix.wav dazu (-c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart)
+# IG-Fassung: -crf 21; Titelbild = Bild bei 0,5 s
+```
+
+Weltraum-, Luft- und Stadtaufnahmen sind teuer (bis 4 s pro Bild). Rendern rechtzeitig starten (spätestens 04:30).
+
+## Texte
+
+- **YouTube-Titel:** Suchfrage zuerst, ≤ 60 Zeichen, endet mit „ | Rüdiger“, z. B. „Warnblinker in zweiter Reihe: Was droht? | Rüdiger“ (plus „#shorts“ nach WORKFLOW).
+- **Caption:** Zeile 1 Rüdigers Vorhaben mit Witz, Zeile 2 „Prüfungsfrage: … A, B, C oder D? 👇“, Zeile 3 belegter Fakt mit Quelle (ohne die Lösung), KI-Zeile („KI-Stimme, Grafik per Code“, „Rüdiger ist eine erfundene Figur“), Musikzeile, Hashtags `#faktenfabrik #rüdiger` + 3 Themen-Tags.
+- `themen_log.json`: `"serie": "ruediger"`, `"look": "ruediger_3d"`, `"stimme": "Enno"`.
