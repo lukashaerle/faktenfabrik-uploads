@@ -90,7 +90,7 @@ Grundlage: „Huss“ bekam 2.003 seiner 3.265 YouTube-Aufrufe über YouTube-Suc
 - **Formate, die am besten ankommen:** Rätsel mit Auswahl 1–4 (Schilder/Kacheln 1–4, Countdown-Balken, Auflösung mit Stempel), Vergleich mit Zahl (Spuren/Balken nebeneinander, Zähler zählt hoch), Du gegen Autorität mit Summe.
 - **Bühne:** dunkle, farbige Welten (je Kapitel eigene Palette), Tiefe durch Ebenen (Berge/Hügel/Tannen o. ä. mit Parallaxe), Szenenwechsel per `flut()` in Sprechpausen. Nichts hüpft oder wackelt.
 - **Text:** nur über `overlay.js` (Blöcke, Etiketten mit `anker2d`, Stempel) – nie Text ins SVG, außer Ziffern auf Schildern/Kacheln.
-- **Fan-Rituale bleiben** (Crew-Ansprache, „Mehr Fakten frisch aus der Fabrik.“ – als Abspann die gezeichnete Fabrik aus dem Vorbild, Stempel-Sound `thud` nach `whoosh`).
+- **Fan-Rituale bleiben** (ohne „Crew“ – seit 17.12. gestrichen, „Mehr Fakten frisch aus der Fabrik.“ – als Abspann die gezeichnete Fabrik aus dem Vorbild, Stempel-Sound `thud` nach `whoosh`).
 - **Caption-KI-Zeile:** „Dieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).“ themen_log/Freigabe: `"look": "flach"`.
 - **Themen:** Die VISUELL-STARK-REGEL gilt sinngemäß – „3D-Test“ heißt jetzt „Zeichen-Test“: Gibt es eine Handlung, die man als flache Animation zeigen kann? Feld `visuell` beschreibt die 2D-Idee.
 - **Effekte gezielt einsetzen (Lukas, 08.12.2026: „überall einfach das beste mitnehmen und einbauen“):** Pro Video mindestens ein „Wow-Moment“, der die Geschichte trägt – z. B. Schneegestöber, Funkenregen, Rauch/Dampf, Wirbel/Tornado, Splitter, Wasser, Glitzern, Zähler, der hochrast. Als 2D-Partikel im SVG (Muster: Gischt/Schneefall in `ep_flach_bremsweg/episode.js`); ein einzelner three.js-Effekt in einer eigenen Ebene ist erlaubt, wenn er flach eingefärbt ist und zum Stil passt (kein 3D-Look). Effekte nie als Deko ohne Bezug.
@@ -100,10 +100,10 @@ Grundlage: „Huss“ bekam 2.003 seiner 3.265 YouTube-Aufrufe über YouTube-Suc
 ## LOOK v4 + FABRIK-WELT + FAN-RITUALE (Lukas, 07.12.2026, 18:36–18:45 – BILD-TEIL seit 07.12. 23:24 durch „STIL FLACH“ ersetzt; Fan-Rituale gelten weiter)
 - **Bild:** `system/stil3d/README.md` Abschnitt 7 ist Pflicht: Jede Folge spielt in der Faktenfabrik (`fabrik()`: Fließband, Warnstreifen, Halle, Prüfmaschine), farbig statt grau (Palette je Kapitel), Look `vivid`, kein Nebel. Das Urteil stempelt immer die Prüfmaschine (MYTHOS/FAKT/ERLAUBT/VERBOTEN …).
 - **Tempo:** spätestens alle 2,5 s eine neue Einstellung (Totale/Nah/Makro im Wechsel), Objekte fahren auf dem Band ein, Held dreht sich, nichts steht still. `bilder.py` prüft den Takt („TAKT“-Meldung = nachbessern, nicht ignorieren).
-- **Fan-Rituale (Fans heißen „Fabrik-Crew“):**
+- **Fan-Rituale** (SEIT 17.12.2026 OHNE „Crew“ – Lukas, 16.12.: „finde ich total unpassend“. Das Wort „Crew“ bzw. „Fabrik-Crew“ kommt nirgends mehr vor: nicht im Sprechtext, nicht in der Caption, nicht im Titel, nicht in Kommentar-Antworten. Zuschauer direkt mit „du“ bzw. „ihr“ ansprechen.):
   1. Festes Ende jeder Folge (letzter Satz vor dem Loop, gesprochen): „Mehr Fakten frisch aus der Fabrik.“ – danach wie bisher der Loop-Satz. Ausnahme: wenn das Skript dadurch über die Zielzeit kommt, nur in der Caption.
-  2. Die Kommentar-Bitte spricht die Crew an („Crew, schreibt …“), die Caption endet mit „🏭 Fabrik-Crew: Welchen Fakt sollen wir als Nächstes prüfen?“
-  3. **„Die Crew fragt“:** Mindestens 1 Thema pro Woche stammt aus einer Kommentar-Frage unserer Videos (Kommentare über vidIQ lesen; Frage sachlich übernehmen, KEINEN Nutzernamen nennen, „Aus der Crew kam die Frage …“). Im Themenplan Feld `crew_frage: true`.
+  2. Die Kommentar-Bitte spricht die Zuschauer direkt an („Schreib …“ / „Schreibt …“, ohne „Crew“), die Caption endet mit „🏭 Welchen Fakt sollen wir als Nächstes prüfen?“
+  3. **„Ihr habt gefragt“:** Mindestens 1 Thema pro Woche stammt aus einer Kommentar-Frage unserer Videos (Kommentare über vidIQ lesen; Frage sachlich übernehmen, KEINEN Nutzernamen nennen, „In den Kommentaren kam die Frage …“). Im Themenplan Feld `crew_frage: true` (Feldname bleibt technisch so).
   4. Gleicher Stempel-Sound (`thud` nach `whoosh`) bei jedem Urteil – das Ohr soll die Faktenfabrik erkennen.
 
 ## STIL 3D – PRODUKTION (Standard ab Sa 05.12.2026 · ersetzt beim BAUEN des Bildes „STIL A“)
@@ -177,7 +177,7 @@ Die Teilnummer als Wort schreiben (Jesco liest Ziffern manchmal falsch); Nummer 
 2. Direkt danach eine kurze Frage an den Zuschauer („Was glaubst du?“) – FINN schaut in die Kamera, 1 s Bühne mit „MYTHOS?“ / „FAKT?“ (Kommentar-Köder).
 3. **AUFLÖSUNG ERST AM ENDE (Lukas, 08.12.2026, 18:19 – gilt ab sofort für jede Folge, geht älteren Regeln vor):** Die Frage „Mythos oder Fakt?“ kommt gleich am Anfang (Hook), das Urteil erst ganz am Schluss. Dazwischen Spannung aufbauen, ohne das Ergebnis zu verraten: was dafür spricht, was dagegen spricht, der Test/die Zahl, die es entscheidet, woher der Glaube kommt. Kein Satz und kein Bild davor darf das Urteil vorwegnehmen (auch nicht „nur halb“, „stimmt nicht ganz“, rote/grüne Farben, durchgestrichene Behauptung).
 4. Das Urteil als großer Stempel bei ca. 80–90 % der Länge, gesprochen „Die Antwort: Mythos.“ (bzw. Fakt / halb wahr) – **MYTHOS** (rot), **FAKT** (grün) oder **HALB WAHR** (gelb), Ton `whoosh` + `thud`. Direkt danach ein Satz mit dem, was wirklich stimmt (Zahl/Quelle). Nur belegte Aussagen; bei Körper-/Gesundheitsthemen keine Ratschläge, die über die Quelle hinausgehen.
-5. Kommentar-Bitte VOR der Auflösung („Crew, was tippt ihr – Mythos oder Fakt? Schreibt's in die Kommentare.“), danach Auflösung, „Mehr Fakten frisch aus der Fabrik.“, Loop-Zeile („Also: Mythos oder …“).
+5. Kommentar-Bitte VOR der Auflösung („Was tippst du – Mythos oder Fakt? Schreibt's in die Kommentare.“), danach Auflösung, „Mehr Fakten frisch aus der Fabrik.“, Loop-Zeile („Also: Mythos oder …“).
 6. **Titel, Startbild, Caption-Anfang und Hook verraten das Urteil nie** (kein „– MYTHOS“ im Titel, kein „stimmt nicht“). Das Urteil steht frühestens in der zweiten Caption-Zeile.
 
 **Mach den Test – Aufbau:**
