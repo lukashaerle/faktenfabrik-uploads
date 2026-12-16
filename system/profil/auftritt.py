@@ -285,7 +285,7 @@ def pb14(key):
 
 
 # ---------------------------------------------------------------- Banner (2560×1440; Desktop zeigt y 509–931, Handy zusätzlich nur x 507–2053)
-REIHEN = [('KLEINGEDRUCKT', '11:30'), ('MYTHOS ODER FAKT?', '17:30'), ('MACH DEN TEST', '20:00')]
+REIHEN = [('KLEINGEDRUCKT', '11:30'), ('MYTHOS ODER FAKT?', '17:30'), ('RÜDIGER', '20:00')]  # 20:00 seit 16.12.2026 Rüdiger (vorher Mach den Test)
 BW, BH = 2560, 1440
 
 
@@ -300,7 +300,7 @@ def banner9(key):
     fabrik(c, 110, 886, 290, 262, mix(f['belt'], f['bg1'], 0.10), 1.0, rauch=2, fenster=f['held'], tor=mix(f['belt'], '#000000', 0.35))
     band(c, 322, 2250, 830, 54, f['belt'], f['top'], f['rolle'], f['nabe'])
     kiste(c, 430, 834 - 84, 84, 84, 12, f['kiste'], f['ink'])
-    for (name, zeit), xm, held in zip(REIHEN, (780, 1280, 1780), (False, True, False)):
+    for (name, zeit), xm, held in zip(REIHEN, (780, 1280, 1780), (False, False, True)):
         col = f['held'] if held else f['kiste']; ink = f['hink'] if held else f['ink']
         kiste(c, xm - 232, 724, 464, 110, 16, col, ink, mark=None, r=18)
         text(c, name, xm, 724 + 42, font('bold', 30), P(ink), 'c', 1.0)
