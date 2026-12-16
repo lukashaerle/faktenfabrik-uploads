@@ -3912,6 +3912,134 @@
      "nachmessung": true
     }
    ]
+  },
+  {
+   "datum": "2026-12-16",
+   "stand": "22:05 Berlin (Tagesreview Mittwoch; Apify TikTok 15 Videos, Instagram 14 Reels/Posts via apify/instagram-scraper (posts), YouTube 10 Shorts + vidIQ user_channels; Gratisguthaben). 20:00-Video (Rüdiger #1) bei Messung erst ca. 1 h alt. Videos vom 15.12. als Nachmessung.",
+   "kanaele": {
+    "tiktok": {
+     "follower": 39,
+     "herzen_gesamt": 975,
+     "videos": 87,
+     "aufrufe_letzte15": 16040,
+     "likes_letzte15": 205,
+     "kommentare_letzte15": 20,
+     "shares_letzte15": 35,
+     "quelle": "Apify clockworks/tiktok-profile-scraper",
+     "hinweis": "inkl. Huss-Video vom 20.11. mit 12.800 Aufrufen"
+    },
+    "youtube": {
+     "abonnenten": 100,
+     "aufrufe_gesamt": 87123,
+     "videos": 84,
+     "aufrufe_letzte10_shorts": 6527,
+     "likes_letzte10_shorts": 101,
+     "kommentare_letzte10_shorts": 5,
+     "quelle": "vidIQ user_channels + Apify grow_media"
+    },
+    "instagram": {
+     "aufrufe_letzte15": 9641,
+     "likes_letzte15": 76,
+     "kommentare_letzte15": 8,
+     "hinweis": "Follower nicht abrufbar (posts-Modus); 14 Reels geliefert + 1 älteres",
+     "quelle": "Apify apify/instagram-scraper"
+    }
+   },
+   "videos": [
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "kleingedruckt",
+     "folge": 21,
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "laenge": 39.46,
+     "format": "standard",
+     "datum": "2026-12-16",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #21: Dein Deutschlandticket kostet ab Januar 3,80 Euro mehr.",
+     "tiktok": {
+      "id": "7719847533614239009",
+      "aufrufe": 248,
+      "likes": 25,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DhAZNouh0d6",
+      "aufrufe": 175,
+      "likes": 2,
+      "kommentare": 2
+     },
+     "youtube": {
+      "id": "iw6Yh_Lqo6k",
+      "aufrufe": 37,
+      "likes": 4,
+      "kommentare": 0
+     }
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "mythos",
+     "folge": 21,
+     "saeule": "C",
+     "hook_formel": "mythos",
+     "laenge": 40.5,
+     "format": "standard",
+     "datum": "2026-12-16",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #21: Eine Kanne heißes Wasser rettet deine Eisscheibe. Mythos oder Fakt?",
+     "tiktok": {
+      "id": "7719940294573083937",
+      "aufrufe": 231,
+      "likes": 11,
+      "kommentare": 1,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DhBCb_phk_1",
+      "aufrufe": 147,
+      "likes": 2,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "xIJDViHFm_g",
+      "aufrufe": 67,
+      "likes": 2,
+      "kommentare": 0
+     }
+    },
+    {
+     "look": "ruediger_3d",
+     "serie": "ruediger",
+     "folge": 1,
+     "laenge": 43.3,
+     "format": "standard",
+     "datum": "2026-12-16",
+     "slot": "20:00",
+     "thema": "Warnblinker in zweiter Reihe",
+     "tiktok": {
+      "id": "7719979887032814887",
+      "aufrufe": 173,
+      "likes": 16,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DhBUMNDNt_m",
+      "aufrufe": 426,
+      "likes": 12,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "Jix741dAmX0",
+      "aufrufe": 419,
+      "likes": 4,
+      "kommentare": 0
+     }
+    }
+   ]
   }
  ]
 }
