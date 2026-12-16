@@ -1,0 +1,43 @@
+{
+ "datum": "2026-12-17",
+ "videos": [
+  {
+   "kanal": "faktenfabrik",
+   "slot": "11:30",
+   "serie": "kleingedruckt",
+   "folge": 22,
+   "thema": "Kleingedruckt #22: Weihnachtsbaum im Wald schlagen – ohne Erlaubnis Diebstahl (§ 242 StGB: Geldstrafe oder bis 5 Jahre); Fall Neuruppin: Förster bot den Baum für 30 € an, Mann lehnte ab, Strafbefehl des Amtsgerichts über 15 Tagessätze zu je 20 € = 300 € (Berliner Zeitung 24.12.2022, RA E. Khazaeli); erlaubt bei Forstämtern/Baumhöfen gegen Bezahlung",
+   "titel": "Weihnachtsbaum im Wald schlagen: Was droht? | Kleingedruckt",
+   "caption": "Dein Weihnachtsbaum aus dem Wald kann 300 Euro kosten.\nKleingedruckt #22\nDarf man einen Weihnachtsbaum im Wald schlagen? Ohne Erlaubnis nicht: Jeder Wald gehört Land, Gemeinde oder Privatleuten, und wer dort einen Baum mitnimmt, begeht Diebstahl. Im Fall aus Neuruppin bot der Förster den Baum noch für 30 € an. Der Mann lehnte ab und bekam einen Strafbefehl über 300 € (15 Tagessätze zu je 20 €). Das Gesetz sieht Geldstrafe oder bis zu fünf Jahre Haft vor; bei geringem Wert wird nur auf Antrag oder bei besonderem öffentlichem Interesse verfolgt. Wie hoch eine Strafe ausfällt, hängt vom Einzelfall ab. Erlaubt ist das Selberschlagen dort, wo Forstämter oder Baumhöfe es anbieten, gegen Bezahlung. Nur zur Information, keine Rechtsberatung.\nQuellen: Berliner Zeitung (24.12.2022, Rechtsanwalt E. Khazaeli); §§ 242, 248a StGB\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n🏭 Welchen Fakt sollen wir als Nächstes prüfen?\n#faktenfabrik #kleingedruckt #weihnachtsbaum #recht",
+   "quellen_antwort": "Quelle: Berliner Zeitung, 24.12.2022 – Rechtsanwalt Ehssan Khazaeli schildert den Fall aus Neuruppin (Strafbefehl über 15 Tagessätze zu je 20 €, zusammen 300 €): https://www.berliner-zeitung.de/article/darf-ich-mir-einen-weihnachtsbaum-aus-dem-koepenicker-forst-schlagen-300467 · Gesetz: § 242 StGB https://www.gesetze-im-internet.de/stgb/__242.html",
+   "laenge": 36.9,
+   "hook": "Dein Weihnachtsbaum aus dem Wald kann 300 Euro kosten.",
+   "hook_punkte": 85,
+   "kaltstart": true,
+   "originalitaet": "Geprüft: themen_check nur Treffer auf den eigenen Planeintrag, themen_log ohne dieses Thema. Viele Ratgeber-Artikel, kein bestimmtes Creator-Video gefunden oder übernommen – eigener Blickwinkel (30 € Angebot gegen 300 € Strafe), eigener Hook und Aufbau. Kaltstart (K8).",
+   "draft_id": "6293d7d2-2d02-45e8-9d30-45841544864c",
+   "ig_upload_id": "38c9b67f-e273-41a0-9e3b-9eac9c707cbc",
+   "video": "2026-12-17/1130_IG.mp4",
+   "vorschau": "2026-12-17/1130_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-17",
+    "slot": "11:30",
+    "thema": "Kleingedruckt #22: Weihnachtsbaum im Wald schlagen – ohne Erlaubnis Diebstahl (§ 242 StGB: Geldstrafe oder bis 5 Jahre); Fall Neuruppin: Förster bot den Baum für 30 € an, Mann lehnte ab, Strafbefehl des Amtsgerichts über 15 Tagessätze zu je 20 € = 300 € (Berliner Zeitung 24.12.2022, RA E. Khazaeli); erlaubt bei Forstämtern/Baumhöfen gegen Bezahlung",
+    "titel": "Weihnachtsbaum im Wald schlagen: Was droht? | Kleingedruckt",
+    "format": "standard",
+    "look": "flach",
+    "stil": "v3",
+    "saeule": "A",
+    "serie": "kleingedruckt",
+    "folge": 22,
+    "vorspann": false,
+    "hook_formel": "zahl",
+    "rahmen": "strafe",
+    "kaltstart": true,
+    "laenge": 36.9,
+    "quellen_antwort": "Quelle: Berliner Zeitung, 24.12.2022 – Rechtsanwalt Ehssan Khazaeli schildert den Fall aus Neuruppin (Strafbefehl über 15 Tagessätze zu je 20 €, zusammen 300 €): https://www.berliner-zeitung.de/article/darf-ich-mir-einen-weihnachtsbaum-aus-dem-koepenicker-forst-schlagen-300467 · Gesetz: § 242 StGB https://www.gesetze-im-internet.de/stgb/__242.html"
+   },
+   "status": "bereit"
+  }
+ ]
+}
