@@ -15,6 +15,14 @@ Reihe „Rüdiger“ (Lukas, 16.12.2026): Die erfundene Figur Rüdiger (Glatze, 
 9. **Fakten:** Regel und richtige Antwort mit seriöser Quelle (Gesetz, ADAC, Bußgeldkatalog-Seiten mit Datum) belegen; die Eskalation ist erkennbar erfunden. Beträge nur, wenn belegt.
 10. **Kommentar-Bot:** Fragt jemand nach der Lösung, antwortet der Bot witzig, ohne Lösung (z. B. „Rüdiger tippt auf D. Merkt doch keiner.“).
 
+## Chaos-Level (Lukas, 16.12.2026, 14:14): Likes und Abos machen Rüdiger crazier
+
+- Jede Folge zeigt oben links ein Abzeichen **„CHAOS-LEVEL <n>“** (orange, gleiche Schrift wie die Kopfzeile; nicht über der Kopfzeile, nicht im Untertitel-Band).
+- **Level berechnen** (vor dem Skript, mit echten Zahlen aus `system/stats_log.json`, sonst über Chrome/vidIQ): Likes der letzten Rüdiger-Folge auf allen drei Plattformen + 10 × neue Abos/Follower seit der letzten Folge = Punkte. Level = 1 + floor(Punkte / 150), höchstens 10, nie niedriger als das Level davor. Folge 1 = Level 1. Rechnung und Zahlen in `themen_log.json` (`"chaos_level"`, `"chaos_punkte"`) festhalten. Keine Zahl erfinden: fehlen die Werte, Level der Vorfolge übernehmen.
+- **Was das Level ändert:** die Größe der Eskalation, nicht die Regel oder die Fakten. Level 1–2: Straße/Viertel. 3–4: ganze Stadt. 5–6: ganz Deutschland. 7–8: Europa/Weltraum. 9–10: Rüdiger verändert die Weltgeschichte (Mondlandung, Dinosaurier …). Zusätzlich pro Level ein sichtbares Detail an Rüdiger (Level 2 Sonnenbrille, 3 zweite Warnweste, 4 Megafon, 5 Anhänger, 6 Schaufelbagger statt Kombi … frei erfinden, aber fortlaufend behalten).
+- **Am Ende** (nur im Bild, während der Prüfungsfrage, klein unter den Antworten): „Jeder Like und jedes Abo macht Rüdiger crazier – morgen: Level <n oder n+1?>“. Nicht sprechen, nicht im Titel. Caption-Zeile: „Jeder Like und jedes Abo bringt Rüdiger aufs nächste Chaos-Level.“
+- Nie „Like für Like“, „Folge für Folge“ oder Ähnliches (Plattformen werten Engagement-Tausch als Fake-Engagement).
+
 ## Skript-Aufbau
 
 Absatz 1: „[deadpan] Das ist Rüdiger. [sighs] Scheiß Rüdiger.“ → Absatz 2: was Rüdiger will → Absatz 3: die Regel, die er bricht + „Merkt doch keiner.“ → Absätze 4–6: Eskalation in 3–4 Stufen, jede größer (Straße → Stadt → Land …), dazwischen „Scheiß Rüdiger“ → Absatz 7: Folge für Rüdiger (Strafe mit belegtem Betrag) → Absatz 8: „[calm] Prüfungsfrage: <Frage>? A, B, C oder D?“
