@@ -1,13 +1,13 @@
 # Rüdiger – Bauanleitung (Slot 20:00 ab 17.12.2026)
 
-Reihe „Rüdiger“ (Lukas, 16.12.2026): Die erfundene Figur Rüdiger (Glatze, grauer Haarkranz, Schnauzer, orange Warnweste, blaues Shirt, olivgrüner Kombi) bricht mit voller Überzeugung eine echte Alltags- oder Verkehrsregel. Die Folge eskaliert absurd, am Ende kommt eine Prüfungsfrage mit A, B, C oder D. Pilot: `ep_2026-12-16/` (Warnblinker in zweiter Reihe) – das ist das Vorbild für Aufbau, Kamera, Untertitel und Einblendungen.
+Reihe „Rüdiger“ (Lukas, 16.12.2026): Die erfundene Figur Rüdiger (Glatze, grauer Haarkranz, Schnauzer, orange Warnweste, blaues Shirt, olivgrüner Kombi) bricht mit voller Überzeugung eine echte Alltags- oder Verkehrsregel. Die Folge eskaliert absurd, am Ende kommt eine Prüfungsfrage mit A, B, C oder D. Vorbild: `ep_2026-12-16/` = **Fassung v4b**, so am 16.12.2026 um 20:00 gesendet und von Lukas freigegeben („sonst gut“). Aufbau, Stimme, Schnitt, Musik und Effekte dieser Fassung sind der Standard für jede Folge (Lukas, 16.12., 15:36: „ja unbedingt“).
 
 ## Feste Regeln (Lukas' Entscheidungen vom 16.12.2026)
 
 1. **Erster Satz immer „Das ist Rüdiger.“** Kein Kaltstart (K8 gilt nicht für Rüdiger).
 2. **„Scheiß Rüdiger“ kommt mehrmals vor** (3–5×), z. B. „[sighs] Scheiß Rüdiger.“, „Und Scheiß Rüdiger macht seinen scheiß …“, „Wegen Scheiß Rüdiger.“. Nie im YouTube-Titel, nie im Titelbild, nie in der Kopfzeile (kostet Werbeeinnahmen).
 3. **Rüdigers fester Spruch: „Merkt doch keiner.“** – einmal pro Folge, bevor es eskaliert (als Sprechblase/Einblendung und vom Erzähler zitiert).
-4. **Länge 30–35 Sekunden** gesprochener Text (rund 70–80 Wörter), plus 2,5 s Halt auf der Frage.
+4. **Länge:** Ziel 32–38 Sekunden fertiges Video (Folge 1 hatte 43 s, weil sie das Chaos-Level erklären musste). Rund 85–95 Wörter Text bei 1,06-facher Geschwindigkeit, danach 2 s Halt auf Frage und Abo-Hinweis.
 5. **Lösung wird nicht verraten** – weder im Video noch in Caption/Beschreibung. Die Quelle steht in der Beschreibung (die Leute dürfen selbst nachlesen).
 6. **Kein fester Schluss-Gag**, jede Eskalation ist neu (die Raumstation war nur in Folge 1).
 7. **Kein Begleiter**, Rüdiger allein.
@@ -39,33 +39,67 @@ Reihe „Rüdiger“ (Lukas, 16.12.2026): Die erfundene Figur Rüdiger (Glatze, 
   - In der nächsten Folge kurz auf den Grund zeigen, z. B. Einblendung „1.240 Likes · 85 Kommentare · 31 neue Abos → Level 3“ in den ersten 3 Sekunden (nur echte Zahlen).
 - Nie „Like für Like“, „Folge für Folge“ oder Ähnliches (Plattformen werten Engagement-Tausch als Fake-Engagement).
 
+## Was Lukas am 16.12. an v3 bemängelt hat – und was seitdem Pflicht ist
+
+„Das ist aber sehr ruhig, der Sprecher ist nicht ganz passend und die Musik erst recht nicht, Soundeffekte kannst du auch noch dazu packen“ und „denk an … Schnitte, Kamerawinkel“. Deshalb:
+
 ## Skript-Aufbau
 
-Absatz 1: „[deadpan] Das ist Rüdiger. [sighs] Scheiß Rüdiger.“ → Absatz 2: was Rüdiger will → Absatz 3: die Regel, die er bricht + „Merkt doch keiner.“ → Absätze 4–6: Eskalation in 3–4 Stufen, jede größer (Straße → Stadt → Land …), dazwischen „Scheiß Rüdiger“ → Absatz 7: Folge für Rüdiger (Strafe mit belegtem Betrag) → Absatz 8: „[calm] Prüfungsfrage: <Frage>? A, B, C oder D?“
-Antworten (im Bild, nicht gesprochen): eine richtige, zwei plausible falsche, eine Rüdiger-Antwort (z. B. „Immer, wenn Rüdiger …“).
+1. „Das ist Rüdiger. [annoyed] Scheiß Rüdiger. [fast] Chaos-Level <n>.“
+2. Was Rüdiger will (kurze Sätze, je 2–5 Wörter: „Kein Parkplatz. Also? [sarcastic] Zweite Reihe.“)
+3. Die Regel, die er bricht: „[annoyed] Und Scheiß Rüdiger macht seinen scheiß …“ + „[mocking] „Merkt doch keiner.““
+4. Eskalation in 3–4 Stufen, jede größer, Tempo steigt: „[fast] …“ → „[building intensity] …“ → Höhepunkt „[shouting] Wegen Scheiß Rüdiger!“
+5. Absurder Gipfel (Folge 1: Raumstation) mit „[excited]“
+6. Rückfall auf Rüdiger, trocken: „[deadpan] Und Scheiß Rüdiger? …“ + Strafe mit belegtem Betrag
+7. „[curious] Prüfungsfrage: <Frage>? A, B, C oder D? Ab in die Kommentare.“
+8. „[excited] Jeder Like, jeder Kommentar und jedes Abo macht Rüdiger morgen noch crazier.“
+Antworten (nur im Bild): eine richtige, zwei plausible falsche, eine Rüdiger-Antwort.
 
-## Stimme
+## Stimme (ab 16.12.2026)
 
-Erzähler **Enno** (`0ZCNS8ylUzwSNXteStas`), Modell `eleven_v4`, genau EINE Aufnahme mit `creative_generate_speech` (generations_count 1), Ton-Tags auf Englisch in eckigen Klammern: `[deadpan]`, `[sighs]`, `[annoyed]`, `[exasperated]`, `[building intensity]`, `[calm]`. Wortzeiten kommen mit `creative_get_flow_run_status` (Feld `words`) – damit die Zeiten in `scene.js` setzen. Kosten rund 300 Credits.
+Erzähler **Christian Plasa – Social Media** (`nsFsExJHz4xV1sOX6Kdn`), Modell `eleven_v4`, genau EINE Aufnahme mit `creative_generate_speech` (generations_count 1), Tags: `[annoyed] [fast] [sarcastic] [mocking] [building intensity] [shouting] [excited] [deadpan] [curious]`. Enno ist abgelöst (zu ruhig). Rund 380 Credits.
+Die Aufnahme wird NICHT gekürzt, sondern beim Abspielen um den Faktor **1,06** beschleunigt (`SPEED` in scene.js, `speed` in ton.json). Wortzeiten (`words` aus `creative_get_flow_run_status`) unverändert als P-Zeiten in scene.js eintragen; Videozeit t = P / 1,06.
+
+## Schnitt und Kamera (Pflicht)
+
+- **Neue Einstellung alle 1–2 Sekunden**, mindestens 16 Einstellungen pro Folge, jede auf ein Wort geschnitten. Kein Bild länger als 3,5 s, außer Weltraum/Stadt-Totale und Quiz.
+- **Winkel-Katalog** (aus v4b, frei kombinieren): Frontal 3/4 auf Rüdigers Auto · Nahaufnahme Rüdigers Gesicht durch die Scheibe (fov 30–36) · senkrecht von oben (Drohne) · seitlich mitfahrend · Luftbild die Straße entlang · Bodenhöhe von vorn (y 0,7–0,8) · durchs Seitenfenster · Nahaufnahme des Objekts der Regel (Blinker, Handy, Schild …) · schräg von oben auf Rüdiger zu Fuß · hinter dem nächsten Opfer (Bus, Laster) · Kran hoch über die Straße · Stadt-Totale · harter Schnitt zurück auf Rüdigers Auto beim „Scheiß Rüdiger!“-Höhepunkt · Nahaufnahme Strafzettel/Betrag · Quiz von schräg oben.
+- **Wisch-Übergang** (`whip: 1` im Shot): bei jedem Wechsel in eine neue Welt (Straße → Luft, Stadt → Weltraum, → Quiz). Sonst harte Schnitte. Kein Wackeln, kein Zoom-Ruck (Lukas mag das nicht).
+- **Rüdiger nie durch Autos laufen lassen** (Lukas, 16.12.: „verbuggt“): Fußwege als Wegpunkte (`PATH` in scene.js) durch eine Lücke zwischen parkenden Autos legen; parkende Autos bei Bedarf verschieben. In jeder Einstellung, in der er läuft, ein Standbild prüfen.
+- Sprechblasen und Schilder mit `clamp` im Bild halten (nie über den Rand).
+- **Schutzzonen 1080×1920:** nichts Wichtiges über y 168 (Kopfzeile sitzt bei y 205) und unter y 1330 (Beschreibung/Buttons der Apps). Antworten A–D ab y 880, Untertitel im Quiz bei 0,37·H.
+
+## Musik und Effekte (Pflicht)
+
+Alles frei nutzbar, liegt im Repo:
+- Musik `system/assets/musik/ruediger/` (Kevin MacLeod, incompetech.com, CC BY 4.0): Sneaky_Snitch (schleichend-komisch, Aufbau), Volatile_Reaction (treibend, Eskalation), Monkeys_Spinning_Monkeys (Quiz), dazu zum Abwechseln Investigations, Hitman, Five_Armies, Fluffing_a_Duck.
+- **Dramaturgie wie v4b:** Aufbau mit schleichender Musik → bei der ersten großen Eskalation harter Wechsel auf treibende Musik → beim trockenen „Und Scheiß Rüdiger?“ Plattenkratzer, Musik bricht ab → leise schleichend → Quiz mit fröhlicher Musik. Keine „Chill Wave“ bei Rüdiger.
+- Effekte `system/assets/sfx/ruediger/` (vidIQ-Effektbibliothek, kostenlos): whoosh1–3 (Wisch-Schnitte, abwechseln), pop1–3 (Schilder, Zähler, A–D), clownhorn (erstes „Scheiß Rüdiger“), reveal (Chaos-Level, Prüfungsfrage), click (Schalter, Blinker-Ticken), airhorn (Bus/Laster), boom (Stadt), stinger (Höhepunkt), gasp (Raunen), zap/beeps (Weltraum, Signale), scratch (Musikabbruch), gavel (Strafzettel), chaching (Betrag), ding (Abo-Satz). Jeder Effekt braucht einen Anlass im Bild; denselben Effekt nicht zweimal hintereinander.
+- Alles steht in `ep_<datum>/ton.json` (Zeiten in Videosekunden, Vorlage: `ep_2026-12-16/ton.json`), Mischen mit `python3 mix2.py ep_<datum>` (Stimme 0,13 RMS, Musik etwa 10–13 dB darunter und unter der Stimme abgesenkt, −14 LUFS).
+- Optional `"blinker"` für sich vervielfachendes Ticken (nur bei Blinker-Themen; sonst ein passendes Geräusch, das sich mit der Eskalation vervielfacht, z. B. Hupen, Klingeln, Handy-Töne).
 
 ## Bauen
 
 ```
 cd system/ruediger && npm ci --no-audit --no-fund     # einmal
-cp -r ep_2026-12-16 ep_<datum>                          # Vorlage
-# vo.mp3 ablegen, scene.js anpassen: Zeitplan T, Fahrzeuge/Figuren/Orte der Eskalation, shots, caps, drawLabels, Kopfzeile „RÜDIGER #<n>“
-EP=ep_<datum> PORT=8781 node render.mjs stills 1 5 12 20 27 33 40      # Standbilder ANSEHEN (Kamera nie in einem Haus: über Fahrbahn |x|/|z|<4 oder über Dächern y>18)
-EP=ep_<datum> PORT=8781 node render.mjs seg a 0 <hälfte> &               # zwei Abschnitte parallel, je ~10–20 min
+cp -r ep_2026-12-16 ep_<datum>                          # Vorlage v4b
+# vo.mp3 (Plasa, ungekürzt) ablegen; scene.js anpassen:
+#   MAP auf [[0,0],[99,99]] setzen (Welt-Zeit = P; die lange MAP-Liste war nur der Umbau von v3)
+#   T (P-Zeiten), Fahrzeuge/Figuren/Orte, PATH, shots [p0,p1,fn,{whip}], caps, drawLabels, Kopfzeile „RÜDIGER #<n>“, Chaos-Level, DUR
+# ton.json anpassen
+EP=ep_<datum> PORT=8781 node render.mjs stills <eine Zeit je Einstellung>   # ALLE Standbilder ansehen (Kontaktbogen), Fehler beheben
+EP=ep_<datum> PORT=8781 node render.mjs seg a 0 <hälfte> &
 EP=ep_<datum> PORT=8782 node render.mjs seg b <hälfte> <dauer>
-python3 mix.py ep_<datum> <dauer> --ticks <von>,<bis> --dings <A>,<B>,<C>,<D>
-# zusammenfügen: concat segs/a.mp4 segs/b.mp4 (-c copy), Ton mix.wav dazu (-c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart)
-# IG-Fassung: -crf 21; Titelbild = Bild bei 0,5 s
+python3 mix2.py ep_<datum>
+# zusammenfügen: concat segs/a.mp4 segs/b.mp4 (-c copy), mix.wav dazu (-c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart)
+# IG-Fassung: -b:v 3400k -maxrate 4000k; Titelbild = Bild bei 0,5 s
 ```
 
-Weltraum-, Luft- und Stadtaufnahmen sind teuer (bis 4 s pro Bild). Rendern rechtzeitig starten (spätestens 04:30).
+Weltraum-, Luft- und Stadtaufnahmen sind teuer (bis 4 s pro Bild); der Rest rund 1,2 s. Rendern spätestens 04:30 starten. Ist nur ein Stück fehlerhaft: nur diese Einstellungen neu rendern (Schnittgrenzen auf Bildnummern legen) und einsetzen.
 
 ## Texte
 
-- **YouTube-Titel:** Suchfrage zuerst, ≤ 60 Zeichen, endet mit „ | Rüdiger“, z. B. „Warnblinker in zweiter Reihe: Was droht? | Rüdiger“ (plus „#shorts“ nach WORKFLOW).
-- **Caption:** Zeile 1 Rüdigers Vorhaben mit Witz, Zeile 2 „Prüfungsfrage: … A, B, C oder D? 👇“, Zeile 3 belegter Fakt mit Quelle (ohne die Lösung), KI-Zeile („KI-Stimme, Grafik per Code“, „Rüdiger ist eine erfundene Figur“), Musikzeile, Hashtags `#faktenfabrik #rüdiger` + 3 Themen-Tags.
-- `themen_log.json`: `"serie": "ruediger"`, `"look": "ruediger_3d"`, `"stimme": "Enno"`.
+- **YouTube-Titel:** Suchfrage zuerst, ≤ 60 Zeichen, endet mit „ | Rüdiger“ (plus „#shorts“), nie „Scheiß“.
+- **Caption:** Zeile 1 Rüdigers Vorhaben mit Witz; Zeile 2 „Chaos-Level <n>: Jeder Like, jeder Kommentar und jedes Abo macht Rüdiger morgen noch crazier. 👀“; Zeile 3 „Prüfungsfrage: … A, B, C oder D? 👇“; belegter Fakt mit Quelle (ohne Lösung); KI-Zeile („KI-Stimme, Grafik per Code“, YouTube zusätzlich „Rüdiger ist eine erfundene Figur.“); **Musikzeile mit den tatsächlich benutzten Stücken**, z. B. „Musik: Sneaky Snitch, Volatile Reaction, Monkeys Spinning Monkeys – Kevin MacLeod (incompetech.com), CC BY 4.0“ (YouTube ausführlich mit Lizenz-Link); Hashtags `#faktenfabrik #rüdiger` + 3 Themen-Tags.
+- `themen_log.json`: `"serie": "ruediger"`, `"look": "ruediger_3d"`, `"stimme": "Christian Plasa nsFsExJHz4xV1sOX6Kdn"`, `"musik": [...]`.
+- Rechte-Check-Zeile: „Musik Kevin MacLeod CC BY 4.0 mit Namensnennung, Effekte vidIQ-Bibliothek, Grafik per Code, Stimme ElevenLabs bezahlt, KI gekennzeichnet“.

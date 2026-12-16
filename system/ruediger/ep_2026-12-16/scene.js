@@ -1,10 +1,10 @@
 // Rüdiger #1 – Warnblinker in zweiter Reihe. Szene, Kamera, Einblendungen.
-// Zeiten kommen aus den Wortzeiten der Enno-Aufnahme (vo.mp3).
+// Fassung v4b (gesendet 16.12.2026 20:00). Zeiten = Wortzeiten der Plasa-Aufnahme (vo.mp3, ungekürzt) in P; abgespielt mit SPEED 1,06.
 import * as THREE from 'three';
 import { buildCityFns } from '../city.js';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 
-const W = 1080, H = 1920, DUR = 45.0;
+const W = 1080, H = 1920, DUR = 43.3;
 const glc = document.createElement('canvas'); glc.width = W; glc.height = H;
 const renderer = new THREE.WebGLRenderer({ canvas: glc, antialias: true, preserveDrawingBuffer: true });
 renderer.setPixelRatio(1); renderer.setSize(W, H, false);
@@ -34,10 +34,10 @@ C.buildCity(0, 0, R, true);
 
 // ---------- Zeitplan (Sekunden, aus den Wortzeiten)
 const T = {
-  rued1: 0.08, scheiss: 2.24, rued2: 4.16, broetchen: 5.12, kein: 6.32, also: 7.44, zweite: 8.16, und: 9.2, warn: 11.28, hinter: 12.64, bus: 13.44, busBlink: 14.16,
-  dahinter: 15.28, laster: 15.88, lasterBlink: 16.64, strasse: 17.5, dann: 19.28, stadt: 20.08,
-  vierzig: 20.8, alle: 22.4, wegen: 23.52, raum: 25.52, deutschland: 28.44, und2: 29.36, kommt: 30.72, broetchen2: 32.16, knoell: 33.04, sechzig: 34.56,
-  pruef: 35.92, wann: 37.2, A: 39.76, B: 40.48, Cc: 41.2, D: 42.0, taxi: 17.6, taxiBlink: 17.85,
+  rued1: 0.08, scheiss: 2.24, chaos: 4.16, rued2: 6.08, broetchen: 7.44, kein: 8.72, also: 9.76, zweite: 10.48, und: 11.52, warn: 13.6, merkt: 14.88, hinter: 16.24, bus: 17.04, busBlink: 17.76,
+  dahinter: 19.0, laster: 19.15, lasterBlink: 19.35, strasse: 19.02, dann: 20.72, stadt: 21.36,
+  vierzig: 22.08, alle: 23.6, wegen: 24.72, raum: 26.72, deutschland: 29.6, und2: 30.56, kommt: 31.92, broetchen2: 33.44, knoell: 34.4, sechzig: 35.84,
+  pruef: 37.28, wann: 38.64, A: 41.2, B: 41.92, Cc: 42.64, D: 43.44, jeder: 44.56, taxi: 19.3, taxiBlink: 19.5,
 };
 
 // ---------- Fahrzeuge
@@ -66,7 +66,7 @@ for (let n = 0; n < 60; n++) {
 // geparkte Autos an beiden Bordsteinen der Hauptstraße (blinken nicht)
 for (let x = -S * 6 + 7; x < S * 6; x += 5.4) {
   const cx = Math.round(x / S) * S; if (Math.abs(x - cx) < ROADW / 2 + 3) continue;
-  add({ x, z: 4.45, k: 1, color: carCols[Math.floor(rnd() * carCols.length)], kind: 'static', parked: true });
+  add({ x: Math.abs(x - 29.2) < 0.01 ? 29.6 : x, z: 4.45, k: 1, color: carCols[Math.floor(rnd() * carCols.length)], kind: 'static', parked: true });
   add({ x: x + 1.7, z: -4.45, k: 3, color: carCols[Math.floor(rnd() * carCols.length)], kind: 'static', parked: true });
 }
 // die ganze Stadt: Schlangen an allen Kreuzungen (außer auf der Hauptstraße)
@@ -221,7 +221,7 @@ scene.add(stars); stars.visible = false;
 const ease = t => t < 0 ? 0 : t > 1 ? 1 : t * t * (3 - 2 * t);
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 const V = (x, y, z) => new THREE.Vector3(x, y, z);
-const T_STOP = 9.0;
+const T_STOP = 11.3;
 function vState(v, t) {
   const d = dirOf(v.k); let x = v.x, z = v.z, s = 1;
   if (v.kind === 'drive') { const u = Math.max(0, T_STOP - t); const back = u <= 1.5 ? 3 * u * u : 6.75 + 9 * (u - 1.5); x = v.x - d[0] * back; z = v.z - d[1] * back; }
@@ -258,67 +258,92 @@ function updateVehicles(t) {
 }
 
 // Rüdiger zu Fuß: steigt bei ~7,6 s aus und geht in die Bäckerei; kommt bei ~28,9 s mit Brötchen raus
-const CAR_SIDE = new THREE.Vector3(BX - 0.4, 0.35, LZ + 1.45);
+// Weg zwischen Auto und Bäckerei: hinter dem Kombi vorbei, durch die Lücke zwischen zwei Parkern, dann zur Tür
+const PATH = [V(27.5, 0.35, 3.0), V(26.65, 0.35, 3.3), V(26.65, 0.35, 5.5), DOOR.clone()];
+const PLEN = (() => { const L = [0]; for (let i = 1; i < PATH.length; i++) L.push(L[i - 1] + PATH[i].distanceTo(PATH[i - 1])); return L; })();
+function along(u, rev) {
+  const d = (rev ? 1 - u : u) * PLEN[PLEN.length - 1]; let i = 1; while (i < PLEN.length - 1 && d > PLEN[i]) i++;
+  const k = (d - PLEN[i - 1]) / (PLEN[i] - PLEN[i - 1]); const a = PATH[i - 1], b = PATH[i]; const p = a.clone().lerp(b, k);
+  const dir = rev ? a.clone().sub(b) : b.clone().sub(a); return { p, rot: Math.atan2(-dir.z, dir.x) };
+}
 function figState(t) {
-  if (t >= 11.6 && t < 12.8) { const u = ease((t - 11.6) / 1.2); const p = CAR_SIDE.clone().lerp(DOOR, u); return { p, rot: Math.atan2(-(DOOR.z - CAR_SIDE.z), DOOR.x - CAR_SIDE.x), walk: t, show: u < 0.98, bread: false }; }
-  if (t >= 29.3 && t < 35.85) { const u = ease((t - 30.7) / 1.7); const p = DOOR.clone().lerp(CAR_SIDE.clone().add(V(0.4, 0, 0.35)), u); const walking = u > 0 && u < 1; return { p, rot: walking ? Math.atan2(-(CAR_SIDE.z - DOOR.z), CAR_SIDE.x - DOOR.x) : -Math.PI / 2 + 0.25, walk: walking ? t : null, show: true, bread: true }; }
+  if (t >= 14.9 && t < 16.8) { const u = clamp((t - 14.9) / 1.7, 0, 1); const a = along(u, false); return { p: a.p, rot: a.rot, walk: t, show: u < 0.99, bread: false }; }
+  if (t >= 30.5 && t < 37.2) { const u = clamp((t - 31.9) / 2.0, 0, 1); const a = along(u, true); const walking = u > 0 && u < 1; return { p: a.p, rot: walking ? a.rot : -Math.PI / 2 + 0.25, walk: walking ? t : null, show: true, bread: true }; }
   return { show: false };
 }
 
-// ---------- Kamera
+// ================= v4: neue Stimme (Christian Plasa, 1,06x), schnelle Schnitte, neue Winkel =================
+const SPEED = 1.06; // Stimme beschleunigt; alle Zeiten unten in Original-Wortzeit P
+// P (Wortzeit) -> Weltzeit der alten Animation (Fahrzeuge, Figur, Ticket)
+const MAP = [[0, 0.08], [1.49, 2.24], [2.86, 4.16], [4.0, 6.08], [5.04, 7.44], [6.08, 8.72], [7.28, 9.76], [7.91, 10.48], [9.02, 11.52], [10.92, 13.6], [11.98, 14.88], [13.34, 16.24], [14.24, 17.76], [15.42, 19.02], [17.01, 20.72], [18.08, 22.08], [19.6, 23.6], [20.55, 24.72], [22.24, 26.72], [23.6, 28.4], [25.66, 30.56], [26.84, 31.92], [27.72, 32.96], [28.88, 34.4], [30.12, 35.84], [31.35, 37.28], [32.45, 38.64], [34.72, 41.2], [35.36, 41.92], [36.0, 42.64], [36.72, 43.44], [38.72, 44.56], [46.0, 52.0]];
+function remap(p) { if (p <= MAP[0][0]) return MAP[0][1]; for (let i = 1; i < MAP.length; i++) { const [a0, b0] = MAP[i - 1], [a1, b1] = MAP[i]; if (p <= a1) return b0 + (p - a0) / (a1 - a0) * (b1 - b0); } return MAP[MAP.length - 1][1]; }
+const PE = DUR * SPEED;
+const fig = tw => figState(tw);
+const RC = () => V(BX, 0, LZ);
+// Kamera-Einstellungen [p0, p1, fn(u, tw), opts]  opts: whip (Einstieg mit Unschärfe), glow
 const shots = [
-  [0, 4.1, (u, t) => { const s = vState(ruedi, t); return { pos: V(s.x + 8.8, 2.7, -1.6), tgt: V(s.x + 0.2, 1.55, s.z), fov: 40 }; }],
-  [4.1, 6.3, (u, t) => { const s = vState(ruedi, t); return { pos: V(s.x + 5.5, 2.3, -2.6), tgt: V(s.x, 1.5, s.z), fov: 44 }; }],
-  [6.3, 8.1, u => ({ pos: V(-14, 24, -1).lerp(V(-8, 22, -1), ease(u)), tgt: V(45, 0, 1.5), fov: 40 })],
-  [8.1, 12.55, u => ({ pos: V(41, 3.6, -3.3).lerp(V(40, 4.4, -3.3), ease(u)), tgt: V(29, 1.5, 3.6), fov: 42 })],
-  [12.55, 15.2, u => ({ pos: V(38, 5.2, -3.4).lerp(V(39, 7.0, -3.4), ease(u)), tgt: V(22, 1.6, 2.4), fov: 42 })],
-  [15.2, 17.4, u => ({ pos: V(41, 8, -3.6).lerp(V(46, 13, -3.6), ease(u)), tgt: V(14, 1, 2.2).lerp(V(8, 0, 2), ease(u)), fov: 40 })],
-  [17.4, 19.25, u => ({ pos: V(52, 22, -1).lerp(V(62, 46, 0), ease(u)), tgt: V(-40, 0, 2).lerp(V(-90, 0, 2), ease(u)), fov: 40 })],
-  [19.25, 25.45, u => ({ pos: V(120, 230, 190).lerp(V(170, 420, 320), ease(u)), tgt: V(0, 0, 0), fov: 38 })],
-  [25.45, 29.3, u => ({ pos: V(1400, 1700, 2600).lerp(V(1250, 1550, 2350), ease(u)), tgt: V(-600, 250, -1100), fov: 40, space: true })],
-  [29.3, 35.85, u => ({ pos: V(37.5, 3.0, -3.0).lerp(V(36, 2.9, -2.6), ease(u)), tgt: V(29.2, 1.7, 4.2), fov: 42 })],
-  [35.85, DUR + 1, u => ({ pos: V(52, 64, -46).lerp(V(48, 58, -40), ease(u)), tgt: V(14, 0, 4), fov: 38 })],
+  [0, 1.42, (u, tw) => { const s = vState(ruedi, tw); return { pos: V(s.x + 8.8, 2.4, -1.4), tgt: V(s.x + 0.2, 1.5, s.z), fov: 40 }; }, {}],
+  [1.42, 2.8, (u, tw) => { const s = vState(ruedi, tw); return { pos: V(s.x + 4.2, 2.2, -0.6), tgt: V(s.x - 0.2, 1.55, s.z - 0.3), fov: 34 }; }, {}],
+  [2.8, 4.0, (u, tw) => { const s = vState(ruedi, tw); return { pos: V(s.x + 1, 30 - 4 * ease(u), s.z + 0.01), tgt: V(s.x + 1, 0, s.z), fov: 42 }; }, { whip: 1 }],
+  [4.0, 6.0, (u, tw) => { const s = vState(ruedi, tw); return { pos: V(s.x - 0.5, 2.6, s.z - 9.5), tgt: V(s.x - 0.5, 1.2, s.z), fov: 40 }; }, {}],
+  [6.0, 7.2, u => ({ pos: V(-14, 24, -1).lerp(V(-6, 21, -1), ease(u)), tgt: V(45, 0, 1.5), fov: 40 }), { whip: 1 }],
+  [7.2, 9.0, u => ({ pos: V(38.5, 0.75, 1.2).lerp(V(37.2, 0.8, 1.6), ease(u)), tgt: V(30, 1.2, 2.3), fov: 36 }), {}],
+  [9.0, 10.9, u => ({ pos: V(32.6, 1.75, -2.4).lerp(V(32.2, 1.72, -2.0), ease(u)), tgt: V(30.2, 1.5, 1.95), fov: 34 }), {}],
+  [10.9, 11.98, u => ({ pos: V(21.5, 2.6, -1.8).lerp(V(22.3, 2.4, -1.4), ease(u)), tgt: V(28.5, 1.0, 2.3), fov: 36 }), {}],
+  [11.98, 13.3, u => ({ pos: V(35.5, 6.8, -2.2).lerp(V(35, 6.4, -1.8), ease(u)), tgt: V(28.2, 1.0, 5.0), fov: 42 }), {}],
+  [13.3, 15.42, u => ({ pos: V(38.5, 2.6, -3.6).lerp(V(37.5, 2.8, -3.2), ease(u)), tgt: V(23, 1.4, 2.6), fov: 38 }), {}],
+  [15.42, 17.0, u => ({ pos: V(52, 18, -1).lerp(V(62, 44, 0), ease(u)), tgt: V(-40, 0, 2).lerp(V(-90, 0, 2), ease(u)), fov: 40 }), { whip: 1 }],
+  [17.0, 20.5, u => ({ pos: V(120, 230, 190).lerp(V(175, 430, 330), ease(u)), tgt: V(0, 0, 0), fov: 38 }), { whip: 1, glow: 9 }],
+  [20.5, 22.2, u => ({ pos: V(36.5, 1.2, -0.6).lerp(V(34.2, 1.4, 0.3), ease(u)), tgt: V(30, 1.3, 2.3), fov: 34 }), {}],
+  [22.2, 25.6, u => ({ pos: V(1400, 1700, 2600).lerp(V(1250, 1550, 2350), ease(u)), tgt: V(-600, 250, -1100), fov: 40, space: true }), { whip: 1 }],
+  [25.6, 27.7, u => ({ pos: V(37.5, 3.0, -3.0).lerp(V(36.6, 2.9, -2.7), ease(u)), tgt: V(29.2, 1.7, 4.2), fov: 42 }), {}],
+  [27.7, 28.85, (u, tw) => { const f = fig(tw); const p = f.show ? f.p : V(26.65, 0.35, 4.5); return { pos: p.clone().add(V(3.4, 2.2, 1.5)), tgt: p.clone().add(V(0, 1.4, 0)), fov: 36 }; }, {}],
+  [28.85, 31.3, u => ({ pos: V(34.6, 2.4, 1.2).lerp(V(33.8, 2.2, 1.6), ease(u)), tgt: V(30.8, 1.5, 2.6), fov: 32 }), {}],
+  [31.3, PE + 1, u => ({ pos: V(52, 64, -46).lerp(V(48, 58, -40), ease(u)), tgt: V(14, 0, 4), fov: 38 }), { whip: 1, glow: 6 }],
 ];
-function shotAt(t) { for (const s of shots) if (t >= s[0] && t < s[1]) return s; return shots[shots.length - 1]; }
+function shotAt(p) { for (const s of shots) if (p >= s[0] && p < s[1]) return s; return shots[shots.length - 1]; }
 
-// ---------- Untertitel und Einblendungen
+// Untertitel [p0, p1, Text, Hervorhebungen]
 const caps = [
-  [0.0, 1.5, 'DAS IST RÜDIGER.', ['RÜDIGER.']],
-  [2.2, 4.05, 'SCHEISS RÜDIGER.', ['SCHEISS']],
-  [4.16, 5.05, 'RÜDIGER WILL NUR KURZ', ['KURZ']],
-  [5.05, 6.25, 'BRÖTCHEN HOLEN.', []],
-  [6.32, 7.38, 'KEIN PARKPLATZ.', ['KEIN']],
-  [7.44, 9.15, 'ALSO: ZWEITE REIHE.', ['ZWEITE']],
-  [9.2, 10.5, 'UND SCHEISS RÜDIGER', ['SCHEISS']],
-  [10.5, 12.5, 'MACHT SEINEN SCHEISS WARNBLINKER AN.', ['WARNBLINKER']],
-  [12.64, 13.95, 'HINTER IHM HÄLT EIN BUS.', ['BUS.']],
-  [14.0, 15.2, 'DER BLINKT JETZT AUCH.', ['BLINKT']],
-  [15.28, 16.55, 'DAHINTER EIN LASTER.', ['LASTER.']],
-  [16.64, 17.4, 'BLINKT.', ['BLINKT.']],
-  [17.5, 19.2, 'DIE GANZE STRASSE BLINKT.', ['STRASSE']],
-  [19.28, 20.7, 'DANN DIE GANZE STADT.', ['STADT.']],
-  [20.8, 22.35, '40.000 AUTOS.', ['40.000']],
-  [22.4, 23.45, 'ALLE BLINKEN.', ['ALLE']],
-  [23.52, 25.45, 'WEGEN SCHEISS RÜDIGER.', ['SCHEISS']],
-  [25.52, 27.1, 'DIE RAUMSTATION MELDET:', []],
-  [27.2, 29.3, 'SELTSAMES SIGNAL AUS DEUTSCHLAND.', ['SIGNAL']],
-  [29.36, 30.65, 'UND SCHEISS RÜDIGER?', ['SCHEISS']],
-  [30.72, 31.7, 'KOMMT RAUS.', []],
-  [31.76, 32.95, 'MIT EINEM BRÖTCHEN.', []],
-  [33.04, 34.5, 'UND EINEM KNÖLLCHEN:', ['KNÖLLCHEN:']],
-  [34.56, 35.85, '60 EURO.', ['60']],
-  [35.92, 37.1, 'PRÜFUNGSFRAGE:', []],
-  [37.2, 39.7, 'WANN DARFST DU DEN WARNBLINKER EINSCHALTEN?', ['WARNBLINKER']],
-  [39.76, DUR, 'A, B, C ODER D?', []],
+  [0.0, 1.42, 'DAS IST RÜDIGER.', ['RÜDIGER.']],
+  [1.42, 2.8, 'SCHEISS RÜDIGER.', ['SCHEISS']],
+  [2.8, 4.0, 'CHAOS-LEVEL 1.', ['CHAOS-LEVEL']],
+  [4.0, 5.0, 'RÜDIGER WILL NUR KURZ', ['KURZ']],
+  [5.0, 6.0, 'BRÖTCHEN HOLEN.', []],
+  [6.0, 7.2, 'KEIN PARKPLATZ.', ['KEIN']],
+  [7.2, 7.85, 'ALSO?', []],
+  [7.85, 9.0, 'ZWEITE REIHE.', ['ZWEITE']],
+  [9.0, 10.4, 'UND SCHEISS RÜDIGER', ['SCHEISS']],
+  [10.4, 11.9, 'MACHT SEINEN SCHEISS WARNBLINKER AN.', ['WARNBLINKER']],
+  [11.98, 13.25, 'MERKT DOCH KEINER.', ['KEINER.']],
+  [13.3, 14.2, 'DER BUS DAHINTER?', ['BUS']],
+  [14.2, 15.35, 'BLINKT JETZT AUCH.', ['BLINKT']],
+  [15.42, 17.0, 'DIE GANZE STRASSE BLINKT.', ['STRASSE']],
+  [17.0, 18.05, 'DIE GANZE STADT!', ['STADT!']],
+  [18.05, 19.55, '40.000 AUTOS.', ['40.000']],
+  [19.55, 20.5, 'ALLE BLINKEN.', ['ALLE']],
+  [20.5, 22.2, 'WEGEN SCHEISS RÜDIGER!', ['SCHEISS']],
+  [22.2, 23.58, 'DIE RAUMSTATION MELDET:', []],
+  [23.58, 25.6, 'SELTSAMES SIGNAL AUS DEUTSCHLAND.', ['SIGNAL']],
+  [25.62, 26.8, 'UND SCHEISS RÜDIGER?', ['SCHEISS']],
+  [26.8, 27.7, 'KOMMT RAUS.', []],
+  [27.7, 28.85, 'MIT EINEM BRÖTCHEN.', []],
+  [28.85, 30.1, 'UND EINEM KNÖLLCHEN:', ['KNÖLLCHEN:']],
+  [30.1, 31.3, '60 EURO.', ['60']],
+  [31.3, 32.4, 'PRÜFUNGSFRAGE:', []],
+  [32.4, 34.7, 'WANN DARFST DU DEN WARNBLINKER EINSCHALTEN?', ['WARNBLINKER']],
+  [34.7, 37.3, 'A, B, C ODER D?', []],
+  [37.3, 38.7, 'AB IN DIE KOMMENTARE.', ['KOMMENTARE.']],
+  [38.7, PE + 1, 'JEDER LIKE, JEDER KOMMENTAR UND JEDES ABO MACHT RÜDIGER MORGEN NOCH CRAZIER.', ['LIKE,', 'KOMMENTAR', 'ABO', 'CRAZIER.']],
 ];
 const FONT = '"FF Inter"';
 function wrapWords(words, maxW, size) { ctx.font = `900 ${size}px ${FONT}`; const lines = []; let cur = []; for (const w of words) { const test = [...cur, w].join(' '); if (ctx.measureText(test).width > maxW && cur.length) { lines.push(cur); cur = [w]; } else cur.push(w); } if (cur.length) lines.push(cur); return lines; }
-function drawCaption(t) {
-  const c = caps.find(c => t >= c[0] && t < c[1]); if (!c) return;
-  const age = t - c[0]; const pop = age < 0.12 ? 0.85 + age / 0.12 * 0.15 : 1;
-  const quiz = t >= T.pruef;
-  const size = (quiz ? 76 : 88) * pop; const words = c[2].split(' '); const lines = wrapWords(words, W - 140, size);
-  const lh = size * 1.1; let y = (quiz ? H * 0.43 : H * 0.635) - (lines.length - 1) * lh / 2;
+function drawCaption(p) {
+  const c = caps.find(c => p >= c[0] && p < c[1]); if (!c) return;
+  const age = (p - c[0]) / SPEED; const pop = age < 0.1 ? 0.82 + age / 0.1 * 0.18 : 1;
+  const quiz = p >= 31.3;
+  const size = (quiz ? (c[2].length > 45 ? 60 : 76) : 90) * pop; const words = c[2].split(' '); const lines = wrapWords(words, W - 160, size);
+  const lh = size * 1.1; let y = (quiz ? H * 0.37 : H * 0.62) - (lines.length - 1) * lh / 2;
   ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
   for (const ln of lines) {
     ctx.font = `900 ${size}px ${FONT}`; const tw = ctx.measureText(ln.join(' ')).width; let x = W / 2 - tw / 2;
@@ -334,33 +359,40 @@ function label(text, cx, cy, size, alpha = 1, bg = '#ff7a12', fg = '#ffffff') {
   ctx.shadowColor = 'rgba(0,0,0,0.35)'; ctx.shadowBlur = 14; ctx.shadowOffsetY = 5; ctx.fillStyle = bg; ctx.fill(); ctx.shadowColor = 'transparent';
   ctx.fillStyle = fg; ctx.fillText(text, cx - tw / 2, cy + size * 0.04); ctx.restore();
 }
-function popA(t, t0, t1) { if (t < t0 || t > t1) return 0; return Math.min(1, (t - t0) / 0.2, (t1 - t) / 0.2); }
-function project(v) { const p = v.clone().project(camera); return [(p.x + 1) / 2 * W, (1 - p.y) / 2 * H]; }
+function popA(p, p0, p1) { if (p < p0 || p > p1) return 0; return Math.min(1, (p - p0) / 0.18, (p1 - p) / 0.18); }
+function popS(p, p0) { const a = (p - p0) / SPEED; if (a < 0) return 0; if (a > 0.3) return 1; const k = a / 0.3; return 1 + Math.sin(k * Math.PI) * 0.12 * (1 - k) + (k < 0.4 ? (k / 0.4 - 1) * 0.2 : 0); }
+function project(v) { const q = v.clone().project(camera); return [(q.x + 1) / 2 * W, (1 - q.y) / 2 * H]; }
 function fmtNum(n) { return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.'); }
 function brand() {
   ctx.save(); ctx.font = `900 30px ${FONT}`; ctx.textBaseline = 'middle';
   const a = 'FAKTENFABRIK', b = 'RÜDIGER #1'; const wa = ctx.measureText(a).width, wb = ctx.measureText(b).width;
-  const x = W / 2 - (wa + wb + 70) / 2, y = 170;
+  const x = W / 2 - (wa + wb + 70) / 2, y = 205;
   roundRect(x - 18, y - 26, wa + 36, 52, 14); ctx.fillStyle = 'rgba(20,23,31,0.82)'; ctx.fill(); ctx.fillStyle = '#ffd33d'; ctx.fillText(a, x, y + 1);
   roundRect(x + wa + 52 - 18, y - 26, wb + 36, 52, 14); ctx.fillStyle = '#ff7a12'; ctx.fill(); ctx.fillStyle = '#ffffff'; ctx.fillText(b, x + wa + 52, y + 1);
   ctx.restore();
 }
-function drawLabels(t) {
+function drawLabels(p, tw) {
   let al;
-  if ((al = popA(t, 0.3, 5.0)) > 0) { const s = vState(ruedi, t); const [x, y] = project(V(s.x, 3.3, s.z)); label('Rüdiger', x, y, 58, al); }
-  if ((al = popA(t, 5.1, 6.3)) > 0) label('„Nur ganz kurz“', W / 2, 290, 54, al, '#ffffff', '#1a1a1a');
-  if ((al = popA(t, 6.35, 8.1)) > 0) label('Freie Parkplätze: 0', W / 2, 290, 54, al, '#ffffff', '#1a1a1a');
-  if ((al = popA(t, 11.3, 12.55)) > 0) { const [x, y] = project(V(BX, 2.9, LZ)); label('Warnblinker an', x, y, 50, al); }
-  if ((al = popA(t, 14.16, 15.2)) > 0) { const [x, y] = project(V(bus.x, 4.4, LZ)); label('Bus: blinkt', x, y, 48, al); }
-  if ((al = popA(t, 16.64, 17.4)) > 0) { const [x, y] = project(V(truck.x, 4.7, LZ)); label('blinkt', x, y, 48, al); }
-  if ((al = popA(t, 20.8, 25.45)) > 0) { const u = clamp((t - 20.8) / 1.3, 0, 1); label(fmtNum(40000 * ease(u)) + ' Autos', W / 2, 290, 66, al); }
-  if ((al = popA(t, 26.3, 29.3)) > 0) label('ISS: Signal aus Deutschland?', W / 2, 290, 52, al, '#ffffff', '#1a1a1a');
-  if ((al = popA(t, 33.2, 35.85)) > 0) { label('Halten in 2. Reihe: 55 €', W / 2, 270, 50, al, '#ffffff', '#1a1a1a'); label('Warnblinker-Missbrauch: 5 €', W / 2, 372, 50, al, '#ffffff', '#1a1a1a'); }
-  if ((al = popA(t, 35.92, DUR + 1)) > 0) label('Prüfungsfrage', W / 2, 290, 66, al, '#ffd33d', '#1a1a1a');
-  const opts = [[T.A, 'A', 'Beim Halten in zweiter Reihe'], [T.B, 'B', 'Wenn ich nur kurz weg bin'], [T.Cc, 'C', 'Am Stauende'], [T.D, 'D', 'Immer, wenn Rüdiger blinkt']];
-  let oy = 1000;
+  if ((al = popA(p, 2.86, 4.0)) > 0) label('CHAOS-LEVEL 1', W / 2, 560, 108 * popS(p, 2.86), al, '#ff7a12');
+  if (p >= 4.0) label('CHAOS-LEVEL 1', 210, 290, 34, Math.min(1, (p - 4.0) / 0.3), '#ff7a12');
+  if ((al = popA(p, 0.4, 1.42)) > 0) { const s = vState(ruedi, tw); const [x, y] = project(V(s.x, 3.3, s.z)); label('Rüdiger', x, y, 58 * popS(p, 0.4), al); }
+  if ((al = popA(p, 5.0, 6.0)) > 0) label('„Nur ganz kurz“', W / 2, 400, 54 * popS(p, 5.0), al, '#ffffff', '#1a1a1a');
+  if ((al = popA(p, 6.1, 7.2)) > 0) label('Freie Parkplätze: 0', W / 2, 400, 56 * popS(p, 6.1), al, '#ffffff', '#1a1a1a');
+  if ((al = popA(p, 11.0, 11.98)) > 0) label('Warnblinker: AN', W / 2, 400, 60 * popS(p, 11.0), al);
+  if ((al = popA(p, 11.98, 13.3)) > 0) { const f = fig(tw); const q = f.show ? f.p.clone().add(V(0, 2.75, 0)) : DOOR.clone().add(V(0, 2.9, 0)); const [x0, y] = project(q); const x = clamp(x0, 320, W - 320); label('„Merkt doch keiner.“', x, y - 30, 50 * popS(p, 11.98), al, '#ffffff', '#1a1a1a'); }
+  if ((al = popA(p, 14.24, 15.42)) > 0) label('Bus: blinkt', W / 2, 400, 56 * popS(p, 14.24), al);
+  if ((al = popA(p, 15.6, 17.0)) > 0) { const u = clamp((p - 15.6) / 1.2, 0, 1); label(fmtNum(64 * ease(u)) + ' Autos', W / 2, 400, 60, al); }
+  if ((al = popA(p, 18.08, 20.5)) > 0) { const u = clamp((p - 18.08) / 1.2, 0, 1); label(fmtNum(40000 * ease(u)) + ' Autos', W / 2, 400, 66, al); }
+  if ((al = popA(p, 23.6, 25.6)) > 0) label('ISS: Signal aus Deutschland?', W / 2, 400, 52 * popS(p, 23.6), al, '#ffffff', '#1a1a1a');
+  if ((al = popA(p, 28.95, 31.3)) > 0) label('Halten in 2. Reihe: 55 €', W / 2, 380, 50 * popS(p, 28.95), al, '#ffffff', '#1a1a1a');
+  if ((al = popA(p, 29.5, 31.3)) > 0) label('Warnblinker-Missbrauch: 5 €', W / 2, 482, 50 * popS(p, 29.5), al, '#ffffff', '#1a1a1a');
+  if ((al = popA(p, 30.12, 31.3)) > 0) label('= 60 €', W / 2, 590, 74 * popS(p, 30.12), al, '#e8312a');
+  if ((al = popA(p, 31.35, 38.7)) > 0) label('Prüfungsfrage', W / 2, 400, 66, al, '#ffd33d', '#1a1a1a');
+  if ((al = popA(p, 38.72, PE + 1)) > 0) { label('Morgen: Chaos-Level 2?', W / 2, 360, 56 * popS(p, 38.72), al, '#ff7a12'); label('👍 Like · 💬 Kommentar · ➕ Abo', W / 2, 466, 40, al, '#ffffff', '#1a1a1a'); }
+  const opts = [[34.72, 'A', 'Beim Halten in zweiter Reihe'], [35.36, 'B', 'Wenn ich nur kurz weg bin'], [36.0, 'C', 'Am Stauende'], [36.72, 'D', 'Immer, wenn Rüdiger blinkt']];
+  let oy = 880;
   for (const [ts, k, txt] of opts) {
-    if (t < ts) { oy += 112; continue; } const a = Math.min(1, (t - ts) / 0.18);
+    if (p < ts) { oy += 112; continue; } const a = Math.min(1, (p - ts) / 0.18);
     ctx.save(); ctx.globalAlpha = a; const x0 = 90, w = W - 180, h = 96; const yy = oy + (1 - a) * 20;
     roundRect(x0, yy, w, h, 26); ctx.shadowColor = 'rgba(0,0,0,0.3)'; ctx.shadowBlur = 12; ctx.shadowOffsetY = 4; ctx.fillStyle = 'rgba(255,255,255,0.97)'; ctx.fill(); ctx.shadowColor = 'transparent';
     roundRect(x0 + 14, yy + 14, 68, 68, 18); ctx.fillStyle = '#ff7a12'; ctx.fill();
@@ -372,26 +404,30 @@ function drawLabels(t) {
 
 // ---------- Bild
 window.renderFrame = function (t) {
-  const s = shotAt(t); const u = (t - s[0]) / (s[1] - s[0]); const cam = s[2](u, t);
-  camera.position.copy(cam.pos); camera.fov = cam.fov || 38; camera.far = cam.space ? 80000 : 3000; camera.updateProjectionMatrix(); camera.lookAt(cam.tgt);
+  const p = t * SPEED, tw = remap(p);
+  const s = shotAt(p); const u = (p - s[0]) / (s[1] - s[0]); const cam = s[2](u, tw); const opt = s[3] || {};
+  camera.position.copy(cam.pos); camera.fov = cam.fov || 38; camera.near = cam.space ? 0.5 : 0.1; camera.far = cam.space ? 80000 : 3000; camera.updateProjectionMatrix(); camera.lookAt(cam.tgt);
   const space = !!cam.space;
   scene.background = space ? SPACE : SKY; scene.fog = space ? null : FOG; stars.visible = space; iss.visible = space; earth.visible = atmo.visible = space; groundMesh.visible = !space;
   hemi.intensity = space ? 0.55 : 1.25; sun.intensity = space ? 1.1 : 2.1;
-  glowScale = space ? 70 : (t >= 19.25 && t < 25.45) ? 9 : (t >= 35.85 ? 6 : 3.2);
+  glowScale = space ? 70 : (opt.glow || (cam.pos.y > 15 ? 5 : 3.2));
   if (space) { const fwd = cam.tgt.clone().sub(cam.pos).normalize(); const right = new THREE.Vector3().crossVectors(fwd, V(0, 1, 0)).normalize(); const up = new THREE.Vector3().crossVectors(right, fwd); iss.position.copy(cam.pos).add(fwd.multiplyScalar(70)).add(right.multiplyScalar(-6 + u * 4)).add(up.multiplyScalar(6)); iss.lookAt(cam.pos); iss.rotateY(0.9 + u * 0.15); iss.rotateX(0.35); }
-  updateVehicles(t);
-  ruedSeat.visible = t < 11.6;
-  const fs = figState(t); ruedFig.visible = !!fs.show;
+  updateVehicles(tw);
+  ruedSeat.visible = tw < 14.9;
+  const fs = fig(tw); ruedFig.visible = !!fs.show;
   if (fs.show) { ruedFig.position.copy(fs.p); ruedFig.rotation.y = fs.rot; const sw = fs.walk != null ? Math.sin(fs.walk * 11) * 0.5 : 0; ruedFig.children.filter(o => o.name === 'leg').forEach((l, i) => l.rotation.z = i ? sw : -sw); ruedFig.children.filter(o => o.name === 'arm').forEach((a, i) => a.rotation.z = i ? -sw * 0.8 : sw * 0.8); broetchen.visible = fs.bread; ruedFig.position.y = 0.35 + (fs.walk != null ? Math.abs(Math.sin(fs.walk * 11)) * 0.05 : 0); }
-  ticket.visible = ticketStripe.visible = t >= 29.0;
+  ticket.visible = ticketStripe.visible = tw >= 30.2;
   const dist = cam.pos.distanceTo(cam.tgt); const half = clamp(dist * 0.75, 25, space ? 900 : 420);
   const sc2 = sun.shadow.camera; sc2.left = -half; sc2.right = half; sc2.top = half; sc2.bottom = -half; sc2.near = 1; sc2.far = half * 4 + 200; sc2.updateProjectionMatrix();
   const st = space ? V(0, 0, 0) : cam.tgt; sun.target.position.copy(st); sun.position.copy(st).add(V(-0.55, 1, 0.4).normalize().multiplyScalar(half * 1.6 + 80));
   renderer.render(scene, camera);
-  ctx.drawImage(glc, 0, 0);
+  // Whip-Einstieg: die neue Einstellung kommt unscharf und mit Schub an und wird in ~0,15 s scharf
+  const age = (p - s[0]) / SPEED;
+  if (opt.whip && age < 0.16) { const k = 1 - age / 0.16; ctx.filter = `blur(${(14 * k).toFixed(1)}px)`; const dx = 60 * k * k; ctx.drawImage(glc, -dx, 0, W + 2 * dx, H); ctx.filter = 'none'; }
+  else ctx.drawImage(glc, 0, 0);
   if (!window.__vig) { const g = ctx.createRadialGradient(W / 2, H * 0.46, H * 0.32, W / 2, H * 0.5, H * 0.78); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(10,14,30,0.42)'); window.__vig = g; }
   ctx.fillStyle = window.__vig; ctx.fillRect(0, 0, W, H);
-  brand(); drawLabels(t); drawCaption(t);
+  brand(); drawLabels(p, tw); drawCaption(p);
   return out.toDataURL('image/jpeg', 0.92);
 };
 window.DUR = DUR;

@@ -1,0 +1,270 @@
+{
+ "dauer": 43.3,
+ "speed": 1.06,
+ "musik": [
+  {
+   "datei": "Sneaky_Snitch.mp3",
+   "ab": 5.0,
+   "von": 0,
+   "bis": 14.697,
+   "pegel": 0.055,
+   "fi": 0.02,
+   "fo": 0.25
+  },
+  {
+   "datei": "Volatile_Reaction.mp3",
+   "ab": 9.0,
+   "von": 14.497,
+   "bis": 24.258,
+   "pegel": 0.075,
+   "fi": 0.05,
+   "fo": 0.04
+  },
+  {
+   "datei": "Sneaky_Snitch.mp3",
+   "ab": 21.0,
+   "von": 25.321,
+   "bis": 29.575,
+   "pegel": 0.045,
+   "fi": 0.4,
+   "fo": 0.2
+  },
+  {
+   "datei": "Monkeys_Spinning_Monkeys.mp3",
+   "ab": 6.0,
+   "von": 29.575,
+   "bis": 43.3,
+   "pegel": 0.055,
+   "fi": 0.05,
+   "fo": 1.5
+  }
+ ],
+ "blinker": {
+  "von": 10.33,
+  "bis": 20.943,
+  "takt": 1.45,
+  "mehr_ab": 13.434,
+  "chaos_ab": 14.547
+ },
+ "sfx": [
+  {
+   "name": "whoosh1",
+   "t": 2.522,
+   "g": 0.32,
+   "wozu": "Wisch-Schnitt"
+  },
+  {
+   "name": "whoosh2",
+   "t": 5.54,
+   "g": 0.32,
+   "wozu": "Wisch-Schnitt"
+  },
+  {
+   "name": "whoosh3",
+   "t": 14.427,
+   "g": 0.32,
+   "wozu": "Wisch-Schnitt"
+  },
+  {
+   "name": "whoosh1",
+   "t": 15.918,
+   "g": 0.32,
+   "wozu": "Wisch-Schnitt"
+  },
+  {
+   "name": "whoosh2",
+   "t": 20.823,
+   "g": 0.32,
+   "wozu": "Wisch-Schnitt"
+  },
+  {
+   "name": "whoosh3",
+   "t": 29.408,
+   "g": 0.32,
+   "wozu": "Wisch-Schnitt"
+  },
+  {
+   "name": "pop1",
+   "t": 0.425,
+   "g": 0.35,
+   "wozu": "Label Rüdiger"
+  },
+  {
+   "name": "clownhorn",
+   "t": 1.462,
+   "g": 0.35,
+   "wozu": "Scheiß Rüdiger"
+  },
+  {
+   "name": "reveal",
+   "t": 2.698,
+   "g": 0.55,
+   "wozu": "CHAOS-LEVEL"
+  },
+  {
+   "name": "pop2",
+   "t": 4.717,
+   "g": 0.3
+  },
+  {
+   "name": "pop3",
+   "t": 5.755,
+   "g": 0.3
+  },
+  {
+   "name": "click",
+   "t": 10.236,
+   "g": 0.8,
+   "wozu": "Warnblinker-Schalter"
+  },
+  {
+   "name": "airhorn",
+   "t": 12.689,
+   "g": 0.22,
+   "rate": 0.8,
+   "wozu": "Bus"
+  },
+  {
+   "name": "pop1",
+   "t": 13.434,
+   "g": 0.3
+  },
+  {
+   "name": "boom",
+   "t": 16.038,
+   "g": 0.4,
+   "wozu": "Die ganze Stadt"
+  },
+  {
+   "name": "stinger",
+   "t": 19.387,
+   "g": 0.45,
+   "wozu": "Wegen Scheiß Rüdiger"
+  },
+  {
+   "name": "gasp",
+   "t": 20.189,
+   "g": 0.35
+  },
+  {
+   "name": "zap",
+   "t": 20.943,
+   "g": 0.3,
+   "wozu": "Raumstation"
+  },
+  {
+   "name": "beeps",
+   "t": 22.217,
+   "g": 0.3,
+   "wozu": "Signal"
+  },
+  {
+   "name": "scratch",
+   "t": 24.151,
+   "g": 0.55,
+   "wozu": "Musik bricht ab"
+  },
+  {
+   "name": "pop2",
+   "t": 26.179,
+   "g": 0.3,
+   "wozu": "Brötchen"
+  },
+  {
+   "name": "gavel",
+   "t": 27.264,
+   "g": 0.5,
+   "wozu": "Knöllchen"
+  },
+  {
+   "name": "chaching",
+   "t": 28.396,
+   "g": 0.4,
+   "wozu": "Betrag"
+  },
+  {
+   "name": "reveal",
+   "t": 29.575,
+   "g": 0.35,
+   "wozu": "Prüfungsfrage"
+  },
+  {
+   "name": "pop1",
+   "t": 32.755,
+   "g": 0.4,
+   "wozu": "A"
+  },
+  {
+   "name": "pop2",
+   "t": 33.358,
+   "g": 0.4,
+   "wozu": "B"
+  },
+  {
+   "name": "pop3",
+   "t": 33.962,
+   "g": 0.4,
+   "wozu": "C"
+  },
+  {
+   "name": "pop1",
+   "t": 34.642,
+   "g": 0.4,
+   "wozu": "D"
+  },
+  {
+   "name": "ding",
+   "t": 36.528,
+   "g": 0.4,
+   "wozu": "Jeder Like"
+  },
+  {
+   "name": "pop1",
+   "t": 17.057,
+   "g": 0.18,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "pop2",
+   "t": 17.197,
+   "g": 0.18,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "pop3",
+   "t": 17.337,
+   "g": 0.18,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "pop1",
+   "t": 17.477,
+   "g": 0.18,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "pop2",
+   "t": 17.617,
+   "g": 0.18,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "pop3",
+   "t": 17.757,
+   "g": 0.18,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "pop1",
+   "t": 17.897,
+   "g": 0.18,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "pop2",
+   "t": 18.037,
+   "g": 0.18,
+   "wozu": "Zähler"
+  }
+ ]
+}
