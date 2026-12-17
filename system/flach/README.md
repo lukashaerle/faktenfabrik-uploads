@@ -15,3 +15,8 @@ Etiketten, Stempel aus stil3d/core/overlay.js). Vorbild: `system/ep_flach_bremsw
 - Text nur im HTML-Overlay; im SVG höchstens Ziffern auf Schildern.
 - Töne über `ctx.sounds` ([t, art, gain]).
 - Ablauf: `neu.py` → `episode.js` → `bauen.sh` → `bilder.py --alle 0.5 --blatt pruef` (PRUEFUNG OK) → `render.py --fps 60` → `fertig.py`.
+
+## Fertige Gegenstände (objekte.js, seit 17.12.2026)
+`import { … } from '../flach/objekte.js'` – `mensch` (Wintermantel, Arme/Kopf/Gang steuerbar), `haus`, `reihe` (Tannen), `schneewolke`, `funken`, `fabrik(svg)` (Abspann, `update(t - tJ)`),
+`wolke` (mit Eiszapfen), `kristall` (wächst mit `wachs(k)`), `flocken` (Schneefall mit Menge), `thermometer` (`stand(Grad)`), `tropfen`, `glas`, `radar`, `station` (Antarktis), `kaktus`, `antarktis` (Polkarte),
+dazu Hilfen `mod`, `puls`, `zeig`, `tf`, `op`, `verlauf`. Vorbild: `system/ep_20261217_1730/episode.js`. Achtung: `op()` ersetzt die Deckkraft aus dem Element.
