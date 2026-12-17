@@ -7,7 +7,7 @@ Reihe „Rüdiger“ (Lukas, 16.12.2026): Die erfundene Figur Rüdiger (Glatze, 
 1. **Erster Satz immer „Das ist Rüdiger.“** Kein Kaltstart (K8 gilt nicht für Rüdiger).
 2. **„Scheiß Rüdiger“ kommt mehrmals vor** (3–5×), z. B. „[sighs] Scheiß Rüdiger.“, „Und Scheiß Rüdiger macht seinen scheiß …“, „Wegen Scheiß Rüdiger.“. Nie im YouTube-Titel, nie im Titelbild, nie in der Kopfzeile (kostet Werbeeinnahmen).
 3. **Rüdigers fester Spruch: „Merkt doch keiner.“** – einmal pro Folge, bevor es eskaliert (als Sprechblase/Einblendung und vom Erzähler zitiert).
-4. **Länge:** Ziel 32–38 Sekunden fertiges Video (Folge 1 hatte 43 s, weil sie das Chaos-Level erklären musste). Rund 85–95 Wörter Text bei 1,06-facher Geschwindigkeit, danach 2 s Halt auf Frage und Abo-Hinweis.
+4. **Länge:** Ziel 32–38 Sekunden fertiges Video (Folge 1 hatte 43 s, weil sie das Chaos-Level erklären musste). Höchstens 80 Wörter Text (ohne Ton-Tags, mit Schlusssatz) bei 1,06-facher Geschwindigkeit, danach 2 s Halt auf Frage und Abo-Hinweis. Folge 2 hatte 102 Wörter und kam auf 43 s. Vor der Aufnahme Wörter zählen; sind es mehr als 80, kürzen (Eskalation straffen, nicht den Schlusssatz).
 5. **Lösung wird nicht verraten** – weder im Video noch in Caption/Beschreibung. Die Quelle steht in der Beschreibung (die Leute dürfen selbst nachlesen).
 6. **Kein fester Schluss-Gag**, jede Eskalation ist neu (die Raumstation war nur in Folge 1).
 7. **Kein Begleiter**, Rüdiger allein.
