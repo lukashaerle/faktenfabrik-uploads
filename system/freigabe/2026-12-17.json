@@ -77,6 +77,66 @@
     "quellen_antwort": "Quelle: National Weather Service („never too cold for snow, but perhaps too dry“): https://weather.gov/ctp/MythBusterMonday · Wasserdampf-Werte (0 °C: 3,83 g/kg, −30 °C: 0,32 g/kg): The Weather Network: https://www.theweathernetwork.com/en/news/science/explainers/can-it-ever-be-too-cold-to-snow"
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "20:00",
+   "serie": "ruediger",
+   "folge": 2,
+   "thema": "Rüdiger #2: Handy am Steuer in der Hand (100 € und 1 Punkt; mit Gefährdung 150 €, 2 Punkte, 1 Monat Fahrverbot, ADAC Stand 24.07.2026, § 23 Abs. 1a StVO)",
+   "titel": "Handy am Steuer: Was ist erlaubt? | Rüdiger",
+   "caption": "Rüdiger telefoniert am Steuer mit dem Handy in der Hand. Mutti ruft an, was soll schon passieren? 📱🕊️\nChaos-Level 1: Jeder Like, jeder Kommentar und jedes Abo macht Rüdiger morgen noch crazier. 👀\nPrüfungsfrage: Wann darfst du dein Handy am Steuer benutzen? A, B, C oder D? 👇\nRüdigers Bescheid: 100 € und 1 Punkt. Mit Gefährdung sind es 150 €, 2 Punkte und 1 Monat Fahrverbot (Quelle: ADAC, Stand 24.07.2026).\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nJe mehr Likes, Kommentare und Abos, desto crazier wird Rüdiger in der nächsten Folge.\nMusik: Sneaky Snitch, Volatile Reaction, Monkeys Spinning Monkeys – Kevin MacLeod (incompetech.com), CC BY 4.0\n#faktenfabrik #rüdiger #handyamsteuer #führerschein #verkehr",
+   "quellen_antwort": "Quelle: ADAC – Handy am Steuer (100 € und 1 Punkt; mit Gefährdung 150 €, 2 Punkte, 1 Monat Fahrverbot): https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/handyverstoss/",
+   "laenge": 43.0,
+   "hook": "Das ist Rüdiger.",
+   "hook_punkte": null,
+   "originalitaet": "Geprüft: themen_check OK, nicht in themen_log; Websuche ohne vergleichbares Video. Eigene Figur, eigene Eskalation (Funkmast brennt durch, Brieftauben übernehmen).",
+   "draft_id": "0085df59-dab9-42f3-8339-d42fc232f848",
+   "ig_upload_id": "daaa60a8-bb98-455a-a8b7-2444f17037a5",
+   "tiktok_upload_id": "25261faf-4dc7-469e-a811-72edc8a517c1",
+   "video": "2026-12-17/2000_IG.mp4",
+   "vorschau": "2026-12-17/2000_vorschau.png",
+   "loesung_nicht_verraten": true,
+   "chaos_level": 1,
+   "chaos_punkte": null,
+   "chaos_zahlen": {
+    "likes": 48,
+    "kommentare": 0,
+    "neue_abos": null,
+    "stand": "17.12.2026 01:15"
+   },
+   "hinweis": "43 s statt Ziel 32–38 s. Chaos-Level bleibt 1: 48 Likes, 0 Kommentare; neue Abos seit Start nicht sicher messbar, deshalb keine Punktzahl im Video.",
+   "rechte_check": "Musik Kevin MacLeod CC BY 4.0 mit Namensnennung, Effekte vidIQ-Bibliothek und selbst erzeugt, Grafik per Code, Stimme ElevenLabs bezahlt, KI gekennzeichnet",
+   "themen_log": {
+    "datum": "2026-12-17",
+    "slot": "20:00",
+    "serie": "ruediger",
+    "folge": 2,
+    "thema": "Rüdiger #2: Handy am Steuer in der Hand (100 € und 1 Punkt; mit Gefährdung 150 €, 2 Punkte, 1 Monat Fahrverbot, ADAC Stand 24.07.2026, § 23 Abs. 1a StVO)",
+    "titel": "Handy am Steuer: Was ist erlaubt? | Rüdiger",
+    "format": "standard",
+    "look": "ruediger_3d",
+    "stil": "v3",
+    "vorspann": false,
+    "hook_formel": "figur",
+    "rahmen": "strafe",
+    "laenge": 43.0,
+    "stimme": "Christian Plasa nsFsExJHz4xV1sOX6Kdn",
+    "musik": [
+     "Sneaky Snitch",
+     "Volatile Reaction",
+     "Monkeys Spinning Monkeys"
+    ],
+    "chaos_level": 1,
+    "chaos_punkte": null,
+    "chaos_zahlen": {
+     "likes": 48,
+     "kommentare": 0,
+     "neue_abos": null,
+     "stand": "17.12.2026 01:15"
+    }
+   },
+   "status": "bereit"
   }
  ]
 }

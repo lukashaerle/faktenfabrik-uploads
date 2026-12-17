@@ -103,3 +103,13 @@ Weltraum-, Luft- und Stadtaufnahmen sind teuer (bis 4 s pro Bild); der Rest rund
 - **Caption:** Zeile 1 Rüdigers Vorhaben mit Witz; Zeile 2 „Chaos-Level <n>: Jeder Like, jeder Kommentar und jedes Abo macht Rüdiger morgen noch crazier. 👀“; Zeile 3 „Prüfungsfrage: … A, B, C oder D? 👇“; belegter Fakt mit Quelle (ohne Lösung); KI-Zeile („KI-Stimme, Grafik per Code“, YouTube zusätzlich „Rüdiger ist eine erfundene Figur.“); **Musikzeile mit den tatsächlich benutzten Stücken**, z. B. „Musik: Sneaky Snitch, Volatile Reaction, Monkeys Spinning Monkeys – Kevin MacLeod (incompetech.com), CC BY 4.0“ (YouTube ausführlich mit Lizenz-Link); Hashtags `#faktenfabrik #rüdiger` + 3 Themen-Tags.
 - `themen_log.json`: `"serie": "ruediger"`, `"look": "ruediger_3d"`, `"stimme": "Christian Plasa nsFsExJHz4xV1sOX6Kdn"`, `"musik": [...]`.
 - Rechte-Check-Zeile: „Musik Kevin MacLeod CC BY 4.0 mit Namensnennung, Effekte vidIQ-Bibliothek, Grafik per Code, Stimme ElevenLabs bezahlt, KI gekennzeichnet“.
+
+## Bausteine aus Folge 2 (`ep_2026-12-17/`, Handy am Steuer)
+
+- Welt-Zeit = P (keine MAP-Liste mehr) – als Vorlage für neue Folgen einfacher als Folge 1.
+- Wiederverwendbar in `scene.js`: Rüdiger am Steuer mit Innenraum und Armen (`ruedSeat`, `armEar`, `armLook`), Handy mit Bildschirm, Symbole über allen Autos (`iIco`/`iWave`), Busfahrer und Fahrgäste, Funkmast mit Glut/Rauch/Funken, Taubenschwarm (`updatePigeons`) und Nahaufnahme-Taube mit Brief (`hero`), Kamera-Hilfe `near()` (fährt mit Rüdiger mit).
+- Licht: Sonne steht jetzt auf der Kameraseite (`sunB: 1` im Shot dreht sie um), Autoglas klarer, Dach wirft keinen Schatten aufs Gesicht – Rüdiger ist so deutlich besser zu sehen.
+- Untertitel: Zeilenumbruch wird mit der Endgröße berechnet (kein Springen beim Aufploppen).
+- Eigene Geräusche aus `klang.py`: `ring` (Handy), `coo` (Gurren), `flap` (Flügel), `sizzle` (Knistern).
+- Effekte gegen die Stimme prüfen: Klingel-Chaos höchstens so laut wie die Stimme.
+- Länge: rund 100 Wörter ergaben 43 s. Für das Ziel 32–38 s höchstens 80 Wörter inkl. Schlusssatz schreiben.
