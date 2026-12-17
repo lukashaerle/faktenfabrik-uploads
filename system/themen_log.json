@@ -1326,5 +1326,37 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7720268606424059158",
   "youtube_url": "https://youtube.com/shorts/456U3ImfdxI",
   "instagram_url": "https://www.instagram.com/reel/DhDnmhZhPWc/"
+ },
+ {
+  "datum": "2026-12-17",
+  "slot": "20:00",
+  "serie": "ruediger",
+  "folge": 2,
+  "thema": "Rüdiger #2: Handy am Steuer in der Hand (100 € und 1 Punkt; mit Gefährdung 150 €, 2 Punkte, 1 Monat Fahrverbot, ADAC Stand 24.07.2026, § 23 Abs. 1a StVO)",
+  "titel": "Handy am Steuer: Was ist erlaubt? | Rüdiger",
+  "format": "standard",
+  "look": "ruediger_3d",
+  "stil": "v3",
+  "vorspann": false,
+  "hook_formel": "figur",
+  "rahmen": "strafe",
+  "laenge": 43.0,
+  "stimme": "Christian Plasa nsFsExJHz4xV1sOX6Kdn",
+  "musik": [
+   "Sneaky Snitch",
+   "Volatile Reaction",
+   "Monkeys Spinning Monkeys"
+  ],
+  "chaos_level": 1,
+  "chaos_punkte": null,
+  "chaos_zahlen": {
+   "likes": 48,
+   "kommentare": 0,
+   "neue_abos": null,
+   "stand": "17.12.2026 01:15"
+  },
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7720268909579930902",
+  "youtube_url": "https://youtube.com/shorts/BMIxZlrWCuY",
+  "instagram_url": "https://www.instagram.com/reel/DhD6DLYu_A3/"
  }
 ]
