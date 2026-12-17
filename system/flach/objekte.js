@@ -11,11 +11,12 @@ export const tf = (e, x, y, s = 1, r = 0) => e.setAttribute('transform', `transl
 export const op = (el, o) => { o = clamp(o); if (o <= 0.002) el.style.display = 'none'; else { el.style.display = ''; el.setAttribute('opacity', o.toFixed(3)); } };
 export function verlauf(defs, id, stops, vert = true) { const g = S('linearGradient', { id, x1: 0, y1: 0, x2: vert ? 0 : 1, y2: vert ? 1 : 0 }, defs); for (const [o, c, a = 1] of stops) S('stop', { offset: o, 'stop-color': c, 'stop-opacity': a }, g); return `url(#${id})`; }
 const HX = 0, HY = -120, SCH = -264;
+// hut: 'muetze' | 'foerster' | 'haar' (drinnen, ohne Mütze); schal: false und hand: '#e8b48c' für Szenen im Haus.
 // Mensch (Wintermantel). Ursprung zwischen den Füßen, schaut nach rechts (blick -1: links). arm/arm2 = Handziel in eigenen Koordinaten.
-export function mensch(p, { mantel = '#c8442f', akzent = F.gelb, haut = '#e8b48c', hut = 'muetze', bart = null, hose = ['#222838', '#2d3548'] } = {}) {
+export function mensch(p, { mantel = '#c8442f', akzent = F.gelb, haut = '#e8b48c', hut = 'muetze', bart = null, hose = ['#222838', '#2d3548'], schal = true, hand = null, haar = '#4a2c1c' } = {}) {
   const g = S('g', {}, p), i = S('g', {}, g);
   S('ellipse', { cx: 0, cy: 4, rx: 74, ry: 12, fill: '#0b1a30', opacity: 0.3 }, i);
-  const arm = (dunkel) => { const a = S('g', {}, i); const l = S('path', { fill: 'none', stroke: mantel, 'stroke-width': 31, 'stroke-linecap': 'round' }, a), m = S('path', { fill: 'none', stroke: '#000', 'stroke-width': 31, 'stroke-linecap': 'round', opacity: dunkel }, a), h = S('circle', { r: 17, fill: dunkel > 0.2 ? '#3a4258' : '#4a546e' }, a); return { a, l, m, h }; };
+  const arm = (dunkel) => { const a = S('g', {}, i); const l = S('path', { fill: 'none', stroke: mantel, 'stroke-width': 31, 'stroke-linecap': 'round' }, a), m = S('path', { fill: 'none', stroke: '#000', 'stroke-width': 31, 'stroke-linecap': 'round', opacity: dunkel }, a), h = S('circle', { r: 17, fill: hand || (dunkel > 0.2 ? '#3a4258' : '#4a546e') }, a); return { a, l, m, h }; };
   const a2 = arm(0.3);
   const bein = (c) => { const b = S('g', {}, i); S('rect', { x: -16, y: 0, width: 32, height: 116, rx: 12, fill: c }, b); S('path', { d: 'M-17 94 L19 94 Q44 100 44 120 L-17 120 Z', fill: '#14161e' }, b); return b; };
   const b1 = bein(hose[0]), b2 = bein(hose[1]);
@@ -27,8 +28,9 @@ export function mensch(p, { mantel = '#c8442f', akzent = F.gelb, haut = '#e8b48c
   if (bart) S('path', { d: 'M-18 -330 Q-10 -282 26 -284 Q56 -290 52 -332 Q34 -318 14 -326 Q-4 -334 -18 -330 Z', fill: bart }, k);
   S('circle', { cx: 52, cy: -336, r: 9, fill: '#d99c74' }, k); S('circle', { cx: 30, cy: -346, r: 5.5, fill: F.tinte }, k); const braue = S('rect', { x: 20, y: -364, width: 24, height: 6, rx: 3, fill: '#5a3a22' }, k);
   if (hut === 'foerster') { S('path', { d: 'M-42 -366 Q-40 -424 6 -420 Q50 -424 50 -366 Z', fill: '#2f5d3a' }, k); S('rect', { x: -44, y: -382, width: 96, height: 14, fill: '#1c3a24' }, k); S('path', { d: 'M-72 -358 Q0 -384 84 -358 Q84 -370 50 -376 L-42 -376 Q-72 -370 -72 -358 Z', fill: '#274f31' }, k); S('path', { d: 'M-34 -384 Q-54 -440 -22 -456 Q-18 -420 -20 -384 Z', fill: '#e9e2d0' }, k); }
+  else if (hut === 'haar') { S('path', { d: 'M-46 -318 Q-62 -404 2 -402 Q52 -404 54 -362 Q30 -380 6 -374 Q-10 -370 -14 -344 Q-24 -326 -28 -304 Q-42 -304 -46 -318 Z', fill: haar }, k); S('circle', { cx: -16, cy: -336, r: 10, fill: '#d99c74' }, k); }
   else { S('path', { d: 'M-46 -352 Q-48 -412 4 -412 Q56 -412 54 -352 Z', fill: akzent }, k); S('rect', { x: -50, y: -364, width: 110, height: 22, rx: 11, fill: '#f5f2e9' }, k); S('circle', { cx: 4, cy: -416, r: 15, fill: '#f5f2e9' }, k); }
-  S('rect', { x: -46, y: -308, width: 98, height: 31, rx: 15, fill: akzent }, o); S('rect', { x: -44, y: -292, width: 27, height: 80, rx: 10, fill: akzent }, o);
+  if (schal) S('rect', { x: -46, y: -308, width: 98, height: 31, rx: 15, fill: akzent }, o); if (schal) S('rect', { x: -44, y: -292, width: 27, height: 80, rx: 10, fill: akzent }, o);
   const a1 = arm(0.1);
   const setArm = (A, x, y, sx, sy) => { const ex = (sx + x) / 2 + 10, ey = Math.max(sy, y) * 0.55 + Math.min(sy, y) * 0.45 + 34, d = `M${sx.toFixed(1)} ${sy.toFixed(1)} Q${ex.toFixed(1)} ${ey.toFixed(1)} ${x.toFixed(1)} ${y.toFixed(1)}`; A.l.setAttribute('d', d); A.m.setAttribute('d', d); A.h.setAttribute('cx', x.toFixed(1)); A.h.setAttribute('cy', y.toFixed(1)); };
   return { g, vorn: a1.a, set({ x, y = 1240, s = 1, blick = 1, ph = 0, gang = 0, lehne = 0, arm = null, arm2 = null, kopf = 0, kx = 0 }) {

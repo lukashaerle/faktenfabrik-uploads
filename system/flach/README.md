@@ -20,3 +20,4 @@ Etiketten, Stempel aus stil3d/core/overlay.js). Vorbild: `system/ep_flach_bremsw
 `import { … } from '../flach/objekte.js'` – `mensch` (Wintermantel, Arme/Kopf/Gang steuerbar), `haus`, `reihe` (Tannen), `schneewolke`, `funken`, `fabrik(svg)` (Abspann, `update(t - tJ)`),
 `wolke` (mit Eiszapfen), `kristall` (wächst mit `wachs(k)`), `flocken` (Schneefall mit Menge), `thermometer` (`stand(Grad)`), `tropfen`, `glas`, `radar`, `station` (Antarktis), `kaktus`, `antarktis` (Polkarte),
 dazu Hilfen `mod`, `puls`, `zeig`, `tf`, `op`, `verlauf`. Vorbild: `system/ep_20261217_1730/episode.js`. Achtung: `op()` ersetzt die Deckkraft aus dem Element.
+`mensch` kann seit 18.12.2026 auch Figuren im Haus: `hut: 'haar'` (ohne Mütze, `haar`-Farbe), `schal: false`, `hand: '#e8b48c'`. Vorbild: `system/ep_20261218_1130/episode.js` (dort auch Stromzähler, Glühbirne, Gasflamme, Sanduhr, Abreißkalender, Feuerwerk, Lupe).
