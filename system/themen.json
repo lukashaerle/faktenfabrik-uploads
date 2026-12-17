@@ -1,6 +1,6 @@
 {
-  "woche": "2026-11-30 bis 2026-12-20",
-  "hinweis": "Erstellt am 29.11.2026 vom Wochenauftrag (Sicherheitsnetz hatte keine Tage dieser Woche belegt). Drei Reihen laut WORKFLOW.md „SERIEN“: 11:30 Kleingedruckt (Säule A), 17:30 Mythos oder Fakt? (Säule C), 20:00 Mach den Test (Säule B). Dezember-Reihe „Das ändert sich 2027“: Porto (1.12.), Mindestlohn (2.12.), Tankrabatt + Bargeld (3.12.), Handwerkerbonus (4.12.), Handy-Akku (5.12.), Frist Steuererklärung 2022 (6.12.). Hooks per hookcheck.py (Gewinner ≥ 70), ohne gesprochenen Vorspann (Lukas 28.11.). Angaben mit „vor Skript prüfen“ im Lauf gegenchecken. Originalitäts-Check gegen themen_log.json und themen.json gemacht; Coca-Cola-Weihnachtsmann ist bei anderen Creatorn verbreitet → eigener Zahlen-Blickwinkel (1902). Keine Reserve-Themen verwendet (Dune-Kängururatte/Geminiden passen in die Woche danach). 02.12.2026: 7 Tage vom Sicherheitsnetz ergänzt (07.–13.12.; Vorrat war 4 Tage bis 06.12.). Reserve: Dune-Kängururatte (07.12.) und Geminiden (12.12., als Mythos „Sternschnuppe = fallender Stern“) verwendet. Quellen mit „vor Skript prüfen“ im Lauf gegenchecken. 09.12.2026: 7 Tage vom Sicherheitsnetz ergänzt (14.–20.12.; Vorrat war 4 Tage bis 13.12.). Reserve verwendet: Sternschnuppen/Geminiden, Alkohol beim Kochen, Zu kalt zum Schneien, Lichterketten-Test, Paket im Laden, Altersvorsorgedepot, Handy-Akku, Gas-Preiserhöhung (als Strom/Gas-Preisbrief).",
+  "woche": "2026-11-30 bis 2026-12-27",
+  "hinweis": "Erstellt am 29.11.2026 vom Wochenauftrag (Sicherheitsnetz hatte keine Tage dieser Woche belegt). Drei Reihen laut WORKFLOW.md „SERIEN“: 11:30 Kleingedruckt (Säule A), 17:30 Mythos oder Fakt? (Säule C), 20:00 Mach den Test (Säule B). Dezember-Reihe „Das ändert sich 2027“: Porto (1.12.), Mindestlohn (2.12.), Tankrabatt + Bargeld (3.12.), Handwerkerbonus (4.12.), Handy-Akku (5.12.), Frist Steuererklärung 2022 (6.12.). Hooks per hookcheck.py (Gewinner ≥ 70), ohne gesprochenen Vorspann (Lukas 28.11.). Angaben mit „vor Skript prüfen“ im Lauf gegenchecken. Originalitäts-Check gegen themen_log.json und themen.json gemacht; Coca-Cola-Weihnachtsmann ist bei anderen Creatorn verbreitet → eigener Zahlen-Blickwinkel (1902). Keine Reserve-Themen verwendet (Dune-Kängururatte/Geminiden passen in die Woche danach). 02.12.2026: 7 Tage vom Sicherheitsnetz ergänzt (07.–13.12.; Vorrat war 4 Tage bis 06.12.). Reserve: Dune-Kängururatte (07.12.) und Geminiden (12.12., als Mythos „Sternschnuppe = fallender Stern“) verwendet. Quellen mit „vor Skript prüfen“ im Lauf gegenchecken. 09.12.2026: 7 Tage vom Sicherheitsnetz ergänzt (14.–20.12.; Vorrat war 4 Tage bis 13.12.). Reserve verwendet: Sternschnuppen/Geminiden, Alkohol beim Kochen, Zu kalt zum Schneien, Lichterketten-Test, Paket im Laden, Altersvorsorgedepot, Handy-Akku, Gas-Preiserhöhung (als Strom/Gas-Preisbrief). 17.12.2026: 7 Tage vom Sicherheitsnetz ergänzt (21.–27.12.; Vorrat war 3 Tage bis 20.12.). Aus themen_reserve.json → aktuell übernommen (K7), Kernfakten per WebSearch/WebFetch geprüft: Paketboten-Trinkgeld, weiße Weihnachten (DWD-Zahlen), Heiligabend kein Feiertag, Schneemann/Dämmung, Rettungsgasse, Ladenschluss 24.12., Drohne, Reklamation ohne Bon, Resturlaub. NICHT an Primärquelle belegt (im Eintrag als „vor Skript prüfen“ vermerkt; sonst Thema tauschen): Streusalz-Grenze, Weihnachtsmann-Rechnung, zwischen den Jahren, Raunächte, Silvester-Name. Geändert ggü. Reserve: Trinkgeld nur Paketboten (Müllabfuhr/TVöD nur falls belegt); 20:00 Rüdiger-Folgen 6–12 neu gewählt (Motor warmlaufen und Winterreifen waren schon gelaufen). Rüdiger-Beträge nur mit Datum aus Quelle nennen.",
   "tage": [
     {
       "datum": "2026-11-30",
@@ -1377,6 +1377,528 @@
         "eskalation_idee": "Hupkonzert, Hunde heulen, Kirchenglocken antworten, Seismograf schlägt aus",
         "hoc": true,
         "ersetzt": "Stern-Test: Siehst du einen weißen Stern, den es nicht gibt? (Kanizsa)"
+      }
+    },
+    {
+      "datum": "2026-12-21",
+      "11:30": {
+        "serie": "kleingedruckt",
+        "folge": 26,
+        "saeule": "A",
+        "thema": "Weihnachtstrinkgeld für Paketboten: Was dürfen sie annehmen?",
+        "anlass": "Letzte Woche vor Weihnachten: Viele wollen dem Paketboten etwas zustecken",
+        "titelidee": "Trinkgeld für den Paketboten: erlaubt? | Kleingedruckt",
+        "kernfakt": "Es gibt kein Gesetz, das Trinkgeld an Zusteller verbietet; Trinkgeld muss nicht versteuert werden (Händlerbund, Stand 13.12.2023). Aber Unternehmensrichtlinien können es begrenzen: DHL erlaubt geringwertige Sachgeschenke oder Trinkgeld bis 25 €, Hermes bis 10 € ohne Meldung (angestellte Zusteller; viele sind Subunternehmer mit eigenen Regeln), DPD nimmt Trinkgeld über die App an (1, 2, 4 € oder bis 9,50 €). Für Briefzusteller der Post nennt die Quelle keine eigene Regel. Kommunale Müllabfuhr: Geschenke im öffentlichen Dienst nur mit Zustimmung des Arbeitgebers (§ 3 Abs. 2 TVöD – vor Skript prüfen, ggf. weglassen). Nur informieren, keine Wertung (K2.4). Alle Beträge vor dem Skript auf den Seiten der Unternehmen auf Aktualität prüfen (Quelle ist von 2023).",
+        "quellen": "Händlerbund „Geschenke an Zusteller annehmen“ (13.12.2023) https://ohn.haendlerbund.de/logistik/recht/4215-geschenke-zusteller-annehmen ; Unternehmensseiten DHL/Hermes/DPD vor Skript prüfen",
+        "hooks": [
+          "Dein Paketbote darf nur bis 25 Euro Trinkgeld annehmen.",
+          "Dein Paketbote darf bei Trinkgeld nur bis 25 Euro zugreifen.",
+          "Nur 25 Euro Trinkgeld: Das darf dein DHL-Bote annehmen."
+        ],
+        "hook": "Dein Paketbote darf nur bis 25 Euro Trinkgeld annehmen.",
+        "bitte": "teilen: „Schick das jemandem, der dem Paketboten etwas zustecken will“",
+        "loop": "Also, check die Regel deines Paketboten und:",
+        "teilmoment": "Jeder will zu Weihnachten dem Boten danken – die Grenze kennt kaum einer",
+        "spannung": "Paketbote an der Haustür, Umschlag mit Schein, Preisschild-Waage 10 € / 25 €, Haken oder Stopp",
+        "hinweis": "Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
+        "visuell": "3D: Haustür im Schnee, Paket in Händen, Umschlag, dann Limit-Schild 25 € / 10 € als Ampel. Muster: Alltagsszene + Grenze.",
+        "suchfrage": "Darf der Paketbote Trinkgeld annehmen?",
+        "hoc": true,
+        "rahmen": "strafe"
+      },
+      "17:30": {
+        "serie": "erklaert",
+        "saeule": "C",
+        "thema": "Warum gibt es fast nie weiße Weihnachten?",
+        "anlass": "Montag vor Heiligabend: alle schauen auf die Wetterkarte",
+        "titelidee": "Warum gibt es fast nie weiße Weihnachten? | Kurz erklärt",
+        "kernfakt": "DWD (Zeitraum 1991–2020): Weiße Weihnachten = an allen drei Tagen (24., 25., 26.12.) mindestens 1 cm Schnee. Chance in weiten Teilen Deutschlands höchstens 20 %, im Norddeutschen Tiefland und in Flussniederungen des Westens/Südwestens höchstens 10 % (alle 5–10 Jahre), Mittelgebirge und südliches Alpenvorland 20–50 %, Gipfel Bayerischer Wald/Alpen 90–100 %. Seit 1961–1990 sind die Chancen in tiefen und mittleren Lagen um 10–20 Prozentpunkte gesunken. Warum selten: Um Weihnachten stellt sich häufig das „Weihnachtstauwetter“ ein, eine wiederkehrende Witterungsphase mit milder, feuchter Südwest-/Westluft (wetter.net: in rund 7 von 10 Jahren – ungenau, DWD-Quelle zum Zeitraum vor Skript suchen oder Zahl weglassen). Letzte Weihnacht mit Schnee in vielen Teilen Deutschlands: 2010.",
+        "quellen": "wetter.net „Weiße Weihnachten im Flachland: Chance meist nur bis 20 Prozent“ (DWD-Statistik 1991–2020) https://www.wetter.net/wetter-news/weisse-weihnachten-im-flachland-chance-meist-nur-bis-20-prozent ; wetter.net „Das Weihnachtstauwetter kommt“ https://www.wetter.net/wetter-news/das-weihnachtstauwetter-kommt ; DWD-Seite zur Weihnachtsstatistik vor Skript ergänzen",
+        "hooks": [
+          "Warum gibt es fast nie weiße Weihnachten?",
+          "Nur 10 Prozent: So selten ist weiße Weihnacht im Norden.",
+          "Weiße Weihnachten? Im Flachland meist nur eine Chance von höchstens 20 Prozent."
+        ],
+        "hook": "Nur 10 Prozent: So selten ist weiße Weihnacht im Norden.",
+        "bitte": "kommentar: „Wann hattest du zuletzt weiße Weihnachten?“",
+        "loop": "Also, schau am 24. aus dem Fenster und:",
+        "teilmoment": "Jeder wünscht sich Schnee – die wenigsten wissen, wie selten er ist",
+        "spannung": "Wetterkarte Deutschland, Prozentwerte je Region, Tauwetter-Pfeil mit Südwestwind, Schneedecke 1 cm als Lineal",
+        "hinweis": "Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
+        "visuell": "3D: Weihnachtsdorf mit Schneedecke, die Kante für Kante wegtaut, Prozent-Balken je Region. Muster: Warum-Frage + Zahlenkarte.",
+        "suchfrage": "Warum gibt es fast nie weiße Weihnachten?",
+        "hoc": true,
+        "rahmen": "warum"
+      },
+      "20:00": {
+        "serie": "ruediger",
+        "folge": 6,
+        "thema": "Rüdiger schaltet bei Regen die Nebelschlussleuchte ein",
+        "suchfrage": "Wann darf man die Nebelschlussleuchte einschalten?",
+        "titelidee": "Nebelschlussleuchte: Wann erlaubt? | Rüdiger",
+        "kernfakt": "§ 17 Abs. 3 StVO: Die Nebelschlussleuchte darf nur eingeschaltet werden, wenn die Sichtweite durch Nebel, Schneefall oder Regen weniger als 50 m beträgt; sobald sich die Sicht bessert, ist sie auszuschalten. Wortlaut vor Bau prüfen; Betrag nur mit Datum nennen.",
+        "quellen": [
+          "https://www.gesetze-im-internet.de/stvo_2013/__17.html (vor Bau Wortlaut prüfen)",
+          "ADAC Nebelschlussleuchte vor Bau suchen"
+        ],
+        "pruefungsfrage": "Wann darfst du die Nebelschlussleuchte einschalten?",
+        "antworten": {
+          "A": "Bei jedem Regen",
+          "B": "Wenn die Sicht unter 50 Metern liegt",
+          "C": "Immer im Winter",
+          "D": "Wenn Rüdiger Angst hat"
+        },
+        "richtig": "B",
+        "eskalation_idee": "Rüdigers Heck leuchtet rot wie eine Supernova, Nachbarn tragen Sonnenbrillen, Rotlicht-Bezirk, Stadt hält ihn für einen Leuchtturm",
+        "hoc": true
+      }
+    },
+    {
+      "datum": "2026-12-22",
+      "11:30": {
+        "serie": "kleingedruckt",
+        "folge": 27,
+        "saeule": "A",
+        "thema": "Heiligabend: Feiertag oder Arbeitstag?",
+        "anlass": "Mittwoch vor Heiligabend: Wer hat am 24. frei?",
+        "titelidee": "Ist Heiligabend ein Feiertag? | Kleingedruckt",
+        "kernfakt": "Heiligabend (24.12.) und Silvester (31.12.) sind keine gesetzlichen Feiertage, sondern normale Werktage (IG Metall). Frei gibt es nur, wenn Tarifvertrag (z. B. Metall NRW: regelmäßige Arbeitszeit endet 13 Uhr), Arbeitsvertrag, Betriebsvereinbarung oder betriebliche Übung es vorsehen; ein halber Urlaubstag reicht nicht automatisch. 25.12., 26.12. und 1.1. sind gesetzliche Feiertage. Nur informieren, keine Rechtsberatung.",
+        "quellen": "IG Metall „Muss ich Heiligabend und Silvester arbeiten?“ https://www.igmetall.de/service/ratgeber/muss-ich-heiligabend-und-silvester-arbeiten ; Händlerbund „Arbeiten an Weihnachten“ https://www.haendlerbund.de/de/news/aktuelles/wissenssnack/arbeiten-an-weihnachten",
+        "hooks": [
+          "Dein Chef muss dir an Heiligabend nicht frei geben.",
+          "Dein Heiligabend ist ein normaler Arbeitstag, wenn nichts anderes gilt.",
+          "Heiligabend ist kein Feiertag: Dein Chef darf dich arbeiten lassen."
+        ],
+        "hook": "Dein Heiligabend ist ein normaler Arbeitstag, wenn nichts anderes gilt.",
+        "bitte": "teilen: „Schick das jemandem, der Heiligabend arbeiten muss“",
+        "loop": "Also, schau in deinen Arbeitsvertrag und:",
+        "teilmoment": "Jeder denkt, der 24. sei frei – ist er nicht",
+        "spannung": "Kalender mit 24.12., Feiertags-Stempel auf 25. und 26., aber nicht auf 24., Chef-Schreibtisch",
+        "hinweis": "Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
+        "visuell": "3D: Adventskalender-Türchen 24 mit Büro dahinter, Stempel nur auf 25/26. Muster: Verbreiteter Irrtum + Gesetz.",
+        "suchfrage": "Ist Heiligabend ein Feiertag?",
+        "hoc": true,
+        "rahmen": "strafe"
+      },
+      "17:30": {
+        "serie": "mythos",
+        "saeule": "C",
+        "thema": "Mit Jacke schmilzt ein Schneemann schneller – Mythos oder Fakt?",
+        "anlass": "Schneemänner im Garten, Tauwetter kündigt sich an",
+        "titelidee": "Schmilzt ein Schneemann mit Jacke schneller? | Mythos oder Fakt?",
+        "kernfakt": "MYTHOS. Eine Jacke erzeugt keine Wärme, sie ist eine Dämmung: Sie bremst den Wärmefluss von der warmen Umgebung in den Schnee – in beide Richtungen. Der Schneemann mit Jacke schmilzt langsamer. Beleg: Technisches Museum Wien, Experiment „Kühle Haube“: Eis mit „Eierhaube“ (Dämmung) gegen Eis ohne – Dämmung erzeugt keine Wärme, sie bremst den Wärmestrom; Fasermaterial mit Lufteinschlüssen (z. B. Baumwolle) dämmt besser. Weitere Aussagen (TU Wien): Details wie Knöpfe/Nase schmelzen zuerst, der Rumpf hält länger. Optional eigener Versuch im Video als Aufbau (nicht als Messung ausgeben). Ergebnis „langsamer“ ist die Folgerung aus dem Prinzip; ein Messwert aus einer Quelle ist nicht belegt – im Video nicht als gemessen darstellen.",
+        "quellen": "Technisches Museum Wien „Kühle Haube“ https://www.technischesmuseum.at/uploads/Experimente/Eis/K%C3%BChle%20Haube.pdf ; TU Wien „Wenn der Schneemann schmilzt und wir ins neue Jahr rutschen“ https://www.tuwien.at/tu-wien/aktuelles/news/news/wenn-der-schneemann-schmilzt-und-wir-ins-neue-jahr-rutschen",
+        "hooks": [
+          "Schmilzt ein Schneemann mit Jacke schneller? Mythos oder Fakt?",
+          "Ziehst du dem Schneemann eine Jacke an, schmilzt er schneller. Mythos oder Fakt?",
+          "Schneemann mit Jacke: Schmilzt er eher? Mythos oder Fakt?"
+        ],
+        "hook": "Schmilzt ein Schneemann mit Jacke schneller? Mythos oder Fakt?",
+        "bitte": "kommentar: „Welche Jacke trägt dein Schneemann?“",
+        "loop": "Also: Mythos oder",
+        "teilmoment": "Wer baut keinen Schneemann – und zieht ihm etwas an",
+        "spannung": "Zwei Schneemänner nebeneinander, einer mit Daunenjacke, Thermometer, Pfützen-Waage",
+        "hinweis": "Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
+        "visuell": "3D: zwei Schneemänner in Mittagssonne, einer mit Jacke, Wärmepfeile prallen an der Jacke ab. Muster: Mythos gegen Gewissheit + Gegenstand.",
+        "suchfrage": "Schmilzt ein Schneemann mit Jacke schneller?",
+        "hoc": true,
+        "rahmen": "mythos",
+        "folge": 26,
+        "aufloesung": "erst am Ende: Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts"
+      },
+      "20:00": {
+        "serie": "ruediger",
+        "folge": 7,
+        "thema": "Rüdiger parkt auf dem Behindertenparkplatz, nur kurz",
+        "suchfrage": "Behindertenparkplatz: Wer darf dort parken?",
+        "titelidee": "Behindertenparkplatz: Wer darf parken? | Rüdiger",
+        "kernfakt": "Behindertenparkplätze (Zeichen 314 mit Rollstuhl-Zusatzzeichen) dürfen nur Berechtigte mit gut sichtbar ausgelegtem Parkausweis nutzen (Bußgeldkatalog/ADAC – Betrag nur mit Datum nennen; vor Bau Wortlaut und Seite suchen). Kein „nur kurz“.",
+        "quellen": [
+          "ADAC Behindertenparkplatz vor Bau suchen",
+          "Bußgeldkatalog Parken auf Behindertenparkplatz vor Bau suchen"
+        ],
+        "pruefungsfrage": "Was brauchst du, um auf einem Behindertenparkplatz zu parken?",
+        "antworten": {
+          "A": "Nur den Warnblinker",
+          "B": "Einen gültigen Parkausweis hinter der Scheibe",
+          "C": "Nichts, wenn es nur 5 Minuten sind",
+          "D": "Rüdigers Warnweste"
+        },
+        "richtig": "B",
+        "eskalation_idee": "Rollstuhl-Symbol wächst zum Hochhaus, Rüdiger parkt auf Rollstuhl-Rampe, Parkplatz wird Stadion, Ausweis-Bürokratie als Riesenberg",
+        "hoc": true
+      }
+    },
+    {
+      "datum": "2026-12-23",
+      "11:30": {
+        "serie": "kleingedruckt",
+        "folge": 28,
+        "saeule": "A",
+        "thema": "Rettungsgasse nicht gebildet: Was kostet das?",
+        "anlass": "Reiseverkehr vor Weihnachten, Staus auf der Autobahn",
+        "titelidee": "Keine Rettungsgasse gebildet: Was droht? | Kleingedruckt",
+        "kernfakt": "Rettungsgasse bilden, sobald der Verkehr stockt oder Schrittgeschwindigkeit fährt (nicht erst im Stillstand): linke Spur nach links, alle anderen nach rechts (ADAC; § 11 Abs. 2 StVO). OLG Oldenburg 20.9.2022 (2 Ss OWi 137/22): sofort, keine Wartezeit. Nicht gebildet: 200 €, 2 Punkte, 1 Monat Fahrverbot; mit Behinderung 240 €; mit Gefährdung 280 €, 2 Punkte, 1 Monat Fahrverbot (ADAC, geprüft 17.12.2026). Nur informieren.",
+        "quellen": "ADAC „Rettungsgasse auf der Autobahn richtig bilden: Regeln und Bußgelder“ https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/rettungsgasse ; § 11 StVO https://www.gesetze-im-internet.de/stvo_2013/__11.html",
+        "hooks": [
+          "Keine Rettungsgasse gebildet? Das kostet 200 Euro.",
+          "Rettungsgasse nicht gebildet: 200 Euro, 2 Punkte, 1 Monat Fahrverbot.",
+          "Im Stau keine Rettungsgasse? Das droht dir."
+        ],
+        "hook": "Keine Rettungsgasse gebildet? Das kostet 200 Euro.",
+        "bitte": "teilen: „Schick das jemandem, der über Weihnachten Auto fährt“",
+        "loop": "Also, bild im Stau früh die Gasse und:",
+        "teilmoment": "Reiseverkehr – alle fahren Autobahn",
+        "spannung": "Autobahn im Stau von oben, linke Spur nach links, Rest nach rechts, Preisschild 200 €",
+        "hinweis": "Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
+        "visuell": "3D: Autobahn von oben, Fahrzeuge teilen sich wie ein Reißverschluss, Rettungswagen fährt durch, Bußgeld-Stempel. Muster: Strafe + Handlung.",
+        "suchfrage": "Rettungsgasse nicht gebildet Strafe",
+        "hoc": true,
+        "rahmen": "strafe"
+      },
+      "17:30": {
+        "serie": "mythos",
+        "saeule": "C",
+        "thema": "Streusalz taut jedes Eis – Mythos oder Fakt?",
+        "anlass": "Glatteis-Gefahr, Streusalz-Kauf vor den Feiertagen",
+        "titelidee": "Bis wie viel Grad wirkt Streusalz? | Mythos oder Fakt?",
+        "kernfakt": "MYTHOS. Kochsalz senkt den Gefrierpunkt von Wasser nur begrenzt: Je mehr Salz, desto tiefer, aber der tiefste Wert einer Kochsalzlösung liegt bei etwa −21 °C (eutektischer Punkt); praktisch lässt die Wirkung deutlich vorher nach (grob um −10 °C, Zahl vor Skript in Fachquelle belegen). Das UBA nennt keine Grenze, sagt nur: Tauwirkung hängt von Salzart, Temperatur, Konzentration und Feuchte ab; Städte regeln den privaten Winterdienst, viele verbieten Auftausalz auf Gehwegen (Satzung prüfen). ACHTUNG: Primärquelle für −21 °C und die Praxisgrenze vor dem Skript suchen (z. B. Chemie-Lehrbuch, Fachseite einer Uni oder des Straßenbaus). Findet sich keine, Thema tauschen und im hinweis begründen.",
+        "quellen": "Umweltbundesamt „Streumittel“ https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/haushalt-wohnen/streumittel-streusalz (nur Rechtslage/Hinweis) ; Fachquelle für eutektischen Punkt NaCl vor Skript ergänzen",
+        "hooks": [
+          "Streusalz taut jedes Eis. Mythos oder Fakt?",
+          "Bis wie viel Grad wirkt Streusalz? Mythos oder Fakt?",
+          "Bei minus 15 Grad hilft Streusalz noch. Mythos oder Fakt?"
+        ],
+        "hook": "Bei minus 15 Grad hilft Streusalz noch. Mythos oder Fakt?",
+        "bitte": "kommentar: „Streust du Salz oder Splitt?“",
+        "loop": "Also: Mythos oder",
+        "teilmoment": "Glatteis betrifft jeden Fußgänger und Autofahrer",
+        "spannung": "Eisfläche, Salzstreuer, Thermometer fällt, Eiskristalle bleiben liegen",
+        "hinweis": "Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
+        "visuell": "3D: Gehweg mit Eisplatte, Salz-Körner, Thermometer sinkt in Stufen, Eis bleibt ab einer Grenze. Muster: Mythos gegen Gewissheit + Gegenstand.",
+        "suchfrage": "Bis wie viel Grad wirkt Streusalz?",
+        "hoc": true,
+        "rahmen": "mythos",
+        "folge": 27,
+        "aufloesung": "erst am Ende: Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts"
+      },
+      "20:00": {
+        "serie": "ruediger",
+        "folge": 8,
+        "thema": "Rüdiger fährt in der Dämmerung ohne Licht",
+        "suchfrage": "Wann muss das Licht am Auto an?",
+        "titelidee": "Licht am Auto in der Dämmerung: Pflicht? | Rüdiger",
+        "kernfakt": "§ 17 Abs. 1 StVO: Während der Dämmerung, bei Dunkelheit oder wenn die Sichtverhältnisse es erfordern, ist die vorgeschriebene Beleuchtung einzuschalten. Betrag nur nennen, wenn in einer Bußgeldkatalog-Quelle mit Datum belegt.",
+        "quellen": [
+          "https://www.gesetze-im-internet.de/stvo_2013/__17.html (vor Bau Wortlaut prüfen)",
+          "ADAC Bußgeldkatalog Licht (Betrag vor Bau prüfen)"
+        ],
+        "pruefungsfrage": "Wann musst du das Licht einschalten?",
+        "antworten": {
+          "A": "Erst wenn es ganz dunkel ist",
+          "B": "Schon in der Dämmerung",
+          "C": "Nur bei Regen",
+          "D": "Wenn Rüdiger blinzelt"
+        },
+        "richtig": "B",
+        "eskalation_idee": "Stadt geht Lampe für Lampe aus, Glühwürmchen-Konvoi, Rüdiger fährt als Schatten, Mond landet auf seiner Motorhaube",
+        "hoc": true
+      }
+    },
+    {
+      "datum": "2026-12-24",
+      "11:30": {
+        "serie": "kleingedruckt",
+        "folge": 29,
+        "saeule": "A",
+        "thema": "Heiligabend: Bis wann haben Läden offen?",
+        "anlass": "Donnerstag, 24.12.: Last-Minute-Einkauf",
+        "titelidee": "Heiligabend: Bis wann haben Läden offen? | Kleingedruckt",
+        "kernfakt": "§ 3 Nr. 3 Ladenschlussgesetz: Fällt der 24.12. auf einen Werktag, müssen Verkaufsstellen bis 6 Uhr und ab 14 Uhr geschlossen sein; Bäckereien dürfen ab 5.30 Uhr öffnen; Kunden, die bei Ladenschluss schon im Laden sind, dürfen noch bedient werden (geprüft 17.12.2026). 2026 ist der 24.12. ein Donnerstag. Hinweis: Mehrere Länder haben eigene Ladenöffnungsgesetze (Landesrecht vor Skript prüfen, ggf. „in den meisten Ländern“ sagen); Ausnahmen wie Tankstellen und Bahnhöfe nur mit Quelle nennen. Nur informieren.",
+        "quellen": "§ 3 LadSchlG https://www.gesetze-im-internet.de/ladschlg/__3.html ; Landesrecht (Ladenöffnungsgesetze) vor Skript prüfen",
+        "hooks": [
+          "Dein Laden muss an Heiligabend um 14 Uhr schließen.",
+          "Ab 14 Uhr ist an Heiligabend Schluss: Dein Laden muss zu.",
+          "Heiligabend, 14 Uhr: Dein Supermarkt muss schließen."
+        ],
+        "hook": "Heiligabend, 14 Uhr: Dein Supermarkt muss schließen.",
+        "bitte": "teilen: „Schick das jemandem, der noch einkaufen muss“",
+        "loop": "Also, geh vor 14 Uhr los und:",
+        "teilmoment": "Jeder hat am 24. noch etwas vergessen",
+        "spannung": "Supermarkt-Tür, Uhr zeigt 14:00, Rollgitter fällt, Kunde mit Einkaufswagen davor",
+        "hinweis": "Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
+        "visuell": "3D: Supermarkt-Eingang im Schnee, Uhr springt auf 14:00, Rollgitter fährt runter, Kunde drinnen darf noch bezahlen. Muster: Alltagsszene + Frist.",
+        "suchfrage": "Wie lange haben Geschäfte an Heiligabend offen?",
+        "hoc": true,
+        "rahmen": "frist"
+      },
+      "17:30": {
+        "serie": "erklaert",
+        "saeule": "C",
+        "thema": "Wie schnell müsste der Weihnachtsmann fliegen?",
+        "anlass": "Heiligabend: die Frage der Kinder",
+        "titelidee": "Wie schnell müsste der Weihnachtsmann fliegen? | Kurz erklärt",
+        "kernfakt": "Rechenbeispiel, keine Tatsache. Nur bauen, wenn eine nachrechenbare Quelle (Uni, Forschungseinrichtung, Wissenschaftsmagazin) mit Haushaltszahl, Zeitzonen-Fenster und Annahmen gefunden ist; Annahmen im Video nennen. Zahlen und Quelle vor dem Skript per WebSearch suchen; Rechnung selbst per Code nachrechnen. Findet sich keine belastbare Quelle: Thema tauschen (z. B. Raunächte vorziehen) und im hinweis begründen.",
+        "quellen": "Quelle vor Skript suchen (Uni/Forschungseinrichtung, nachrechenbar)",
+        "hooks": [
+          "Eine Nacht, alle Kinder: Wie schnell müsste der Weihnachtsmann sein?",
+          "Dein Weihnachtsmann hat nur eine Nacht. Wie schnell muss er fliegen?",
+          "Eine einzige Nacht: So schnell müsste der Weihnachtsmann fliegen."
+        ],
+        "hook": "Dein Weihnachtsmann hat nur eine Nacht. Wie schnell muss er fliegen?",
+        "bitte": "kommentar: „Was wünschst du dir von ihm?“",
+        "loop": "Also, schau zum Himmel und:",
+        "teilmoment": "Alle Kinder fragen sich das am 24.",
+        "spannung": "Weltkarte mit Zeitzonen, Schlitten-Linie, Tacho, Rechenzeilen",
+        "hinweis": "Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
+        "visuell": "3D: Erdkugel von oben, Nachtgrenze wandert, Schlitten springt von Haus zu Haus, Tacho dreht hoch. Muster: Warum-Frage + Rechnung.",
+        "suchfrage": "Wie schnell müsste der Weihnachtsmann fliegen?",
+        "hoc": true,
+        "rahmen": "warum"
+      },
+      "20:00": {
+        "serie": "ruediger",
+        "folge": 9,
+        "thema": "Rüdiger fährt auf der Autobahn rechts schneller vorbei",
+        "suchfrage": "Wann darf man auf der Autobahn rechts schneller fahren?",
+        "titelidee": "Rechts schneller fahren auf der Autobahn: Erlaubt? | Rüdiger",
+        "kernfakt": "§ 7 Abs. 2 StVO: Rechts schneller als links fahren ist erlaubt, wenn der Verkehr so dicht ist, dass sich auf den Fahrstreifen Fahrzeugschlangen gebildet haben; Rechtsüberholen bleibt verboten (§ 5). Wortlaut vor Bau prüfen; Betrag nur mit Datum nennen.",
+        "quellen": [
+          "https://www.gesetze-im-internet.de/stvo_2013/__7.html (vor Bau Wortlaut prüfen)",
+          "https://www.gesetze-im-internet.de/stvo_2013/__5.html"
+        ],
+        "pruefungsfrage": "Wann darfst du auf der Autobahn rechts schneller fahren als links?",
+        "antworten": {
+          "A": "Immer, wenn links jemand trödelt",
+          "B": "Nie",
+          "C": "Bei dichtem Verkehr mit Fahrzeugschlangen",
+          "D": "Wenn Rüdiger hupt"
+        },
+        "richtig": "C",
+        "eskalation_idee": "Rüdiger überholt alles rechts, Seitenstreifen wird Rennstrecke, Bergwand, Leitplanke, Flugzeug-Startbahn",
+        "hoc": true
+      }
+    },
+    {
+      "datum": "2026-12-25",
+      "11:30": {
+        "serie": "kleingedruckt",
+        "folge": 30,
+        "saeule": "A",
+        "thema": "Drohne geschenkt: Was ist vor dem ersten Flug Pflicht?",
+        "anlass": "Erster Weihnachtsfeiertag: Drohnen unterm Baum",
+        "titelidee": "Drohne geschenkt: Was ist Pflicht? | Kleingedruckt",
+        "kernfakt": "ADAC (geprüft 17.12.2026): Registrierung beim Luftfahrt-Bundesamt ab 250 g Abfluggewicht; unter 250 g nur, wenn Kamera oder Sensor für personenbezogene Daten. Registriernummer (e-ID) muss an der Drohne angebracht sein (auch QR-Code). Kleiner Drohnenführerschein (A1/A3, 25 €) für Bestandsdrohnen ab 250 g bis unter 25 kg Pflicht; unter 250 g nicht. Drohnen-Haftpflichtversicherung für alle Drohnen vorgeschrieben; die normale Privathaftpflicht deckt Drohnen selten. Bußgelder bis 50.000 €. Mindestalter 16. Nur informieren, keine Produkt- oder Tarifempfehlung.",
+        "quellen": "ADAC „Drohnen: Diese Regeln gelten bei Führerschein, Registrierung und Kennzeichen“ https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/drohnen-fuehrerschein-registrierung/ ; Luftfahrt-Bundesamt/dipul.de vor Skript gegenprüfen",
+        "hooks": [
+          "Deine neue Drohne: Verstöße kosten bis zu 50.000 Euro.",
+          "Drohne geschenkt? Vor dem ersten Flug ist Pflicht: Registrierung.",
+          "Dieses Geschenk kostet dich bis zu 50.000 Euro, wenn du falsch fliegst."
+        ],
+        "hook": "Dieses Geschenk kostet dich bis zu 50.000 Euro, wenn du falsch fliegst.",
+        "bitte": "speichern: „Speicher das, bevor die Drohne fliegt“",
+        "loop": "Also, registrier die Drohne und:",
+        "teilmoment": "Drohnen sind ein Top-Geschenk – kaum jemand kennt die Pflichten",
+        "spannung": "Geschenkpaket mit Drohne, Checkliste Registrierung / Nummer / Versicherung, Preisschild 50.000 €",
+        "hinweis": "Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
+        "visuell": "3D: Drohne auf Geschenkpapier, Checkliste hakt sich ab, Preisschild-Stempel. Muster: Geschenk + Pflichten.",
+        "suchfrage": "Drohne fliegen: Was brauche ich?",
+        "hoc": true,
+        "rahmen": "strafe"
+      },
+      "17:30": {
+        "serie": "erklaert",
+        "saeule": "C",
+        "thema": "Warum heißt es „zwischen den Jahren“?",
+        "anlass": "Die Tage nach Weihnachten",
+        "titelidee": "Warum heißt es „zwischen den Jahren“? | Kurz erklärt",
+        "kernfakt": "Erklärung ungeklärt – als wahrscheinlichste Deutung darstellen: Früher begann das Jahr je nach Region und Kalender an verschiedenen Tagen (25.12., 1.1., 6.1.); die Tage dazwischen lagen „zwischen den Jahren“. Eine weitere Deutung: Differenz Mondjahr/Sonnenjahr. PRIMÄRQUELLE FEHLT: Fachquelle (Duden, GfdS, Grimm Wörterbuch, Sprachwissenschaft) vor Skript suchen, auch den Zeitraum „zwischen den Jahren“ belegen (nicht „7 Tage“ behaupten, die Hook-Zahl ggf. anpassen). Findet sich keine, Thema tauschen und im hinweis begründen.",
+        "quellen": "Fachquelle vor Skript suchen (Duden / GfdS / Grimm)",
+        "hooks": [
+          "Dein Kalender hat 7 Tage, die zu keinem Jahr gehören.",
+          "Zwischen den Jahren: Dein Kalender kennt dafür keinen Tag.",
+          "Dein Chef sagt zwischen den Jahren: Welches Jahr ist gemeint?"
+        ],
+        "hook": "Dein Kalender hat 7 Tage, die zu keinem Jahr gehören.",
+        "bitte": "kommentar: „Wann gehst du wieder arbeiten?“",
+        "loop": "Also, schau auf deinen Kalender und:",
+        "teilmoment": "Alle sagen es – keiner weiß, was es heißt",
+        "spannung": "Kalenderblätter, Jahresgrenzen 25.12./1.1./6.1., Lücke zwischen zwei Jahren",
+        "hinweis": "Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
+        "visuell": "3D: zwei Kalender-Jahre nebeneinander mit einer Lücke, Tage fallen hinein. Muster: Warum-Frage + Herkunft.",
+        "suchfrage": "Warum heißt es zwischen den Jahren?",
+        "hoc": true,
+        "rahmen": "warum"
+      },
+      "20:00": {
+        "serie": "ruediger",
+        "folge": 10,
+        "thema": "Rüdiger fährt in die Umweltzone ohne Plakette",
+        "suchfrage": "Umweltzone ohne Plakette: Was droht?",
+        "titelidee": "Umweltzone ohne Plakette: Erlaubt? | Rüdiger",
+        "kernfakt": "Umweltzonen (35. BImSchV, § 40 BImSchG): Einfahrt nur mit gültiger Feinstaubplakette in passender Farbe; fehlt sie, droht ein Bußgeld und 1 Punkt – Betrag nur mit Datum aus ADAC/UBA nennen. Wichtig: Es gibt nicht mehr überall Umweltzonen – im Skript „wo eine Umweltzone ist“ sagen. Quelle vor Bau prüfen.",
+        "quellen": [
+          "Umweltbundesamt Umweltzonen vor Bau suchen",
+          "ADAC Umweltplakette vor Bau suchen"
+        ],
+        "pruefungsfrage": "Was brauchst du für die Fahrt in eine Umweltzone?",
+        "antworten": {
+          "A": "Nur den Führerschein",
+          "B": "Eine Umweltplakette an der Frontscheibe",
+          "C": "Eine Maut-Vignette",
+          "D": "Rüdigers Warnweste"
+        },
+        "richtig": "B",
+        "eskalation_idee": "Städte werden zu Plaketten-Mosaik, Auto trägt 100 Plaketten, Plaketten-Berg, Stadtgrenze verschwindet",
+        "hoc": true
+      }
+    },
+    {
+      "datum": "2026-12-26",
+      "11:30": {
+        "serie": "kleingedruckt",
+        "folge": 31,
+        "saeule": "A",
+        "thema": "Geschenk kaputt, Kassenbon weg: Reklamation trotzdem?",
+        "anlass": "Zweiter Feiertag: Geschenke ausgepackt, manches ist defekt",
+        "titelidee": "Reklamation ohne Kassenbon: Geht das? | Kleingedruckt",
+        "kernfakt": "Reklamation ist ohne Kassenbon möglich; der Gewährleistungsanspruch hängt nicht am Bon. Der Verkäufer darf Originalverpackung oder Etiketten nicht verlangen. Kaufnachweis anders möglich: Kreditkartenabrechnung/Kontoauszug oder Zeuge (ERGO Rechtsportal, Stand unbekannt – vor Skript gegen Verbraucherzentrale prüfen). Mangel innerhalb von sechs Monaten nach Kauf: Es wird vermutet, dass er schon beim Kauf da war; der Verkäufer muss das Gegenteil beweisen. NUR defekte Ware (Umtausch mangelfreier Ware lief am 30.11. → Dublette). Nur informieren, keine Rechtsberatung.",
+        "quellen": "ERGO Rechtsportal „Rechtsirrtum: Reklamation ohne Bon“ https://www.ergo.de/de/rechtsportal/rechtsirrtum/rechtsirrtum-reklamation-ohne-bon ; Verbraucherzentrale „Alles zu Gewährleistung und Garantie“ https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/alles-zu-gewaehrleistung-und-schadenersatz-5057",
+        "hooks": [
+          "Geschenk kaputt und Kassenbon weg? Du hast trotzdem Rechte.",
+          "Reklamation ohne Kassenbon: Das geht.",
+          "Kassenbon verloren? Der Händler darf dich nicht abwimmeln."
+        ],
+        "hook": "Geschenk kaputt und Kassenbon weg? Du hast trotzdem Rechte.",
+        "bitte": "speichern: „Speicher das für die Reklamation nach Weihnachten“",
+        "loop": "Also, such den Kontoauszug und:",
+        "teilmoment": "Jeder hat schon einen Bon verloren",
+        "spannung": "Defektes Geschenk, Papierkorb mit Bon, Kontoauszug als Beweis, Verkäufer am Tresen",
+        "hinweis": "Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
+        "visuell": "3D: Geschenkbox mit Riss, Bon fliegt weg, Kontoauszug erscheint als Ersatz, Stempel. Muster: Alltagsszene + Recht.",
+        "suchfrage": "Reklamation ohne Kassenbon möglich?",
+        "hoc": true,
+        "rahmen": "strafe"
+      },
+      "17:30": {
+        "serie": "erklaert",
+        "saeule": "C",
+        "thema": "Was sind die Raunächte?",
+        "anlass": "Die Tage nach Weihnachten",
+        "titelidee": "Was sind die Raunächte? | Kurz erklärt",
+        "kernfakt": "Raunächte: zwölf Nächte nach Weihnachten bis zum Dreikönigstag (6.1.), regional unterschiedlich gezählt. Eine Deutung führt sie auf die Differenz zwischen Mondjahr (354 Tage) und Sonnenjahr (365 Tage) zurück (volkskundlich, nicht gesichert). Bräuche (Räuchern, Orakel) als Brauch darstellen, nicht als Tatsache; kein Aberglaube als Fakt. PRIMÄRQUELLE FEHLT: volkskundliche Fachquelle (Handwörterbuch, Landesmuseum, Universität) vor Skript suchen. Findet sich keine, Thema tauschen und im hinweis begründen.",
+        "quellen": "Volkskundliche Fachquelle vor Skript suchen",
+        "hooks": [
+          "Deine nächsten 12 Nächte haben einen Namen: Raunächte.",
+          "Du schläfst gerade 12 Nächte, die früher als gefährlich galten.",
+          "12 Nächte, die früher als verboten-heilig galten: Raunächte."
+        ],
+        "hook": "Deine nächsten 12 Nächte haben einen Namen: Raunächte.",
+        "bitte": "kommentar: „Kennst du Bräuche aus den Raunächten?“",
+        "loop": "Also, schau in die Nacht und:",
+        "teilmoment": "Die Tage nach Weihnachten sind voller Bräuche",
+        "spannung": "Zwölf Kerzen, Räuchergefäß, Mondphasen und Sonnenkreis",
+        "hinweis": "Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
+        "visuell": "3D: zwölf Nächte als Perlenkette im Sternenhimmel, Mond und Sonne drehen sich. Muster: Warum-Frage + Brauch.",
+        "suchfrage": "Was sind die Raunächte?",
+        "hoc": true,
+        "rahmen": "warum"
+      },
+      "20:00": {
+        "serie": "ruediger",
+        "folge": 11,
+        "thema": "Rüdiger zieht den Anhänger mit Vollgas über die Autobahn",
+        "suchfrage": "Wie schnell darf ein Auto mit Anhänger auf der Autobahn fahren?",
+        "titelidee": "Anhänger: Wie schnell auf der Autobahn? | Rüdiger",
+        "kernfakt": "Pkw mit Anhänger: Auf Autobahnen und Außerorts-Straßen grundsätzlich höchstens 80 km/h; mit Tempo-100-Zulassung (Plakette am Anhänger, Voraussetzungen) 100 km/h (§ 3 Abs. 3 / § 18 Abs. 5 StVO – vor Bau Wortlaut und ADAC-Seite prüfen). Betrag nur mit Datum nennen.",
+        "quellen": [
+          "https://www.gesetze-im-internet.de/stvo_2013/__18.html (vor Bau Wortlaut prüfen)",
+          "ADAC Tempolimit Anhänger vor Bau suchen"
+        ],
+        "pruefungsfrage": "Wie schnell darf ein Pkw mit Anhänger ohne Sonderzulassung auf der Autobahn fahren?",
+        "antworten": {
+          "A": "100 km/h",
+          "B": "80 km/h",
+          "C": "130 km/h",
+          "D": "Rüdiger: Lichtgeschwindigkeit"
+        },
+        "richtig": "B",
+        "eskalation_idee": "Anhänger wird zum Wohnwagen, dann zur Lok, dann zum Zug, Autobahn wird Gleis, Rüdiger zieht ganz Deutschland",
+        "hoc": true
+      }
+    },
+    {
+      "datum": "2026-12-27",
+      "11:30": {
+        "serie": "kleingedruckt",
+        "folge": 32,
+        "saeule": "A",
+        "thema": "Resturlaub: Verfällt er an Silvester?",
+        "anlass": "Jahresende: Urlaubstage übrig",
+        "titelidee": "Verfällt dein Resturlaub am 31.12.? | Kleingedruckt",
+        "kernfakt": "Urlaub verfällt grundsätzlich zum 31.12.; Übertragung nur bei dringenden betrieblichen oder persönlichen Gründen, dann bis spätestens 31.3. des Folgejahres (§ 7 Abs. 3 BUrlG). Verfall zum 31.12. oder 31.3. setzt voraus, dass der Arbeitgeber zuvor individuell, konkret und rechtzeitig auf den Verfall hingewiesen hat (Resturlaubstage und Verfallsdatum nennen); allgemeine Hinweise im Vertrag oder Rundschreiben genügen nicht. Fehlt der Hinweis, verfällt der Urlaub nicht und wird auf das nächste Jahr übertragen (IHK Karlsruhe, geprüft 17.12.2026). Rechtsprechung: EuGH 6.11.2018 (C-684/16), BAG 19.2.2019 (9 AZR 423/16) – vor Skript gegenprüfen. Tarifverträge können abweichen. Nur informieren, keine Rechtsberatung.",
+        "quellen": "IHK Karlsruhe „Resturlaub zum Jahreswechsel“ https://www.ihk.de/karlsruhe/fachthemen/recht/arbeitsrecht/bestehende-arbeitsverhaeltnisse/resturlaub-zum-jahreswechsel-6937648 ; § 7 BUrlG https://www.gesetze-im-internet.de/burlg/__7.html",
+        "hooks": [
+          "Verfällt dein Resturlaub am 31. Dezember? Nicht immer.",
+          "Resturlaub am 31.12.: Dein Chef muss dich vorher warnen.",
+          "Dein Urlaub verfällt an Silvester? Nur unter einer Bedingung."
+        ],
+        "hook": "Dein Urlaub verfällt an Silvester? Nur unter einer Bedingung.",
+        "bitte": "teilen: „Schick das jemandem mit Resturlaub“",
+        "loop": "Also, check deine Urlaubstage und:",
+        "teilmoment": "Jeder kennt jemanden mit Resturlaub",
+        "spannung": "Kalender-Rest, Urlaubsstempel, Chef schreibt Brief mit Datum, 31.12.",
+        "hinweis": "Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
+        "visuell": "3D: Kalenderblatt mit Resturlaub-Tagen, Sanduhr, Brief des Chefs als Schutzschild. Muster: Frist + Bedingung.",
+        "suchfrage": "Verfällt Resturlaub am 31.12.?",
+        "hoc": true,
+        "rahmen": "frist"
+      },
+      "17:30": {
+        "serie": "erklaert",
+        "saeule": "C",
+        "thema": "Warum heißt Silvester Silvester?",
+        "anlass": "Vier Tage vor dem Jahreswechsel",
+        "titelidee": "Warum heißt Silvester Silvester? | Kurz erklärt",
+        "kernfakt": "Benannt nach Papst Silvester I., Gedenktag 31.12. (Todestag 31.12.335). Papst Silvester I. starb nach katholischer Überlieferung am 31.12.335 – vor Skript in einer Fachquelle (Heiligenlexikon, Vatikan, Lexikon für Theologie und Kirche) belegen. Dass der Gedenktag auf den Jahresschluss fiel, erklärt den Namen im deutschen Sprachraum. Findet sich keine belastbare Quelle, Thema tauschen und im hinweis begründen.",
+        "quellen": "Fachquelle vor Skript suchen (Heiligenlexikon / Lexikon für Theologie und Kirche)",
+        "hooks": [
+          "Dein 31. Dezember heißt nach einem Papst.",
+          "Silvester war ein Papst. Dein 31. Dezember trägt seinen Namen.",
+          "Nur ein Papst gab dem 31. Dezember seinen Namen."
+        ],
+        "hook": "Dein 31. Dezember heißt nach einem Papst.",
+        "bitte": "kommentar: „Wo feierst du Silvester?“",
+        "loop": "Also, schau auf den Kalender und:",
+        "teilmoment": "Alle feiern Silvester – keiner kennt den Namen",
+        "spannung": "Kalenderblatt 31.12., Papst-Statue, Zeitleiste 335 bis heute",
+        "hinweis": "Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
+        "visuell": "3D: Kalenderblatt 31.12. mit Heiligenschein, Papst im Hintergrund, Zeitleiste. Muster: Warum-Frage + Herkunft.",
+        "suchfrage": "Warum heißt Silvester Silvester?",
+        "hoc": true,
+        "rahmen": "warum"
+      },
+      "20:00": {
+        "serie": "ruediger",
+        "folge": 12,
+        "thema": "Rüdiger rast durch die Spielstraße",
+        "suchfrage": "Wie schnell darf man in der Spielstraße fahren?",
+        "titelidee": "Spielstraße: Wie schnell darf man? | Rüdiger",
+        "kernfakt": "Verkehrsberuhigter Bereich (Zeichen 325.1, Anlage 3 StVO): Fahrzeuge dürfen nur Schrittgeschwindigkeit fahren; Fußgänger dürfen die Straße in voller Breite nutzen und Kinder dürfen spielen, der Fahrverkehr darf sie nicht gefährden oder behindern. Wortlaut vor Bau prüfen; Betrag nur mit Datum nennen.",
+        "quellen": [
+          "https://www.gesetze-im-internet.de/stvo_2013/anlage_3.html (vor Bau Wortlaut prüfen)",
+          "ADAC verkehrsberuhigter Bereich vor Bau suchen"
+        ],
+        "pruefungsfrage": "Wie schnell darfst du im verkehrsberuhigten Bereich fahren?",
+        "antworten": {
+          "A": "30 km/h",
+          "B": "20 km/h",
+          "C": "Schrittgeschwindigkeit",
+          "D": "Rüdiger: Mach 3"
+        },
+        "richtig": "C",
+        "eskalation_idee": "Kinder spielen auf der Straße, Rüdiger rast, Schneemänner weichen aus, Rennstrecke wird Schlittenpiste",
+        "hoc": true
       }
     }
   ],
