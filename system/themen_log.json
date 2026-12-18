@@ -1358,5 +1358,26 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7720268909579930902",
   "youtube_url": "https://youtube.com/shorts/BMIxZlrWCuY",
   "instagram_url": "https://www.instagram.com/reel/DhD6DLYu_A3/"
+ },
+ {
+  "datum": "2026-12-18",
+  "slot": "11:30",
+  "thema": "Kleingedruckt #23: Strom- oder Gaspreis steigt – Sonderkündigungsrecht in der Regel bis zum Wirksamwerden (§ 41 Abs. 5 EnWG); Erhöhung 1.1. → Kündigung muss bis 31.12. beim Anbieter eingegangen sein, Abschicken reicht nicht; Ankündigung mindestens 1 Monat vorher (Grundversorgung 6 Wochen); Preisbriefe ähneln teils Werbung oder nennen die Erhöhung nur als Randnotiz (Verbraucherzentrale, Stand 19.11.2025)",
+  "titel": "Strompreis steigt: Bis wann kündigen? | Kleingedruckt",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "A",
+  "serie": "kleingedruckt",
+  "folge": 23,
+  "vorspann": false,
+  "hook_formel": "frist",
+  "rahmen": "frist",
+  "kaltstart": false,
+  "laenge": 35.8,
+  "quellen_antwort": "Quelle: Verbraucherzentrale, „Preiserhöhungen bei Strom und Gas – was ist erlaubt?“ (Stand 19.11.2025): https://www.verbraucherzentrale.de/aktuelle-meldungen/energie/preiserhoehung-strom-und-gasanbieter-muessen-exakt-informieren-41677 · Gesetz: § 41 Abs. 5 EnWG https://www.gesetze-im-internet.de/enwg_2005/__41.html",
+  "tiktok_url": "",
+  "youtube_url": "https://youtube.com/shorts/uQ4DwIxhN-Q",
+  "instagram_url": "https://www.instagram.com/reel/DhFi0hmRmmW/"
  }
 ]
