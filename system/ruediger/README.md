@@ -113,3 +113,10 @@ Weltraum-, Luft- und Stadtaufnahmen sind teuer (bis 4 s pro Bild); der Rest rund
 - Eigene Geräusche aus `klang.py`: `ring` (Handy), `coo` (Gurren), `flap` (Flügel), `sizzle` (Knistern).
 - Effekte gegen die Stimme prüfen: Klingel-Chaos höchstens so laut wie die Stimme.
 - Länge: rund 100 Wörter ergaben 43 s. Für das Ziel 32–38 s höchstens 80 Wörter inkl. Schlusssatz schreiben.
+
+## Bausteine aus Folge 3 (`ep_2026-12-18/`, Parken an der Kreuzung)
+
+- 80 Wörter ergaben 34,4 s Aufnahme und 34,5 s Video: Die Wortgrenze passt.
+- Wiederverwendbar in `scene.js`: offener Platz statt zweier Häuserblöcke (freie Sicht aus Norden auf die Kreuzung bei x=44), Müllauto (`muG`), zwei Feuerwehrautos mit Drehleiter und Blaulicht (`makeFW`), Feuerwehrleute (`makeFM`), Bäckerei mit 3D-Brezel (`pretzel`), Brücke aus Einzelteilen (`brParts`, Höhenprofil `hBr`), Verkehr über die Brücke (`kind: 'over'`), Rüdiger zu Fuß mit Gelenken (`walk`, `legs`, `arms`), Brötchentüte, Strafzettel hinter dem Wischer (`zettel`), Maßband.
+- Eigene Geräusche aus `klang.py`: `siren` (Martinshorn), `klonk` (Metallteil), `piep` (Müllauto).
+- Rendern: zwei Hälften parallel, zusammen rund 8 Minuten.

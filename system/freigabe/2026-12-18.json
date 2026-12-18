@@ -78,6 +78,69 @@
     "quellen_antwort": "Quelle: USDA Table of Nutrient Retention Factors (15 Min. 40 %, 2,5 Std. 5 %, flambiert 75 %), zusammengefasst von der Idaho State University: https://isu.edu/news/2019-fall/no-worries-the-alcohol-burns-off-during-cookingbut-does-it-really.html · Richtwerte, je nach Topf und Einkochen auch deutlich weniger: https://www.aponet.de/artikel/alkoholgehalt-rotweinsosse-kochen-12470"
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "20:00",
+   "serie": "ruediger",
+   "folge": 3,
+   "thema": "Rüdiger #3: Parken direkt an der Kreuzung (verboten bis je 5 m, mit baulichem Radweg rechts 8 m davor, § 12 Abs. 3 Nr. 1 StVO; 10 €, mit Behinderung 15 €, Tatbestandskatalog Stand 27.07.2026)",
+   "titel": "Parken an der Kreuzung: Wie viel Abstand? | Rüdiger",
+   "caption": "Rüdiger will nur schnell Brötchen holen. Geparkt hat er direkt an der Kreuzung. Jetzt braucht die Stadt eine Brücke. 🥐🚒\nChaos-Level 1: Jeder Like, jeder Kommentar und jedes Abo macht Rüdiger morgen noch crazier. 👀\nPrüfungsfrage: Wie viele Meter vor einer Kreuzung darfst du nicht parken (Straße ohne Radweg daneben)? A, B, C oder D? 👇\nRüdigers Strafzettel: Zu nah an der Kreuzung geparkt kostet 10 €, mit Behinderung anderer 15 € (Quelle: Tatbestandskatalog, bussgeldkatalog.org, Stand 27.07.2026; § 12 StVO).\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nJe mehr Likes, Kommentare und Abos, desto crazier wird Rüdiger in der nächsten Folge.\nMusik: Sneaky Snitch, Volatile Reaction, Monkeys Spinning Monkeys – Kevin MacLeod (incompetech.com), CC BY 4.0\n#faktenfabrik #rüdiger #parken #führerschein #verkehr",
+   "quellen_antwort": "Quelle: Tatbestandskatalog Parken (zu nah an der Kreuzung 10 €, mit Behinderung 15 €): https://www.bussgeldkatalog.org/tatbestandskatalog-parken/ · § 12 StVO: https://www.gesetze-im-internet.de/stvo_2013/__12.html",
+   "laenge": 34.5,
+   "hook": "Das ist Rüdiger.",
+   "hook_punkte": null,
+   "kaltstart": false,
+   "originalitaet": "Geprüft: themen_check nur Treffer auf den eigenen Planeintrag und einen anderen Parkfall (22.12.), nicht in themen_log; Websuche ohne vergleichbares Video. Eigene Figur, eigene Eskalation (Feuerwehr baut Brücke aus Leitern über den Kombi).",
+   "draft_id": "e6b547cf-6314-4574-8172-99ca2e4ebb7a",
+   "ig_upload_id": "d02b4759-b34c-46ff-a722-e83a092c0636",
+   "tiktok_upload_id": "62dec180-45f7-49c8-b61c-292909db2e3f",
+   "video": "2026-12-18/2000_IG.mp4",
+   "vorschau": "2026-12-18/2000_vorschau.png",
+   "loesung_nicht_verraten": true,
+   "chaos_level": 1,
+   "chaos_punkte": null,
+   "chaos_zahlen": {
+    "likes": 79,
+    "kommentare": 0,
+    "neue_abos": null,
+    "stand": "17.12.2026 21:20 (Tagesreview)"
+   },
+   "hinweis": "Reihe Rüdiger statt „Mach den Test“ (WORKFLOW 16.12.). 30 Bilder/s wie Folge 1 und 2. Chaos-Level bleibt 1: 79 Likes, 0 Kommentare laut Tagesreview 17.12. 21:20; neue Abos seit Start nicht sicher messbar, deshalb keine Punktzahl im Video.",
+   "rechte_check": "Musik Kevin MacLeod CC BY 4.0 mit Namensnennung, Effekte vidIQ-Bibliothek und selbst erzeugt, Grafik per Code, Stimme ElevenLabs bezahlt, KI gekennzeichnet",
+   "themen_log": {
+    "datum": "2026-12-18",
+    "slot": "20:00",
+    "serie": "ruediger",
+    "folge": 3,
+    "thema": "Rüdiger #3: Parken direkt an der Kreuzung (verboten bis je 5 m, mit baulichem Radweg rechts 8 m davor, § 12 Abs. 3 Nr. 1 StVO; 10 €, mit Behinderung 15 €, Tatbestandskatalog Stand 27.07.2026)",
+    "titel": "Parken an der Kreuzung: Wie viel Abstand? | Rüdiger",
+    "format": "standard",
+    "look": "ruediger_3d",
+    "stil": "v3",
+    "vorspann": false,
+    "hook_formel": "figur",
+    "rahmen": "strafe",
+    "kaltstart": false,
+    "laenge": 34.5,
+    "stimme": "Christian Plasa nsFsExJHz4xV1sOX6Kdn",
+    "musik": [
+     "Sneaky Snitch",
+     "Volatile Reaction",
+     "Monkeys Spinning Monkeys"
+    ],
+    "chaos_level": 1,
+    "chaos_punkte": null,
+    "chaos_zahlen": {
+     "likes": 79,
+     "kommentare": 0,
+     "neue_abos": null,
+     "stand": "17.12.2026 21:20 (Tagesreview)"
+    },
+    "quellen_antwort": "Quelle: Tatbestandskatalog Parken (zu nah an der Kreuzung 10 €, mit Behinderung 15 €): https://www.bussgeldkatalog.org/tatbestandskatalog-parken/ · § 12 StVO: https://www.gesetze-im-internet.de/stvo_2013/__12.html"
+   },
+   "status": "bereit"
   }
  ]
 }
