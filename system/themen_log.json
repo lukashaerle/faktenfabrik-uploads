@@ -1400,5 +1400,39 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7720682371011398945",
   "youtube_url": "https://youtube.com/shorts/GVql8xXKbss",
   "instagram_url": "https://www.instagram.com/reel/DhGMGrZCjtJ/"
+ },
+ {
+  "datum": "2026-12-18",
+  "slot": "20:00",
+  "serie": "ruediger",
+  "folge": 3,
+  "thema": "Rüdiger #3: Parken direkt an der Kreuzung (verboten bis je 5 m, mit baulichem Radweg rechts 8 m davor, § 12 Abs. 3 Nr. 1 StVO; 10 €, mit Behinderung 15 €, Tatbestandskatalog Stand 27.07.2026)",
+  "titel": "Parken an der Kreuzung: Wie viel Abstand? | Rüdiger",
+  "format": "standard",
+  "look": "ruediger_3d",
+  "stil": "v3",
+  "vorspann": false,
+  "hook_formel": "figur",
+  "rahmen": "strafe",
+  "kaltstart": false,
+  "laenge": 34.5,
+  "stimme": "Christian Plasa nsFsExJHz4xV1sOX6Kdn",
+  "musik": [
+   "Sneaky Snitch",
+   "Volatile Reaction",
+   "Monkeys Spinning Monkeys"
+  ],
+  "chaos_level": 1,
+  "chaos_punkte": null,
+  "chaos_zahlen": {
+   "likes": 79,
+   "kommentare": 0,
+   "neue_abos": null,
+   "stand": "17.12.2026 21:20 (Tagesreview)"
+  },
+  "quellen_antwort": "Quelle: Tatbestandskatalog Parken (zu nah an der Kreuzung 10 €, mit Behinderung 15 €): https://www.bussgeldkatalog.org/tatbestandskatalog-parken/ · § 12 StVO: https://www.gesetze-im-internet.de/stvo_2013/__12.html",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7720722213355228455",
+  "youtube_url": "https://youtube.com/shorts/w0GuO8tBHGQ",
+  "instagram_url": "https://www.instagram.com/reel/DhGdv29BkEJ/"
  }
 ]
