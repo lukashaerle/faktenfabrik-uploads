@@ -1379,5 +1379,26 @@
   "tiktok_url": "",
   "youtube_url": "https://youtube.com/shorts/uQ4DwIxhN-Q",
   "instagram_url": "https://www.instagram.com/reel/DhFi0hmRmmW/"
+ },
+ {
+  "datum": "2026-12-18",
+  "slot": "17:30",
+  "thema": "Mythos oder Fakt? #23: Verkocht Alkohol beim Kochen komplett? – MYTHOS. USDA-Tabelle (Release 6): nach 15 min Köcheln rund 40 % des Alkohols übrig, 30 min 35 %, 1 h 25 %, 2 h 10 %, 2,5 h 5 %, flambiert 75 %; Richtwerte, Kopenhagener Versuch (Food Chemistry 2017): 2 % auf 0,2 % nach 30 min",
+  "titel": "Verkocht Alkohol beim Kochen komplett? | Mythos oder Fakt?",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "C",
+  "serie": "mythos",
+  "folge": 23,
+  "vorspann": false,
+  "hook_formel": "mythos",
+  "rahmen": "mythos",
+  "kaltstart": true,
+  "laenge": 37.5,
+  "quellen_antwort": "Quelle: USDA Table of Nutrient Retention Factors (15 Min. 40 %, 2,5 Std. 5 %, flambiert 75 %), zusammengefasst von der Idaho State University: https://isu.edu/news/2019-fall/no-worries-the-alcohol-burns-off-during-cookingbut-does-it-really.html · Richtwerte, je nach Topf und Einkochen auch deutlich weniger: https://www.aponet.de/artikel/alkoholgehalt-rotweinsosse-kochen-12470",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7720682371011398945",
+  "youtube_url": "https://youtube.com/shorts/GVql8xXKbss",
+  "instagram_url": "https://www.instagram.com/reel/DhGMGrZCjtJ/"
  }
 ]
