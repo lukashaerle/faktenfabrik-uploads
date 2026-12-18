@@ -1,0 +1,44 @@
+{
+ "datum": "2026-12-19",
+ "videos": [
+  {
+   "kanal": "faktenfabrik",
+   "slot": "11:30",
+   "serie": "kleingedruckt",
+   "folge": 24,
+   "thema": "Kleingedruckt #24: Adventskranz brennt, während du kurz weg bist – OLG Hamburg 5.5.1993, 5 U 231/92: Ehepaar rund 15 Min. beim Nachbarn im selben Haus, zwei Kerzen an → grob fahrlässig, Versicherung zahlte nichts (rund 50.000 DM, altes Recht); heute Kürzung nach Schwere des Verschuldens (§ 81 Abs. 2 VVG); kurz zur Toilette laut GDV noch nicht grob fahrlässig, längeres Telefonat im Nebenzimmer schon; Verzicht im Vertrag möglich",
+   "titel": "Adventskranz brennt: Zahlt die Versicherung? | Kleingedruckt",
+   "caption": "15 Minuten weg: Dein Adventskranz kann Tausende kosten.\nKleingedruckt #24\nAdventskranz brennt: Zahlt die Versicherung? Im Fall vor dem Hanseatischen Oberlandesgericht Hamburg (1993) war ein Ehepaar rund 15 Minuten beim Nachbarn im selben Haus, zwei Kerzen brannten weiter. Urteil: grob fahrlässig, die Versicherung musste nichts zahlen, es ging um rund 50.000 Mark. Heute gilt nicht mehr alles oder nichts: Bei grober Fahrlässigkeit darf der Versicherer je nach Schwere der Schuld kürzen. Nur kurz zur Toilette ist laut Versicherern noch nicht grob fahrlässig, ein längeres Telefonat außerhalb des Zimmers schon. Manche Verträge verzichten auf diesen Einwand, das steht in den Bedingungen. Gerichte entscheiden nach dem Einzelfall, es gibt auch Urteile zugunsten der Versicherten. Nur zur Information, keine Rechtsberatung.\nQuellen: Hanseatisches OLG Hamburg, 5.5.1993, 5 U 231/92; § 81 VVG; Die Versicherer/GDV (1.12.2026); Finanztip (19.11.2026)\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n🏭 Welchen Fakt sollen wir als Nächstes prüfen?\n#faktenfabrik #kleingedruckt #adventskranz #versicherung",
+   "quellen_antwort": "Quelle: Hanseatisches OLG Hamburg, Urteil vom 5.5.1993, Az. 5 U 231/92 (rund 15 Minuten beim Nachbarn, grob fahrlässig): https://www.ra-kotz.de/brand6.htm · Toilette/Telefonat: Die Versicherer (GDV), 1.12.2026: https://www.dieversicherer.de/versicherer/wohnen/news/weihnachtsbraende-194620 · Gesetz: § 81 VVG https://dejure.org/gesetze/VVG/81",
+   "laenge": 33.1,
+   "hook": "15 Minuten weg: Dein Adventskranz kann Tausende kosten.",
+   "hook_punkte": 100,
+   "kaltstart": true,
+   "originalitaet": "Geprüft: themen_check OK, themen_log ohne dieses Thema. Websuche fand nur Ratgeber-Artikel, kein bestimmtes Creator-Video; eigener Blickwinkel (15 Minuten Nachbar gegen kurz aufs Klo), eigener Hook und Aufbau. Kaltstart (K8).",
+   "hinweis": "Im STIL FLACH gebaut (WORKFLOW geht vor; der Auftragstext nennt noch STIL 3D). Themenplan nannte 30 Minuten beim Nachbarn (ERGO-Seite nicht abrufbar); ersetzt durch das im Volltext geprüfte OLG-Hamburg-Urteil mit 15 Minuten.",
+   "draft_id": "485caddf-e524-4d2d-a2f4-07756f359eb1",
+   "ig_upload_id": "b86c334f-db07-47c5-8e04-45bc8dac8789",
+   "video": "2026-12-19/1130_IG.mp4",
+   "vorschau": "2026-12-19/1130_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-19",
+    "slot": "11:30",
+    "thema": "Kleingedruckt #24: Adventskranz brennt, während du kurz weg bist – OLG Hamburg 5.5.1993, 5 U 231/92: Ehepaar rund 15 Min. beim Nachbarn im selben Haus, zwei Kerzen an → grob fahrlässig, Versicherung zahlte nichts (rund 50.000 DM, altes Recht); heute Kürzung nach Schwere des Verschuldens (§ 81 Abs. 2 VVG); kurz zur Toilette laut GDV noch nicht grob fahrlässig, längeres Telefonat im Nebenzimmer schon; Verzicht im Vertrag möglich",
+    "titel": "Adventskranz brennt: Zahlt die Versicherung? | Kleingedruckt",
+    "format": "standard",
+    "look": "flach",
+    "stil": "v3",
+    "saeule": "A",
+    "serie": "kleingedruckt",
+    "folge": 24,
+    "vorspann": false,
+    "hook_formel": "zahl",
+    "rahmen": "strafe",
+    "kaltstart": true,
+    "laenge": 33.1,
+    "quellen_antwort": "Quelle: Hanseatisches OLG Hamburg, Urteil vom 5.5.1993, Az. 5 U 231/92 (rund 15 Minuten beim Nachbarn, grob fahrlässig): https://www.ra-kotz.de/brand6.htm · Toilette/Telefonat: Die Versicherer (GDV), 1.12.2026: https://www.dieversicherer.de/versicherer/wohnen/news/weihnachtsbraende-194620 · Gesetz: § 81 VVG https://dejure.org/gesetze/VVG/81"
+   },
+   "status": "bereit"
+  }
+ ]
+}

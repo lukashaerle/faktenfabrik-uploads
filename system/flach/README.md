@@ -25,3 +25,8 @@ dazu Hilfen `mod`, `puls`, `zeig`, `tf`, `op`, `verlauf`. Vorbild: `system/ep_20
 ## Küche (kueche.js, seit 18.12.2026)
 `import { … } from '../flach/kueche.js'` – `topf` (kocht, mit/ohne Deckel), `schnitt` (aufgeschnittener Topf/Pfanne mit genau 20 Tropfen, 1 Tropfen = 5 %), `feuer` (Flammen mit Funken), `pfanne`,
 `wecker` (Küchenuhr, `min(m)`), `gas`, `kolben` (Erlenmeyer), `flasche`, `dampf`, `alk` (Tropfen, auf Wunsch mit Augen), `kochmuetze(mensch)`. Vorbild: `system/ep_20261218_1730/episode.js` (auch Waage, Lupe, Labor, Kaltstart).
+
+## Advent, Feuer, Versicherung (advent.js, seit 19.12.2026)
+`import { … } from '../flach/advent.js'` – `kranz` (Adventskranz mit vier Kerzen, einzeln an/aus, Wind, `docht(i)`), `flamme`, `schein` (Fantasie-Geldschein), `tuer` (`auf(k)`, `innen` für Figuren dahinter, auf Wunsch mit Herz),
+`hammer` (Richterhammer), `tresor` (`zu(k)`, `rad(Grad)`), `messuhr` (grün–gelb–rot, `zeiger(-1..1)`), `schere` (`auf(Grad)`), `klorolle`. Vorbild: `system/ep_20261219_1130/episode.js` (auch Haus im Schnitt, brennender Geldstapel mit Zähler, Vertrag mit Lupe).
+Brennender Gegenstand: ein `feuer` hinter und ein niedriges davor, dann bleibt er erkennbar.
