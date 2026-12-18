@@ -4266,6 +4266,342 @@
      "nachmessung": true
     }
    ]
+  },
+  {
+   "datum": "2026-12-18",
+   "stand": "21:05 Berlin (Tagesreview Freitag; Apify TikTok 15 Videos, Instagram 15 Posts via apify/instagram-scraper (posts), YouTube 10 Shorts + vidIQ user_channels; Gratisguthaben). 20:00-Video bei Messung ca. 1 h alt. Videos vom 17.12. = 24h, vom 16.12. = 48h-Nachmessung.",
+   "kanaele": {
+    "tiktok": {
+     "follower": 40,
+     "herzen_gesamt": 1052,
+     "videos": 90,
+     "aufrufe_letzte15": 16760,
+     "likes_letzte15": 259,
+     "kommentare_letzte15": 19,
+     "shares_letzte15": 40,
+     "quelle": "Apify clockworks/tiktok-profile-scraper",
+     "hinweis": "inkl. Huss-Video vom 20.11. mit 12.800 Aufrufen"
+    },
+    "youtube": {
+     "abonnenten": 102,
+     "aufrufe_gesamt": 91139,
+     "videos": 90,
+     "aufrufe_letzte10_shorts": 4956,
+     "likes_letzte10_shorts": 91,
+     "kommentare_letzte10_shorts": 4,
+     "quelle": "vidIQ user_channels + Apify grow_media"
+    },
+    "instagram": {
+     "follower": 50,
+     "aufrufe_letzte15": 9939,
+     "likes_letzte15": 135,
+     "kommentare_letzte15": 8,
+     "quelle": "Apify apify/instagram-scraper (metaData.followersCount)"
+    }
+   },
+   "videos": [
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "kleingedruckt",
+     "folge": 23,
+     "saeule": "A",
+     "hook_formel": "frist",
+     "laenge": 35.8,
+     "format": "standard",
+     "datum": "2026-12-18",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #23: Strom- oder Gaspreis steigt – Sonderkündigungsrecht in der Regel bis zum Wirksamwerden (§ 4",
+     "tiktok": null,
+     "instagram": {
+      "shortcode": "DhFi0hmRmmW",
+      "aufrufe": 143,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "uQ4DwIxhN-Q",
+      "aufrufe": 13,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "hinweis": "kein TikTok-Upload in den letzten 15 Videos gefunden"
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "mythos",
+     "folge": 23,
+     "saeule": "C",
+     "hook_formel": "mythos",
+     "laenge": 37.5,
+     "format": "standard",
+     "datum": "2026-12-18",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #23: Verkocht Alkohol beim Kochen komplett? – MYTHOS. USDA-Tabelle (Release 6): nach 15 min ",
+     "tiktok": {
+      "id": "7720682371011398945",
+      "aufrufe": 692,
+      "likes": 20,
+      "kommentare": 0,
+      "shares": 3
+     },
+     "instagram": {
+      "shortcode": "DhGMGrZCjtJ",
+      "aufrufe": 139,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "GVql8xXKbss",
+      "aufrufe": 20,
+      "likes": 0,
+      "kommentare": 0
+     }
+    },
+    {
+     "stil": "v3",
+     "look": "ruediger_3d",
+     "serie": "ruediger",
+     "folge": 3,
+     "hook_formel": "figur",
+     "laenge": 34.5,
+     "format": "standard",
+     "datum": "2026-12-18",
+     "slot": "20:00",
+     "thema": "Rüdiger #3: Parken direkt an der Kreuzung (verboten bis je 5 m, mit baulichem Radweg rechts 8 m davor, § 12 Ab",
+     "tiktok": {
+      "id": "7720722213355228455",
+      "aufrufe": 240,
+      "likes": 3,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DhGdv29BkEJ",
+      "aufrufe": 375,
+      "likes": 5,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "w0GuO8tBHGQ",
+      "aufrufe": 16,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "hinweis": "bei Messung ca. 1 h alt"
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "kleingedruckt",
+     "folge": 22,
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "laenge": 36.9,
+     "format": "standard",
+     "datum": "2026-12-17",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #22: Weihnachtsbaum im Wald schlagen – ohne Erlaubnis Diebstahl (§ 242 StGB: Geldstrafe oder bis",
+     "tiktok": {
+      "id": "7720268245588053270",
+      "aufrufe": 321,
+      "likes": 15,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DhC-BY1KB2d",
+      "aufrufe": 1377,
+      "likes": 20,
+      "kommentare": 6
+     },
+     "youtube": {
+      "id": "PsH9QdMDx7U",
+      "aufrufe": 945,
+      "likes": 18,
+      "kommentare": 0
+     },
+     "nachmessung": "24h"
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "mythos",
+     "folge": 22,
+     "saeule": "C",
+     "hook_formel": "mythos",
+     "laenge": 38.9,
+     "format": "standard",
+     "datum": "2026-12-17",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #22: Bei minus 30 Grad zu kalt zum Schneien? – MYTHOS. Keine Temperaturgrenze für Schnee („n",
+     "tiktok": {
+      "id": "7720268606424059158",
+      "aufrufe": 241,
+      "likes": 13,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DhDnmhZhPWc",
+      "aufrufe": 927,
+      "likes": 9,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "456U3ImfdxI",
+      "aufrufe": 995,
+      "likes": 6,
+      "kommentare": 0
+     },
+     "nachmessung": "24h"
+    },
+    {
+     "stil": "v3",
+     "look": "ruediger_3d",
+     "serie": "ruediger",
+     "folge": 2,
+     "hook_formel": "figur",
+     "laenge": 43.0,
+     "format": "standard",
+     "datum": "2026-12-17",
+     "slot": "20:00",
+     "thema": "Rüdiger #2: Handy am Steuer in der Hand (100 € und 1 Punkt; mit Gefährdung 150 €, 2 Punkte, 1 Monat Fahrverbot",
+     "tiktok": {
+      "id": "7720268909579930902",
+      "aufrufe": 251,
+      "likes": 17,
+      "kommentare": 0,
+      "shares": 3
+     },
+     "instagram": {
+      "shortcode": "DhD6DLYu_A3",
+      "aufrufe": 1119,
+      "likes": 36,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "BMIxZlrWCuY",
+      "aufrufe": 182,
+      "likes": 7,
+      "kommentare": 0
+     },
+     "nachmessung": "24h"
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "kleingedruckt",
+     "folge": 21,
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "laenge": 39.46,
+     "format": "standard",
+     "datum": "2026-12-16",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #21: Deutschlandticket 2027 – ab 1.1.2027 66,80 € statt 63 € im Monat (+3,80 €, 801,60 € im Jahr",
+     "tiktok": {
+      "id": "7719847533614239009",
+      "aufrufe": 256,
+      "likes": 25,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DhAZNouh0d6",
+      "aufrufe": 1195,
+      "likes": 15,
+      "kommentare": 2
+     },
+     "youtube": {
+      "id": "iw6Yh_Lqo6k",
+      "aufrufe": 162,
+      "likes": 5,
+      "kommentare": 0
+     },
+     "nachmessung": "48h"
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "mythos",
+     "folge": 21,
+     "saeule": "C",
+     "hook_formel": "mythos",
+     "laenge": 40.5,
+     "format": "standard",
+     "datum": "2026-12-16",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #21: Heißes Wasser auf die vereiste Autoscheibe – MYTHOS. Starke Temperaturwechsel verursach",
+     "tiktok": {
+      "id": "7719940294573083937",
+      "aufrufe": 239,
+      "likes": 13,
+      "kommentare": 1,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DhBCb_phk_1",
+      "aufrufe": 193,
+      "likes": 2,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "xIJDViHFm_g",
+      "aufrufe": 387,
+      "likes": 12,
+      "kommentare": 0
+     },
+     "nachmessung": "48h"
+    },
+    {
+     "look": "ruediger_3d",
+     "serie": "ruediger",
+     "folge": 1,
+     "laenge": 43.3,
+     "format": "standard",
+     "datum": "2026-12-16",
+     "slot": "20:00",
+     "thema": "Warnblinker in zweiter Reihe",
+     "tiktok": {
+      "id": "7719979887032814887",
+      "aufrufe": 253,
+      "likes": 24,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DhBUMNDNt_m",
+      "aufrufe": 1228,
+      "likes": 29,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "Jix741dAmX0",
+      "aufrufe": 989,
+      "likes": 25,
+      "kommentare": 0
+     },
+     "nachmessung": "48h"
+    }
+   ],
+   "trend_radar": [
+    {
+     "begriff": "My moon my man couple montage + Supermond Heiligabend",
+     "suchfrage": "Wann ist Vollmond an Weihnachten?",
+     "quelle_trend": "virlo.ai (rising, 4.106 Videos seit 15.10.)",
+     "alter_tage": 64,
+     "fakt": "Vollmond 24.12.2026 01:28 UTC, 356.740 km, größter des Jahres, an Heiligabend erst 2045 wieder",
+     "quelle_fakt": "Südostschweiz 11.12.2026 (NASA)",
+     "erfuellt": [
+      1,
+      3,
+      4,
+      5
+     ]
+    }
+   ]
   }
  ]
 }
