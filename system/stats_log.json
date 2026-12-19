@@ -4602,6 +4602,73 @@
      ]
     }
    ]
+  },
+  {
+   "datum": "2026-12-19",
+   "stand": "21:05 Berlin (Tagesreview Samstag; Apify-Monatslimit erreicht, keine TikTok/Instagram/YouTube-Videodaten; nur vidIQ user_channels, 0 Credits)",
+   "kanaele": {
+    "tiktok": null,
+    "youtube": {
+     "abonnenten": 107,
+     "aufrufe_gesamt": 93233,
+     "videos": 93,
+     "quelle": "vidIQ user_channels"
+    },
+    "instagram": null
+   },
+   "videos": [
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "kleingedruckt",
+     "folge": 24,
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "laenge": 33.1,
+     "format": "standard",
+     "datum": "2026-12-19",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #24: Adventskranz brennt, während du kurz weg bist – OLG Hamburg 5.5.1993, 5 U 231/92: Ehepaar r",
+     "tiktok": null,
+     "instagram": null,
+     "youtube": null,
+     "hinweis": "keine Daten (Apify-Guthaben leer)"
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "mythos",
+     "folge": 24,
+     "saeule": "C",
+     "hook_formel": "mythos",
+     "laenge": 39.0,
+     "format": "standard",
+     "datum": "2026-12-19",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #24: Ab Februar kannst du jeden Handy-Akku selbst tauschen – MYTHOS. Ab 18.2.2027 verlangt A",
+     "tiktok": null,
+     "instagram": null,
+     "youtube": null,
+     "hinweis": "keine Daten (Apify-Guthaben leer)"
+    },
+    {
+     "stil": "v3",
+     "look": "ruediger_3d",
+     "serie": "ruediger",
+     "folge": 4,
+     "saeule": null,
+     "hook_formel": "figur",
+     "laenge": 36.0,
+     "format": "standard",
+     "datum": "2026-12-19",
+     "slot": "20:00",
+     "thema": "Rüdiger #4: Halten auf dem Zebrastreifen (verboten auf dem Überweg und bis zu 5 m davor, StVO Anlage 2, Zeiche",
+     "tiktok": null,
+     "instagram": null,
+     "youtube": null,
+     "hinweis": "keine Daten (Apify-Guthaben leer)"
+    }
+   ]
   }
  ]
 }
