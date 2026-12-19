@@ -30,3 +30,7 @@ dazu Hilfen `mod`, `puls`, `zeig`, `tf`, `op`, `verlauf`. Vorbild: `system/ep_20
 `import { … } from '../flach/advent.js'` – `kranz` (Adventskranz mit vier Kerzen, einzeln an/aus, Wind, `docht(i)`), `flamme`, `schein` (Fantasie-Geldschein), `tuer` (`auf(k)`, `innen` für Figuren dahinter, auf Wunsch mit Herz),
 `hammer` (Richterhammer), `tresor` (`zu(k)`, `rad(Grad)`), `messuhr` (grün–gelb–rot, `zeiger(-1..1)`), `schere` (`auf(Grad)`), `klorolle`. Vorbild: `system/ep_20261219_1130/episode.js` (auch Haus im Schnitt, brennender Geldstapel mit Zähler, Vertrag mit Lupe).
 Brennender Gegenstand: ein `feuer` hinter und ein niedriges davor, dann bleibt er erkennbar.
+
+## Handy, Akku, Werkstatt, EU (handy.js, seit 19.12.2026)
+`import { … } from '../flach/handy.js'` – `handyRueck` (Rückseite `.deckel`, `.schr` vier Schrauben, `.akku` innen), `handyVorn` (`.schirm`), `akku` (auf Wunsch mit Gesicht, `stand(k, kapazität)`, `blick`), `schrauber` (Schraubendreher, `dreh(a)`),
+`kalenderblatt` (Abreißkalender), `zeitung`, `sternenkreis`, `geraet` (Laptop, Controller, Box mit herausspringendem Akku), `regelbuch` (§), `behoerde` (Gebäude mit Fahne), `tastenhandy`, `werkzeugwand`. Vorbild: `system/ep_20261219_1730/episode.js` (auch Wasserbecken mit Spritzern, Tür im Handy, Sofa).
