@@ -79,6 +79,69 @@
     "quellen_antwort": "Quelle: EU-Kommission, Leitlinien C(2026) 5032 vom 14.7.2026 (für Smartphones gehen die Ökodesign-Regeln vor, Abschnitt 2.2): https://environment.ec.europa.eu/document/download/17491562-50cc-443a-897f-b50848ab0a8a_en?filename=C_2026_5032_1_EN_ACT_part1_v13.pdf · Bedingungen staub- und wasserdicht, 1.000 Ladezyklen, 80 %: https://www.wko.at/sbg/handel/elektrohandel/oekodesign-labelling-smartphonestablets.pdf"
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "20:00",
+   "serie": "ruediger",
+   "folge": 4,
+   "thema": "Rüdiger #4: Halten auf dem Zebrastreifen (verboten auf dem Überweg und bis zu 5 m davor, StVO Anlage 2, Zeichen 293; 20 €, mit Behinderung 35 €, Tatbestandskatalog Stand 25.07.2026)",
+   "titel": "Halten am Zebrastreifen: Was ist verboten? | Rüdiger",
+   "caption": "Rüdiger will nur kurz einen Kaffee. Gehalten hat er mitten auf dem Zebrastreifen. Jetzt steht ein Weihnachtsmarkt auf seinem Dach. ☕🎡\nChaos-Level 2: Jeder Like, jeder Kommentar und jedes Abo macht Rüdiger morgen noch crazier. 👀\nPrüfungsfrage: Wie viele Meter vor dem Zebrastreifen darfst du nicht halten? A, B, C oder D? 👇\nRüdigers Strafzettel: Auf dem Zebrastreifen halten kostet 20 €, mit Behinderung anderer 35 € (Quelle: Tatbestandskatalog, bussgeldkatalog.org, Stand 25.07.2026; StVO Anlage 2, Zeichen 293).\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nJe mehr Likes, Kommentare und Abos, desto crazier wird Rüdiger in der nächsten Folge.\nMusik: Sneaky Snitch, Volatile Reaction, Fluffing a Duck – Kevin MacLeod (incompetech.com), CC BY 4.0\n#faktenfabrik #rüdiger #zebrastreifen #führerschein #verkehr",
+   "quellen_antwort": "Quelle: Tatbestandskatalog Halten (auf dem Fußgängerüberweg 20 €, mit Behinderung 35 €): https://www.bussgeldkatalog.org/tatbestandskatalog-halten/ · StVO Anlage 2, Zeichen 293: https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html",
+   "laenge": 36.0,
+   "hook": "Das ist Rüdiger.",
+   "hook_punkte": null,
+   "kaltstart": false,
+   "originalitaet": "Geprüft: themen_check nur Treffer auf den eigenen Planeintrag und einen anderen Parkfall (22.12.), nicht in themen_log; Websuche ohne vergleichbares Video. Eigene Figur, eigene Eskalation (Weihnachtsmarkt mit Riesenrad auf dem Kombi-Dach).",
+   "draft_id": "87ff989a-067d-49c0-b97f-e07382e32d83",
+   "ig_upload_id": "935ac6ec-4e7e-4b41-9c3a-9b3a998f3642",
+   "tiktok_upload_id": "acc692b7-94b8-4725-b9c0-92b7423d448f",
+   "video": "2026-12-19/2000_IG.mp4",
+   "vorschau": "2026-12-19/2000_vorschau.png",
+   "loesung_nicht_verraten": true,
+   "chaos_level": 2,
+   "chaos_punkte": null,
+   "chaos_zahlen": {
+    "likes": 178,
+    "kommentare": 2,
+    "neue_abos": null,
+    "stand": "19.12.2026 01:15"
+   },
+   "hinweis": "Reihe Rüdiger statt „Mach den Test“ (WORKFLOW 16.12.). 30 Bilder/s wie Folge 1 bis 3. Aufstieg auf Chaos-Level 2: 178 Likes über alle drei Folgen und Plattformen (Schwelle 150 Punkte schon mit Likes allein erreicht), neue Abos nicht sicher messbar, deshalb keine Punktzahl im Video. Richtige Antwort ist C (im Plan B), weil B schon in Folge 3 richtig war.",
+   "rechte_check": "Musik Kevin MacLeod CC BY 4.0 mit Namensnennung, Effekte vidIQ-Bibliothek und selbst erzeugt, Grafik per Code, Stimme ElevenLabs bezahlt, KI gekennzeichnet",
+   "themen_log": {
+    "datum": "2026-12-19",
+    "slot": "20:00",
+    "serie": "ruediger",
+    "folge": 4,
+    "thema": "Rüdiger #4: Halten auf dem Zebrastreifen (verboten auf dem Überweg und bis zu 5 m davor, StVO Anlage 2, Zeichen 293; 20 €, mit Behinderung 35 €, Tatbestandskatalog Stand 25.07.2026)",
+    "titel": "Halten am Zebrastreifen: Was ist verboten? | Rüdiger",
+    "format": "standard",
+    "look": "ruediger_3d",
+    "stil": "v3",
+    "vorspann": false,
+    "hook_formel": "figur",
+    "rahmen": "strafe",
+    "kaltstart": false,
+    "laenge": 36.0,
+    "stimme": "Christian Plasa nsFsExJHz4xV1sOX6Kdn",
+    "musik": [
+     "Sneaky Snitch",
+     "Volatile Reaction",
+     "Fluffing a Duck"
+    ],
+    "chaos_level": 2,
+    "chaos_punkte": null,
+    "chaos_zahlen": {
+     "likes": 178,
+     "kommentare": 2,
+     "neue_abos": null,
+     "stand": "19.12.2026 01:15"
+    },
+    "quellen_antwort": "Quelle: Tatbestandskatalog Halten (auf dem Fußgängerüberweg 20 €, mit Behinderung 35 €): https://www.bussgeldkatalog.org/tatbestandskatalog-halten/ · StVO Anlage 2, Zeichen 293: https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html"
+   },
+   "status": "bereit"
   }
  ]
 }

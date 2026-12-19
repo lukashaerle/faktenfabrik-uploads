@@ -120,3 +120,12 @@ Weltraum-, Luft- und Stadtaufnahmen sind teuer (bis 4 s pro Bild); der Rest rund
 - Wiederverwendbar in `scene.js`: offener Platz statt zweier Häuserblöcke (freie Sicht aus Norden auf die Kreuzung bei x=44), Müllauto (`muG`), zwei Feuerwehrautos mit Drehleiter und Blaulicht (`makeFW`), Feuerwehrleute (`makeFM`), Bäckerei mit 3D-Brezel (`pretzel`), Brücke aus Einzelteilen (`brParts`, Höhenprofil `hBr`), Verkehr über die Brücke (`kind: 'over'`), Rüdiger zu Fuß mit Gelenken (`walk`, `legs`, `arms`), Brötchentüte, Strafzettel hinter dem Wischer (`zettel`), Maßband.
 - Eigene Geräusche aus `klang.py`: `siren` (Martinshorn), `klonk` (Metallteil), `piep` (Müllauto).
 - Rendern: zwei Hälften parallel, zusammen rund 8 Minuten.
+
+## Bausteine aus Folge 4 (`ep_2026-12-19/`, Halten auf dem Zebrastreifen)
+
+- **Chaos-Level 2 erreicht** (178 Likes, 2 Kommentare, abgelesen 19.12.2026, 01:15 Uhr). Level-Detail ab jetzt immer dabei: Rüdigers Sonnenbrille (`brille`; fällt ihm bei „Dank euch!“ auf die Nase). Level 3 braucht 500 Punkte.
+- 79 Wörter ergaben 35,9 s Aufnahme und 36,0 s Video.
+- Wiederverwendbar in `scene.js`: Zebrastreifen mit Schild (Zeichen 350), Café mit Riesentasse und Dampf, Kaffeebecher mit beweglichem linken Arm (`setLimb`, `sip`), Menschen-Baukasten (`makePerson`, `walkP`), Oma Erna (`oma`), Treppe, Rutsche (`slide`), Riesenrad (`rad`), Weihnachtsmarkt mit Buden (`bude`), Baum, Lichterketten und Schnee.
+- Rüdiger bleibt beim Thema „Halten“ im Auto sitzen: Wer aussteigt oder länger als 3 Minuten steht, parkt (§ 12 Abs. 2 StVO) – dann gelten andere Beträge.
+- Eigene Geräusche aus `klang.py`: `schluerf`, `rutsch`, `schellen`. Quiz-Musik zur Abwechslung „Fluffing a Duck“ (Musikzeile angepasst).
+- Untertitel: Sehr lange Wörter werden automatisch kleiner gesetzt, damit sie im Bild bleiben.

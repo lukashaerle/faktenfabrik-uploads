@@ -1,0 +1,338 @@
+{
+ "dauer": 36.0,
+ "speed": 1.06,
+ "musik": [
+  {
+   "datei": "Sneaky_Snitch.mp3",
+   "ab": 5,
+   "von": 0,
+   "bis": 11.415,
+   "pegel": 0.055,
+   "fi": 0.02,
+   "fo": 0.2
+  },
+  {
+   "datei": "Volatile_Reaction.mp3",
+   "ab": 9,
+   "von": 11.368,
+   "bis": 15.83,
+   "pegel": 0.072,
+   "fi": 0.05,
+   "fo": 0.03
+  },
+  {
+   "datei": "Volatile_Reaction.mp3",
+   "ab": 14.8,
+   "von": 16.321,
+   "bis": 20.396,
+   "pegel": 0.075,
+   "fi": 0.02,
+   "fo": 0.04
+  },
+  {
+   "datei": "Sneaky_Snitch.mp3",
+   "ab": 21,
+   "von": 21.132,
+   "bis": 22.906,
+   "pegel": 0.045,
+   "fi": 0.2,
+   "fo": 0.15
+  },
+  {
+   "datei": "Fluffing_a_Duck.mp3",
+   "ab": 2,
+   "von": 22.906,
+   "bis": 36.0,
+   "pegel": 0.055,
+   "fi": 0.05,
+   "fo": 1.5
+  }
+ ],
+ "sfx": [
+  {
+   "name": "pop1",
+   "t": 0.396,
+   "g": 0.35,
+   "wozu": "Label Rüdiger"
+  },
+  {
+   "name": "clownhorn",
+   "t": 1.415,
+   "g": 0.33,
+   "wozu": "Scheiß Rüdiger"
+  },
+  {
+   "name": "whoosh1",
+   "t": 2.566,
+   "g": 0.32,
+   "wozu": "Wisch-Schnitt"
+  },
+  {
+   "name": "reveal",
+   "t": 2.66,
+   "g": 0.4,
+   "wozu": "CHAOS-LEVEL 2"
+  },
+  {
+   "name": "click",
+   "t": 3.708,
+   "g": 0.5,
+   "wozu": "Sonnenbrille fällt",
+   "rate": 0.8
+  },
+  {
+   "name": "chaching",
+   "t": 3.821,
+   "g": 0.2,
+   "wozu": "Level geschafft"
+  },
+  {
+   "name": "ding",
+   "t": 4.67,
+   "g": 0.28,
+   "wozu": "Café-Glocke",
+   "rate": 1.3
+  },
+  {
+   "name": "pop2",
+   "t": 5.811,
+   "g": 0.3,
+   "wozu": "Gedankenblase"
+  },
+  {
+   "name": "whoosh2",
+   "t": 6.604,
+   "g": 0.24,
+   "wozu": "Kombi rollt an"
+  },
+  {
+   "name": "gavel",
+   "t": 8.255,
+   "g": 0.26,
+   "wozu": "steht auf dem Streifen"
+  },
+  {
+   "name": "gasp",
+   "t": 8.679,
+   "g": 0.22,
+   "wozu": "Fußgänger empört"
+  },
+  {
+   "name": "pop3",
+   "t": 10.189,
+   "g": 0.3,
+   "wozu": "Merkt doch keiner"
+  },
+  {
+   "name": "schluerf",
+   "t": 10.519,
+   "g": 0.3,
+   "wozu": "Kaffee"
+  },
+  {
+   "name": "klonk",
+   "t": 11.84,
+   "g": 0.2,
+   "wozu": "Oma auf dem Dach",
+   "rate": 1.3
+  },
+  {
+   "name": "pop1",
+   "t": 11.604,
+   "g": 0.26,
+   "wozu": "Oma Erna"
+  },
+  {
+   "name": "whoosh3",
+   "t": 12.509,
+   "g": 0.28,
+   "wozu": "Treppe fällt"
+  },
+  {
+   "name": "klonk",
+   "t": 12.83,
+   "g": 0.36,
+   "wozu": "Treppe steht",
+   "rate": 0.9
+  },
+  {
+   "name": "boom",
+   "t": 12.849,
+   "g": 0.24,
+   "wozu": "Treppe steht",
+   "rate": 1.2
+  },
+  {
+   "name": "pop2",
+   "t": 12.972,
+   "g": 0.26,
+   "wozu": "Bitte rechts gehen"
+  },
+  {
+   "name": "klonk",
+   "t": 14.0,
+   "g": 0.28,
+   "wozu": "Rutsche steht",
+   "rate": 1.1
+  },
+  {
+   "name": "rutsch",
+   "t": 14.113,
+   "g": 0.22,
+   "wozu": "Kind rutscht"
+  },
+  {
+   "name": "whoosh1",
+   "t": 14.623,
+   "g": 0.32,
+   "wozu": "Riesenrad wächst"
+  },
+  {
+   "name": "boom",
+   "t": 15.075,
+   "g": 0.34,
+   "wozu": "Riesenrad steht",
+   "rate": 0.95
+  },
+  {
+   "name": "stinger",
+   "t": 15.849,
+   "g": 0.42,
+   "wozu": "Wegen Scheiß Rüdiger"
+  },
+  {
+   "name": "schluerf",
+   "t": 16.84,
+   "g": 0.26,
+   "wozu": "Kaffee",
+   "rate": 1.1
+  },
+  {
+   "name": "whoosh2",
+   "t": 17.321,
+   "g": 0.32,
+   "wozu": "Wisch-Schnitt"
+  },
+  {
+   "name": "boom",
+   "t": 17.566,
+   "g": 0.26,
+   "wozu": "Markt landet",
+   "rate": 1.15
+  },
+  {
+   "name": "schellen",
+   "t": 17.736,
+   "g": 0.17,
+   "wozu": "Weihnachtsmarkt"
+  },
+  {
+   "name": "pop1",
+   "t": 17.925,
+   "g": 0.13,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "pop2",
+   "t": 18.113,
+   "g": 0.13,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "pop3",
+   "t": 18.302,
+   "g": 0.13,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "pop1",
+   "t": 18.491,
+   "g": 0.13,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "pop2",
+   "t": 18.679,
+   "g": 0.13,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "pop3",
+   "t": 18.868,
+   "g": 0.13,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "gasp",
+   "t": 19.292,
+   "g": 0.2,
+   "wozu": "Raunen"
+  },
+  {
+   "name": "scratch",
+   "t": 20.377,
+   "g": 0.55,
+   "wozu": "Musik bricht ab"
+  },
+  {
+   "name": "schluerf",
+   "t": 20.868,
+   "g": 0.42,
+   "wozu": "schlürf"
+  },
+  {
+   "name": "gavel",
+   "t": 21.651,
+   "g": 0.42,
+   "wozu": "Strafzettel"
+  },
+  {
+   "name": "chaching",
+   "t": 22.123,
+   "g": 0.36,
+   "wozu": "35 Euro"
+  },
+  {
+   "name": "whoosh3",
+   "t": 22.83,
+   "g": 0.3,
+   "wozu": "Wisch-Schnitt"
+  },
+  {
+   "name": "reveal",
+   "t": 22.943,
+   "g": 0.33,
+   "wozu": "Prüfungsfrage"
+  },
+  {
+   "name": "pop1",
+   "t": 27.189,
+   "g": 0.4,
+   "wozu": "A"
+  },
+  {
+   "name": "pop2",
+   "t": 27.679,
+   "g": 0.4,
+   "wozu": "B"
+  },
+  {
+   "name": "pop3",
+   "t": 28.17,
+   "g": 0.4,
+   "wozu": "C"
+  },
+  {
+   "name": "pop1",
+   "t": 28.849,
+   "g": 0.4,
+   "wozu": "D"
+  },
+  {
+   "name": "ding",
+   "t": 29.377,
+   "g": 0.38,
+   "wozu": "Jeder Like"
+  }
+ ]
+}

@@ -32,3 +32,12 @@ save('siren',x*np.minimum(1,t*25)*np.minimum(1,(1.7-t)*5))
 t=np.arange(int(0.7*SR))/SR; x=sum(a*np.sin(2*np.pi*f*t)*np.exp(-t*d) for f,a,d in [(92,1.2,16),(311,.7,9),(523,.5,11),(847,.45,13),(1370,.3,17),(2210,.18,24)])
 x+=rs.randn(len(t))*np.exp(-t*90)*0.5; save('klonk',x*np.minimum(1,t*900))
 t=np.arange(int(0.9*SR))/SR; x=np.sin(2*np.pi*1150*t)*((t%0.45)<0.22); x=np.convolve(x,np.ones(120)/120,'same'); save('piep',np.sin(2*np.pi*1150*t)*np.convolve(((t%0.45)<0.22).astype(float),np.ones(300)/300,'same'))
+# Folge 4: Schlürfen (Kaffee), Rutschen-Pfeife, Schellen (Weihnachtsmarkt)
+t=np.arange(int(0.8*SR))/SR; n=rs.randn(len(t)); a=n-lp(n,7); b=lp(n,6)-lp(n,40); e=np.minimum(1,t*7)*np.minimum(1,(0.8-t)*9); br=0.55+0.45*np.sin(2*np.pi*(23+16*t)*t)
+save('schluerf',(0.35*a+b)*e*br*(0.5+0.8*t))
+t=np.arange(int(0.75*SR))/SR; f=1500*np.exp(-t*1.7)+28*np.sin(2*np.pi*7*t); ph=2*np.pi*np.cumsum(f)/SR; save('rutsch',(np.sin(ph)+0.15*np.sin(2*ph))*np.minimum(1,t*30)*np.minimum(1,(0.75-t)*6))
+x=np.zeros(int(1.9*SR))
+for k in range(8):
+    i0=int(k*0.2*SR); tt=np.arange(len(x)-i0)/SR
+    for f in (4180,5230,6340,7410): x[i0:]+=(1 if k%2==0 else .55)*np.sin(2*np.pi*f*(1+.004*rs.randn())*tt)*np.exp(-tt*16)
+save('schellen',x*np.minimum(1,(1.9-np.arange(len(x))/SR)*4))
