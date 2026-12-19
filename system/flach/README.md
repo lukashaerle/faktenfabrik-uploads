@@ -34,3 +34,7 @@ Brennender Gegenstand: ein `feuer` hinter und ein niedriges davor, dann bleibt e
 ## Handy, Akku, Werkstatt, EU (handy.js, seit 19.12.2026)
 `import { … } from '../flach/handy.js'` – `handyRueck` (Rückseite `.deckel`, `.schr` vier Schrauben, `.akku` innen), `handyVorn` (`.schirm`), `akku` (auf Wunsch mit Gesicht, `stand(k, kapazität)`, `blick`), `schrauber` (Schraubendreher, `dreh(a)`),
 `kalenderblatt` (Abreißkalender), `zeitung`, `sternenkreis`, `geraet` (Laptop, Controller, Box mit herausspringendem Akku), `regelbuch` (§), `behoerde` (Gebäude mit Fahne), `tastenhandy`, `werkzeugwand`. Vorbild: `system/ep_20261219_1730/episode.js` (auch Wasserbecken mit Spritzern, Tür im Handy, Sofa).
+
+## Auto, Geld, Versicherung (kfz.js, seit 20.12.2026)
+`import { … } from '../flach/kfz.js'` – `wagen` (großes Auto mit Schneehaube, Einfedern `sink`, Fahrer, Steigung `dreh`), `schirm` (Schutz, `auf(k)`), `scheibe` (liegende Münze, gelb/rot),
+`preisgeist` (roter Pfeil mit Augen, der sich versteckt), `stoppuhr` (`zeiger(Grad, voll)`, `knopf(k)`), `autobrief`, `kuvert`, `rabattschild` (−%). Vorbild: `system/ep_20261220_1130/episode.js` (auch Preisberg mit Straße, zuknallende Tür, Monatskalender im Sturm, Figur hängt waagerecht am Auto).
