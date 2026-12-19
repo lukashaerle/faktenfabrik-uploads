@@ -1,0 +1,44 @@
+{
+ "datum": "2026-12-20",
+ "videos": [
+  {
+   "kanal": "faktenfabrik",
+   "slot": "11:30",
+   "serie": "kleingedruckt",
+   "folge": 25,
+   "thema": "Kleingedruckt #25: Kfz-Versicherung wird teurer – Branche erwartet für 2027 rund 7 % mehr (Verbraucherzentrale NRW); regulärer Termin 30.11. meist vorbei; steigt der Preis ohne mehr Schutz, Sonderkündigung binnen eines Monats ab Zugang der Mitteilung (§ 40 Abs. 1 VVG); auch versteckte Erhöhung hinter besserer Schadenfreiheitsklasse zählt (Finanztip 30.11.2026)",
+   "titel": "Kfz-Versicherung teurer: Wie lange kündigen? | Kleingedruckt",
+   "caption": "Kfz-Versicherung wird teurer? Du hast nur einen Monat.\nKleingedruckt #25\nKfz-Versicherung teurer: Wie lange kündigen? Für 2027 erwartet die Versicherungsbranche laut Verbraucherzentrale NRW rund 7 % höhere Beiträge, je nach Schutz. Der übliche Termin, der 30. November, ist für die meisten Verträge vorbei. Steigt aber der Preis, ohne dass der Schutz besser wird, gilt in der Regel ein Sonderkündigungsrecht: ein Monat ab dem Tag, an dem die Mitteilung bei dir ankommt. Die Kündigung wirkt frühestens, wenn die Erhöhung gilt. Auch eine versteckte Erhöhung zählt laut Finanztip, also wenn du gleich viel zahlst, obwohl dein Rabatt fürs unfallfreie Fahren gestiegen ist. Haben sich andere Angaben geändert, etwa Fahrleistung oder Fahrerkreis, lässt sich das daraus nicht ableiten. Nur zur Information, keine Rechtsberatung.\nQuellen: Verbraucherzentrale NRW („Neue Gesetze 2027“); § 40 VVG; Finanztip (30.11.2026)\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n🏭 Welchen Fakt sollen wir als Nächstes prüfen?\n#faktenfabrik #kleingedruckt #kfzversicherung #geldsparen",
+   "quellen_antwort": "Quelle: § 40 VVG (ein Monat ab Zugang der Mitteilung): https://www.gesetze-im-internet.de/vvg_2008/__40.html · Prognose rund 7 % und Sonderkündigungsrecht: Verbraucherzentrale NRW https://www.verbraucherzentrale.nrw/2027 · Versteckte Erhöhung: Finanztip https://finanztip.de/kfz-versicherung/kuendigen/",
+   "laenge": 33.6,
+   "hook": "Kfz-Versicherung wird teurer? Du hast nur einen Monat.",
+   "hook_punkte": 95,
+   "kaltstart": false,
+   "originalitaet": "Geprüft: themen_check meldet nur Kleingedruckt #23 (Strom/Gas, andere Frist und anderes Gesetz). Websuche fand nur Ratgeber-Artikel, kein bestimmtes Creator-Video; eigener Blickwinkel (zweite Tür, versteckte Erhöhung hinter dem Rabatt), eigener Hook und Aufbau.",
+   "hinweis": "Im STIL FLACH gebaut (WORKFLOW geht vor; der Auftragstext nennt noch STIL 3D), ohne Kaltstart (gerades Datum). Frist im Video „ein Monat“ statt „vier Wochen“ aus dem Themenplan, weil § 40 VVG einen Monat nennt. Die Prognose von rund 7 % stammt aus der Branche und ist kein fester Wert. Ähnliches Muster wie #23 vom 18.12. (Sonderkündigung bei Preiserhöhung).",
+   "draft_id": "73229447-6d72-4ade-bf4b-53e2df29c441",
+   "ig_upload_id": "685ae888-7061-47ed-bd7e-f1286acde4b0",
+   "video": "2026-12-20/1130_IG.mp4",
+   "vorschau": "2026-12-20/1130_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-20",
+    "slot": "11:30",
+    "thema": "Kleingedruckt #25: Kfz-Versicherung wird teurer – Branche erwartet für 2027 rund 7 % mehr (Verbraucherzentrale NRW); regulärer Termin 30.11. meist vorbei; steigt der Preis ohne mehr Schutz, Sonderkündigung binnen eines Monats ab Zugang der Mitteilung (§ 40 Abs. 1 VVG); auch versteckte Erhöhung hinter besserer Schadenfreiheitsklasse zählt (Finanztip 30.11.2026)",
+    "titel": "Kfz-Versicherung teurer: Wie lange kündigen? | Kleingedruckt",
+    "format": "standard",
+    "look": "flach",
+    "stil": "v3",
+    "saeule": "A",
+    "serie": "kleingedruckt",
+    "folge": 25,
+    "vorspann": false,
+    "hook_formel": "frist",
+    "rahmen": "frist",
+    "kaltstart": false,
+    "laenge": 33.6,
+    "quellen_antwort": "Quelle: § 40 VVG (ein Monat ab Zugang der Mitteilung): https://www.gesetze-im-internet.de/vvg_2008/__40.html · Prognose rund 7 % und Sonderkündigungsrecht: Verbraucherzentrale NRW https://www.verbraucherzentrale.nrw/2027 · Versteckte Erhöhung: Finanztip https://finanztip.de/kfz-versicherung/kuendigen/"
+   },
+   "status": "bereit"
+  }
+ ]
+}
