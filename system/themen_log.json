@@ -1455,5 +1455,26 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7720960680928595233",
   "youtube_url": "https://youtube.com/shorts/RpzBGLhVYPk",
   "instagram_url": "https://www.instagram.com/reel/DhIHnnGBFEb/"
+ },
+ {
+  "datum": "2026-12-19",
+  "slot": "17:30",
+  "thema": "Mythos oder Fakt? #24: Ab Februar kannst du jeden Handy-Akku selbst tauschen – MYTHOS. Ab 18.2.2027 verlangt Art. 11 der EU-Batterieverordnung in neuen Geräten selbst wechselbare Akkus, für Smartphones/Tablets gehen aber die Ökodesign-Regeln (EU) 2023/1670 vor (EU-Kommission, Leitlinien C(2026) 5032, 14.7.2026); Akkutausch darf Fachleuten vorbehalten bleiben, wenn staub- und wasserdicht (IP67) und nach 1.000 Ladezyklen mindestens 80 % Kapazität; vorher in Verkehr gebrachte Geräte ausgenommen",
+  "titel": "Handy-Akku selbst tauschen ab 2027? | Mythos oder Fakt?",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "C",
+  "serie": "mythos",
+  "folge": 24,
+  "vorspann": false,
+  "hook_formel": "mythos",
+  "rahmen": "mythos",
+  "kaltstart": false,
+  "laenge": 39.0,
+  "quellen_antwort": "Quelle: EU-Kommission, Leitlinien C(2026) 5032 vom 14.7.2026 (für Smartphones gehen die Ökodesign-Regeln vor, Abschnitt 2.2): https://environment.ec.europa.eu/document/download/17491562-50cc-443a-897f-b50848ab0a8a_en?filename=C_2026_5032_1_EN_ACT_part1_v13.pdf · Bedingungen staub- und wasserdicht, 1.000 Ladezyklen, 80 %: https://www.wko.at/sbg/handel/elektrohandel/oekodesign-labelling-smartphonestablets.pdf",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7721053506789985575",
+  "youtube_url": "https://youtube.com/shorts/uphBzYO3VPo",
+  "instagram_url": "https://www.instagram.com/reel/DhIw5-tSBbS/"
  }
 ]
