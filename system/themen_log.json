@@ -1476,5 +1476,39 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7721053506789985575",
   "youtube_url": "https://youtube.com/shorts/uphBzYO3VPo",
   "instagram_url": "https://www.instagram.com/reel/DhIw5-tSBbS/"
+ },
+ {
+  "datum": "2026-12-19",
+  "slot": "20:00",
+  "serie": "ruediger",
+  "folge": 4,
+  "thema": "Rüdiger #4: Halten auf dem Zebrastreifen (verboten auf dem Überweg und bis zu 5 m davor, StVO Anlage 2, Zeichen 293; 20 €, mit Behinderung 35 €, Tatbestandskatalog Stand 25.07.2026)",
+  "titel": "Halten am Zebrastreifen: Was ist verboten? | Rüdiger",
+  "format": "standard",
+  "look": "ruediger_3d",
+  "stil": "v3",
+  "vorspann": false,
+  "hook_formel": "figur",
+  "rahmen": "strafe",
+  "kaltstart": false,
+  "laenge": 36.0,
+  "stimme": "Christian Plasa nsFsExJHz4xV1sOX6Kdn",
+  "musik": [
+   "Sneaky Snitch",
+   "Volatile Reaction",
+   "Fluffing a Duck"
+  ],
+  "chaos_level": 2,
+  "chaos_punkte": null,
+  "chaos_zahlen": {
+   "likes": 178,
+   "kommentare": 2,
+   "neue_abos": null,
+   "stand": "19.12.2026 01:15"
+  },
+  "quellen_antwort": "Quelle: Tatbestandskatalog Halten (auf dem Fußgängerüberweg 20 €, mit Behinderung 35 €): https://www.bussgeldkatalog.org/tatbestandskatalog-halten/ · StVO Anlage 2, Zeichen 293: https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7721092803287158049",
+  "youtube_url": "https://youtube.com/shorts/8FwgOy0KUeE",
+  "instagram_url": "https://www.instagram.com/reel/DhJCYfQASxB/"
  }
 ]
