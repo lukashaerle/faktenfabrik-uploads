@@ -4669,6 +4669,72 @@
      "hinweis": "keine Daten (Apify-Guthaben leer)"
     }
    ]
+  },
+  {
+   "datum": "2026-12-20",
+   "stand": "21:05 Berlin (Tagesreview Sonntag; Apify Monatslimit erreicht, nur vidIQ user_channels)",
+   "kanaele": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": {
+     "abonnenten": 112,
+     "aufrufe_gesamt": 96883,
+     "videos": 96,
+     "quelle": "vidIQ user_channels"
+    }
+   },
+   "videos": [
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "kleingedruckt",
+     "folge": 25,
+     "saeule": "A",
+     "hook_formel": "frist",
+     "laenge": 33.6,
+     "format": "standard",
+     "datum": "2026-12-20",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #25: Kfz-Versicherung wird teurer – Branche erwartet für 2027 rund 7 % mehr (Verbrauch",
+     "tiktok": null,
+     "instagram": null,
+     "youtube": null,
+     "hinweis": "keine Daten (Apify-Guthaben leer, Monatslimit; vidIQ-Videotools kosten Credits)"
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "mythos",
+     "folge": 25,
+     "saeule": "C",
+     "hook_formel": "mythos",
+     "laenge": 38.4,
+     "format": "standard",
+     "datum": "2026-12-20",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #25: Haben Rentiere eine rote Nase – HALB WAHR. BMJ 2012 (Ince u. a., 2 Rentiere, ",
+     "tiktok": null,
+     "instagram": null,
+     "youtube": null,
+     "hinweis": "keine Daten (Apify-Guthaben leer, Monatslimit; vidIQ-Videotools kosten Credits)"
+    },
+    {
+     "stil": "v3",
+     "look": "ruediger_3d",
+     "serie": "ruediger",
+     "folge": 5,
+     "hook_formel": "figur",
+     "laenge": 35.0,
+     "format": "standard",
+     "datum": "2026-12-20",
+     "slot": "20:00",
+     "thema": "Rüdiger #5: Hupen innerorts an der grünen Ampel (Schallzeichen nur beim Überholen außerorts oder bei",
+     "tiktok": null,
+     "instagram": null,
+     "youtube": null,
+     "hinweis": "keine Daten (Apify-Guthaben leer, Monatslimit; vidIQ-Videotools kosten Credits)"
+    }
+   ]
   }
  ]
 }
