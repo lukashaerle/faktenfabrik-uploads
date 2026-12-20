@@ -1532,5 +1532,27 @@
   "youtube_url": "https://youtube.com/shorts/Bj5uRXPymd8",
   "instagram_url": "https://www.instagram.com/reel/DhK5YQnPQmZ/",
   "tiktok_hinweis": "direkt in TikTok Studio hochgeladen (Lukas, 20.12.)"
+ },
+ {
+  "datum": "2026-12-20",
+  "slot": "17:30",
+  "thema": "Mythos oder Fakt? #25: Haben Rentiere eine rote Nase – HALB WAHR. BMJ 2012 (Ince u. a., 2 Rentiere, 5 Menschen): 20 statt 15 mm durchblutete Äderchen pro mm² Nasenschleimhaut; Infrarotbild nach dem Laufband zeigt die Nase rot (Farbskala: Rot = 24 °C); mit bloßem Auge vor allem kurzes Fell (Popular Science)",
+  "titel": "Haben Rentiere wirklich eine rote Nase? | Mythos oder Fakt?",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "C",
+  "serie": "mythos",
+  "folge": 25,
+  "vorspann": false,
+  "hook_formel": "mythos",
+  "rahmen": "mythos",
+  "kaltstart": true,
+  "laenge": 38.4,
+  "quellen_antwort": "Quelle: Ince u. a., BMJ 2012 (2 Rentiere, 5 Menschen; 20 statt 15 mm Äderchen pro mm², Wärmebild nach dem Laufband): https://pmc.ncbi.nlm.nih.gov/articles/PMC3524369 · Fell auf der Nase: https://www.popsci.com/science/do-reindeer-red-noses-real-life",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7721364539173915926",
+  "youtube_url": "https://youtube.com/shorts/O-MalOi5BOk",
+  "instagram_url": "https://www.instagram.com/reel/DhLVj5-BV_3/",
+  "tiktok_hinweis": "direkt in TikTok Studio hochgeladen (Lukas, 20.12.)"
  }
 ]
