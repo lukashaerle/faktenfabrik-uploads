@@ -38,3 +38,7 @@ Brennender Gegenstand: ein `feuer` hinter und ein niedriges davor, dann bleibt e
 ## Auto, Geld, Versicherung (kfz.js, seit 20.12.2026)
 `import { … } from '../flach/kfz.js'` – `wagen` (großes Auto mit Schneehaube, Einfedern `sink`, Fahrer, Steigung `dreh`), `schirm` (Schutz, `auf(k)`), `scheibe` (liegende Münze, gelb/rot),
 `preisgeist` (roter Pfeil mit Augen, der sich versteckt), `stoppuhr` (`zeiger(Grad, voll)`, `knopf(k)`), `autobrief`, `kuvert`, `rabattschild` (−%). Vorbild: `system/ep_20261220_1130/episode.js` (auch Preisberg mit Straße, zuknallende Tür, Monatskalender im Sturm, Figur hängt waagerecht am Auto).
+
+## Rentiere, Wärmebild (rentier.js, seit 20.12.2026)
+`import { … } from '../flach/rentier.js'` – `renKopf` (Kopf von vorn, Blick, Lider, `schnee(k)` Schneehaube auf der Nase, `fell(k)` Haare wachsen), `renTier` (ganzes Tier von der Seite, trabt und galoppiert, `.N` = Nasenspitze),
+Farbsätze `NATUR` und `WARM` (Wärmebild mit glühender Nase), `haarnadel` (Äderchen mit fließenden Blutkörperchen), `laufband`, `waermekamera`. Vorbild: `system/ep_20261220_1730/episode.js` (auch Sturzflug durchs Mikroskop, Sucher-Fenster mit zweitem Farbsatz, Eiskristalle schmelzen).

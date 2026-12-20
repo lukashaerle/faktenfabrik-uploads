@@ -39,6 +39,46 @@
     "quellen_antwort": "Quelle: § 40 VVG (ein Monat ab Zugang der Mitteilung): https://www.gesetze-im-internet.de/vvg_2008/__40.html · Prognose rund 7 % und Sonderkündigungsrecht: Verbraucherzentrale NRW https://www.verbraucherzentrale.nrw/2027 · Versteckte Erhöhung: Finanztip https://finanztip.de/kfz-versicherung/kuendigen/"
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "17:30",
+   "serie": "mythos",
+   "folge": 25,
+   "thema": "Mythos oder Fakt? #25: Haben Rentiere eine rote Nase – HALB WAHR. BMJ 2012 (Ince u. a., 2 Rentiere, 5 Menschen): 20 statt 15 mm durchblutete Äderchen pro mm² Nasenschleimhaut; Infrarotbild nach dem Laufband zeigt die Nase rot (Farbskala: Rot = 24 °C); mit bloßem Auge vor allem kurzes Fell (Popular Science)",
+   "urteil": "HALB WAHR",
+   "titel": "Haben Rentiere wirklich eine rote Nase? | Mythos oder Fakt?",
+   "caption": "Stimmt dein Weihnachtslied: Haben Rentiere eine rote Nase?\nMythos oder Fakt? #25\nHaben Rentiere wirklich eine rote Nase? Zum 4. Advent im Check. Was tippst du?\nUrteil: Halb wahr. Für eine Studie im Fachblatt BMJ (2012) schauten Forscher zwei Rentieren und fünf Menschen per Mikroskop in die Nase: 20 statt 15 Millimeter durchblutete Äderchen pro Quadratmillimeter. Das hilft gegen Erfrieren. Nach dem Laufband erschien die Nase im Wärmebild rot, Rot steht dort für 24 °C. Mit bloßem Auge siehst du vor allem kurzes Fell. Die Stichprobe ist klein, und die Studie erschien augenzwinkernd in der Weihnachtsausgabe.\nQuellen: Ince u. a., BMJ 2012;345:e8311; BMJ/EurekAlert; Popular Science\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n🏭 Welchen Fakt sollen wir als Nächstes prüfen?\n#faktenfabrik #mythosoderfakt #rentier #weihnachten",
+   "quellen_antwort": "Quelle: Ince u. a., BMJ 2012 (2 Rentiere, 5 Menschen; 20 statt 15 mm Äderchen pro mm², Wärmebild nach dem Laufband): https://pmc.ncbi.nlm.nih.gov/articles/PMC3524369 · Fell auf der Nase: https://www.popsci.com/science/do-reindeer-red-noses-real-life",
+   "laenge": 38.4,
+   "hook": "Stimmt dein Weihnachtslied: Haben Rentiere eine rote Nase?",
+   "hook_punkte": 100,
+   "kaltstart": true,
+   "originalitaet": "Geprüft: themen_check ohne Dublette (nur der eigene Planeintrag). Websuche fand Artikel zur BMJ-Studie, kein bestimmtes Creator-Video; eigener Blickwinkel (Farbskala im Wärmebild gegen Blick mit bloßem Auge), eigener Hook und Aufbau.",
+   "hinweis": "Kaltstart. Im STIL FLACH gebaut (WORKFLOW geht vor; der Auftragstext nennt noch STIL 3D). Urteil HALB WAHR statt FAKT aus dem Themenplan: Das Rot in der Studie ist die Farbe des Wärmebilds (Rot = 24 °C), nicht die sichtbare Nasenfarbe. „25 %“ bewusst weggelassen, weil die Studienwerte 15 und 20 mm/mm² nicht dazu passen. Studie mit 2 Rentieren aus der augenzwinkernden BMJ-Weihnachtsausgabe, steht so in der Caption. Länge 38,4 s, etwas über dem Ziel. Kein Trend-Kandidat (trend_radar leer bzw. nicht alle Kriterien erfüllt).",
+   "draft_id": "a427f72e-b02b-4528-b9c7-9d3ab481de2e",
+   "ig_upload_id": "a2503325-0460-4921-b02c-526d9a1a227e",
+   "video": "2026-12-20/1730_IG.mp4",
+   "vorschau": "2026-12-20/1730_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-20",
+    "slot": "17:30",
+    "thema": "Mythos oder Fakt? #25: Haben Rentiere eine rote Nase – HALB WAHR. BMJ 2012 (Ince u. a., 2 Rentiere, 5 Menschen): 20 statt 15 mm durchblutete Äderchen pro mm² Nasenschleimhaut; Infrarotbild nach dem Laufband zeigt die Nase rot (Farbskala: Rot = 24 °C); mit bloßem Auge vor allem kurzes Fell (Popular Science)",
+    "titel": "Haben Rentiere wirklich eine rote Nase? | Mythos oder Fakt?",
+    "format": "standard",
+    "look": "flach",
+    "stil": "v3",
+    "saeule": "C",
+    "serie": "mythos",
+    "folge": 25,
+    "vorspann": false,
+    "hook_formel": "mythos",
+    "rahmen": "mythos",
+    "kaltstart": true,
+    "laenge": 38.4,
+    "quellen_antwort": "Quelle: Ince u. a., BMJ 2012 (2 Rentiere, 5 Menschen; 20 statt 15 mm Äderchen pro mm², Wärmebild nach dem Laufband): https://pmc.ncbi.nlm.nih.gov/articles/PMC3524369 · Fell auf der Nase: https://www.popsci.com/science/do-reindeer-red-noses-real-life"
+   },
+   "status": "bereit"
   }
  ]
 }
