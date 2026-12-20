@@ -1554,5 +1554,40 @@
   "youtube_url": "https://youtube.com/shorts/O-MalOi5BOk",
   "instagram_url": "https://www.instagram.com/reel/DhLVj5-BV_3/",
   "tiktok_hinweis": "direkt in TikTok Studio hochgeladen (Lukas, 20.12.)"
+ },
+ {
+  "datum": "2026-12-20",
+  "slot": "20:00",
+  "serie": "ruediger",
+  "folge": 5,
+  "thema": "Rüdiger #5: Hupen innerorts an der grünen Ampel (Schallzeichen nur beim Überholen außerorts oder bei Gefährdung, § 16 Abs. 1 StVO; missbräuchlich 5 €, mit Belästigung 10 €, bussgeldkatalog.org Stand 24.07.2026)",
+  "titel": "Hupen in der Stadt: Wann ist es erlaubt? | Rüdiger",
+  "format": "standard",
+  "look": "ruediger_3d",
+  "stil": "v3",
+  "vorspann": false,
+  "hook_formel": "figur",
+  "rahmen": "strafe",
+  "kaltstart": false,
+  "laenge": 35.0,
+  "stimme": "Christian Plasa nsFsExJHz4xV1sOX6Kdn",
+  "musik": [
+   "Sneaky Snitch",
+   "Volatile Reaction",
+   "Monkeys Spinning Monkeys"
+  ],
+  "chaos_level": 2,
+  "chaos_punkte": null,
+  "chaos_zahlen": {
+   "likes": 216,
+   "kommentare": 8,
+   "neue_abos": null,
+   "stand": "20.12.2026 01:20"
+  },
+  "quellen_antwort": "Quelle: Bußgelder fürs Hupen (missbräuchlich 5 €, mit Belästigung 10 €): https://www.bussgeldkatalog.org/hupen/ · § 16 StVO: https://www.gesetze-im-internet.de/stvo_2013/__16.html",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7721364752051604758",
+  "youtube_url": "https://youtube.com/shorts/NgVCA52n2Lo",
+  "instagram_url": "https://www.instagram.com/reel/DhLm_TAglI5/",
+  "tiktok_hinweis": "direkt in TikTok Studio hochgeladen (Lukas, 20.12.)"
  }
 ]
