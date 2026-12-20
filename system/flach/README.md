@@ -42,3 +42,7 @@ Brennender Gegenstand: ein `feuer` hinter und ein niedriges davor, dann bleibt e
 ## Rentiere, Wärmebild (rentier.js, seit 20.12.2026)
 `import { … } from '../flach/rentier.js'` – `renKopf` (Kopf von vorn, Blick, Lider, `schnee(k)` Schneehaube auf der Nase, `fell(k)` Haare wachsen), `renTier` (ganzes Tier von der Seite, trabt und galoppiert, `.N` = Nasenspitze),
 Farbsätze `NATUR` und `WARM` (Wärmebild mit glühender Nase), `haarnadel` (Äderchen mit fließenden Blutkörperchen), `laufband`, `waermekamera`. Vorbild: `system/ep_20261220_1730/episode.js` (auch Sturzflug durchs Mikroskop, Sucher-Fenster mit zweitem Farbsatz, Eiskristalle schmelzen).
+
+## Paket, Zustellung, Firmenregeln (paket.js, seit 21.12.2026)
+`import { … } from '../flach/paket.js'` – `paket` (Karton mit Klebeband und Etikett), `transporter` (Lieferwagen ohne Logo, `set(x, y, s, weg)`, `.schild` mit Ziffer/„?“), `regelzettel` (Hausregel-Blatt mit farbigem Kopf und Kreis-Ziffer),
+`kette` (Glieder zwischen zwei Punkten, `set(x1, y1, x2, y2, riss)`), `gesetzbuch` (§-Buch ohne Handy). Vorbild: `system/ep_20261221_1130/episode.js` (auch Scheine-Fächer in der Hand, Handy mit Trinkgeld-Knöpfen und Regler, Chef gibt Ok).
