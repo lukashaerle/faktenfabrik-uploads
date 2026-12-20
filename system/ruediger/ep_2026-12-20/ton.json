@@ -1,0 +1,364 @@
+{
+ "dauer": 35.0,
+ "speed": 1.06,
+ "musik": [
+  {
+   "datei": "Sneaky_Snitch.mp3",
+   "ab": 5,
+   "von": 0.0,
+   "bis": 9.887,
+   "pegel": 0.055,
+   "fi": 0.02,
+   "fo": 0.2
+  },
+  {
+   "datei": "Volatile_Reaction.mp3",
+   "ab": 9,
+   "von": 9.868,
+   "bis": 14.679,
+   "pegel": 0.07,
+   "fi": 0.05,
+   "fo": 0.03
+  },
+  {
+   "datei": "Volatile_Reaction.mp3",
+   "ab": 14.8,
+   "von": 16.245,
+   "bis": 19.208,
+   "pegel": 0.075,
+   "fi": 0.02,
+   "fo": 0.04
+  },
+  {
+   "datei": "Sneaky_Snitch.mp3",
+   "ab": 21,
+   "von": 20.189,
+   "bis": 22.981,
+   "pegel": 0.045,
+   "fi": 0.2,
+   "fo": 0.15
+  },
+  {
+   "datei": "Monkeys_Spinning_Monkeys.mp3",
+   "ab": 2,
+   "von": 22.981,
+   "bis": 35.0,
+   "pegel": 0.055,
+   "fi": 0.05,
+   "fo": 1.5
+  }
+ ],
+ "sfx": [
+  {
+   "name": "pop1",
+   "t": 0.396,
+   "g": 0.35,
+   "wozu": "Label Rüdiger"
+  },
+  {
+   "name": "clownhorn",
+   "t": 1.34,
+   "g": 0.33,
+   "wozu": "Scheiß Rüdiger"
+  },
+  {
+   "name": "whoosh1",
+   "t": 2.623,
+   "g": 0.3,
+   "wozu": "Wisch-Schnitt"
+  },
+  {
+   "name": "reveal",
+   "t": 2.717,
+   "g": 0.38,
+   "wozu": "CHAOS-LEVEL 2"
+  },
+  {
+   "name": "click",
+   "t": 4.208,
+   "g": 0.4,
+   "rate": 0.8,
+   "wozu": "Ampel Rot-Gelb"
+  },
+  {
+   "name": "ding",
+   "t": 4.528,
+   "g": 0.26,
+   "rate": 1.3,
+   "wozu": "Ampel grün"
+  },
+  {
+   "name": "klonk",
+   "t": 5.0,
+   "g": 0.2,
+   "rate": 1.4,
+   "wozu": "Fahrschulauto hoppelt"
+  },
+  {
+   "name": "klonk",
+   "t": 5.302,
+   "g": 0.16,
+   "rate": 1.2,
+   "wozu": "Fahrschulauto hoppelt"
+  },
+  {
+   "name": "pop2",
+   "t": 5.189,
+   "g": 0.24,
+   "wozu": "Kupplung, Jonas"
+  },
+  {
+   "name": "pop3",
+   "t": 6.132,
+   "g": 0.26,
+   "wozu": "0,8 Sekunden"
+  },
+  {
+   "name": "whoosh2",
+   "t": 7.547,
+   "g": 0.2,
+   "rate": 1.3,
+   "wozu": "Arm holt aus"
+  },
+  {
+   "name": "hupe",
+   "t": 7.698,
+   "g": 0.42,
+   "rate": 0.97,
+   "wozu": "Rüdiger hupt"
+  },
+  {
+   "name": "pop1",
+   "t": 8.491,
+   "g": 0.28,
+   "wozu": "Merkt doch keiner"
+  },
+  {
+   "name": "hupe",
+   "t": 9.906,
+   "g": 0.22,
+   "wozu": "alle hupen"
+  },
+  {
+   "name": "hupe2",
+   "t": 10.019,
+   "g": 0.24,
+   "wozu": "alle hupen"
+  },
+  {
+   "name": "hupe3",
+   "t": 10.189,
+   "g": 0.2,
+   "wozu": "alle hupen"
+  },
+  {
+   "name": "airhorn",
+   "t": 10.33,
+   "g": 0.13,
+   "wozu": "Bus"
+  },
+  {
+   "name": "hupe2",
+   "t": 10.491,
+   "g": 0.22,
+   "rate": 1.12,
+   "wozu": "alle hupen"
+  },
+  {
+   "name": "hupe3",
+   "t": 10.66,
+   "g": 0.2,
+   "rate": 0.9,
+   "wozu": "alle hupen"
+  },
+  {
+   "name": "heulen",
+   "t": 10.962,
+   "g": 0.34,
+   "wozu": "Hunde heulen"
+  },
+  {
+   "name": "heulen",
+   "t": 11.368,
+   "g": 0.2,
+   "rate": 1.25,
+   "wozu": "Hunde heulen"
+  },
+  {
+   "name": "glocke",
+   "t": 12.217,
+   "g": 0.32,
+   "wozu": "Glocke"
+  },
+  {
+   "name": "glocke",
+   "t": 12.623,
+   "g": 0.24,
+   "rate": 1.26,
+   "wozu": "Glocke"
+  },
+  {
+   "name": "glocke",
+   "t": 13.019,
+   "g": 0.3,
+   "wozu": "Glocke"
+  },
+  {
+   "name": "glocke",
+   "t": 13.396,
+   "g": 0.18,
+   "rate": 1.26,
+   "wozu": "Glocke"
+  },
+  {
+   "name": "beben",
+   "t": 13.547,
+   "g": 0.5,
+   "wozu": "Häuser wackeln"
+  },
+  {
+   "name": "boom",
+   "t": 13.585,
+   "g": 0.24,
+   "wozu": "Häuser wackeln"
+  },
+  {
+   "name": "stinger",
+   "t": 14.717,
+   "g": 0.36,
+   "wozu": "Wegen Scheiß Rüdiger"
+  },
+  {
+   "name": "hupe",
+   "t": 15.047,
+   "g": 0.15,
+   "rate": 0.97,
+   "wozu": "hupt weiter"
+  },
+  {
+   "name": "hupe",
+   "t": 15.66,
+   "g": 0.15,
+   "rate": 0.97,
+   "wozu": "hupt weiter"
+  },
+  {
+   "name": "whoosh3",
+   "t": 16.226,
+   "g": 0.34,
+   "wozu": "Schiff kommt"
+  },
+  {
+   "name": "boom",
+   "t": 16.509,
+   "g": 0.26,
+   "rate": 0.85,
+   "wozu": "Bugwelle"
+  },
+  {
+   "name": "schiffshorn",
+   "t": 17.17,
+   "g": 0.5,
+   "wozu": "Schiff hupt"
+  },
+  {
+   "name": "gasp",
+   "t": 18.113,
+   "g": 0.2,
+   "wozu": "Raunen"
+  },
+  {
+   "name": "hupe2",
+   "t": 18.396,
+   "g": 0.12,
+   "wozu": "Verkehr"
+  },
+  {
+   "name": "hupe3",
+   "t": 18.679,
+   "g": 0.1,
+   "wozu": "Verkehr"
+  },
+  {
+   "name": "scratch",
+   "t": 19.151,
+   "g": 0.5,
+   "wozu": "Musik bricht ab"
+  },
+  {
+   "name": "gavel",
+   "t": 20.283,
+   "g": 0.42,
+   "wozu": "Strafzettel"
+  },
+  {
+   "name": "chaching",
+   "t": 20.613,
+   "g": 0.34,
+   "wozu": "10 Euro"
+  },
+  {
+   "name": "click",
+   "t": 21.491,
+   "g": 0.5,
+   "rate": 0.8,
+   "wozu": "Ampel gelb"
+  },
+  {
+   "name": "klonk",
+   "t": 21.651,
+   "g": 0.22,
+   "rate": 1.4,
+   "wozu": "Fahrschulauto hoppelt"
+  },
+  {
+   "name": "clownhorn",
+   "t": 22.217,
+   "g": 0.26,
+   "rate": 0.85,
+   "wozu": "Wieder rot"
+  },
+  {
+   "name": "whoosh1",
+   "t": 22.925,
+   "g": 0.3,
+   "wozu": "Wisch-Schnitt"
+  },
+  {
+   "name": "reveal",
+   "t": 23.038,
+   "g": 0.33,
+   "wozu": "Prüfungsfrage"
+  },
+  {
+   "name": "pop1",
+   "t": 26.0,
+   "g": 0.4,
+   "wozu": "A"
+  },
+  {
+   "name": "pop2",
+   "t": 26.604,
+   "g": 0.4,
+   "wozu": "B"
+  },
+  {
+   "name": "pop3",
+   "t": 27.208,
+   "g": 0.4,
+   "wozu": "C"
+  },
+  {
+   "name": "pop1",
+   "t": 27.887,
+   "g": 0.4,
+   "wozu": "D"
+  },
+  {
+   "name": "ding",
+   "t": 28.453,
+   "g": 0.38,
+   "wozu": "Jeder Like"
+  }
+ ]
+}

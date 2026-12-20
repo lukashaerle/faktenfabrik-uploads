@@ -41,3 +41,16 @@ for k in range(8):
     i0=int(k*0.2*SR); tt=np.arange(len(x)-i0)/SR
     for f in (4180,5230,6340,7410): x[i0:]+=(1 if k%2==0 else .55)*np.sin(2*np.pi*f*(1+.004*rs.randn())*tt)*np.exp(-tt*16)
 save('schellen',x*np.minimum(1,(1.9-np.arange(len(x))/SR)*4))
+# Folge 5: Autohupen (hell/tief), Hundeheulen, Kirchenglocke, Schiffshorn, Beben
+def horn(fs,d,harm=9,a=.015,r=.06):
+    t=np.arange(int(d*SR))/SR; x=sum(sum(np.sin(2*np.pi*f*k*t+k)/k**.9 for k in range(1,harm)) for f in fs); return x*np.minimum(1,t/a)*np.minimum(1,(d-t)/r)
+save('hupe',horn((415,523),.6)); save('hupe2',horn((330,392),.45)); save('hupe3',horn((494,622),.35))
+t=np.arange(int(1.35*SR))/SR; y=np.zeros(len(t))
+for a,d,f0 in [(0,1.1,430),(.22,1.1,560)]:
+    m=(t>=a)&(t<a+d); u=(t[m]-a)/d; f=f0*(1+.55*np.sin(np.pi*np.minimum(1,u*1.25))**.7)*(1+.012*np.sin(2*np.pi*6*t[m])); ph=2*np.pi*np.cumsum(f)/SR; y[m]+=(np.sin(ph)+.4*np.sin(2*ph)+.12*np.sin(3*ph))*np.sin(np.pi*u)**.6
+save('heulen',y)
+t=np.arange(int(2.4*SR))/SR; x=sum(a*np.sin(2*np.pi*f*t)*np.exp(-t*d) for f,a,d in [(196,.6,1.2),(392,1,1.5),(466,.6,2),(588,.5,2.4),(784,.7,2.6),(1176,.35,4),(1570,.25,6),(2100,.15,9)]); x+=rs.randn(len(t))*np.exp(-t*70)*.3; save('glocke',x*np.minimum(1,(2.4-t)*3))
+d=1.9; x=horn((87,130,174),d,14,.09,.5); n=lp(rs.randn(len(x)),5); save('schiffshorn',x+n*.5*np.minimum(1,np.arange(len(x))/SR/.1)*np.minimum(1,(d-np.arange(len(x))/SR)/.5))
+t=np.arange(int(1.5*SR))/SR; n=lp(rs.randn(len(t)),90); x=n/np.std(n)*(0.6+.4*np.sin(2*np.pi*9*t)); cr=np.zeros(len(t))
+for p in rs.randint(0,len(t)-1500,26): cr[p:p+1500]+=lp(rs.randn(1500),4)*np.exp(-np.arange(1500)/260)*rs.rand()*3
+save('beben',(x+cr)*np.minimum(1,t*9)*np.minimum(1,(1.5-t)*5))

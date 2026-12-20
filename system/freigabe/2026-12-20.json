@@ -79,6 +79,69 @@
     "quellen_antwort": "Quelle: Ince u. a., BMJ 2012 (2 Rentiere, 5 Menschen; 20 statt 15 mm Äderchen pro mm², Wärmebild nach dem Laufband): https://pmc.ncbi.nlm.nih.gov/articles/PMC3524369 · Fell auf der Nase: https://www.popsci.com/science/do-reindeer-red-noses-real-life"
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "20:00",
+   "serie": "ruediger",
+   "folge": 5,
+   "thema": "Rüdiger #5: Hupen innerorts an der grünen Ampel (Schallzeichen nur beim Überholen außerorts oder bei Gefährdung, § 16 Abs. 1 StVO; missbräuchlich 5 €, mit Belästigung 10 €, bussgeldkatalog.org Stand 24.07.2026)",
+   "titel": "Hupen in der Stadt: Wann ist es erlaubt? | Rüdiger",
+   "caption": "Rüdiger hupt in der Stadt, nur weil die Ampel grün ist und keiner losfährt. Jetzt hupt ein Kreuzfahrtschiff zurück. 🚦🚢\nChaos-Level 2: Jeder Like, jeder Kommentar und jedes Abo macht Rüdiger morgen noch crazier. 👀\nPrüfungsfrage: Wann darfst du innerorts hupen? A, B, C oder D? 👇\nRüdigers Strafzettel: Missbräuchlich hupen kostet 5 €, werden andere dadurch belästigt, 10 € (Quelle: bussgeldkatalog.org, Stand 24.07.2026; § 16 StVO).\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nJe mehr Likes, Kommentare und Abos, desto crazier wird Rüdiger in der nächsten Folge.\nMusik: Sneaky Snitch, Volatile Reaction, Monkeys Spinning Monkeys – Kevin MacLeod (incompetech.com), CC BY 4.0\n#faktenfabrik #rüdiger #hupen #führerschein #verkehr",
+   "quellen_antwort": "Quelle: Bußgelder fürs Hupen (missbräuchlich 5 €, mit Belästigung 10 €): https://www.bussgeldkatalog.org/hupen/ · § 16 StVO: https://www.gesetze-im-internet.de/stvo_2013/__16.html",
+   "laenge": 35.0,
+   "hook": "Das ist Rüdiger.",
+   "hook_punkte": null,
+   "kaltstart": false,
+   "originalitaet": "Geprüft: themen_check OK, nicht in themen_log; Websuche fand nur Ratgeber-Artikel, kein vergleichbares Video. Eigene Figur, eigene Eskalation (Hunde, Glocken, wackelnde Häuser, Kreuzfahrtschiff hupt zurück).",
+   "draft_id": "d50a688d-fbfe-4b5f-b935-7ced7d6d5f66",
+   "ig_upload_id": "e574e556-f984-470a-be56-c456ed09e2bc",
+   "tiktok_upload_id": "4cc51e67-1d3f-461c-8125-74489f5e3038",
+   "video": "2026-12-20/2000_IG.mp4",
+   "vorschau": "2026-12-20/2000_vorschau.png",
+   "loesung_nicht_verraten": true,
+   "chaos_level": 2,
+   "chaos_punkte": null,
+   "chaos_zahlen": {
+    "likes": 216,
+    "kommentare": 8,
+    "neue_abos": null,
+    "stand": "20.12.2026 01:20"
+   },
+   "hinweis": "Reihe Rüdiger statt „Mach den Test“ (WORKFLOW 16.12.). 30 Bilder/s wie Folge 1 bis 4. Chaos-Level bleibt 2: 216 Likes und 8 Kommentare ergeben 240 Punkte, Level 3 braucht 500; neue Abos nicht sicher messbar, deshalb keine Punktzahl im Video. Richtige Antwort ist A (im Plan C), weil C schon dreimal richtig war.",
+   "rechte_check": "Musik Kevin MacLeod CC BY 4.0 mit Namensnennung, Effekte vidIQ-Bibliothek und selbst erzeugt, Grafik per Code, Stimme ElevenLabs bezahlt, KI gekennzeichnet",
+   "themen_log": {
+    "datum": "2026-12-20",
+    "slot": "20:00",
+    "serie": "ruediger",
+    "folge": 5,
+    "thema": "Rüdiger #5: Hupen innerorts an der grünen Ampel (Schallzeichen nur beim Überholen außerorts oder bei Gefährdung, § 16 Abs. 1 StVO; missbräuchlich 5 €, mit Belästigung 10 €, bussgeldkatalog.org Stand 24.07.2026)",
+    "titel": "Hupen in der Stadt: Wann ist es erlaubt? | Rüdiger",
+    "format": "standard",
+    "look": "ruediger_3d",
+    "stil": "v3",
+    "vorspann": false,
+    "hook_formel": "figur",
+    "rahmen": "strafe",
+    "kaltstart": false,
+    "laenge": 35.0,
+    "stimme": "Christian Plasa nsFsExJHz4xV1sOX6Kdn",
+    "musik": [
+     "Sneaky Snitch",
+     "Volatile Reaction",
+     "Monkeys Spinning Monkeys"
+    ],
+    "chaos_level": 2,
+    "chaos_punkte": null,
+    "chaos_zahlen": {
+     "likes": 216,
+     "kommentare": 8,
+     "neue_abos": null,
+     "stand": "20.12.2026 01:20"
+    },
+    "quellen_antwort": "Quelle: Bußgelder fürs Hupen (missbräuchlich 5 €, mit Belästigung 10 €): https://www.bussgeldkatalog.org/hupen/ · § 16 StVO: https://www.gesetze-im-internet.de/stvo_2013/__16.html"
+   },
+   "status": "bereit"
   }
  ]
 }

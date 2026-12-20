@@ -129,3 +129,13 @@ Weltraum-, Luft- und Stadtaufnahmen sind teuer (bis 4 s pro Bild); der Rest rund
 - Rüdiger bleibt beim Thema „Halten“ im Auto sitzen: Wer aussteigt oder länger als 3 Minuten steht, parkt (§ 12 Abs. 2 StVO) – dann gelten andere Beträge.
 - Eigene Geräusche aus `klang.py`: `schluerf`, `rutsch`, `schellen`. Quiz-Musik zur Abwechslung „Fluffing a Duck“ (Musikzeile angepasst).
 - Untertitel: Sehr lange Wörter werden automatisch kleiner gesetzt, damit sie im Bild bleiben.
+
+## Bausteine aus Folge 5 (`ep_2026-12-20/`, Hupen an der grünen Ampel)
+
+- Chaos-Level bleibt 2 (216 Likes, 8 Kommentare, abgelesen 20.12.2026, 01:20 Uhr = 240 Punkte; neue Abos nicht sicher messbar, deshalb keine Zahl im Video). Level 3 braucht 500 Punkte.
+- 80 Wörter ergaben 34,8 s Aufnahme und 35,0 s Video.
+- Richtige Antworten bisher: C, C, B, C, A – weiter abwechseln (die Lösung nie veröffentlichen).
+- Wiederverwendbar in `scene.js`: Ampeln mit Schaltzeiten (`ampel`, `updateAmpel`), Fahrschulauto mit Schüler Jonas und Lehrer (`fCar`), Hunde mit Heul-Bewegung (`makeDog`), Kirche mit schwingenden Glocken, wackelnde Häuserzeile (`wack`), Kreuzfahrtschiff „Merkt Keiner“ (`ship`, passt genau zwischen die Häuser der Querstraße), „TÜÜT“-Schilder über allen Autos (`iTut`), Anzeige der Erdbebenwarte (`erdbeben`).
+- Kameras mit Blick nach Norden brauchen `sunB: 1`, sonst liegt alles im Schatten.
+- Eigene Geräusche aus `klang.py`: `hupe`, `hupe2`, `hupe3`, `heulen`, `glocke`, `schiffshorn`, `beben`.
+- Rendern: zwei Hälften parallel, zusammen rund 6 Minuten.
