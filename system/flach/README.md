@@ -49,3 +49,6 @@ Farbsätze `NATUR` und `WARM` (Wärmebild mit glühender Nase), `haarnadel` (Äd
 
 ## Wetter, Tauwetter, Statistik (wetter.js, seit 21.12.2026)
 `import { … } from '../flach/wetter.js'` – `regen` (schräge Regenstriche, `update(t, menge)`), `kachel` (Jahres-Kachel Tropfen/Schneeflocke, `set(x, y, s, weiss)` dreht beim Umschlagen), `schneemann` (`set(x, y, s, schmelz, moehre)`), `lineal` (gelb, Ziffern 1–3), `haken`, `pfeil` (rot nach unten), `warmPfeil`, `dachSchnee` (Schneehaube für `haus()`, rutscht ab). Vorbild: `system/ep_20261221_1730/episode.js` (auch Kalenderblätter mit wachsender Schneehaube, Balkenvergleich mit Etiketten, Küste→Alpen-Schwenk, Jahreszähler mit Stempel).
+
+## Büro, Feiertage, Urlaub (buero.js, seit 22.12.2026)
+`import { … } from '../flach/buero.js'` – `schreibtisch` (Laptop mit Tipp-Zeilen, Tasse mit Dampf, `update(t, tipp)`), `baum` (Weihnachtsbaum mit blinkenden Lichtern), `fenster` (`.innen` für Schneefall), `aktentasche`, `wanduhr` (`zeit(h, m)`, `feld(a, b, k)` farbiges Tortenstück), `lupe`, `koffer` (Urlaub). Vorbild: `system/ep_20261222_1130/episode.js` (auch Kalenderblätter 24/31 und 25/26/1 mit Haken und Feuerwerk, Jahres-Kacheln).

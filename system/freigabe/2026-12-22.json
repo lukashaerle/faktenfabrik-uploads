@@ -1,0 +1,44 @@
+{
+ "datum": "2026-12-22",
+ "videos": [
+  {
+   "kanal": "faktenfabrik",
+   "slot": "11:30",
+   "serie": "kleingedruckt",
+   "folge": 27,
+   "thema": "Kleingedruckt #27: Ist Heiligabend ein Feiertag? – 24.12. und 31.12. sind keine gesetzlichen Feiertage, sondern Werktage; gesetzlich frei 25./26.12. und 1.1.; frei nur per Tarifvertrag (oft halber Tag, Metall NRW bis 13 Uhr), Arbeitsvertrag, Betriebsvereinbarung oder betriebliche Übung, sonst Urlaub (IG Metall 17.12.2025, Händlerbund 30.10.2025)",
+   "titel": "Ist Heiligabend ein Feiertag? | Kleingedruckt",
+   "caption": "Am 24. Dezember musst du arbeiten – kein Feiertag.\nKleingedruckt #27\nIst Heiligabend ein Feiertag? Nein: Laut IG Metall sind Heiligabend (24.12.) und Silvester (31.12.) keine gesetzlichen Feiertage, sondern normale Werktage. Gesetzlich frei sind der 25. und 26. Dezember und Neujahr. Viele Tarifverträge geben an Heiligabend und Silvester ganz oder teilweise frei – in der Metallindustrie NRW endet die regelmäßige Arbeitszeit am 24.12. um 13 Uhr. Auch Arbeitsvertrag oder Betriebsvereinbarung können frei geben, und wer jahrelang ohne Einschränkung freigestellt wurde, kann daraus einen Anspruch haben (betriebliche Übung). Gilt nichts davon, bleibt nur Urlaub. Nur zur Information, keine Rechtsberatung.\nQuellen: IG Metall (17.12.2025); Händlerbund (30.10.2025)\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n🏭 Welchen Fakt sollen wir als Nächstes prüfen?\n#faktenfabrik #kleingedruckt #heiligabend #arbeitsrecht",
+   "quellen_antwort": "Quelle: IG Metall, „Muss ich Heiligabend und Silvester arbeiten?“ (24.12./31.12. keine gesetzlichen Feiertage, Metall NRW bis 13 Uhr, betriebliche Übung): https://www.igmetall.de/service/ratgeber/muss-ich-heiligabend-und-silvester-arbeiten",
+   "laenge": 37.8,
+   "hook": "Am 24. Dezember musst du arbeiten – kein Feiertag.",
+   "hook_punkte": 100,
+   "kaltstart": false,
+   "originalitaet": "Geprüft: themen_check OK, kein Feiertags-/Heiligabend-Thema im Log. Websuche fand nur Ratgeber-Artikel (IG Metall, Händlerbund, Newstime, Zeitungen), kein bestimmtes Creator-Video; eigener Hook, eigener Aufbau (Büro am 24., Kalenderblätter, Wanduhr bis 13 Uhr, betriebliche Übung, Urlaub).",
+   "hinweis": "Bild im STIL FLACH gebaut (WORKFLOW geht vor; Auftragstext nennt noch STIL 3D) ; look „flach“ wie in WORKFLOW vorgegeben. Kein Kaltstart (gerades Datum). Eine Aufnahme; Hook endete bei 3,84 s, Pause vor „kein Feiertag“ per recut.py gekürzt (jetzt 3,76 s). Länge 37,8 s (Ziel 28–34, Grenze 42). Kein Fabrik-Schlusssatz (Zeit). Tipp der Tagesreview (Zuzahlung ab 1.1. in 11:30) nicht übernommen: Heiligabend ist ein Termin-Thema (hoc) mit Suchfrage, K7 erlaubt Tausch nur bei unbelegbarem Kernfakt. Neue Gegenstände: system/flach/buero.js (Schreibtisch, Baum, Fenster, Aktentasche, Wanduhr, Lupe, Koffer). TikTok laut WORKFLOW direkt über TikTok Studio, im vidIQ-Entwurf nur YouTube veröffentlichen.",
+   "draft_id": "1e586320-0d8c-47b7-a0f9-3fbc22384304",
+   "ig_upload_id": "5a2532a8-2208-44c7-b482-24e72d925199",
+   "video": "2026-12-22/1130_IG.mp4",
+   "vorschau": "2026-12-22/1130_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-22",
+    "slot": "11:30",
+    "thema": "Kleingedruckt #27: Ist Heiligabend ein Feiertag? – 24.12. und 31.12. sind keine gesetzlichen Feiertage, sondern Werktage; gesetzlich frei 25./26.12. und 1.1.; frei nur per Tarifvertrag (oft halber Tag, Metall NRW bis 13 Uhr), Arbeitsvertrag, Betriebsvereinbarung oder betriebliche Übung, sonst Urlaub (IG Metall 17.12.2025, Händlerbund 30.10.2025)",
+    "titel": "Ist Heiligabend ein Feiertag? | Kleingedruckt",
+    "format": "standard",
+    "look": "flach",
+    "stil": "v3",
+    "saeule": "A",
+    "serie": "kleingedruckt",
+    "folge": 27,
+    "vorspann": false,
+    "hook_formel": "zahl",
+    "rahmen": "strafe",
+    "kaltstart": false,
+    "laenge": 37.8,
+    "quellen_antwort": "Quelle: IG Metall, „Muss ich Heiligabend und Silvester arbeiten?“ (24.12./31.12. keine gesetzlichen Feiertage, Metall NRW bis 13 Uhr, betriebliche Übung): https://www.igmetall.de/service/ratgeber/muss-ich-heiligabend-und-silvester-arbeiten"
+   },
+   "status": "bereit"
+  }
+ ]
+}

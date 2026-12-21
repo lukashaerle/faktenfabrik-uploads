@@ -1,0 +1,10 @@
+Bildfolge geprüft: keine schwarzen Einzelbilder
+Töne: 68 · 1.12:swipe 2.08:tick 2.18:tick 2.28:tick 2.38:tick 2.48:tick 2.58:tick 3.02:whoosh 3.32:thud 3.91:whoosh 4.33:swipe 4.53:swipe 4.73:swipe 5.31:pop 6.33:whoosh 7.39:ding 8.27:whoosh 8.79:thud 9.64:thud 10.97:pop 11.15:pop 11.32:thud 11.71:whoosh 13.42:ding 14.70:ding 15.79:swipe 16.19:hit 16.79:whoosh 17.98:swipe 18.38:pop 20.57:tick 20.65:tick 20.73:tick 20.81:tick 20.89:tick 20.97:tick 21.05:tick 21.13:tick 21.31:whoosh 22.71:pop 24.36:tick 24.41:tick 24.46:tick 24.51:tick 24.56:tick 24.61:tick 24.66:tick 24.71:tick 24.76:tick 24.81:tick 24.91:ding 25.64:whoosh 26.85:pop 26.97:pop 27.09:pop 27.21:pop 27.33:pop 27.79:swipe 29.18:thud 30.15:whoosh 30.61:swipe 31.65:pop 32.90:thud 33.43:whoosh 33.85:swipe 34.60:pop 36.19:ding 36.56:whoosh
+Rausch-Check Effekte: OK (max. Flachheit 0.047)
+Mastering: -15.0 LUFS (Ziel -15.0), Pegel +10.3 dB
+ffmpeg: this sandbox ran x264 at -preset veryfast -crf 15 instead of -preset medium -crf 18. That's much faster and keeps most of the picture quality, but the file is usually larger.
+ffmpeg: this sandbox ran x264 at -preset veryfast -crf 18 instead of -preset medium -crf 21. That's much faster and keeps most of the picture quality, but the file is usually larger.
+FAKTENFABRIK_HeiligabendFeiertag.mp4 16.0 MB
+FAKTENFABRIK_HeiligabendFeiertag_IG.mp4 11.7 MB
+Ton: -15.0 LUFS, Spitze -1.2 dBFS · Länge 37.83 s · 2270 Bilder bei 60 fps
+FERTIG
