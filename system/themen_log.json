@@ -1589,5 +1589,26 @@
   "youtube_url": "https://youtube.com/shorts/NgVCA52n2Lo",
   "instagram_url": "https://www.instagram.com/reel/DhLm_TAglI5/",
   "tiktok_hinweis": "direkt in TikTok Studio hochgeladen (Lukas, 20.12.)"
+ },
+ {
+  "datum": "2026-12-21",
+  "slot": "11:30",
+  "thema": "Kleingedruckt #26: Weihnachtstrinkgeld für Paketboten – DHL/Deutsche Post erlauben Trinkgeld und kleine Sachgeschenke bis 25 €, Hermes ohne einheitliche Regel (Partnerfirmen), DPD bar oder per App bis 9,50 €; Trinkgeld nicht an Extrawünsche geknüpft, Sonderabsprachen nur mit Ok der Führungskraft; kein Gesetz verbietet Trinkgeld (Ökotest 17.12.2026, Paketda 13.10.2025, Händlerbund 13.12.2023)",
+  "titel": "Darf der Paketbote Trinkgeld annehmen? | Kleingedruckt",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "A",
+  "serie": "kleingedruckt",
+  "folge": 26,
+  "vorspann": false,
+  "hook_formel": "zahl",
+  "rahmen": "strafe",
+  "kaltstart": true,
+  "laenge": 35.6,
+  "quellen_antwort": "Quelle: Ökotest, 17.12.2026 (DHL bis 25 €, Hermes keine einheitliche Regel, DPD per App bis 9,50 €): https://www.oekotest.de/geld-versicherungen/darf-ich-meinem-paketboten-zu-weihnachten-etwas-schenken_602549_1.html · Extrawünsche/Chef: Paketda https://www.paketda.de/news-trinkgeld-paketzusteller.html",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7721676706456538390",
+  "youtube_url": "https://youtube.com/shorts/POu0_40jHUI",
+  "instagram_url": "https://www.instagram.com/reel/DhNRLUHAwip/"
  }
 ]
