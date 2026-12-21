@@ -4735,6 +4735,71 @@
      "hinweis": "keine Daten (Apify-Guthaben leer, Monatslimit; vidIQ-Videotools kosten Credits)"
     }
    ]
+  },
+  {
+   "datum": "2026-12-21",
+   "stand": "21:10 Berlin (Tagesreview Montag; Apify Monatslimit erreicht, nur vidIQ user_channels)",
+   "kanaele": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": {
+     "abonnenten": 115,
+     "aufrufe_gesamt": 100323,
+     "videos": 99,
+     "quelle": "vidIQ user_channels"
+    }
+   },
+   "videos": [
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "kleingedruckt",
+     "folge": 26,
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "laenge": 35.6,
+     "format": "standard",
+     "datum": "2026-12-21",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #26: Weihnachtstrinkgeld für Paketboten – DHL/Deutsche Post erlauben Trinkgeld und kle",
+     "tiktok": null,
+     "instagram": null,
+     "youtube": null,
+     "hinweis": "keine Daten (Apify Monatslimit erreicht; vidIQ-Videotools kosten Credits)"
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "erklaert",
+     "saeule": "C",
+     "hook_formel": "zahl",
+     "laenge": 38.6,
+     "format": "standard",
+     "datum": "2026-12-21",
+     "slot": "17:30",
+     "thema": "Kurz erklärt: Warum gibt es fast nie weiße Weihnachten? – DWD-Definition: an allen drei Tagen 24.–26",
+     "tiktok": null,
+     "instagram": null,
+     "youtube": null,
+     "hinweis": "keine Daten (Apify Monatslimit erreicht; vidIQ-Videotools kosten Credits)"
+    },
+    {
+     "stil": "v3",
+     "look": "ruediger_3d",
+     "serie": "ruediger",
+     "folge": 6,
+     "hook_formel": "figur",
+     "laenge": 36.3,
+     "format": "standard",
+     "datum": "2026-12-21",
+     "slot": "20:00",
+     "thema": "Rüdiger #6: Nebelschlussleuchte bei Nieselregen (§ 17 Abs. 3 StVO: nur wenn durch Nebel die Sichtwei",
+     "tiktok": null,
+     "instagram": null,
+     "youtube": null,
+     "hinweis": "keine Daten (Apify Monatslimit erreicht; vidIQ-Videotools kosten Credits)"
+    }
+   ]
   }
  ]
 }
