@@ -39,6 +39,45 @@
     "quellen_antwort": "Quelle: Ökotest, 17.12.2026 (DHL bis 25 €, Hermes keine einheitliche Regel, DPD per App bis 9,50 €): https://www.oekotest.de/geld-versicherungen/darf-ich-meinem-paketboten-zu-weihnachten-etwas-schenken_602549_1.html · Extrawünsche/Chef: Paketda https://www.paketda.de/news-trinkgeld-paketzusteller.html"
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "17:30",
+   "serie": "erklaert",
+   "folge": null,
+   "thema": "Kurz erklärt: Warum gibt es fast nie weiße Weihnachten? – DWD-Definition: an allen drei Tagen 24.–26.12. mind. 1 cm Schnee; Chance 1991–2020 in weiten Teilen höchstens 20 %, Norddeutsches Tiefland bis 10 %, Gipfel Bayerischer Wald/Alpen 90–100 %; gegenüber 1961–1990 in tiefen/mittleren Lagen 10–20 Prozentpunkte weniger; Weihnachtstauwetter mit milder Atlantikluft von Westen und Regen; zuletzt 2010 in vielen Teilen weiß (DWD via wetter.net 26.11.2026, DWD Thema des Tages 10.12.2020)",
+   "urteil": "– (Kurz erklärt, kein Urteil)",
+   "titel": "Warum gibt es fast nie weiße Weihnachten? | Kurz erklärt",
+   "caption": "Weiße Weihnachten kriegst du höchstens jedes fünfte Jahr.\nKurz erklärt\nWarum gibt es fast nie weiße Weihnachten? Der Deutsche Wetterdienst (DWD) zählt eine Weihnacht nur als weiß, wenn an allen drei Tagen vom 24. bis 26. Dezember mindestens 1 cm Schnee liegt. Laut DWD-Auswertung 1991–2020 liegt die Chance in weiten Teilen Deutschlands bei höchstens 20 %, im Norddeutschen Tiefland bei bis zu 10 %, auf den Gipfeln von Bayerischem Wald und Alpen bei 90–100 %. Gegenüber 1961–1990 sanken die Chancen in tiefen und mittleren Lagen um 10 bis 20 Prozentpunkte. Dazu kommt oft das Weihnachtstauwetter: milde Atlantikluft von Westen, Regen taut den Schnee weg. In vielen Teilen Deutschlands war es zuletzt 2010 weiß an Weihnachten.\nQuellen: DWD-Statistik 1991–2020 (via wetter.net, 26.11.2026); DWD Thema des Tages (10.12.2020); DWD-Pressemitteilung (08.12.2021)\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n🏭 Welchen Fakt sollen wir als Nächstes prüfen?\n#faktenfabrik #kurzerklärt #weißeweihnachten #wetter",
+   "quellen_antwort": "Quelle: DWD-Auswertung 1991–2020 (höchstens 20 %, im Norden bis 10 %, Alpengipfel 90–100 %, zuletzt 2010 vielerorts weiß), via wetter.net: https://www.wetter.net/wetter-news/weisse-weihnachten-im-flachland-chance-meist-nur-bis-20-prozent · Weihnachtstauwetter: DWD Thema des Tages https://www.wetterdienst.de/Deutschlandwetter/Thema_des_Tages/4394/weisse-weihnachten-ein-oft-unerfuellter-wunsch",
+   "laenge": 38.6,
+   "hook": "Weiße Weihnachten kriegst du höchstens jedes fünfte Jahr.",
+   "hook_punkte": 80,
+   "kaltstart": false,
+   "originalitaet": "Geprüft: themen_check meldet nur Mythos #7 (Cola-Weihnachtsmann, anderes Thema), kein Weiße-Weihnachten-Thema im Log. Websuche fand nur Wetter-Artikel und Wetter-TV (wetter.net, newstime, zdfheute), kein bestimmtes Creator-Video; eigener Hook (Zahl + du), eigener Aufbau (Erstens/Zweitens/Drittens, Jahres-Kacheln, Kalenderblätter, Lineal, Jahreszähler).",
+   "hinweis": "Reihe „Kurz erklärt“ statt „Mythos oder Fakt?“: themen.json nennt serie „erklaert“ (WORKFLOW K3 geht dem Auftragstext vor), Chip ohne Folgennummer, Titel/Caption nach K4. Im STIL FLACH gebaut (WORKFLOW geht vor; Auftragstext nennt noch STIL 3D), look „flach“, ohne Kaltstart (ungerades Datum). Kein Trend-Kandidat (trend_radar in stats_log.json für 19./20.12. leer). Hook aus dem Themenplan („Nur 10 Prozent …“, 75 Punkte) ersetzt durch „Weiße Weihnachten kriegst du höchstens jedes fünfte Jahr.“ (80 Punkte; Satz 2 = Suchfrage wörtlich, da hookcheck „Warum …“ als Einstieg abwertet). „7 von 10 Jahren“ Tauwetter weggelassen (keine DWD-Quelle). Satz „Mehr Fakten frisch aus der Fabrik.“ aus der Aufnahme geschnitten (Länge), steht nur noch nicht gesprochen; Länge 38,6 s (Ziel 28–34, Grenze 42). Neue Gegenstände in system/flach/wetter.js.",
+   "draft_id": "e012854e-3be6-490a-9e6f-d8fe09f55a26",
+   "ig_upload_id": "c7c79ad3-b661-45d3-990c-fc9a13b36a68",
+   "video": "2026-12-21/1730_IG.mp4",
+   "vorschau": "2026-12-21/1730_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-21",
+    "slot": "17:30",
+    "thema": "Kurz erklärt: Warum gibt es fast nie weiße Weihnachten? – DWD-Definition: an allen drei Tagen 24.–26.12. mind. 1 cm Schnee; Chance 1991–2020 in weiten Teilen höchstens 20 %, Norddeutsches Tiefland bis 10 %, Gipfel Bayerischer Wald/Alpen 90–100 %; gegenüber 1961–1990 in tiefen/mittleren Lagen 10–20 Prozentpunkte weniger; Weihnachtstauwetter mit milder Atlantikluft von Westen und Regen; zuletzt 2010 in vielen Teilen weiß (DWD via wetter.net 26.11.2026, DWD Thema des Tages 10.12.2020)",
+    "titel": "Warum gibt es fast nie weiße Weihnachten? | Kurz erklärt",
+    "format": "standard",
+    "look": "flach",
+    "stil": "v3",
+    "saeule": "C",
+    "serie": "erklaert",
+    "vorspann": false,
+    "hook_formel": "zahl",
+    "rahmen": "warum",
+    "kaltstart": false,
+    "laenge": 38.6,
+    "quellen_antwort": "Quelle: DWD-Auswertung 1991–2020 (höchstens 20 %, im Norden bis 10 %, Alpengipfel 90–100 %, zuletzt 2010 vielerorts weiß), via wetter.net: https://www.wetter.net/wetter-news/weisse-weihnachten-im-flachland-chance-meist-nur-bis-20-prozent · Weihnachtstauwetter: DWD Thema des Tages https://www.wetterdienst.de/Deutschlandwetter/Thema_des_Tages/4394/weisse-weihnachten-ein-oft-unerfuellter-wunsch"
+   },
+   "status": "bereit"
   }
  ]
 }

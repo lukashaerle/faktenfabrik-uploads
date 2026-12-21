@@ -46,3 +46,6 @@ Farbsätze `NATUR` und `WARM` (Wärmebild mit glühender Nase), `haarnadel` (Äd
 ## Paket, Zustellung, Firmenregeln (paket.js, seit 21.12.2026)
 `import { … } from '../flach/paket.js'` – `paket` (Karton mit Klebeband und Etikett), `transporter` (Lieferwagen ohne Logo, `set(x, y, s, weg)`, `.schild` mit Ziffer/„?“), `regelzettel` (Hausregel-Blatt mit farbigem Kopf und Kreis-Ziffer),
 `kette` (Glieder zwischen zwei Punkten, `set(x1, y1, x2, y2, riss)`), `gesetzbuch` (§-Buch ohne Handy). Vorbild: `system/ep_20261221_1130/episode.js` (auch Scheine-Fächer in der Hand, Handy mit Trinkgeld-Knöpfen und Regler, Chef gibt Ok).
+
+## Wetter, Tauwetter, Statistik (wetter.js, seit 21.12.2026)
+`import { … } from '../flach/wetter.js'` – `regen` (schräge Regenstriche, `update(t, menge)`), `kachel` (Jahres-Kachel Tropfen/Schneeflocke, `set(x, y, s, weiss)` dreht beim Umschlagen), `schneemann` (`set(x, y, s, schmelz, moehre)`), `lineal` (gelb, Ziffern 1–3), `haken`, `pfeil` (rot nach unten), `warmPfeil`, `dachSchnee` (Schneehaube für `haus()`, rutscht ab). Vorbild: `system/ep_20261221_1730/episode.js` (auch Kalenderblätter mit wachsender Schneehaube, Balkenvergleich mit Etiketten, Küste→Alpen-Schwenk, Jahreszähler mit Stempel).
