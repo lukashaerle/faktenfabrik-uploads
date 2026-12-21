@@ -139,3 +139,12 @@ Weltraum-, Luft- und Stadtaufnahmen sind teuer (bis 4 s pro Bild); der Rest rund
 - Kameras mit Blick nach Norden brauchen `sunB: 1`, sonst liegt alles im Schatten.
 - Eigene Geräusche aus `klang.py`: `hupe`, `hupe2`, `hupe3`, `heulen`, `glocke`, `schiffshorn`, `beben`.
 - Rendern: zwei Hälften parallel, zusammen rund 6 Minuten.
+
+## Bausteine aus Folge 6 (`ep_2026-12-21/`, Nebelschlussleuchte bei Nieselregen)
+
+- Chaos-Level bleibt 2 (Zahlen am 21.12.2026, 01:30 Uhr nicht frisch und sicher ablesbar – keine Zahl im Video). Level 3 braucht 500 Punkte.
+- 80 Wörter ergaben 37,5 s Aufnahme und 36,3 s Video.
+- Richtige Antworten bisher: C, C, B, C, A, B.
+- Achtung Fakt: § 17 Abs. 3 StVO erlaubt die Nebelschlussleuchte nur, „wenn durch Nebel die Sichtweite weniger als 50 m beträgt“ – nicht bei Regen oder Schnee.
+- Wiederverwendbar in `scene.js`: Rüdiger fährt durchgehend (`xr(p)`), Hintermann mit eigenem Wagen und geblendetem Fahrer (`hCar`, `xh`), Nebelschlussleuchte mit Glühen, Lichtkegel und rotem Punktlicht (`GL`, `ROTWELT` färbt Himmel, Nebel und Licht rot), Schalter mit Symbol im Armaturenbrett (`knopf`), Scheibenwischer, Regen um die Kamera (`rain`), graue Wolkendecke und Regenbogen, Nachbarn mit Sonnenbrillen (`sonnenbrille()`), Regenschirme (`makePerson({schirm})`), Weihnachtsmann-Schlitten mit vier Rentieren (`schlitten`, `makeDeer`, `sleighPos`), Sichtweiten-Balken (`sichtLeiste`).
+- Quiz-Musik zur Abwechslung „Fluffing a Duck“.

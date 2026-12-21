@@ -1,0 +1,230 @@
+{
+ "dauer": 36.3,
+ "speed": 1.06,
+ "musik": [
+  {
+   "datei": "Sneaky_Snitch.mp3",
+   "ab": 5,
+   "von": 0.0,
+   "bis": 11.075,
+   "pegel": 0.055,
+   "fi": 0.02,
+   "fo": 0.2
+  },
+  {
+   "datei": "Volatile_Reaction.mp3",
+   "ab": 9,
+   "von": 11.038,
+   "bis": 20.189,
+   "pegel": 0.072,
+   "fi": 0.05,
+   "fo": 0.03
+  },
+  {
+   "datei": "Sneaky_Snitch.mp3",
+   "ab": 21,
+   "von": 20.377,
+   "bis": 24.387,
+   "pegel": 0.045,
+   "fi": 0.2,
+   "fo": 0.15
+  },
+  {
+   "datei": "Fluffing_a_Duck.mp3",
+   "ab": 2,
+   "von": 24.387,
+   "bis": 36.3,
+   "pegel": 0.055,
+   "fi": 0.05,
+   "fo": 1.5
+  }
+ ],
+ "sfx": [
+  {
+   "name": "pop1",
+   "t": 0.377,
+   "g": 0.35,
+   "wozu": "Label Rüdiger"
+  },
+  {
+   "name": "clownhorn",
+   "t": 1.415,
+   "g": 0.33,
+   "wozu": "Scheiß Rüdiger"
+  },
+  {
+   "name": "whoosh1",
+   "t": 2.679,
+   "g": 0.3,
+   "wozu": "Wisch-Schnitt"
+  },
+  {
+   "name": "reveal",
+   "t": 2.736,
+   "g": 0.38,
+   "wozu": "CHAOS-LEVEL 2"
+  },
+  {
+   "name": "pop2",
+   "t": 4.057,
+   "g": 0.26,
+   "wozu": "Nieselregen"
+  },
+  {
+   "name": "pop3",
+   "t": 4.906,
+   "g": 0.26,
+   "wozu": "Sichtweite 300 m"
+  },
+  {
+   "name": "click",
+   "t": 9.321,
+   "g": 0.5,
+   "wozu": "Schalter Nebelschlussleuchte"
+  },
+  {
+   "name": "zap",
+   "t": 9.387,
+   "g": 0.12,
+   "wozu": "Leuchte geht an"
+  },
+  {
+   "name": "pop1",
+   "t": 9.811,
+   "g": 0.28,
+   "wozu": "Merkt doch keiner"
+  },
+  {
+   "name": "gasp",
+   "t": 11.887,
+   "g": 0.26,
+   "wozu": "Hintermann geblendet"
+  },
+  {
+   "name": "click",
+   "t": 13.16,
+   "g": 0.3,
+   "wozu": "Sonnenbrillen auf"
+  },
+  {
+   "name": "pop2",
+   "t": 13.302,
+   "g": 0.26,
+   "wozu": "Lichtschutzfaktor 50"
+  },
+  {
+   "name": "boom",
+   "t": 14.245,
+   "g": 0.26,
+   "wozu": "Straße glüht"
+  },
+  {
+   "name": "whoosh2",
+   "t": 14.198,
+   "g": 0.2,
+   "wozu": "Kran hoch"
+  },
+  {
+   "name": "stinger",
+   "t": 16.038,
+   "g": 0.36,
+   "wozu": "Wegen Scheiß Rüdiger"
+  },
+  {
+   "name": "whoosh3",
+   "t": 17.689,
+   "g": 0.3,
+   "wozu": "Wisch in den Himmel"
+  },
+  {
+   "name": "schellen",
+   "t": 17.877,
+   "g": 0.32,
+   "wozu": "Schlittenglocken"
+  },
+  {
+   "name": "schellen",
+   "t": 18.774,
+   "g": 0.26,
+   "wozu": "Schlittenglocken"
+  },
+  {
+   "name": "boom",
+   "t": 19.292,
+   "g": 0.24,
+   "wozu": "Landung"
+  },
+  {
+   "name": "klonk",
+   "t": 19.34,
+   "g": 0.18,
+   "wozu": "Kufen"
+  },
+  {
+   "name": "scratch",
+   "t": 20.189,
+   "g": 0.5,
+   "wozu": "Musik bricht ab"
+  },
+  {
+   "name": "gavel",
+   "t": 21.434,
+   "g": 0.42,
+   "wozu": "Strafzettel"
+  },
+  {
+   "name": "chaching",
+   "t": 21.651,
+   "g": 0.34,
+   "wozu": "20 Euro"
+  },
+  {
+   "name": "ding",
+   "t": 23.396,
+   "g": 0.24,
+   "wozu": "Sonne"
+  },
+  {
+   "name": "whoosh1",
+   "t": 24.387,
+   "g": 0.3,
+   "wozu": "Wisch-Schnitt"
+  },
+  {
+   "name": "reveal",
+   "t": 24.481,
+   "g": 0.33,
+   "wozu": "Prüfungsfrage"
+  },
+  {
+   "name": "pop1",
+   "t": 28.075,
+   "g": 0.4,
+   "wozu": "A"
+  },
+  {
+   "name": "pop2",
+   "t": 28.679,
+   "g": 0.4,
+   "wozu": "B"
+  },
+  {
+   "name": "pop3",
+   "t": 29.283,
+   "g": 0.4,
+   "wozu": "C"
+  },
+  {
+   "name": "pop1",
+   "t": 30.038,
+   "g": 0.4,
+   "wozu": "D"
+  },
+  {
+   "name": "ding",
+   "t": 30.66,
+   "g": 0.38,
+   "wozu": "Jeder Like"
+  }
+ ]
+}

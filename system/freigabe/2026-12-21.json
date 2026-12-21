@@ -78,6 +78,71 @@
     "quellen_antwort": "Quelle: DWD-Auswertung 1991–2020 (höchstens 20 %, im Norden bis 10 %, Alpengipfel 90–100 %, zuletzt 2010 vielerorts weiß), via wetter.net: https://www.wetter.net/wetter-news/weisse-weihnachten-im-flachland-chance-meist-nur-bis-20-prozent · Weihnachtstauwetter: DWD Thema des Tages https://www.wetterdienst.de/Deutschlandwetter/Thema_des_Tages/4394/weisse-weihnachten-ein-oft-unerfuellter-wunsch"
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "20:00",
+   "serie": "ruediger",
+   "folge": 6,
+   "thema": "Rüdiger #6: Nebelschlussleuchte bei Nieselregen (§ 17 Abs. 3 StVO: nur wenn durch Nebel die Sichtweite unter 50 m liegt; unzulässig eingeschaltet 20 €, bussgeldkatalog.org Stand 26.07.2026)",
+   "titel": "Nebelschlussleuchte: Wann erlaubt? | Rüdiger",
+   "caption": "Rüdiger knipst bei Nieselregen die Nebelschlussleuchte an. Jetzt hält ihn der Weihnachtsmann für eine Landebahn. 🎅🔴\nChaos-Level 2: Jeder Like, jeder Kommentar und jedes Abo macht Rüdiger morgen noch crazier. 👀\nPrüfungsfrage: Wann darfst du die Nebelschlussleuchte einschalten? A, B, C oder D? 👇\nRüdigers Strafzettel: Nebelschlussleuchte unzulässig eingeschaltet kostet 20 € (Quelle: bussgeldkatalog.org, Stand 26.07.2026; § 17 Abs. 3 StVO).\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nJe mehr Likes, Kommentare und Abos, desto crazier wird Rüdiger in der nächsten Folge.\nMusik: Sneaky Snitch, Volatile Reaction, Fluffing a Duck – Kevin MacLeod (incompetech.com), CC BY 4.0\n#faktenfabrik #rüdiger #nebelschlussleuchte #führerschein #verkehr",
+   "quellen_antwort": "Quelle: § 17 StVO (Beleuchtung): https://www.gesetze-im-internet.de/stvo_2013/__17.html · Bußgeld 20 € (Stand 26.07.2026): https://www.bussgeldkatalog.org/nebelschlussleuchte/",
+   "laenge": 36.3,
+   "hook": "Das ist Rüdiger.",
+   "hook_punkte": null,
+   "kaltstart": false,
+   "originalitaet": "Geprüft: themen_check OK (einziger Treffer = heutiger Plan-Eintrag), nicht in themen_log; Websuche fand nur Ratgeber-Artikel, kein vergleichbares Video. Eigene Figur, eigene Eskalation (Hintermann geblendet, Nachbarn mit Sonnenbrillen, Straße glüht rot, Weihnachtsmann hält Rüdiger für eine Landebahn).",
+   "draft_id": "13b0b8bb-b618-4a85-a72f-23be2635b7e2",
+   "ig_upload_id": "70f7c400-3619-42a3-80eb-a9fac2a10f16",
+   "tiktok_upload_id": "eb55b54c-3a5f-4a0a-a227-f75273c1f9d1",
+   "video": "2026-12-21/2000_IG.mp4",
+   "vorschau": "2026-12-21/2000_vorschau.png",
+   "loesung_nicht_verraten": true,
+   "chaos_level": 2,
+   "chaos_punkte": null,
+   "chaos_zahlen": {
+    "likes": null,
+    "kommentare": null,
+    "neue_abos": null,
+    "stand": "21.12.2026 01:30"
+   },
+   "hinweis": "Reihe Rüdiger statt „Mach den Test“ (WORKFLOW 16.12.). 30 Bilder/s wie Folge 1–5. Chaos-Level bleibt 2: Likes/Kommentare/Abos nicht frisch und sicher ablesbar (Apify-Monatslimit, stats_log nicht vom selben Tag) – deshalb keine Zahl im Video. Kernfakt korrigiert: Laut Wortlaut § 17 Abs. 3 StVO nur bei Nebel (nicht bei Regen/Schnee, wie im Plan stand); richtige Antwort B. TikTok-Hauptfassung liegt auf Branch upload-2000 (FAKTENFABRIK_Ruediger6_Nebelschlussleuchte.mp4); im vidIQ-Entwurf nur die YouTube-publicationId 43ccea12-8f3c-4dc4-8a42-28451edc0194 veröffentlichen, TikTok über TikTok Studio.",
+   "rechte_check": "Musik Kevin MacLeod CC BY 4.0 mit Namensnennung, Effekte vidIQ-Bibliothek und selbst erzeugt, Grafik per Code, Stimme ElevenLabs bezahlt, KI gekennzeichnet",
+   "youtube_publication_id": "43ccea12-8f3c-4dc4-8a42-28451edc0194",
+   "tiktok_publication_id": "db945e60-2c6c-473d-b808-b1455e308e37",
+   "themen_log": {
+    "datum": "2026-12-21",
+    "slot": "20:00",
+    "serie": "ruediger",
+    "folge": 6,
+    "thema": "Rüdiger #6: Nebelschlussleuchte bei Nieselregen (§ 17 Abs. 3 StVO: nur wenn durch Nebel die Sichtweite unter 50 m liegt; unzulässig eingeschaltet 20 €, bussgeldkatalog.org Stand 26.07.2026)",
+    "titel": "Nebelschlussleuchte: Wann erlaubt? | Rüdiger",
+    "format": "standard",
+    "look": "ruediger_3d",
+    "stil": "v3",
+    "vorspann": false,
+    "hook_formel": "figur",
+    "rahmen": "strafe",
+    "kaltstart": false,
+    "laenge": 36.3,
+    "stimme": "Christian Plasa nsFsExJHz4xV1sOX6Kdn",
+    "musik": [
+     "Sneaky Snitch",
+     "Volatile Reaction",
+     "Fluffing a Duck"
+    ],
+    "chaos_level": 2,
+    "chaos_punkte": null,
+    "chaos_zahlen": {
+     "likes": null,
+     "kommentare": null,
+     "neue_abos": null,
+     "stand": "21.12.2026 01:30"
+    },
+    "quellen_antwort": "Quelle: § 17 StVO (Beleuchtung): https://www.gesetze-im-internet.de/stvo_2013/__17.html · Bußgeld 20 € (Stand 26.07.2026): https://www.bussgeldkatalog.org/nebelschlussleuchte/"
+   },
+   "status": "bereit"
   }
  ]
 }
