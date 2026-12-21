@@ -1610,5 +1610,25 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7721676706456538390",
   "youtube_url": "https://youtube.com/shorts/POu0_40jHUI",
   "instagram_url": "https://www.instagram.com/reel/DhNRLUHAwip/"
+ },
+ {
+  "datum": "2026-12-21",
+  "slot": "17:30",
+  "thema": "Kurz erklärt: Warum gibt es fast nie weiße Weihnachten? – DWD-Definition: an allen drei Tagen 24.–26.12. mind. 1 cm Schnee; Chance 1991–2020 in weiten Teilen höchstens 20 %, Norddeutsches Tiefland bis 10 %, Gipfel Bayerischer Wald/Alpen 90–100 %; gegenüber 1961–1990 in tiefen/mittleren Lagen 10–20 Prozentpunkte weniger; Weihnachtstauwetter mit milder Atlantikluft von Westen und Regen; zuletzt 2010 in vielen Teilen weiß (DWD via wetter.net 26.11.2026, DWD Thema des Tages 10.12.2020)",
+  "titel": "Warum gibt es fast nie weiße Weihnachten? | Kurz erklärt",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "C",
+  "serie": "erklaert",
+  "vorspann": false,
+  "hook_formel": "zahl",
+  "rahmen": "warum",
+  "kaltstart": false,
+  "laenge": 38.6,
+  "quellen_antwort": "Quelle: DWD-Auswertung 1991–2020 (höchstens 20 %, im Norden bis 10 %, Alpengipfel 90–100 %, zuletzt 2010 vielerorts weiß), via wetter.net: https://www.wetter.net/wetter-news/weisse-weihnachten-im-flachland-chance-meist-nur-bis-20-prozent · Weihnachtstauwetter: DWD Thema des Tages https://www.wetterdienst.de/Deutschlandwetter/Thema_des_Tages/4394/weisse-weihnachten-ein-oft-unerfuellter-wunsch",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7721676981133151510",
+  "youtube_url": "https://youtube.com/shorts/K4m7wt-iqx4",
+  "instagram_url": "https://www.instagram.com/reel/DhN6X3QBQMj/"
  }
 ]
