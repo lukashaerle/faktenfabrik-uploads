@@ -1630,5 +1630,39 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7721676981133151510",
   "youtube_url": "https://youtube.com/shorts/K4m7wt-iqx4",
   "instagram_url": "https://www.instagram.com/reel/DhN6X3QBQMj/"
+ },
+ {
+  "datum": "2026-12-21",
+  "slot": "20:00",
+  "serie": "ruediger",
+  "folge": 6,
+  "thema": "Rüdiger #6: Nebelschlussleuchte bei Nieselregen (§ 17 Abs. 3 StVO: nur wenn durch Nebel die Sichtweite unter 50 m liegt; unzulässig eingeschaltet 20 €, bussgeldkatalog.org Stand 26.07.2026)",
+  "titel": "Nebelschlussleuchte: Wann erlaubt? | Rüdiger",
+  "format": "standard",
+  "look": "ruediger_3d",
+  "stil": "v3",
+  "vorspann": false,
+  "hook_formel": "figur",
+  "rahmen": "strafe",
+  "kaltstart": false,
+  "laenge": 36.3,
+  "stimme": "Christian Plasa nsFsExJHz4xV1sOX6Kdn",
+  "musik": [
+   "Sneaky Snitch",
+   "Volatile Reaction",
+   "Fluffing a Duck"
+  ],
+  "chaos_level": 2,
+  "chaos_punkte": null,
+  "chaos_zahlen": {
+   "likes": null,
+   "kommentare": null,
+   "neue_abos": null,
+   "stand": "21.12.2026 01:30"
+  },
+  "quellen_antwort": "Quelle: § 17 StVO (Beleuchtung): https://www.gesetze-im-internet.de/stvo_2013/__17.html · Bußgeld 20 € (Stand 26.07.2026): https://www.bussgeldkatalog.org/nebelschlussleuchte/",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7721677237950500118",
+  "youtube_url": "https://youtube.com/shorts/RKxlNjd0dvs",
+  "instagram_url": "https://www.instagram.com/reel/DhOL6OOBoSU/"
  }
 ]
