@@ -79,6 +79,71 @@
     "quellen_antwort": "Quelle: Technisches Museum Wien, Experiment „Kühle Haube“ (Haube erzeugt keine Wärme, sie hält warme Luft ab – das Eis bleibt länger kalt): https://www.technischesmuseum.at/uploads/Experimente/Eis/K%C3%BChle%20Haube.pdf"
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "20:00",
+   "serie": "ruediger",
+   "folge": 7,
+   "thema": "Rüdiger #7: Parken auf dem Behindertenparkplatz „nur kurz“ (nur mit gut sichtbar ausgelegtem Parkausweis; unberechtigt geparkt 55 €, Abschleppen möglich – bussgeldkatalog.org Stand 01.08.2026, ACE Stand 03.12.2026)",
+   "titel": "Behindertenparkplatz: Wer darf parken? | Rüdiger",
+   "caption": "Rüdiger will nur kurz Glühwein holen. Geparkt hat er auf dem Behindertenparkplatz. Jetzt hängt sein Kombi am Weihnachtsbaum. 🎄🚗\nChaos-Level 2: Jeder Like, jeder Kommentar und jedes Abo macht Rüdiger morgen noch crazier. 👀\nPrüfungsfrage: Was brauchst du für den Behindertenparkplatz? A, B, C oder D? 👇\nRüdigers Strafzettel: Unberechtigt auf dem Behindertenparkplatz geparkt kostet 55 €, abschleppen lassen ist zusätzlich möglich (Quelle: bussgeldkatalog.org, Stand 01.08.2026; ACE, Stand 03.12.2026).\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nJe mehr Likes, Kommentare und Abos, desto crazier wird Rüdiger in der nächsten Folge.\nMusik: Sneaky Snitch, Volatile Reaction, Monkeys Spinning Monkeys – Kevin MacLeod (incompetech.com), CC BY 4.0\n#faktenfabrik #rüdiger #behindertenparkplatz #parken #verkehr",
+   "quellen_antwort": "Quelle: Behindertenparkplatz – unberechtigt geparkt 55 €, Abschleppen möglich (bussgeldkatalog.org, Stand 01.08.2026): https://www.bussgeldkatalog.org/halten-parken/behindertenparkplatz/ · ACE (Stand 03.12.2026): https://www.ace.de/ratgeber/verkehrsrecht/rund-ums-parken/behindertenparkplatz/",
+   "laenge": 35.9,
+   "hook": "Das ist Rüdiger.",
+   "hook_punkte": null,
+   "kaltstart": false,
+   "originalitaet": "Geprüft: themen_check nur ähnliche Wörter (Rüdiger #3 Kreuzung, #4 Zebrastreifen – andere Regel), nicht in themen_log; Websuche fand nur Ratgeber-Artikel und echte Falschparker-Clips, kein vergleichbares Video. Eigene Figur, eigene Eskalation (Frau Berg mit Ausweis, Stau, Abschlepper, Kran hängt den Kombi als Kugel an den Riesen-Weihnachtsbaum).",
+   "draft_id": "3b962334-d56e-484c-a115-a8e46e79679a",
+   "ig_upload_id": "f7367873-d18a-4766-97c6-0ee2f7d1abab",
+   "tiktok_upload_id": "947e9694-7c6c-4c67-8f0f-ee2fa6867c4c",
+   "video": "2026-12-22/2000_IG.mp4",
+   "vorschau": "2026-12-22/2000_vorschau.png",
+   "loesung_nicht_verraten": true,
+   "chaos_level": 2,
+   "chaos_punkte": null,
+   "chaos_zahlen": {
+    "likes": null,
+    "kommentare": null,
+    "neue_abos": null,
+    "stand": "22.12.2026 02:15"
+   },
+   "hinweis": "Reihe Rüdiger statt „Mach den Test“ (WORKFLOW 16.12.). 30 Bilder/s wie Folge 1–6. Chaos-Level bleibt 2: Likes/Kommentare/Abos nicht frisch und sicher ablesbar – deshalb keine Zahl im Video. Richtige Antwort A (Reihenfolge der Antworten gegenüber dem Plan umgestellt, damit nicht wieder B). Kernfakt präzisiert: Halten bis 3 Minuten mit Fahrer im Auto gilt nicht als Parken – Rüdiger steigt aus und geht weg. TikTok-Hauptfassung liegt auf Branch upload-2000 nur bis zum IG-Upload; im vidIQ-Entwurf nur die YouTube-publicationId 5710351e-97a7-490b-9a05-79348fe47767 veröffentlichen, TikTok über TikTok Studio (TikTok-Datei = 2000_IG.mp4 vom Branch freigabe bzw. Hauptfassung per vidIQ-uploadId 947e9694-7c6c-4c67-8f0f-ee2fa6867c4c).",
+   "rechte_check": "Musik Kevin MacLeod CC BY 4.0 mit Namensnennung, Effekte vidIQ-Bibliothek und selbst erzeugt, Grafik per Code, Stimme ElevenLabs bezahlt, KI gekennzeichnet",
+   "youtube_publication_id": "5710351e-97a7-490b-9a05-79348fe47767",
+   "tiktok_publication_id": "ef2c02e6-f0a2-406f-ac87-eca2d634b0f6",
+   "themen_log": {
+    "datum": "2026-12-22",
+    "slot": "20:00",
+    "serie": "ruediger",
+    "folge": 7,
+    "thema": "Rüdiger #7: Parken auf dem Behindertenparkplatz „nur kurz“ (nur mit gut sichtbar ausgelegtem Parkausweis; unberechtigt geparkt 55 €, Abschleppen möglich – bussgeldkatalog.org Stand 01.08.2026, ACE Stand 03.12.2026)",
+    "titel": "Behindertenparkplatz: Wer darf parken? | Rüdiger",
+    "format": "standard",
+    "look": "ruediger_3d",
+    "stil": "v3",
+    "vorspann": false,
+    "hook_formel": "figur",
+    "rahmen": "strafe",
+    "kaltstart": false,
+    "laenge": 35.9,
+    "stimme": "Christian Plasa nsFsExJHz4xV1sOX6Kdn",
+    "musik": [
+     "Sneaky Snitch",
+     "Volatile Reaction",
+     "Monkeys Spinning Monkeys"
+    ],
+    "chaos_level": 2,
+    "chaos_punkte": null,
+    "chaos_zahlen": {
+     "likes": null,
+     "kommentare": null,
+     "neue_abos": null,
+     "stand": "22.12.2026 02:15"
+    },
+    "quellen_antwort": "Quelle: Behindertenparkplatz – unberechtigt geparkt 55 €, Abschleppen möglich (bussgeldkatalog.org, Stand 01.08.2026): https://www.bussgeldkatalog.org/halten-parken/behindertenparkplatz/ · ACE (Stand 03.12.2026): https://www.ace.de/ratgeber/verkehrsrecht/rund-ums-parken/behindertenparkplatz/"
+   },
+   "status": "bereit"
   }
  ]
 }

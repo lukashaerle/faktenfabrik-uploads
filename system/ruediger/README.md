@@ -148,3 +148,12 @@ Weltraum-, Luft- und Stadtaufnahmen sind teuer (bis 4 s pro Bild); der Rest rund
 - Achtung Fakt: § 17 Abs. 3 StVO erlaubt die Nebelschlussleuchte nur, „wenn durch Nebel die Sichtweite weniger als 50 m beträgt“ – nicht bei Regen oder Schnee.
 - Wiederverwendbar in `scene.js`: Rüdiger fährt durchgehend (`xr(p)`), Hintermann mit eigenem Wagen und geblendetem Fahrer (`hCar`, `xh`), Nebelschlussleuchte mit Glühen, Lichtkegel und rotem Punktlicht (`GL`, `ROTWELT` färbt Himmel, Nebel und Licht rot), Schalter mit Symbol im Armaturenbrett (`knopf`), Scheibenwischer, Regen um die Kamera (`rain`), graue Wolkendecke und Regenbogen, Nachbarn mit Sonnenbrillen (`sonnenbrille()`), Regenschirme (`makePerson({schirm})`), Weihnachtsmann-Schlitten mit vier Rentieren (`schlitten`, `makeDeer`, `sleighPos`), Sichtweiten-Balken (`sichtLeiste`).
 - Quiz-Musik zur Abwechslung „Fluffing a Duck“.
+
+## Bausteine aus Folge 7 (`ep_2026-12-22/`, Behindertenparkplatz „nur kurz“)
+
+- Chaos-Level bleibt 2 (Zahlen am 22.12.2026 nachts nicht frisch und sicher ablesbar – keine Zahl im Video). Level 3 braucht 500 Punkte.
+- 80 Wörter ergaben 35,9 s Aufnahme und 35,9 s Video (mit 2 s Halt).
+- Richtige Antworten bisher: C, C, B, C, A, B, A.
+- Achtung Fakt: Kurzes Halten (höchstens 3 Minuten, Fahrer bleibt im Auto) gilt nach bussgeldkatalog.org nicht als Parken – Rüdiger steigt deshalb aus und geht weg (= Parken, 55 €, Abschleppen möglich).
+- Wiederverwendbar in `scene.js`: Behindertenparkplatz (blaue Bucht mit Rollstuhl-Piktogramm `rolli()`, Schild Zeichen 314 + Zusatzzeichen), Kombi parkt seitlich in eine Bucht ein (`kind: 'park'`), Auto-Baukasten mit Glas (`glasAuto`), Frau Berg am Steuer mit Parkausweis hinter der Scheibe (Fantasie-Muster), Abschleppwagen mit Rundumleuchten (`absG`), Mobilkran mit Ausleger, Seil und Haken, der ein Auto anhebt (`kranState`, `liftY`), Riesen-Weihnachtsbaum mit Auto als „Kugel“ am Seil (`TB`, `AST`, `HANG`), Glühwein-Bude mit Dampf, Glühweintasse in Rüdigers Hand (`mug`), „TÜT!“-Schilder über dem Stau, Untertitel mit Trennstelle (`&shy;` im Wort).
+- Quiz-Musik zur Abwechslung wieder „Monkeys Spinning Monkeys“.
