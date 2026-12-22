@@ -1,0 +1,266 @@
+{
+ "dauer": 35.9,
+ "speed": 1.06,
+ "musik": [
+  {
+   "datei": "Sneaky_Snitch.mp3",
+   "ab": 5,
+   "von": 0.0,
+   "bis": 12.953,
+   "pegel": 0.055,
+   "fi": 0.02,
+   "fo": 0.2
+  },
+  {
+   "datei": "Volatile_Reaction.mp3",
+   "ab": 9,
+   "von": 12.913,
+   "bis": 20.245,
+   "pegel": 0.072,
+   "fi": 0.05,
+   "fo": 0.03
+  },
+  {
+   "datei": "Sneaky_Snitch.mp3",
+   "ab": 21,
+   "von": 20.435000000000002,
+   "bis": 23.726,
+   "pegel": 0.045,
+   "fi": 0.2,
+   "fo": 0.15
+  },
+  {
+   "datei": "Monkeys_Spinning_Monkeys.mp3",
+   "ab": 2,
+   "von": 23.726,
+   "bis": 35.9,
+   "pegel": 0.055,
+   "fi": 0.05,
+   "fo": 1.5
+  }
+ ],
+ "sfx": [
+  {
+   "name": "pop1",
+   "t": 0.302,
+   "g": 0.35,
+   "wozu": "Label Rüdiger"
+  },
+  {
+   "name": "clownhorn",
+   "t": 1.358,
+   "g": 0.33,
+   "wozu": "Scheiß Rüdiger"
+  },
+  {
+   "name": "whoosh1",
+   "t": 2.566,
+   "g": 0.3,
+   "wozu": "Wisch-Schnitt"
+  },
+  {
+   "name": "reveal",
+   "t": 2.613,
+   "g": 0.38,
+   "wozu": "CHAOS-LEVEL 2"
+  },
+  {
+   "name": "pop2",
+   "t": 5.094,
+   "g": 0.26,
+   "wozu": "Nur kurz"
+  },
+  {
+   "name": "pop3",
+   "t": 7.075,
+   "g": 0.26,
+   "wozu": "Alles voll"
+  },
+  {
+   "name": "pop1",
+   "t": 8.396,
+   "g": 0.28,
+   "wozu": "Nur mit Parkausweis"
+  },
+  {
+   "name": "pop2",
+   "t": 9.623,
+   "g": 0.28,
+   "wozu": "Merkt doch keiner"
+  },
+  {
+   "name": "click",
+   "t": 11.085,
+   "g": 0.4,
+   "wozu": "Blinker Frau Berg"
+  },
+  {
+   "name": "pop3",
+   "t": 11.226,
+   "g": 0.26,
+   "wozu": "Frau Berg"
+  },
+  {
+   "name": "ding",
+   "t": 12.17,
+   "g": 0.3,
+   "wozu": "Parkausweis"
+  },
+  {
+   "name": "hupe",
+   "t": 13.16,
+   "g": 0.3,
+   "wozu": "Stau hupt"
+  },
+  {
+   "name": "hupe2",
+   "t": 13.491,
+   "g": 0.28,
+   "wozu": "Stau hupt"
+  },
+  {
+   "name": "hupe3",
+   "t": 13.821,
+   "g": 0.28,
+   "wozu": "Stau hupt"
+  },
+  {
+   "name": "hupe",
+   "t": 14.104,
+   "g": 0.22,
+   "wozu": "Stau hupt"
+  },
+  {
+   "name": "airhorn",
+   "t": 14.575,
+   "g": 0.28,
+   "wozu": "Abschlepper"
+  },
+  {
+   "name": "piep",
+   "t": 15.142,
+   "g": 0.25,
+   "wozu": "Abschlepper rangiert"
+  },
+  {
+   "name": "whoosh2",
+   "t": 15.896,
+   "g": 0.28,
+   "wozu": "Kran fährt aus"
+  },
+  {
+   "name": "klonk",
+   "t": 16.226,
+   "g": 0.22,
+   "wozu": "Kran"
+  },
+  {
+   "name": "schluerf",
+   "t": 16.887,
+   "g": 0.3,
+   "wozu": "Rüdiger schlürft"
+  },
+  {
+   "name": "stinger",
+   "t": 16.981,
+   "g": 0.36,
+   "wozu": "Wegen Scheiß Rüdiger"
+  },
+  {
+   "name": "klonk",
+   "t": 17.311,
+   "g": 0.24,
+   "wozu": "Haken"
+  },
+  {
+   "name": "gasp",
+   "t": 17.83,
+   "g": 0.26,
+   "wozu": "Kombi hebt ab"
+  },
+  {
+   "name": "whoosh3",
+   "t": 18.208,
+   "g": 0.3,
+   "wozu": "Wisch zum Baum"
+  },
+  {
+   "name": "schellen",
+   "t": 18.396,
+   "g": 0.3,
+   "wozu": "Weihnachtsbaum"
+  },
+  {
+   "name": "glocke",
+   "t": 19.245,
+   "g": 0.2,
+   "wozu": "Kugel"
+  },
+  {
+   "name": "scratch",
+   "t": 20.245,
+   "g": 0.5,
+   "wozu": "Musik bricht ab"
+  },
+  {
+   "name": "gavel",
+   "t": 21.509,
+   "g": 0.42,
+   "wozu": "Strafzettel"
+  },
+  {
+   "name": "chaching",
+   "t": 21.698,
+   "g": 0.34,
+   "wozu": "55 Euro"
+  },
+  {
+   "name": "pop1",
+   "t": 22.925,
+   "g": 0.3,
+   "wozu": "+ Abschleppkosten"
+  },
+  {
+   "name": "whoosh1",
+   "t": 23.726,
+   "g": 0.3,
+   "wozu": "Wisch-Schnitt"
+  },
+  {
+   "name": "reveal",
+   "t": 23.774,
+   "g": 0.33,
+   "wozu": "Prüfungsfrage"
+  },
+  {
+   "name": "pop1",
+   "t": 27.245,
+   "g": 0.4,
+   "wozu": "A"
+  },
+  {
+   "name": "pop2",
+   "t": 27.774,
+   "g": 0.4,
+   "wozu": "B"
+  },
+  {
+   "name": "pop3",
+   "t": 28.377,
+   "g": 0.4,
+   "wozu": "C"
+  },
+  {
+   "name": "pop1",
+   "t": 29.057,
+   "g": 0.4,
+   "wozu": "D"
+  },
+  {
+   "name": "ding",
+   "t": 29.557,
+   "g": 0.38,
+   "wozu": "Jeder Like"
+  }
+ ]
+}
