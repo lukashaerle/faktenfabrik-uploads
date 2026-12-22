@@ -39,6 +39,46 @@
     "quellen_antwort": "Quelle: IG Metall, „Muss ich Heiligabend und Silvester arbeiten?“ (24.12./31.12. keine gesetzlichen Feiertage, Metall NRW bis 13 Uhr, betriebliche Übung): https://www.igmetall.de/service/ratgeber/muss-ich-heiligabend-und-silvester-arbeiten"
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "17:30",
+   "serie": "mythos",
+   "folge": 26,
+   "thema": "Mythos oder Fakt? #26: Schmilzt ein Schneemann mit Jacke schneller? – MYTHOS. Jacke erzeugt keine Wärme, sie dämmt und bremst den Wärmestrom in beide Richtungen; Schneemann mit Jacke hält länger (Technisches Museum Wien „Kühle Haube“: Eis unter Eierwärmer bleibt länger kalt; TU Wien 30.12.2025)",
+   "urteil": "MYTHOS",
+   "titel": "Schmilzt Schneemann mit Jacke schneller? | Mythos oder Fakt",
+   "caption": "Bei 5 Grad: Schmilzt dein Schneemann mit Jacke schneller?\nMythos oder Fakt? #26\nSchmilzt ein Schneemann mit Jacke schneller? Passend zum Tauwetter im Check. Was tippst du?\nUrteil: Mythos. Eine Jacke erzeugt keine Wärme, sie dämmt: Sie bremst den Wärmestrom – in beide Richtungen. Beim Menschen hält sie die Körperwärme drin, beim Schneemann hält sie die warme Luft draußen. Das Technische Museum Wien zeigt das mit zwei Eiswürfeln, einer unter einem Eierwärmer: Die Haube erzeugt keine Wärme, sie hält das Eis länger kalt. Faserige Stoffe mit viel Luft dazwischen dämmen besonders gut. Das Schmelzen im Video ist eine Darstellung, keine Messung.\nQuellen: Technisches Museum Wien, Experiment „Kühle Haube“; TU Wien (30.12.2025)\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nMusik: Chill Wave – Kevin MacLeod (incompetech.com), CC BY 4.0\n🏭 Welchen Fakt sollen wir als Nächstes prüfen?\n#faktenfabrik #mythosoderfakt #schneemann #wissen",
+   "quellen_antwort": "Quelle: Technisches Museum Wien, Experiment „Kühle Haube“ (Haube erzeugt keine Wärme, sie hält warme Luft ab – das Eis bleibt länger kalt): https://www.technischesmuseum.at/uploads/Experimente/Eis/K%C3%BChle%20Haube.pdf",
+   "laenge": 37.2,
+   "hook": "Bei 5 Grad: Schmilzt dein Schneemann mit Jacke schneller?",
+   "hook_punkte": 95,
+   "kaltstart": true,
+   "originalitaet": "Geprüft: themen_check OK, kein Schneemann-/Dämmungs-Thema im Log. Websuche fand kein deutsches Creator-Video zu diesem Hook (nur Schneeball-Flamme-Videos); eigener Hook, eigener Aufbau (Thermometer +5, Wärmebild Körper/Jacke, Eierwärmer-Versuch, Makro in die Fasern, Pfeile prallen ab).",
+   "hinweis": "Bild im STIL FLACH gebaut (WORKFLOW geht vor; Auftragstext nennt noch STIL 3D); look „flach“. Kaltstart (gerades Datum, K8): 0,8 s Makro in den Jackenstoff. Kein Trend-Kandidat (letzter trend_radar 18.12., Trend zu alt). Eine Aufnahme, Hook endet bei 3,4 s; Länge 37,2 s (Ziel 28–36, Grenze 42). Titel nach K4 (Suchfrage vorn, ≤60 Zeichen, Reihe am Ende), Caption Zeile 1 Hook, Zeile 2 Reihe #26. YouTube-Titelbild im Entwurf gesetzt. Neue Gegenstände: system/flach/winter.js (Daunenjacke für Schneemann/am Bügel, Eierbecher, Eiswürfel, Eierwärmer, Wärmeteilchen). TikTok laut WORKFLOW direkt über TikTok Studio, im vidIQ-Entwurf nur YouTube veröffentlichen.",
+   "draft_id": "71db2f98-cead-4a3e-b427-418a98536b5f",
+   "ig_upload_id": "ec62f329-b81e-4538-9724-2d8c4b1f9bbd",
+   "video": "2026-12-22/1730_IG.mp4",
+   "vorschau": "2026-12-22/1730_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-22",
+    "slot": "17:30",
+    "thema": "Mythos oder Fakt? #26: Schmilzt ein Schneemann mit Jacke schneller? – MYTHOS. Jacke erzeugt keine Wärme, sie dämmt und bremst den Wärmestrom in beide Richtungen; Schneemann mit Jacke hält länger (Technisches Museum Wien „Kühle Haube“: Eis unter Eierwärmer bleibt länger kalt; TU Wien 30.12.2025)",
+    "titel": "Schmilzt Schneemann mit Jacke schneller? | Mythos oder Fakt",
+    "format": "standard",
+    "look": "flach",
+    "stil": "v3",
+    "saeule": "C",
+    "serie": "mythos",
+    "folge": 26,
+    "vorspann": false,
+    "hook_formel": "zahl",
+    "rahmen": "mythos",
+    "kaltstart": true,
+    "laenge": 37.2,
+    "quellen_antwort": "Quelle: Technisches Museum Wien, Experiment „Kühle Haube“ (Haube erzeugt keine Wärme, sie hält warme Luft ab – das Eis bleibt länger kalt): https://www.technischesmuseum.at/uploads/Experimente/Eis/K%C3%BChle%20Haube.pdf"
+   },
+   "status": "bereit"
   }
  ]
 }

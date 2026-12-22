@@ -52,3 +52,7 @@ Farbsätze `NATUR` und `WARM` (Wärmebild mit glühender Nase), `haarnadel` (Äd
 
 ## Büro, Feiertage, Urlaub (buero.js, seit 22.12.2026)
 `import { … } from '../flach/buero.js'` – `schreibtisch` (Laptop mit Tipp-Zeilen, Tasse mit Dampf, `update(t, tipp)`), `baum` (Weihnachtsbaum mit blinkenden Lichtern), `fenster` (`.innen` für Schneefall), `aktentasche`, `wanduhr` (`zeit(h, m)`, `feld(a, b, k)` farbiges Tortenstück), `lupe`, `koffer` (Urlaub). Vorbild: `system/ep_20261222_1130/episode.js` (auch Kalenderblätter 24/31 und 25/26/1 mit Haken und Feuerwerk, Jahres-Kacheln).
+
+## Winter, Dämmung, Versuch (winter.js, seit 22.12.2026)
+`import { … } from '../flach/winter.js'` – `jacke` (Daunenjacke als Kind von `schneemann().g` aus wetter.js, `set(schmelz, dreh)` staucht mit; `buegel: true` = leere Jacke am Kleiderbügel), `eierbecher`, `eiswuerfel`, `eierwaermer` (Strickhaube mit Bommel),
+`waermeTeilchen` (warme Luftteilchen: `update(t, { ziel, ab, menge })` fliegen ins Ziel bzw. prallen ab, `update(t, { wand })` prallen an einer Linie ab). Vorbild: `system/ep_20261222_1730/episode.js` (auch Wärmebild Körper/Jacke, Makro in die Fasern, Wärmepfeile prallen ab, Zeitraffer).
