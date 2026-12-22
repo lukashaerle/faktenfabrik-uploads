@@ -2,6 +2,10 @@
 
 Reihe „Rüdiger“ (Lukas, 16.12.2026): Die erfundene Figur Rüdiger (Glatze, grauer Haarkranz, Schnauzer, orange Warnweste, blaues Shirt, olivgrüner Kombi) bricht mit voller Überzeugung eine echte Alltags- oder Verkehrsregel. Die Folge eskaliert absurd, am Ende kommt eine Prüfungsfrage mit A, B, C oder D. Vorbild: `ep_2026-12-16/` = **Fassung v4b**, so am 16.12.2026 um 20:00 gesendet und von Lukas freigegeben („sonst gut“). Aufbau, Stimme, Schnitt, Musik und Effekte dieser Fassung sind der Standard für jede Folge (Lukas, 16.12., 15:36: „ja unbedingt“). **Für Figuren, Autos, Mimik und Kamera auf Gesichter gilt seit 23.12.2026 der Abschnitt „FIGUREN v5“; er geht älteren Angaben in dieser Datei vor.**
 
+## 14-TAGE-TEST (23.12.2026 bis mindestens 05.01.2027): Rüdiger als Prüfungsfrage – geht allem Folgenden vor
+
+Steht im Slot `"test": "T14"`, gilt zuerst `system/t14/README.md`, Abschnitt 4: Die Folge beginnt mit „Prüfungsfrage.“ statt „Das ist Rüdiger.“, spielt aus der Du-Sicht, dauert 61–70 s (rund 145 Wörter, rund 35 Einstellungen) und nutzt die Vorlage `ep_vorlage_pruefung/`. Kein Chaos-Level am Anfang, dafür die Ansage am Ende und das Abzeichen im Bild. Alles andere in dieser Datei gilt weiter: Figuren v5, Mimik, Kamera, Musik, Effekte, Stimme, Chaos-Regeln, Ausweichweg. Die Zahlen fürs Chaos-Level kommen aus dem nächtlichen Abruf (WORKFLOW, T11).
+
 ## FIGUREN v5 – gilt ab der Folge für Mi 23.12.2026 (Lukas, 22.12.2026, 17:42: „ja“ zum Einbau in die tägliche Produktion)
 
 Lukas wollte, „dass mehr in die Figuren investiert wird“. Deshalb kommen alle sichtbaren Menschen und die nahen Autos jetzt aus **`figuren.js`** (modellierte Gesichter mit Mimik, Hände mit Fingern, Haare, Kleidung). **Vorlage: `ep_vorlage_v5/`** (Folge 7 mit den neuen Figuren, komplett gerendert und geprüft). Diesen Ordner kopieren, nicht mehr `ep_2026-12-16` oder die letzte Folge.
@@ -55,7 +59,7 @@ Diese Fehler kamen beim Bau vor: Dachholm quer über dem Gesicht (dann `seite` �
 
 ## Feste Regeln (Lukas' Entscheidungen vom 16.12.2026)
 
-1. **Erster Satz immer „Das ist Rüdiger.“** Kein Kaltstart (K8 gilt nicht für Rüdiger).
+1. **Erster Satz immer „Das ist Rüdiger.“** (im 14-Tage-Test T14: „Prüfungsfrage.“). Kein Kaltstart (K8 gilt nicht für Rüdiger).
 2. **„Scheiß Rüdiger“ kommt mehrmals vor** (3–5×), z. B. „[sighs] Scheiß Rüdiger.“, „Und Scheiß Rüdiger macht seinen scheiß …“, „Wegen Scheiß Rüdiger.“. Nie im YouTube-Titel, nie im Titelbild, nie in der Kopfzeile (kostet Werbeeinnahmen).
 3. **Rüdigers fester Spruch: „Merkt doch keiner.“** – einmal pro Folge, bevor es eskaliert (als Sprechblase/Einblendung und vom Erzähler zitiert).
 4. **Länge:** Ziel 32–38 Sekunden fertiges Video (Folge 1 hatte 43 s, weil sie das Chaos-Level erklären musste). Höchstens 80 Wörter Text (ohne Ton-Tags, mit Schlusssatz) bei 1,06-facher Geschwindigkeit, danach 2 s Halt auf Frage und Abo-Hinweis. Folge 2 hatte 102 Wörter und kam auf 43 s. Vor der Aufnahme Wörter zählen; sind es mehr als 80, kürzen (Eskalation straffen, nicht den Schlusssatz).

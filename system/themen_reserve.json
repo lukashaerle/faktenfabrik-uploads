@@ -190,6 +190,131 @@
    "hoc": true,
    "frueher_geplant": "2026-12-23 20:00",
    "hinweis": "Am 22.12.2026 durch den 14-Tage-Test T14 frei geworden."
+  },
+  {
+   "serie": "kleingedruckt",
+   "saeule": "A",
+   "thema": "Heiligabend: Bis wann haben Läden offen?",
+   "anlass": "Donnerstag, 24.12.: Last-Minute-Einkauf",
+   "titelidee": "Heiligabend: Bis wann haben Läden offen? | Kleingedruckt",
+   "kernfakt": "§ 3 Nr. 3 Ladenschlussgesetz: Fällt der 24.12. auf einen Werktag, müssen Verkaufsstellen bis 6 Uhr und ab 14 Uhr geschlossen sein; Bäckereien dürfen ab 5.30 Uhr öffnen; Kunden, die bei Ladenschluss schon im Laden sind, dürfen noch bedient werden (geprüft 17.12.2026). 2026 ist der 24.12. ein Donnerstag. Hinweis: Mehrere Länder haben eigene Ladenöffnungsgesetze (Landesrecht vor Skript prüfen, ggf. „in den meisten Ländern“ sagen); Ausnahmen wie Tankstellen und Bahnhöfe nur mit Quelle nennen. Nur informieren.",
+   "quellen": "§ 3 LadSchlG https://www.gesetze-im-internet.de/ladschlg/__3.html ; Landesrecht (Ladenöffnungsgesetze) vor Skript prüfen",
+   "hooks": [
+    "Dein Laden muss an Heiligabend um 14 Uhr schließen.",
+    "Ab 14 Uhr ist an Heiligabend Schluss: Dein Laden muss zu.",
+    "Heiligabend, 14 Uhr: Dein Supermarkt muss schließen."
+   ],
+   "hook": "Heiligabend, 14 Uhr: Dein Supermarkt muss schließen.",
+   "bitte": "teilen: „Schick das jemandem, der noch einkaufen muss“",
+   "loop": "Also, geh vor 14 Uhr los und:",
+   "teilmoment": "Jeder hat am 24. noch etwas vergessen",
+   "spannung": "Supermarkt-Tür, Uhr zeigt 14:00, Rollgitter fällt, Kunde mit Einkaufswagen davor",
+   "hinweis": "Am 22.12.2026 durch den 14-Tage-Test T14 frei geworden. Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
+   "visuell": "3D: Supermarkt-Eingang im Schnee, Uhr springt auf 14:00, Rollgitter fährt runter, Kunde drinnen darf noch bezahlen. Muster: Alltagsszene + Frist.",
+   "suchfrage": "Wie lange haben Geschäfte an Heiligabend offen?",
+   "hoc": true,
+   "rahmen": "frist",
+   "frueher_geplant": "2026-12-24 11:30"
+  },
+  {
+   "serie": "erklaert",
+   "saeule": "C",
+   "thema": "Wie schnell müsste der Weihnachtsmann fliegen?",
+   "anlass": "Heiligabend: die Frage der Kinder",
+   "titelidee": "Wie schnell müsste der Weihnachtsmann fliegen? | Kurz erklärt",
+   "kernfakt": "Rechenbeispiel, keine Tatsache. Nur bauen, wenn eine nachrechenbare Quelle (Uni, Forschungseinrichtung, Wissenschaftsmagazin) mit Haushaltszahl, Zeitzonen-Fenster und Annahmen gefunden ist; Annahmen im Video nennen. Zahlen und Quelle vor dem Skript per WebSearch suchen; Rechnung selbst per Code nachrechnen. Findet sich keine belastbare Quelle: Thema tauschen (z. B. Raunächte vorziehen) und im hinweis begründen.",
+   "quellen": "Quelle vor Skript suchen (Uni/Forschungseinrichtung, nachrechenbar)",
+   "hooks": [
+    "Eine Nacht, alle Kinder: Wie schnell müsste der Weihnachtsmann sein?",
+    "Dein Weihnachtsmann hat nur eine Nacht. Wie schnell muss er fliegen?",
+    "Eine einzige Nacht: So schnell müsste der Weihnachtsmann fliegen."
+   ],
+   "hook": "Dein Weihnachtsmann hat nur eine Nacht. Wie schnell muss er fliegen?",
+   "bitte": "kommentar: „Was wünschst du dir von ihm?“",
+   "loop": "Also, schau zum Himmel und:",
+   "teilmoment": "Alle Kinder fragen sich das am 24.",
+   "spannung": "Weltkarte mit Zeitzonen, Schlitten-Linie, Tacho, Rechenzeilen",
+   "hinweis": "Am 22.12.2026 durch den 14-Tage-Test T14 frei geworden. Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
+   "visuell": "3D: Erdkugel von oben, Nachtgrenze wandert, Schlitten springt von Haus zu Haus, Tacho dreht hoch. Muster: Warum-Frage + Rechnung.",
+   "suchfrage": "Wie schnell müsste der Weihnachtsmann fliegen?",
+   "hoc": true,
+   "rahmen": "warum",
+   "frueher_geplant": "2026-12-24 17:30"
+  },
+  {
+   "serie": "erklaert",
+   "saeule": "C",
+   "thema": "Warum heißt es „zwischen den Jahren“?",
+   "anlass": "Die Tage nach Weihnachten",
+   "titelidee": "Warum heißt es „zwischen den Jahren“? | Kurz erklärt",
+   "kernfakt": "Erklärung ungeklärt – als wahrscheinlichste Deutung darstellen: Früher begann das Jahr je nach Region und Kalender an verschiedenen Tagen (25.12., 1.1., 6.1.); die Tage dazwischen lagen „zwischen den Jahren“. Eine weitere Deutung: Differenz Mondjahr/Sonnenjahr. PRIMÄRQUELLE FEHLT: Fachquelle (Duden, GfdS, Grimm Wörterbuch, Sprachwissenschaft) vor Skript suchen, auch den Zeitraum „zwischen den Jahren“ belegen (nicht „7 Tage“ behaupten, die Hook-Zahl ggf. anpassen). Findet sich keine, Thema tauschen und im hinweis begründen.",
+   "quellen": "Fachquelle vor Skript suchen (Duden / GfdS / Grimm)",
+   "hooks": [
+    "Dein Kalender hat 7 Tage, die zu keinem Jahr gehören.",
+    "Zwischen den Jahren: Dein Kalender kennt dafür keinen Tag.",
+    "Dein Chef sagt zwischen den Jahren: Welches Jahr ist gemeint?"
+   ],
+   "hook": "Dein Kalender hat 7 Tage, die zu keinem Jahr gehören.",
+   "bitte": "kommentar: „Wann gehst du wieder arbeiten?“",
+   "loop": "Also, schau auf deinen Kalender und:",
+   "teilmoment": "Alle sagen es – keiner weiß, was es heißt",
+   "spannung": "Kalenderblätter, Jahresgrenzen 25.12./1.1./6.1., Lücke zwischen zwei Jahren",
+   "hinweis": "Am 22.12.2026 durch den 14-Tage-Test T14 frei geworden. Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
+   "visuell": "3D: zwei Kalender-Jahre nebeneinander mit einer Lücke, Tage fallen hinein. Muster: Warum-Frage + Herkunft.",
+   "suchfrage": "Warum heißt es zwischen den Jahren?",
+   "hoc": true,
+   "rahmen": "warum",
+   "frueher_geplant": "2026-12-25 17:30"
+  },
+  {
+   "serie": "erklaert",
+   "saeule": "C",
+   "thema": "Was sind die Raunächte?",
+   "anlass": "Die Tage nach Weihnachten",
+   "titelidee": "Was sind die Raunächte? | Kurz erklärt",
+   "kernfakt": "Raunächte: zwölf Nächte nach Weihnachten bis zum Dreikönigstag (6.1.), regional unterschiedlich gezählt. Eine Deutung führt sie auf die Differenz zwischen Mondjahr (354 Tage) und Sonnenjahr (365 Tage) zurück (volkskundlich, nicht gesichert). Bräuche (Räuchern, Orakel) als Brauch darstellen, nicht als Tatsache; kein Aberglaube als Fakt. PRIMÄRQUELLE FEHLT: volkskundliche Fachquelle (Handwörterbuch, Landesmuseum, Universität) vor Skript suchen. Findet sich keine, Thema tauschen und im hinweis begründen.",
+   "quellen": "Volkskundliche Fachquelle vor Skript suchen",
+   "hooks": [
+    "Deine nächsten 12 Nächte haben einen Namen: Raunächte.",
+    "Du schläfst gerade 12 Nächte, die früher als gefährlich galten.",
+    "12 Nächte, die früher als verboten-heilig galten: Raunächte."
+   ],
+   "hook": "Deine nächsten 12 Nächte haben einen Namen: Raunächte.",
+   "bitte": "kommentar: „Kennst du Bräuche aus den Raunächten?“",
+   "loop": "Also, schau in die Nacht und:",
+   "teilmoment": "Die Tage nach Weihnachten sind voller Bräuche",
+   "spannung": "Zwölf Kerzen, Räuchergefäß, Mondphasen und Sonnenkreis",
+   "hinweis": "Am 22.12.2026 durch den 14-Tage-Test T14 frei geworden. Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
+   "visuell": "3D: zwölf Nächte als Perlenkette im Sternenhimmel, Mond und Sonne drehen sich. Muster: Warum-Frage + Brauch.",
+   "suchfrage": "Was sind die Raunächte?",
+   "hoc": true,
+   "rahmen": "warum",
+   "frueher_geplant": "2026-12-26 17:30"
+  },
+  {
+   "serie": "erklaert",
+   "saeule": "C",
+   "thema": "Warum heißt Silvester Silvester?",
+   "anlass": "Vier Tage vor dem Jahreswechsel",
+   "titelidee": "Warum heißt Silvester Silvester? | Kurz erklärt",
+   "kernfakt": "Benannt nach Papst Silvester I., Gedenktag 31.12. (Todestag 31.12.335). Papst Silvester I. starb nach katholischer Überlieferung am 31.12.335 – vor Skript in einer Fachquelle (Heiligenlexikon, Vatikan, Lexikon für Theologie und Kirche) belegen. Dass der Gedenktag auf den Jahresschluss fiel, erklärt den Namen im deutschen Sprachraum. Findet sich keine belastbare Quelle, Thema tauschen und im hinweis begründen.",
+   "quellen": "Fachquelle vor Skript suchen (Heiligenlexikon / Lexikon für Theologie und Kirche)",
+   "hooks": [
+    "Dein 31. Dezember heißt nach einem Papst.",
+    "Silvester war ein Papst. Dein 31. Dezember trägt seinen Namen.",
+    "Nur ein Papst gab dem 31. Dezember seinen Namen."
+   ],
+   "hook": "Dein 31. Dezember heißt nach einem Papst.",
+   "bitte": "kommentar: „Wo feierst du Silvester?“",
+   "loop": "Also, schau auf den Kalender und:",
+   "teilmoment": "Alle feiern Silvester – keiner kennt den Namen",
+   "spannung": "Kalenderblatt 31.12., Papst-Statue, Zeitleiste 335 bis heute",
+   "hinweis": "Am 22.12.2026 durch den 14-Tage-Test T14 frei geworden. Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
+   "visuell": "3D: Kalenderblatt 31.12. mit Heiligenschein, Papst im Hintergrund, Zeitleiste. Muster: Warum-Frage + Herkunft.",
+   "suchfrage": "Warum heißt Silvester Silvester?",
+   "hoc": true,
+   "rahmen": "warum",
+   "frueher_geplant": "2026-12-27 17:30"
   }
  ],
  "aktuell": [
@@ -202,17 +327,6 @@
   },
   {
    "termin": "2026-12-28",
-   "slot": "11:30",
-   "serie": "kleingedruckt",
-   "thema": "Böller aus Polen oder Tschechien: Was ist erlaubt?",
-   "suchfrage": "Böller aus Polen mitbringen erlaubt?",
-   "titelidee": "Böller aus Polen mitbringen: erlaubt? | Kleingedruckt",
-   "rahmen": "strafe",
-   "hoc": true,
-   "kernfakt_vorab": "Erlaubt ist nur Feuerwerk mit CE-Zeichen und Registriernummer der Prüfstelle (z. B. 0589 für die BAM) in den Kategorien F1/F2. Einfuhr und Zünden von nicht zugelassenem Feuerwerk ist strafbar (laut Zoll bis zu drei Jahre Freiheitsstrafe). Bei zoll.de und BAM prüfen. Abgrenzung zur Folge vom 09.12. (WANN zünden): hier geht es um die HERKUNFT (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
-  },
-  {
-   "termin": "2026-12-28",
    "slot": "17:30",
    "serie": "erklaert",
    "thema": "Warum knallt es an Silvester?",
@@ -220,7 +334,8 @@
    "titelidee": "Warum knallt es an Silvester? | Kurz erklärt",
    "rahmen": "warum",
    "hoc": true,
-   "kernfakt_vorab": "Brauch: Lärm sollte zum Jahreswechsel böse Geister vertreiben (früher Peitschen, Glocken, Schüsse, später Feuerwerk). Als Brauch darstellen, volkskundliche Fachquelle prüfen (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+   "kernfakt_vorab": "Brauch: Lärm sollte zum Jahreswechsel böse Geister vertreiben (früher Peitschen, Glocken, Schüsse, später Feuerwerk). Als Brauch darstellen, volkskundliche Fachquelle prüfen (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)",
+   "hinweis_test": "Termin entfällt: Vom 23.12. bis 07.01. läuft der Test T14. Frei für später oder als Trend-Aufhänger."
   },
   {
    "termin": "2026-12-28",
@@ -233,18 +348,8 @@
    "hoc": true,
    "kernfakt_vorab": "Messung an der TU Clausthal (Prof. Friedrich Balck): rund 40 km/h. Quelle vor dem Skript prüfen, sonst andere belegte Schätzfrage zu Silvester (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)",
    "entfaellt": "Ab 17.12.2026 läuft um 20:00 Rüdiger (Mach den Test eingestellt, Lukas 16.12.). Thema als Rüdiger-Folge umbauen oder neues Rüdiger-Thema wählen.",
-   "hinweis_2000": "Achtung: 20:00 ist seit 17.12.2026 „Rüdiger“, nicht mehr Mach den Test. Diesen Test NICHT um 20:00 einplanen: als Rüdiger-Folge mit gleichem Silvester-Anlass umbauen (belegte Regel/Strafe, Prüfungsfrage A–D) oder als 17:30-Thema nehmen."
-  },
-  {
-   "termin": "2026-12-29",
-   "slot": "11:30",
-   "serie": "kleingedruckt",
-   "thema": "Wo ist Böllern verboten?",
-   "suchfrage": "Wo ist Böllern verboten?",
-   "titelidee": "Wo ist Böllern verboten? | Kleingedruckt",
-   "rahmen": "strafe",
-   "hoc": true,
-   "kernfakt_vorab": "§ 23 Abs. 1 der 1. SprengV: verboten in unmittelbarer Nähe von Kirchen, Krankenhäusern, Kinder- und Altersheimen sowie besonders brandempfindlichen Gebäuden wie Fachwerk- und Reetdachhäusern; dazu örtliche Verbotszonen der Städte. Verkaufsstart 2026: Dienstag, 29.12. Abgrenzung zur Folge vom 09.12. (WANN): hier WO (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+   "hinweis_2000": "Achtung: 20:00 ist seit 17.12.2026 „Rüdiger“, nicht mehr Mach den Test. Diesen Test NICHT um 20:00 einplanen: als Rüdiger-Folge mit gleichem Silvester-Anlass umbauen (belegte Regel/Strafe, Prüfungsfrage A–D) oder als 17:30-Thema nehmen.",
+   "hinweis_test": "Termin entfällt: Vom 23.12. bis 07.01. läuft der Test T14. Frei für später oder als Trend-Aufhänger."
   },
   {
    "termin": "2026-12-29",
@@ -255,7 +360,8 @@
    "titelidee": "Ist Bleigießen verboten? | Mythos oder Fakt?",
    "rahmen": "mythos",
    "hoc": true,
-   "kernfakt_vorab": "Fakt (genauer: der Verkauf): Seit April 2018 dürfen in der EU Produkte mit mehr als 0,3 % Blei nicht mehr an Verbraucher verkauft werden; klassische Sets enthielten weit mehr. Alternativen: Wachs- oder Zinngießen. Bei BfR oder Umweltbundesamt prüfen (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+   "kernfakt_vorab": "Fakt (genauer: der Verkauf): Seit April 2018 dürfen in der EU Produkte mit mehr als 0,3 % Blei nicht mehr an Verbraucher verkauft werden; klassische Sets enthielten weit mehr. Alternativen: Wachs- oder Zinngießen. Bei BfR oder Umweltbundesamt prüfen (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)",
+   "hinweis_test": "Termin entfällt: Vom 23.12. bis 07.01. läuft der Test T14. Frei für später oder als Trend-Aufhänger."
   },
   {
    "termin": "2026-12-29",
@@ -268,18 +374,8 @@
    "hoc": true,
    "kernfakt_vorab": "Zeitschätzung: Die Uhr läuft 3 s sichtbar, verschwindet, der Zuschauer tippt bei gefühlten 10 s; die Auflösung blendet die echte Uhr ein. Erklärung zur Zeitwahrnehmung nur mit Fachquelle (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)",
    "entfaellt": "Ab 17.12.2026 läuft um 20:00 Rüdiger (Mach den Test eingestellt, Lukas 16.12.). Thema als Rüdiger-Folge umbauen oder neues Rüdiger-Thema wählen.",
-   "hinweis_2000": "Achtung: 20:00 ist seit 17.12.2026 „Rüdiger“, nicht mehr Mach den Test. Diesen Test NICHT um 20:00 einplanen: als Rüdiger-Folge mit gleichem Silvester-Anlass umbauen (belegte Regel/Strafe, Prüfungsfrage A–D) oder als 17:30-Thema nehmen."
-  },
-  {
-   "termin": "2026-12-30",
-   "slot": "11:30",
-   "serie": "kleingedruckt",
-   "thema": "Rakete trifft Auto oder Balkon: Wer zahlt?",
-   "suchfrage": "Feuerwerk Schaden am Auto: Wer zahlt?",
-   "titelidee": "Rakete trifft dein Auto: Wer zahlt? | Kleingedruckt",
-   "rahmen": "strafe",
-   "hoc": true,
-   "kernfakt_vorab": "Der Verursacher haftet. Ist er unbekannt, zahlt am Auto die Teilkasko Brand- und Explosionsschäden, mutwillige Schäden nur die Vollkasko; am Haus die Wohngebäude-, in der Wohnung die Hausratversicherung (GDV oder ADAC prüfen). Nur informieren, keine Tarifempfehlung (K2.4) (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+   "hinweis_2000": "Achtung: 20:00 ist seit 17.12.2026 „Rüdiger“, nicht mehr Mach den Test. Diesen Test NICHT um 20:00 einplanen: als Rüdiger-Folge mit gleichem Silvester-Anlass umbauen (belegte Regel/Strafe, Prüfungsfrage A–D) oder als 17:30-Thema nehmen.",
+   "hinweis_test": "Termin entfällt: Vom 23.12. bis 07.01. läuft der Test T14. Frei für später oder als Trend-Aufhänger."
   },
   {
    "termin": "2026-12-30",
@@ -290,7 +386,8 @@
    "titelidee": "Woher kommt „Guten Rutsch“? | Kurz erklärt",
    "rahmen": "warum",
    "hoc": true,
-   "kernfakt_vorab": "Zwei Erklärungen: „Rutsch“ im alten Sinn von Reise oder Fahrt, oder eine Ableitung aus dem Jiddischen (umstritten). Beide nennen und die Fachquelle (z. B. Gesellschaft für deutsche Sprache) prüfen (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)"
+   "kernfakt_vorab": "Zwei Erklärungen: „Rutsch“ im alten Sinn von Reise oder Fahrt, oder eine Ableitung aus dem Jiddischen (umstritten). Beide nennen und die Fachquelle (z. B. Gesellschaft für deutsche Sprache) prüfen (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)",
+   "hinweis_test": "Termin entfällt: Vom 23.12. bis 07.01. läuft der Test T14. Frei für später oder als Trend-Aufhänger."
   },
   {
    "termin": "2026-12-30",
@@ -303,7 +400,8 @@
    "hoc": true,
    "kernfakt_vorab": "Vertikalen-Täuschung: Senkrechte Strecken wirken länger als gleich lange waagerechte. Im Video: Zylinderhut, dessen Höhe genau der Krempenbreite entspricht, Auflösung mit Maßband im Bild (Vorab-Stand 15.12.2026 – vor dem Eintragen an der Originalquelle prüfen; hält es nicht, Thema tauschen und begründen.)",
    "entfaellt": "Ab 17.12.2026 läuft um 20:00 Rüdiger (Mach den Test eingestellt, Lukas 16.12.). Thema als Rüdiger-Folge umbauen oder neues Rüdiger-Thema wählen.",
-   "hinweis_2000": "Achtung: 20:00 ist seit 17.12.2026 „Rüdiger“, nicht mehr Mach den Test. Diesen Test NICHT um 20:00 einplanen: als Rüdiger-Folge mit gleichem Silvester-Anlass umbauen (belegte Regel/Strafe, Prüfungsfrage A–D) oder als 17:30-Thema nehmen."
+   "hinweis_2000": "Achtung: 20:00 ist seit 17.12.2026 „Rüdiger“, nicht mehr Mach den Test. Diesen Test NICHT um 20:00 einplanen: als Rüdiger-Folge mit gleichem Silvester-Anlass umbauen (belegte Regel/Strafe, Prüfungsfrage A–D) oder als 17:30-Thema nehmen.",
+   "hinweis_test": "Termin entfällt: Vom 23.12. bis 07.01. läuft der Test T14. Frei für später oder als Trend-Aufhänger."
   }
  ],
  "verschoben_durch_umstellung_20_11": [

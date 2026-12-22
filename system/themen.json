@@ -1646,296 +1646,1330 @@
    "datum": "2026-12-24",
    "11:30": {
     "serie": "kleingedruckt",
-    "folge": 29,
-    "saeule": "A",
-    "thema": "Heiligabend: Bis wann haben Läden offen?",
-    "anlass": "Donnerstag, 24.12.: Last-Minute-Einkauf",
-    "titelidee": "Heiligabend: Bis wann haben Läden offen? | Kleingedruckt",
-    "kernfakt": "§ 3 Nr. 3 Ladenschlussgesetz: Fällt der 24.12. auf einen Werktag, müssen Verkaufsstellen bis 6 Uhr und ab 14 Uhr geschlossen sein; Bäckereien dürfen ab 5.30 Uhr öffnen; Kunden, die bei Ladenschluss schon im Laden sind, dürfen noch bedient werden (geprüft 17.12.2026). 2026 ist der 24.12. ein Donnerstag. Hinweis: Mehrere Länder haben eigene Ladenöffnungsgesetze (Landesrecht vor Skript prüfen, ggf. „in den meisten Ländern“ sagen); Ausnahmen wie Tankstellen und Bahnhöfe nur mit Quelle nennen. Nur informieren.",
-    "quellen": "§ 3 LadSchlG https://www.gesetze-im-internet.de/ladschlg/__3.html ; Landesrecht (Ladenöffnungsgesetze) vor Skript prüfen",
-    "hooks": [
-     "Dein Laden muss an Heiligabend um 14 Uhr schließen.",
-     "Ab 14 Uhr ist an Heiligabend Schluss: Dein Laden muss zu.",
-     "Heiligabend, 14 Uhr: Dein Supermarkt muss schließen."
+    "test": "T14",
+    "format_test": "liste",
+    "thema": "Geschenk kaputt? 8 Regeln, die dir im Laden keiner sagt",
+    "suchfrage": "Geschenk kaputt: Welche Rechte habe ich?",
+    "titelidee": "Geschenk kaputt: Welche Rechte hast du? 8 Regeln",
+    "einstieg": "Geschenk kaputt? Acht Regeln, die dir im Laden keiner sagt.",
+    "zeilen": [
+     "Defekt gekauft: 2 Jahre Gewährleistung",
+     "Reparieren statt neu: daraus werden 3 Jahre (Kauf ab 31. Juli 2026)",
+     "Beweisen, dass es schon kaputt war: im ersten Jahr der Händler",
+     "Kassenbon weg: geht trotzdem, Kontoauszug oder Zeuge reicht",
+     "Verpackung weg: egal, wenn die Ware defekt ist",
+     "„Gehen Sie zum Hersteller“: falsch, zuständig ist der Laden",
+     "Online bestellt: 14 Tage Widerruf ohne Grund",
+     "Gefällt nur nicht: im Laden reine Kulanz"
     ],
-    "hook": "Heiligabend, 14 Uhr: Dein Supermarkt muss schließen.",
-    "bitte": "teilen: „Schick das jemandem, der noch einkaufen muss“",
-    "loop": "Also, geh vor 14 Uhr los und:",
-    "teilmoment": "Jeder hat am 24. noch etwas vergessen",
-    "spannung": "Supermarkt-Tür, Uhr zeigt 14:00, Rollgitter fällt, Kunde mit Einkaufswagen davor",
-    "hinweis": "Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
-    "visuell": "3D: Supermarkt-Eingang im Schnee, Uhr springt auf 14:00, Rollgitter fährt runter, Kunde drinnen darf noch bezahlen. Muster: Alltagsszene + Frist.",
-    "suchfrage": "Wie lange haben Geschäfte an Heiligabend offen?",
+    "schlussfrage": "Welche Regel wusstest du noch nicht?",
+    "quellen": [
+     "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/recht-auf-reparatur-mehr-rechte-seit-31-juli-2026-124253",
+     "https://www.verbraucherzentrale.de/kundenrechte/gewaehrleistung-des-haendlers-5057",
+     "https://www.test.de/presse/pressemitteilungen/Reklamation-nach-Kauf-Es-geht-auch-ohne-Originalverpackung-und-Kassenbon-4235933-0/",
+     "https://www.ergo.de/de/rechtsportal/rechtsirrtum/rechtsirrtum-reklamation-ohne-bon"
+    ],
+    "stand": "geprüft 22.12.2026",
     "hoc": true,
-    "rahmen": "frist"
+    "kaltstart": false,
+    "karte_instagram": true,
+    "anlass": "Heiligabend: Geschenke werden ausgepackt",
+    "vorlage": "system/t14/liste_geschenk/ (daten.js, kulisse.js und Skript-Entwurf liegen fertig dort)",
+    "hinweis": "Umtausch bei Nichtgefallen lief am 30.11. einzeln, hier nur Zeile 8. Nicht „sechs Monate Beweislast“ sagen: Seit 2022 gilt ein Jahr.",
+    "dubletten_geprueft": "2026-12-22",
+    "folge": 29,
+    "karte_youtube": false
    },
    "17:30": {
-    "serie": "erklaert",
-    "saeule": "C",
-    "thema": "Wie schnell müsste der Weihnachtsmann fliegen?",
-    "anlass": "Heiligabend: die Frage der Kinder",
-    "titelidee": "Wie schnell müsste der Weihnachtsmann fliegen? | Kurz erklärt",
-    "kernfakt": "Rechenbeispiel, keine Tatsache. Nur bauen, wenn eine nachrechenbare Quelle (Uni, Forschungseinrichtung, Wissenschaftsmagazin) mit Haushaltszahl, Zeitzonen-Fenster und Annahmen gefunden ist; Annahmen im Video nennen. Zahlen und Quelle vor dem Skript per WebSearch suchen; Rechnung selbst per Code nachrechnen. Findet sich keine belastbare Quelle: Thema tauschen (z. B. Raunächte vorziehen) und im hinweis begründen.",
-    "quellen": "Quelle vor Skript suchen (Uni/Forschungseinrichtung, nachrechenbar)",
-    "hooks": [
-     "Eine Nacht, alle Kinder: Wie schnell müsste der Weihnachtsmann sein?",
-     "Dein Weihnachtsmann hat nur eine Nacht. Wie schnell muss er fliegen?",
-     "Eine einzige Nacht: So schnell müsste der Weihnachtsmann fliegen."
+    "serie": "recht",
+    "test": "T14",
+    "format_test": "recht",
+    "thema": "Supermarkt-Parkplatz: Du kommst von rechts, der andere fährt einfach durch",
+    "suchfrage": "Gilt auf dem Supermarkt-Parkplatz rechts vor links?",
+    "titelidee": "Parkplatz: Gilt rechts vor links? | Wer hat recht?",
+    "einstieg": "Supermarkt-Parkplatz. Du kommst von rechts – und der andere fährt einfach durch.",
+    "lage": "Heiligabend, voller Parkplatz, zwei Fahrgassen kreuzen sich. Du kommst von rechts.",
+    "irrtum": "„Rechts vor links gilt überall.“",
+    "antwort": "Keiner automatisch. Auf Parkplätzen ohne Schilder oder erkennbare Straßen gilt rechts vor links nicht; beide müssen sich verständigen (§ 1 StVO).",
+    "betrag": "kein fester Betrag: Kracht es, zahlen oft beide einen Teil",
+    "schlussfrage": "Fährst du auf dem Parkplatz oder wartest du?",
+    "quellen": [
+     "https://www.adac.de/news/urteil-rechts-vor-links-parkplatz/",
+     "https://www.lto.de/recht/nachrichten/n/bgh-VIZR34421-straenverkehrsordnung-vorfahrt-rechts-vor-links-oeffentliche-parkplaetze",
+     "https://www.gesetze-im-internet.de/stvo_2013/__8.html",
+     "https://www.gesetze-im-internet.de/stvo_2013/__1.html"
     ],
-    "hook": "Dein Weihnachtsmann hat nur eine Nacht. Wie schnell muss er fliegen?",
-    "bitte": "kommentar: „Was wünschst du dir von ihm?“",
-    "loop": "Also, schau zum Himmel und:",
-    "teilmoment": "Alle Kinder fragen sich das am 24.",
-    "spannung": "Weltkarte mit Zeitzonen, Schlitten-Linie, Tacho, Rechenzeilen",
-    "hinweis": "Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
-    "visuell": "3D: Erdkugel von oben, Nachtgrenze wandert, Schlitten springt von Haus zu Haus, Tacho dreht hoch. Muster: Warum-Frage + Rechnung.",
-    "suchfrage": "Wie schnell müsste der Weihnachtsmann fliegen?",
+    "stand": "geprüft 22.12.2026",
     "hoc": true,
-    "rahmen": "warum"
+    "kaltstart": false,
+    "hinweis": "Eine Haftungsquote nur nennen, wenn sie vor dem Skript in einer Quelle zum Urteil steht. Stempel beim Urteil: „NICHT AUTOMATISCH“ (rot).",
+    "anlass": "Letzter Einkaufstag, volle Parkplätze",
+    "dubletten_geprueft": "2026-12-22",
+    "folge": 2
    },
    "20:00": {
     "serie": "ruediger",
-    "folge": 9,
-    "thema": "Rüdiger fährt auf der Autobahn rechts schneller vorbei",
-    "suchfrage": "Wann darf man auf der Autobahn rechts schneller fahren?",
-    "titelidee": "Rechts schneller fahren auf der Autobahn: Erlaubt? | Rüdiger",
-    "kernfakt": "§ 7 Abs. 2 StVO: Rechts schneller als links fahren ist erlaubt, wenn der Verkehr so dicht ist, dass sich auf den Fahrstreifen Fahrzeugschlangen gebildet haben; Rechtsüberholen bleibt verboten (§ 5). Wortlaut vor Bau prüfen; Betrag nur mit Datum nennen.",
-    "quellen": [
-     "https://www.gesetze-im-internet.de/stvo_2013/__7.html (vor Bau Wortlaut prüfen)",
-     "https://www.gesetze-im-internet.de/stvo_2013/__5.html"
-    ],
-    "pruefungsfrage": "Wann darfst du auf der Autobahn rechts schneller fahren als links?",
+    "test": "T14",
+    "format_test": "pruefung",
+    "thema": "Rüdiger rauscht auf der Autobahn rechts vorbei",
+    "suchfrage": "Rechts überholen auf der Autobahn: Was droht?",
+    "titelidee": "Rechts überholen: Wann ist es erlaubt? | Rüdiger",
+    "lage": "Heiligabend, 15:40 Uhr. Autobahn, alles frei. Du fährst links, mit Geschenken auf dem Rücksitz. Rechts neben dir: Rüdiger, mit Weihnachtsbaum quer auf dem Dach.",
+    "pruefungsfrage": "Wann darfst du auf der Autobahn rechts überholen?",
     "antworten": {
-     "A": "Immer, wenn links jemand trödelt",
-     "B": "Nie",
-     "C": "Bei dichtem Verkehr mit Fahrzeugschlangen",
-     "D": "Wenn Rüdiger hupt"
+     "A": "Wenn links einer trödelt",
+     "B": "Mit Lichthupe",
+     "C": "Wenn sich links eine Schlange gebildet hat",
+     "D": "Frag Rüdiger"
     },
     "richtig": "C",
-    "eskalation_idee": "Rüdiger überholt alles rechts, Seitenstreifen wird Rennstrecke, Bergwand, Leitplanke, Flugzeug-Startbahn",
-    "hoc": true
+    "regel": "Rechts schneller nur bei Fahrzeugschlangen (§ 7 Abs. 2 und 2a StVO); steht die linke Spur oder fährt sie höchstens 60, rechts höchstens 20 km/h schneller (ADAC)",
+    "betrag": "100 € und 1 Punkt",
+    "eskalation_idee": "Der Baum fegt Leitpfosten weg, sammelt Schilder, eine Raststätte und einen Chor ein, ein Rentier-Gespann hupt, am Ende schmückt die Autobahnmeisterei die ganze A7",
+    "quellen": [
+     "https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/rechts-ueberholen/",
+     "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "kaltstart": false,
+    "figuren": "v5",
+    "anlass": "Reiseverkehr an Heiligabend",
+    "hinweis": "Frage nach der Regel: Betrag darf gesprochen werden. Die Antwort C nicht vorher zeigen. Kein Unfall.",
+    "dubletten_geprueft": "2026-12-22",
+    "folge": 9
    }
   },
   {
    "datum": "2026-12-25",
    "11:30": {
     "serie": "kleingedruckt",
-    "folge": 30,
-    "saeule": "A",
-    "thema": "Drohne geschenkt: Was ist vor dem ersten Flug Pflicht?",
-    "anlass": "Erster Weihnachtsfeiertag: Drohnen unterm Baum",
-    "titelidee": "Drohne geschenkt: Was ist Pflicht? | Kleingedruckt",
-    "kernfakt": "ADAC (geprüft 17.12.2026): Registrierung beim Luftfahrt-Bundesamt ab 250 g Abfluggewicht; unter 250 g nur, wenn Kamera oder Sensor für personenbezogene Daten. Registriernummer (e-ID) muss an der Drohne angebracht sein (auch QR-Code). Kleiner Drohnenführerschein (A1/A3, 25 €) für Bestandsdrohnen ab 250 g bis unter 25 kg Pflicht; unter 250 g nicht. Drohnen-Haftpflichtversicherung für alle Drohnen vorgeschrieben; die normale Privathaftpflicht deckt Drohnen selten. Bußgelder bis 50.000 €. Mindestalter 16. Nur informieren, keine Produkt- oder Tarifempfehlung.",
-    "quellen": "ADAC „Drohnen: Diese Regeln gelten bei Führerschein, Registrierung und Kennzeichen“ https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/drohnen-fuehrerschein-registrierung/ ; Luftfahrt-Bundesamt/dipul.de vor Skript gegenprüfen",
-    "hooks": [
-     "Deine neue Drohne: Verstöße kosten bis zu 50.000 Euro.",
-     "Drohne geschenkt? Vor dem ersten Flug ist Pflicht: Registrierung.",
-     "Dieses Geschenk kostet dich bis zu 50.000 Euro, wenn du falsch fliegst."
+    "test": "T14",
+    "format_test": "liste",
+    "thema": "Drohne geschenkt: 8 Regeln vor dem ersten Flug",
+    "suchfrage": "Drohne geschenkt: Was muss ich beachten?",
+    "titelidee": "Drohne geschenkt: 8 Regeln vor dem ersten Flug",
+    "einstieg": "Drohne geschenkt? Acht Regeln, sonst wird der erste Flug teuer.",
+    "zeilen": [
+     "Ab 250 Gramm oder mit Kamera: registrieren",
+     "Registriernummer (e-ID): muss auf die Drohne",
+     "Ab 250 Gramm: kleiner Drohnenführerschein, 25 €",
+     "Versicherung: Pflicht für jede Drohne",
+     "Höhe: höchstens 120 Meter",
+     "Immer in Sichtweite",
+     "Über Menschenmengen: verboten",
+     "Verstoß: bis zu 50.000 €"
     ],
-    "hook": "Dieses Geschenk kostet dich bis zu 50.000 Euro, wenn du falsch fliegst.",
-    "bitte": "speichern: „Speicher das, bevor die Drohne fliegt“",
-    "loop": "Also, registrier die Drohne und:",
-    "teilmoment": "Drohnen sind ein Top-Geschenk – kaum jemand kennt die Pflichten",
-    "spannung": "Geschenkpaket mit Drohne, Checkliste Registrierung / Nummer / Versicherung, Preisschild 50.000 €",
-    "hinweis": "Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
-    "visuell": "3D: Drohne auf Geschenkpapier, Checkliste hakt sich ab, Preisschild-Stempel. Muster: Geschenk + Pflichten.",
-    "suchfrage": "Drohne fliegen: Was brauche ich?",
+    "schlussfrage": "Wusstest du, dass du eine Nummer brauchst?",
+    "quellen": [
+     "https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/drohnen-fuehrerschein-registrierung/",
+     "https://www.lba.de/DE/Drohnen/FAQ/01_FAQ_Allgemein/FAQ_node.html"
+    ],
+    "stand": "geprüft 22.12.2026",
     "hoc": true,
-    "rahmen": "strafe"
+    "kaltstart": false,
+    "karte_instagram": true,
+    "anlass": "Weihnachtsgeschenke",
+    "karte_youtube": true,
+    "hinweis": "Betrag für den Führerschein und Mindestalter (16) vor dem Skript auf der ADAC-Seite noch einmal lesen. Kulisse: Himmel mit Drohne, die bei jeder Zeile etwas anderes macht.",
+    "dubletten_geprueft": "2026-12-22",
+    "folge": 30
    },
    "17:30": {
-    "serie": "erklaert",
-    "saeule": "C",
-    "thema": "Warum heißt es „zwischen den Jahren“?",
-    "anlass": "Die Tage nach Weihnachten",
-    "titelidee": "Warum heißt es „zwischen den Jahren“? | Kurz erklärt",
-    "kernfakt": "Erklärung ungeklärt – als wahrscheinlichste Deutung darstellen: Früher begann das Jahr je nach Region und Kalender an verschiedenen Tagen (25.12., 1.1., 6.1.); die Tage dazwischen lagen „zwischen den Jahren“. Eine weitere Deutung: Differenz Mondjahr/Sonnenjahr. PRIMÄRQUELLE FEHLT: Fachquelle (Duden, GfdS, Grimm Wörterbuch, Sprachwissenschaft) vor Skript suchen, auch den Zeitraum „zwischen den Jahren“ belegen (nicht „7 Tage“ behaupten, die Hook-Zahl ggf. anpassen). Findet sich keine, Thema tauschen und im hinweis begründen.",
-    "quellen": "Fachquelle vor Skript suchen (Duden / GfdS / Grimm)",
-    "hooks": [
-     "Dein Kalender hat 7 Tage, die zu keinem Jahr gehören.",
-     "Zwischen den Jahren: Dein Kalender kennt dafür keinen Tag.",
-     "Dein Chef sagt zwischen den Jahren: Welches Jahr ist gemeint?"
+    "serie": "recht",
+    "test": "T14",
+    "format_test": "recht",
+    "thema": "Trennung: Er will die Diamantohrringe zurück",
+    "suchfrage": "Muss man Geschenke nach der Trennung zurückgeben?",
+    "titelidee": "Trennung: Geschenke zurückgeben? | Wer hat recht?",
+    "einstieg": "Er schenkt ihr Diamantohrringe. Dann ist Schluss – und er will sie zurück.",
+    "lage": "Zwei sind zusammen, er schenkt ihr teuren Schmuck. Nach der Trennung verlangt er alles zurück.",
+    "irrtum": "„Ist Schluss, gibt man die Geschenke zurück.“",
+    "antwort": "Sie. Geschenkt ist geschenkt: Zurück muss sie es nur bei grobem Undank (§ 530 BGB). Schluss machen allein reicht dafür nicht (OLG Frankfurt, 12.10.2022, 17 U 125/21).",
+    "betrag": "Im echten Fall ging es um Diamantohrringe und 200.000 €",
+    "schlussfrage": "Würdest du die Ohrringe behalten?",
+    "quellen": [
+     "https://www.lto.de/recht/nachrichten/n/olg-frankfurt-am-main-17u12521-grober-undank-schenkung-widerruf-trennung-beziehung-diamantohrringe-reich-lebensstil-rueckforderung-kein-ausgleichsanspruch",
+     "https://www.ergo.de/de/rechtsportal/rechtsfrage-des-tages/geschenke-zurueckfordern"
     ],
-    "hook": "Dein Kalender hat 7 Tage, die zu keinem Jahr gehören.",
-    "bitte": "kommentar: „Wann gehst du wieder arbeiten?“",
-    "loop": "Also, schau auf deinen Kalender und:",
-    "teilmoment": "Alle sagen es – keiner weiß, was es heißt",
-    "spannung": "Kalenderblätter, Jahresgrenzen 25.12./1.1./6.1., Lücke zwischen zwei Jahren",
-    "hinweis": "Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
-    "visuell": "3D: zwei Kalender-Jahre nebeneinander mit einer Lücke, Tage fallen hinein. Muster: Warum-Frage + Herkunft.",
-    "suchfrage": "Warum heißt es zwischen den Jahren?",
+    "stand": "geprüft 22.12.2026",
     "hoc": true,
-    "rahmen": "warum"
+    "kaltstart": false,
+    "anlass": "Bescherung",
+    "hinweis": "Echter Fall, aber keine echten Personen zeigen oder nachahmen: zwei neutrale Figuren, das Streitobjekt in der Mitte. Gilt für Paare ohne Trauschein; Ehe und Geld für ein Haus sind anders.",
+    "dubletten_geprueft": "2026-12-22",
+    "folge": 3
    },
    "20:00": {
     "serie": "ruediger",
-    "folge": 10,
+    "test": "T14",
+    "format_test": "pruefung",
     "thema": "Rüdiger fährt in die Umweltzone ohne Plakette",
     "suchfrage": "Umweltzone ohne Plakette: Was droht?",
-    "titelidee": "Umweltzone ohne Plakette: Erlaubt? | Rüdiger",
-    "kernfakt": "Umweltzonen (35. BImSchV, § 40 BImSchG): Einfahrt nur mit gültiger Feinstaubplakette in passender Farbe; fehlt sie, droht ein Bußgeld und 1 Punkt – Betrag nur mit Datum aus ADAC/UBA nennen. Wichtig: Es gibt nicht mehr überall Umweltzonen – im Skript „wo eine Umweltzone ist“ sagen. Quelle vor Bau prüfen.",
-    "quellen": [
-     "Umweltbundesamt Umweltzonen vor Bau suchen",
-     "ADAC Umweltplakette vor Bau suchen"
-    ],
-    "pruefungsfrage": "Was brauchst du für die Fahrt in eine Umweltzone?",
+    "titelidee": "Umweltzone ohne Plakette: Was droht? | Rüdiger",
+    "lage": "Erster Feiertag, 14 Uhr. Grünes Schild am Straßenrand. Du suchst deine Plakette.",
+    "pruefungsfrage": "Was kostet die Umweltzone ohne Plakette?",
     "antworten": {
-     "A": "Nur den Führerschein",
-     "B": "Eine Umweltplakette an der Frontscheibe",
-     "C": "Eine Maut-Vignette",
-     "D": "Rüdigers Warnweste"
+     "A": "20 Euro",
+     "B": "Einen Baum",
+     "C": "100 Euro",
+     "D": "Frag Rüdiger"
     },
-    "richtig": "B",
-    "eskalation_idee": "Städte werden zu Plaketten-Mosaik, Auto trägt 100 Plaketten, Plaketten-Berg, Stadtgrenze verschwindet",
-    "hoc": true
+    "richtig": "C",
+    "regel": "Einfahrt nur mit gültiger Plakette (Zeichen 270.1, Bußgeldkatalog Nr. 153)",
+    "betrag": "100 €",
+    "eskalation_idee": "Rüdiger malt sich die Plakette selbst, dann noch eine, sein Kombi wird zum Sammelalbum, Kinder tauschen Plaketten, eine Börse entsteht, das Fernsehen kommt",
+    "quellen": [
+     "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "kaltstart": false,
+    "figuren": "v5",
+    "hinweis": "Frage nach dem Betrag: Betrag NICHT sprechen oder zeigen, der Strafzettel zeigt nur „Bußgeldkatalog Nr. 153“. „Wo es noch eine Umweltzone gibt“ sagen, viele wurden abgeschafft.",
+    "dubletten_geprueft": "2026-12-22",
+    "folge": 10
    }
   },
   {
    "datum": "2026-12-26",
    "11:30": {
     "serie": "kleingedruckt",
-    "folge": 31,
-    "saeule": "A",
-    "thema": "Geschenk kaputt, Kassenbon weg: Reklamation trotzdem?",
-    "anlass": "Zweiter Feiertag: Geschenke ausgepackt, manches ist defekt",
-    "titelidee": "Reklamation ohne Kassenbon: Geht das? | Kleingedruckt",
-    "kernfakt": "Reklamation ist ohne Kassenbon möglich; der Gewährleistungsanspruch hängt nicht am Bon. Der Verkäufer darf Originalverpackung oder Etiketten nicht verlangen. Kaufnachweis anders möglich: Kreditkartenabrechnung/Kontoauszug oder Zeuge (ERGO Rechtsportal, Stand unbekannt – vor Skript gegen Verbraucherzentrale prüfen). Mangel innerhalb von sechs Monaten nach Kauf: Es wird vermutet, dass er schon beim Kauf da war; der Verkäufer muss das Gegenteil beweisen. NUR defekte Ware (Umtausch mangelfreier Ware lief am 30.11. → Dublette). Nur informieren, keine Rechtsberatung.",
-    "quellen": "ERGO Rechtsportal „Rechtsirrtum: Reklamation ohne Bon“ https://www.ergo.de/de/rechtsportal/rechtsirrtum/rechtsirrtum-reklamation-ohne-bon ; Verbraucherzentrale „Alles zu Gewährleistung und Garantie“ https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/alles-zu-gewaehrleistung-und-schadenersatz-5057",
-    "hooks": [
-     "Geschenk kaputt und Kassenbon weg? Du hast trotzdem Rechte.",
-     "Reklamation ohne Kassenbon: Das geht.",
-     "Kassenbon verloren? Der Händler darf dich nicht abwimmeln."
+    "test": "T14",
+    "format_test": "liste",
+    "thema": "Bahn zu spät: 8 Rechte, die du kennen musst",
+    "suchfrage": "Bahn zu spät: Welche Rechte habe ich?",
+    "titelidee": "Bahn zu spät: Wann gibt es Geld zurück? 8 Rechte",
+    "einstieg": "Dein Zug ist zu spät? Acht Rechte, die dir Geld bringen.",
+    "zeilen": [
+     "Ab 20 Minuten: Zugbindung weg, du nimmst einen anderen Zug",
+     "Ab 60 Minuten: 25 % zurück",
+     "Ab 120 Minuten: 50 % zurück",
+     "Ab 60 Minuten: Essen und Getränke, wenn es welche gibt",
+     "Du kommst nicht mehr weiter: Hotel bezahlt",
+     "Letzter Zug fällt aus: Taxi bis 120 €",
+     "Deutschlandticket: 1,50 € je Fall",
+     "Unter 4 €: wird nicht ausgezahlt"
     ],
-    "hook": "Geschenk kaputt und Kassenbon weg? Du hast trotzdem Rechte.",
-    "bitte": "speichern: „Speicher das für die Reklamation nach Weihnachten“",
-    "loop": "Also, such den Kontoauszug und:",
-    "teilmoment": "Jeder hat schon einen Bon verloren",
-    "spannung": "Defektes Geschenk, Papierkorb mit Bon, Kontoauszug als Beweis, Verkäufer am Tresen",
-    "hinweis": "Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
-    "visuell": "3D: Geschenkbox mit Riss, Bon fliegt weg, Kontoauszug erscheint als Ersatz, Stempel. Muster: Alltagsszene + Recht.",
-    "suchfrage": "Reklamation ohne Kassenbon möglich?",
+    "schlussfrage": "Wie viele Minuten waren bei dir der Rekord?",
+    "quellen": [
+     "https://www.bahnhof.de/entdecken/fahrgastrechte",
+     "https://www.verbraucherzentrale-niedersachsen.de/wissen/reise-mobilitaet/unterwegs-sein/ihre-rechte-bei-zugausfaellen-und-verspaetungen-120004",
+     "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/unterwegs-sein/unwetter-wenn-keine-bahn-mehr-faehrt-17705",
+     "https://www.bahn.de/faq/gk/angebot/zeitkarten/deutschland-ticket/fahrgastrechte"
+    ],
+    "stand": "geprüft 22.12.2026",
     "hoc": true,
-    "rahmen": "strafe"
+    "kaltstart": false,
+    "karte_instagram": true,
+    "anlass": "Rückreise nach den Feiertagen",
+    "hinweis": "Taxi nur, wenn die Ankunft zwischen 0 und 5 Uhr läge oder der letzte Zug ausfällt und du sonst nicht bis Mitternacht ankommst. Bei höherer Gewalt gibt es kein Geld (ein Satz im Skript). Keine Marke, kein Logo zeigen. Kulisse: Bahnsteig, Anzeigetafel zählt die Minuten hoch.",
+    "dubletten_geprueft": "2026-12-22",
+    "folge": 31,
+    "karte_youtube": false
    },
    "17:30": {
-    "serie": "erklaert",
-    "saeule": "C",
-    "thema": "Was sind die Raunächte?",
-    "anlass": "Die Tage nach Weihnachten",
-    "titelidee": "Was sind die Raunächte? | Kurz erklärt",
-    "kernfakt": "Raunächte: zwölf Nächte nach Weihnachten bis zum Dreikönigstag (6.1.), regional unterschiedlich gezählt. Eine Deutung führt sie auf die Differenz zwischen Mondjahr (354 Tage) und Sonnenjahr (365 Tage) zurück (volkskundlich, nicht gesichert). Bräuche (Räuchern, Orakel) als Brauch darstellen, nicht als Tatsache; kein Aberglaube als Fakt. PRIMÄRQUELLE FEHLT: volkskundliche Fachquelle (Handwörterbuch, Landesmuseum, Universität) vor Skript suchen. Findet sich keine, Thema tauschen und im hinweis begründen.",
-    "quellen": "Volkskundliche Fachquelle vor Skript suchen",
-    "hooks": [
-     "Deine nächsten 12 Nächte haben einen Namen: Raunächte.",
-     "Du schläfst gerade 12 Nächte, die früher als gefährlich galten.",
-     "12 Nächte, die früher als verboten-heilig galten: Raunächte."
+    "serie": "recht",
+    "test": "T14",
+    "format_test": "recht",
+    "thema": "Deine Schwester schläft seit drei Wochen bei dir, der Vermieter sagt: Das geht nicht",
+    "suchfrage": "Wie lange darf Besuch in der Mietwohnung bleiben?",
+    "titelidee": "Wie lange darf Besuch bleiben? | Wer hat recht?",
+    "einstieg": "Deine Schwester schläft seit drei Wochen bei dir. Der Vermieter sagt: Raus.",
+    "lage": "Mietwohnung, Gästebett im Wohnzimmer. Im Mietvertrag steht „Übernachtungsbesuch verboten“.",
+    "irrtum": "„Der Vermieter muss Besuch erlauben.“",
+    "antwort": "Du. Besuch darf dir der Vermieter nicht verbieten, auch nicht im Mietvertrag. Erst ab rund sechs Wochen am Stück gilt ein Gast als Mitbewohner, dann redet der Vermieter mit.",
+    "betrag": "Richtwert sechs Wochen, kein fester Betrag",
+    "schlussfrage": "Wie lange hältst du Besuch aus?",
+    "quellen": [
+     "https://www.ruv.de/newsroom/infocenter/gast-oder-untermieter",
+     "https://www.berliner-mieterverein.de/magazin/online/mm0307/030726/"
     ],
-    "hook": "Deine nächsten 12 Nächte haben einen Namen: Raunächte.",
-    "bitte": "kommentar: „Kennst du Bräuche aus den Raunächten?“",
-    "loop": "Also, schau in die Nacht und:",
-    "teilmoment": "Die Tage nach Weihnachten sind voller Bräuche",
-    "spannung": "Zwölf Kerzen, Räuchergefäß, Mondphasen und Sonnenkreis",
-    "hinweis": "Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
-    "visuell": "3D: zwölf Nächte als Perlenkette im Sternenhimmel, Mond und Sonne drehen sich. Muster: Warum-Frage + Brauch.",
-    "suchfrage": "Was sind die Raunächte?",
+    "stand": "geprüft 22.12.2026",
     "hoc": true,
-    "rahmen": "warum"
+    "kaltstart": false,
+    "anlass": "Weihnachtsbesuch",
+    "hinweis": "„Richtwert der Gerichte“ sagen, kein Gesetz. Manche Quellen nennen sechs bis acht Wochen.",
+    "dubletten_geprueft": "2026-12-22",
+    "folge": 4
    },
    "20:00": {
     "serie": "ruediger",
-    "folge": 11,
+    "test": "T14",
+    "format_test": "pruefung",
     "thema": "Rüdiger zieht den Anhänger mit Vollgas über die Autobahn",
-    "suchfrage": "Wie schnell darf ein Auto mit Anhänger auf der Autobahn fahren?",
+    "suchfrage": "Wie schnell darf ein Auto mit Anhänger fahren?",
     "titelidee": "Anhänger: Wie schnell auf der Autobahn? | Rüdiger",
-    "kernfakt": "Pkw mit Anhänger: Auf Autobahnen und Außerorts-Straßen grundsätzlich höchstens 80 km/h; mit Tempo-100-Zulassung (Plakette am Anhänger, Voraussetzungen) 100 km/h (§ 3 Abs. 3 / § 18 Abs. 5 StVO – vor Bau Wortlaut und ADAC-Seite prüfen). Betrag nur mit Datum nennen.",
-    "quellen": [
-     "https://www.gesetze-im-internet.de/stvo_2013/__18.html (vor Bau Wortlaut prüfen)",
-     "ADAC Tempolimit Anhänger vor Bau suchen"
-    ],
-    "pruefungsfrage": "Wie schnell darf ein Pkw mit Anhänger ohne Sonderzulassung auf der Autobahn fahren?",
+    "lage": "Zweiter Feiertag, 16 Uhr. Autobahn, Rückreise. Du fährst gemütlich nach Hause. Im Rückspiegel wird etwas größer.",
+    "pruefungsfrage": "Wie schnell darfst du mit Anhänger auf der Autobahn fahren?",
     "antworten": {
-     "A": "100 km/h",
-     "B": "80 km/h",
-     "C": "130 km/h",
-     "D": "Rüdiger: Lichtgeschwindigkeit"
+     "A": "80 km/h",
+     "B": "90 km/h",
+     "C": "Bis der Anhänger überholt",
+     "D": "Frag Rüdiger"
     },
-    "richtig": "B",
-    "eskalation_idee": "Anhänger wird zum Wohnwagen, dann zur Lok, dann zum Zug, Autobahn wird Gleis, Rüdiger zieht ganz Deutschland",
-    "hoc": true
+    "richtig": "A",
+    "regel": "80 km/h (§ 18 Abs. 5 StVO), mit Tempo-100-Plakette am Anhänger 100 km/h",
+    "betrag": "ab 16 km/h zu viel: 140 € und 1 Punkt",
+    "eskalation_idee": "Der Anhänger überholt Rüdiger, hebt ab, sammelt einen zweiten Anhänger ein, wird zum Zug, ein Schaffner kontrolliert Fahrkarten, die Bahn bietet einen Vertrag an",
+    "quellen": [
+     "https://www.bussgeldrechner.org/anhaenger.html",
+     "https://www.allianz.de/auto/anhaengerversicherung/geschwindigkeit-mit-anhaenger/"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "kaltstart": false,
+    "figuren": "v5",
+    "hinweis": "Frage nach der Regel: Betrag darf gesprochen werden, die Zahl 80 vorher nie zeigen oder sagen. Die Ausnahme mit Plakette (100 km/h) nur in die Beschreibung, wenn sie die Lösung nicht verrät. Niemand wird verletzt.",
+    "dubletten_geprueft": "2026-12-22",
+    "folge": 11
    }
   },
   {
    "datum": "2026-12-27",
    "11:30": {
     "serie": "kleingedruckt",
-    "folge": 32,
-    "saeule": "A",
-    "thema": "Resturlaub: Verfällt er an Silvester?",
-    "anlass": "Jahresende: Urlaubstage übrig",
-    "titelidee": "Verfällt dein Resturlaub am 31.12.? | Kleingedruckt",
-    "kernfakt": "Urlaub verfällt grundsätzlich zum 31.12.; Übertragung nur bei dringenden betrieblichen oder persönlichen Gründen, dann bis spätestens 31.3. des Folgejahres (§ 7 Abs. 3 BUrlG). Verfall zum 31.12. oder 31.3. setzt voraus, dass der Arbeitgeber zuvor individuell, konkret und rechtzeitig auf den Verfall hingewiesen hat (Resturlaubstage und Verfallsdatum nennen); allgemeine Hinweise im Vertrag oder Rundschreiben genügen nicht. Fehlt der Hinweis, verfällt der Urlaub nicht und wird auf das nächste Jahr übertragen (IHK Karlsruhe, geprüft 17.12.2026). Rechtsprechung: EuGH 6.11.2018 (C-684/16), BAG 19.2.2019 (9 AZR 423/16) – vor Skript gegenprüfen. Tarifverträge können abweichen. Nur informieren, keine Rechtsberatung.",
-    "quellen": "IHK Karlsruhe „Resturlaub zum Jahreswechsel“ https://www.ihk.de/karlsruhe/fachthemen/recht/arbeitsrecht/bestehende-arbeitsverhaeltnisse/resturlaub-zum-jahreswechsel-6937648 ; § 7 BUrlG https://www.gesetze-im-internet.de/burlg/__7.html",
-    "hooks": [
-     "Verfällt dein Resturlaub am 31. Dezember? Nicht immer.",
-     "Resturlaub am 31.12.: Dein Chef muss dich vorher warnen.",
-     "Dein Urlaub verfällt an Silvester? Nur unter einer Bedingung."
+    "test": "T14",
+    "format_test": "liste",
+    "thema": "8 Dinge, die dein Vermieter nicht darf",
+    "suchfrage": "Was darf der Vermieter nicht?",
+    "titelidee": "Was darf dein Vermieter nicht? 8 Regeln",
+    "einstieg": "Acht Dinge, die dein Vermieter nicht darf.",
+    "zeilen": [
+     "Mehr als drei Kaltmieten Kaution verlangen",
+     "Die Kaution auf einmal fordern: Du darfst in drei Raten zahlen",
+     "Einen Schlüssel behalten: nur mit deinem Ok",
+     "Ohne Ankündigung in die Wohnung kommen",
+     "Hund und Katze pauschal verbieten",
+     "Duschen nach 22 Uhr verbieten",
+     "Nebenkosten nach zwölf Monaten nachfordern",
+     "Ohne Grund kündigen"
     ],
-    "hook": "Dein Urlaub verfällt an Silvester? Nur unter einer Bedingung.",
-    "bitte": "teilen: „Schick das jemandem mit Resturlaub“",
-    "loop": "Also, check deine Urlaubstage und:",
-    "teilmoment": "Jeder kennt jemanden mit Resturlaub",
-    "spannung": "Kalender-Rest, Urlaubsstempel, Chef schreibt Brief mit Datum, 31.12.",
-    "hinweis": "Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
-    "visuell": "3D: Kalenderblatt mit Resturlaub-Tagen, Sanduhr, Brief des Chefs als Schutzschild. Muster: Frist + Bedingung.",
-    "suchfrage": "Verfällt Resturlaub am 31.12.?",
+    "schlussfrage": "Was davon hat dein Vermieter schon versucht?",
+    "quellen": [
+     "https://www.justiz.nrw/BS/lebenslagen/Haus_und_Wohnung/miete_/index.php",
+     "https://www.schwaebisch-hall.de/ratgeber/pflichten-und-regelungen/rechte-und-pflichten-mieter.html",
+     "https://www.ing.de/wissen/tricks-von-vermietern/",
+     "https://www.gesetze-im-internet.de/bgb/__556.html",
+     "https://www.gesetze-im-internet.de/bgb/__573.html"
+    ],
+    "stand": "geprüft 22.12.2026",
     "hoc": true,
-    "rahmen": "frist"
+    "kaltstart": false,
+    "karte_instagram": true,
+    "anlass": "Zwischen den Jahren: Post vom Vermieter, Nebenkosten bis 31.12.",
+    "hinweis": "Zeile 7: gemeint sind zwölf Monate nach Ende des Abrechnungszeitraums (§ 556 Abs. 3 BGB). Zeile 8: Er braucht ein berechtigtes Interesse, etwa Eigenbedarf (§ 573 BGB); das Zweifamilienhaus mit dem Vermieter ist eine Ausnahme. Kulisse: Hausschnitt, in jeder Zeile öffnet sich ein anderes Fenster.",
+    "dubletten_geprueft": "2026-12-22",
+    "folge": 32,
+    "karte_youtube": false
    },
    "17:30": {
-    "serie": "erklaert",
-    "saeule": "C",
-    "thema": "Warum heißt Silvester Silvester?",
-    "anlass": "Vier Tage vor dem Jahreswechsel",
-    "titelidee": "Warum heißt Silvester Silvester? | Kurz erklärt",
-    "kernfakt": "Benannt nach Papst Silvester I., Gedenktag 31.12. (Todestag 31.12.335). Papst Silvester I. starb nach katholischer Überlieferung am 31.12.335 – vor Skript in einer Fachquelle (Heiligenlexikon, Vatikan, Lexikon für Theologie und Kirche) belegen. Dass der Gedenktag auf den Jahresschluss fiel, erklärt den Namen im deutschen Sprachraum. Findet sich keine belastbare Quelle, Thema tauschen und im hinweis begründen.",
-    "quellen": "Fachquelle vor Skript suchen (Heiligenlexikon / Lexikon für Theologie und Kirche)",
-    "hooks": [
-     "Dein 31. Dezember heißt nach einem Papst.",
-     "Silvester war ein Papst. Dein 31. Dezember trägt seinen Namen.",
-     "Nur ein Papst gab dem 31. Dezember seinen Namen."
+    "serie": "recht",
+    "folge": 5,
+    "test": "T14",
+    "format_test": "recht",
+    "thema": "Grüner Pfeil: Hinter dir wird gehupt",
+    "suchfrage": "Muss man beim grünen Pfeil fahren?",
+    "titelidee": "Grüner Pfeil: Musst du fahren? | Wer hat recht?",
+    "schlussfrage": "Hupst du da auch?",
+    "quellen": [
+     "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html"
     ],
-    "hook": "Dein 31. Dezember heißt nach einem Papst.",
-    "bitte": "kommentar: „Wo feierst du Silvester?“",
-    "loop": "Also, schau auf den Kalender und:",
-    "teilmoment": "Alle feiern Silvester – keiner kennt den Namen",
-    "spannung": "Kalenderblatt 31.12., Papst-Statue, Zeitleiste 335 bis heute",
-    "hinweis": "Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
-    "visuell": "3D: Kalenderblatt 31.12. mit Heiligenschein, Papst im Hintergrund, Zeitleiste. Muster: Warum-Frage + Herkunft.",
-    "suchfrage": "Warum heißt Silvester Silvester?",
+    "stand": "geprüft 22.12.2026",
     "hoc": true,
-    "rahmen": "warum"
+    "lage": "Rote Ampel, grüner Pfeil. Du stehst, hinter dir hupt einer.",
+    "irrtum": "„Grüner Pfeil heißt: los.“",
+    "antwort": "Du. Der Pfeil erlaubt das Abbiegen nur, er verpflichtet dich nicht. Und vorher musst du anhalten.",
+    "betrag": "70 €, wer ohne Halt abbiegt",
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
    },
    "20:00": {
     "serie": "ruediger",
     "folge": 12,
-    "thema": "Rüdiger rast durch die Spielstraße",
-    "suchfrage": "Wie schnell darf man in der Spielstraße fahren?",
-    "titelidee": "Spielstraße: Wie schnell darf man? | Rüdiger",
-    "kernfakt": "Verkehrsberuhigter Bereich (Zeichen 325.1, Anlage 3 StVO): Fahrzeuge dürfen nur Schrittgeschwindigkeit fahren; Fußgänger dürfen die Straße in voller Breite nutzen und Kinder dürfen spielen, der Fahrverkehr darf sie nicht gefährden oder behindern. Wortlaut vor Bau prüfen; Betrag nur mit Datum nennen.",
+    "test": "T14",
+    "format_test": "pruefung",
+    "thema": "Rüdiger macht Picknick auf dem Standstreifen",
+    "suchfrage": "Was kostet Parken auf dem Standstreifen?",
+    "titelidee": "Parken auf dem Standstreifen: Was droht? | Rüdiger",
     "quellen": [
-     "https://www.gesetze-im-internet.de/stvo_2013/anlage_3.html (vor Bau Wortlaut prüfen)",
-     "ADAC verkehrsberuhigter Bereich vor Bau suchen"
+     "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html"
     ],
-    "pruefungsfrage": "Wie schnell darfst du im verkehrsberuhigten Bereich fahren?",
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "hinweis": "Niemand läuft auf die Fahrbahn, das Warndreieck steht.",
+    "lage": "Sonntag, 16:30 Uhr, Rückreise-Stau auf der Autobahn. Rechts neben dir riecht es nach Bratwurst.",
+    "pruefungsfrage": "Was kostet Parken auf dem Standstreifen?",
     "antworten": {
-     "A": "30 km/h",
-     "B": "20 km/h",
-     "C": "Schrittgeschwindigkeit",
-     "D": "Rüdiger: Mach 3"
+     "A": "70 Euro",
+     "B": "20 Euro",
+     "C": "Einen Nudelsalat",
+     "D": "Frag Rüdiger"
+    },
+    "richtig": "A",
+    "regel": "Halten ist auf der Autobahn auch auf dem Seitenstreifen verboten (§ 18 Abs. 8 StVO)",
+    "betrag": "70 €, nur Halten 30 €",
+    "eskalation_idee": "Campingtisch, Grill, Oma Erna spielt Federball, andere stellen sich dazu, Bierbänke, Blaskapelle, Volksfest mit Riesenrad, die Polizei schneidet das Band durch",
+    "figuren": "v5",
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   }
+  },
+  {
+   "datum": "2026-12-28",
+   "11:30": {
+    "serie": "kleingedruckt",
+    "folge": 33,
+    "test": "T14",
+    "format_test": "liste",
+    "thema": "Das verfällt an Silvester: 8 Fristen",
+    "suchfrage": "Was verfällt am 31. Dezember 2026?",
+    "titelidee": "Was verfällt an Silvester? 8 Fristen bis 31.12.",
+    "schlussfrage": "Was davon hast du noch offen?",
+    "quellen": [
+     "https://www.frankfurt-main.ihk.de/recht/frage-der-woche/warum-ist-der-31-dezember-2026-fuer-unternehmen-wichtig--7265622",
+     "https://www.gesetze-im-internet.de/bgb/__556.html",
+     "https://www.ihk.de/karlsruhe/fachthemen/recht/arbeitsrecht/bestehende-arbeitsverhaeltnisse/resturlaub-zum-jahreswechsel-6937648",
+     "https://www.infranken.de/ratgeber/karriere-geld/sparzulagen-2026-fristen-wohnungsbaupraemie-riester-zulage-arbeitnehmersparzulage-art-6419518",
+     "https://www.biallo.de/verbraucherschutz/news/das-aendert-sich-im-dezember-2026-diese-fristen-verfallen-zu-silvester/"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "einstieg": "Am Donnerstag um Mitternacht verlierst du vielleicht Geld.",
+    "zeilen": [
+     "Gutscheine aus 2023",
+     "Geld, das dir jemand seit 2023 schuldet",
+     "Freiwillige Steuererklärung für 2022",
+     "Riester-Zulage für 2024: 175 €, je Kind bis 300 €",
+     "Wohnungsbauprämie für 2024",
+     "Arbeitnehmersparzulage für 2022",
+     "Nebenkosten 2025: Kommt die Abrechnung später, zahlst du meist nichts nach",
+     "Resturlaub: nur weg, wenn dein Chef dich gewarnt hat"
+    ],
+    "karte_youtube": true,
+    "karte_instagram": true,
+    "hinweis": "Handwerkerbonus NICHT nennen: Die Kürzung auf 15 % ist nicht beschlossen (Stand 22.12.2026). Gutschein und Steuererklärung liefen schon einzeln.",
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   },
+   "17:30": {
+    "serie": "recht",
+    "folge": 6,
+    "test": "T14",
+    "format_test": "recht",
+    "thema": "Regal 1,99 €, Kasse 2,99 €: Welcher Preis gilt?",
+    "suchfrage": "Welcher Preis gilt: Regal oder Kasse?",
+    "titelidee": "Regal oder Kasse: Welcher Preis gilt? | Wer hat recht?",
+    "schlussfrage": "Zahlst du oder lässt du es liegen?",
+    "quellen": [
+     "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/ihre-rechte-im-supermarkt-11-fakten-fuer-den-einkauf-39910"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "lage": "Am Regal steht 1,99 €, die Kasse zeigt 2,99 €.",
+    "irrtum": "„Der Preis am Regal gilt.“",
+    "antwort": "Die Kasse. Der Kauf entsteht erst dort. Du darfst die Ware aber liegen lassen.",
+    "betrag": "1 € Unterschied, den du nicht einfordern kannst",
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   },
+   "20:00": {
+    "serie": "ruediger",
+    "folge": 13,
+    "test": "T14",
+    "format_test": "pruefung",
+    "thema": "Rüdiger fährt mit der Eisplatte auf dem Autodach",
+    "suchfrage": "Was kostet Schnee auf dem Autodach?",
+    "titelidee": "Schnee auf dem Autodach: Was droht? | Rüdiger",
+    "quellen": [
+     "https://presse.adac.de/regionalclubs/suedbayern/diese-sanktionen-drohen-im-winter.html",
+     "https://www.zdfheute.de/ratgeber/bussgeld-auto-winter-100.html"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "lage": "Montag, 7:20 Uhr, minus fünf Grad. Du fährst zur Arbeit.",
+    "pruefungsfrage": "Was kostet Schnee auf dem Autodach?",
+    "antworten": {
+     "A": "25 Euro",
+     "B": "80 Euro",
+     "C": "Einen Skipass",
+     "D": "Frag Rüdiger"
+    },
+    "richtig": "A",
+    "regel": "Dach muss vor der Fahrt frei sein (§ 23 StVO)",
+    "betrag": "25 €",
+    "eskalation_idee": "Schneeball, Eisplatte segelt als Ufo, Kinder rodeln, Skilift aufs Dach, Oma Erna verkauft Glühwein auf der Hütte",
+    "figuren": "v5",
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   }
+  },
+  {
+   "datum": "2026-12-29",
+   "11:30": {
+    "serie": "kleingedruckt",
+    "folge": 34,
+    "test": "T14",
+    "format_test": "liste",
+    "thema": "Böllern: 8 Regeln, die teuer werden",
+    "suchfrage": "Was ist beim Böllern verboten?",
+    "titelidee": "Böllern: Was ist verboten? 8 Regeln für Silvester",
+    "schlussfrage": "Böllerst du noch oder lässt du es?",
+    "quellen": [
+     "https://www.gesetze-im-internet.de/sprengv_1/__23.html",
+     "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/silvesterfeuerwerk-was-ist-erlaubt-und-sicher-114630",
+     "https://www.test.de/Silvester-Richtig-knallen-diese-Versicherung-zahlt-4652658-6269985/",
+     "https://www.evz.de/themen/reisen-tourismus/feuerwerk/"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "hinweis": "Verkaufsstart ist an diesem Tag. Zeile 3 lief am 09.12. einzeln. Nimmt die Termin-Themen „Böller aus Polen“ und „Wo ist Böllern verboten?“ auf.",
+    "einstieg": "Heute startet der Böllerverkauf. Acht Regeln, die richtig teuer werden.",
+    "zeilen": [
+     "Kaufen: nur vom 29. bis 31. Dezember",
+     "Raketen und Böller: erst ab 18",
+     "Zünden: nur am 31. Dezember und 1. Januar",
+     "Verboten direkt neben Krankenhaus, Kirche, Kinder- und Altersheim",
+     "Verboten direkt neben Gebäuden, die leicht brennen",
+     "Böller ohne Zulassung, etwa aus Polen: strafbar",
+     "Profi-Feuerwerk (F3, F4): für Privatleute verboten",
+     "Bußgeld: bis zu 50.000 €"
+    ],
+    "karte_youtube": false,
+    "karte_instagram": true,
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   },
+   "17:30": {
+    "serie": "recht",
+    "folge": 7,
+    "test": "T14",
+    "format_test": "recht",
+    "thema": "Eine Frau steht in der Parklücke und hält sie frei",
+    "suchfrage": "Darf man eine Parklücke freihalten?",
+    "titelidee": "Parklücke freihalten: Darf man das? | Wer hat recht?",
+    "schlussfrage": "Was machst du: warten, hupen, weiterfahren?",
+    "quellen": [
+     "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html",
+     "https://www.gesetze-im-internet.de/stvo_2013/__12.html",
+     "https://www.ergo.de/de/rechtsportal/verkehrsrecht/halten-und-parken/parkluecke-freihalten-verboten",
+     "https://www.arag.de/rechtsschutzversicherung/verkehrsrechtsschutz/parkplatz-wem-gehoert-die-luecke/"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "lage": "Du willst einparken. Sie sagt: „Mein Mann kommt gleich.“",
+    "irrtum": "„Wer zuerst da ist, hat den Platz.“",
+    "antwort": "Du. Vorrang an der Lücke hat, wer sie zuerst mit dem Fahrzeug erreicht (§ 12 Abs. 5 StVO). Zu Fuß freihalten ist nicht erlaubt und kann Nötigung sein. Drängelst du sie weg, bist du aber selbst dran.",
+    "betrag": "10 €, wer den Vorrang missachtet",
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   },
+   "20:00": {
+    "serie": "ruediger",
+    "folge": 14,
+    "test": "T14",
+    "format_test": "pruefung",
+    "thema": "Rüdiger fährt mit Pferdemaske",
+    "suchfrage": "Darf man mit Maske Auto fahren?",
+    "titelidee": "Mit Maske Auto fahren: erlaubt? | Rüdiger",
+    "quellen": [
+     "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "lage": "Dienstag, 17 Uhr, rote Ampel. Im Auto neben dir sitzt ein Pferd.",
+    "pruefungsfrage": "Was kostet eine Maske am Steuer?",
+    "antworten": {
+     "A": "10 Euro",
+     "B": "60 Euro",
+     "C": "Einen Eimer Karotten",
+     "D": "Frag Rüdiger"
+    },
+    "richtig": "B",
+    "regel": "Gesicht verdeckt beim Fahren (§ 23 Abs. 4 StVO)",
+    "betrag": "60 €",
+    "eskalation_idee": "Er probt für die Silvesterparty: Polizeipferd grüßt, Kutscher fragt nach dem Preis, Karotten, Hufschmied, er gewinnt das Pferderennen",
+    "figuren": "v5",
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   }
+  },
+  {
+   "datum": "2026-12-30",
+   "11:30": {
+    "serie": "kleingedruckt",
+    "folge": 35,
+    "test": "T14",
+    "format_test": "liste",
+    "thema": "Das ändert sich am 1. Januar: 8 Beträge",
+    "suchfrage": "Was ändert sich ab 1. Januar 2027?",
+    "titelidee": "Was ändert sich 2027? 8 Beträge ab 1. Januar",
+    "schlussfrage": "Was trifft dich am meisten?",
+    "quellen": [
+     "https://www.verbraucherzentrale.de/node/127791",
+     "https://www.aok.de/pk/news/gkv-aenderungen-fuer-versicherte-ab-2027/",
+     "https://www.bundesregierung.de/breg-de/suche/entlastung-spritpreise-2453192",
+     "https://www.finanz.de/news/neue-steuerregeln-2027-aenderungen-11003/"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "pruefen": "Kurz vor dem Bau prüfen: Ist ein Spritpreisdeckel oder eine Verlängerung des Tankrabatts beschlossen? Hat der Bundestag Kindergeld oder Grundfreibetrag doch noch geändert?",
+    "einstieg": "In zwei Tagen ändern sich acht Beträge. Einer davon trifft fast jeden.",
+    "zeilen": [
+     "Medikamente: 7,50 bis 15 € Zuzahlung statt 5 bis 10 €",
+     "Krankenhaus: 15 € am Tag statt 10 €",
+     "Zahnersatz: Kasse zahlt 50 % statt 60 %",
+     "Tanken: Tankrabatt endet, rund 17 Cent je Liter",
+     "Minijob: bis 633 € statt 603 €",
+     "Mindestlohn: 14,60 € statt 13,90 €",
+     "Deutschlandticket: 66,80 € statt 63 €",
+     "Kindergeld: bleibt erst einmal bei 259 €"
+    ],
+    "karte_youtube": false,
+    "karte_instagram": true,
+    "hinweis": "Grundfreibetrag und höheres Kindergeld NICHT als beschlossen nennen: Der Bundestag stimmt erst im Januar ab (Stand 22.12.2026).",
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   },
+   "17:30": {
+    "serie": "recht",
+    "folge": 8,
+    "test": "T14",
+    "format_test": "recht",
+    "thema": "Eine Traube probiert: Darf man das?",
+    "suchfrage": "Darf man im Supermarkt Trauben probieren?",
+    "titelidee": "Trauben probieren im Supermarkt | Wer hat recht?",
+    "schlussfrage": "Ehrlich: Hast du schon mal probiert?",
+    "quellen": [
+     "https://www.oekotest.de/geld-versicherungen/Darf-ich-im-Supermarkt-Trauben-naschen-Einkaufsmythen-im-Faktencheck_15761_1.html"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "lage": "Du kostest eine Traube. Der Marktleiter kommt.",
+    "irrtum": "„Eine Traube probieren darf jeder.“",
+    "antwort": "Der Marktleiter. Probieren ist ohne Erlaubnis nicht drin, auch nicht bei offenen Trauben.",
+    "betrag": "eine Traube, ein paar Cent",
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   },
+   "20:00": {
+    "serie": "ruediger",
+    "folge": 15,
+    "test": "T14",
+    "format_test": "pruefung",
+    "thema": "Rüdiger parkt seinen Diesel an der Ladesäule",
+    "suchfrage": "Was kostet Parken an der Ladesäule ohne E-Auto?",
+    "titelidee": "Verbrenner an der Ladesäule: Was droht? | Rüdiger",
+    "quellen": [
+     "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "lage": "Mittwoch, 11 Uhr. Dein E-Auto hat noch zwei Prozent, eine Säule ist frei.",
+    "pruefungsfrage": "Was kostet der E-Platz ohne E-Auto?",
+    "antworten": {
+     "A": "15 Euro",
+     "B": "Eine Kugel Strom",
+     "C": "55 Euro",
+     "D": "Frag Rüdiger"
     },
     "richtig": "C",
-    "eskalation_idee": "Kinder spielen auf der Straße, Rüdiger rast, Schneemänner weichen aus, Rennstrecke wird Schlittenpiste",
-    "hoc": true
+    "regel": "Parkplatz nur für E-Autos",
+    "betrag": "55 €",
+    "eskalation_idee": "Er steckt das Kabel in den Auspuff, der Kombi lädt sich auf, leuchtet, schwebt, die ganze Stadt hat Strom, dein Auto rollt nach Hause",
+    "figuren": "v5",
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   }
+  },
+  {
+   "datum": "2026-12-31",
+   "11:30": {
+    "serie": "kleingedruckt",
+    "folge": 36,
+    "test": "T14",
+    "format_test": "liste",
+    "thema": "Heute arbeiten? 7 Zuschläge, die steuerfrei sind",
+    "suchfrage": "Wie viel Zuschlag gibt es an Silvester?",
+    "titelidee": "Zuschlag an Silvester: So viel ist steuerfrei",
+    "schlussfrage": "Wer von euch arbeitet heute Nacht?",
+    "quellen": [
+     "https://www.gesetze-im-internet.de/estg/__3b.html",
+     "https://www.vlh.de/arbeiten-pendeln/beruf/feiertagszuschlag-co-lohnzuschlaege-steuerfrei-erhalten.html"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "hinweis": "Klarstellen: Steuerfrei heißt nicht, dass der Chef zahlen muss.",
+    "einstieg": "Du arbeitest heute Nacht? Dann schau auf diese sieben Zahlen.",
+    "zeilen": [
+     "Silvester ab 14 Uhr: bis 125 %",
+     "Neujahr: bis 125 %",
+     "Nachts von 20 bis 6 Uhr: bis 25 %",
+     "Von 0 bis 4 Uhr, Schicht vor Mitternacht begonnen: bis 40 %",
+     "Sonntags: bis 50 %",
+     "Heiligabend ab 14 Uhr, Weihnachten, 1. Mai: bis 150 %",
+     "Nachtzuschlag kommt obendrauf: nach Mitternacht bis 165 %"
+    ],
+    "karte_youtube": true,
+    "karte_instagram": true,
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   },
+   "17:30": {
+    "serie": "recht",
+    "folge": 9,
+    "test": "T14",
+    "format_test": "recht",
+    "thema": "Silvesterparty: Der Nachbar klingelt um 1 Uhr",
+    "suchfrage": "Gilt an Silvester Nachtruhe?",
+    "titelidee": "Gilt an Silvester Nachtruhe? | Wer hat recht?",
+    "schlussfrage": "Bis wann muss man das heute aushalten?",
+    "quellen": [
+     "https://www.test.de/Partyrecht-Was-beim-Feiern-erlaubt-ist-und-was-nicht-5098142-0/",
+     "https://www.arag.de/rechtsschutzversicherung/mietrechtsschutz/was-ist-eigentlich-ruhestoerung",
+     "https://www.gesetze-im-internet.de/owig_1968/__117.html"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "lage": "Deine Party läuft, um 1 Uhr klingelt der Nachbar.",
+    "irrtum": "„An Silvester gibt es keine Nachtruhe.“",
+    "antwort": "Der Nachbar. Die Nachtruhe ab 22 Uhr gilt auch an Silvester. Rund um Mitternacht wird Feiern meist geduldet, einen Freibrief für die ganze Nacht gibt es nicht.",
+    "betrag": "bis zu 5.000 € (§ 117 OWiG)",
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   },
+   "20:00": {
+    "serie": "ruediger",
+    "folge": 16,
+    "test": "T14",
+    "format_test": "pruefung",
+    "thema": "Rüdiger böllert vor dem Altenheim",
+    "suchfrage": "Wo ist Böllern immer verboten?",
+    "titelidee": "Böllern vor dem Altenheim: verboten? | Rüdiger",
+    "quellen": [
+     "https://www.gesetze-im-internet.de/sprengv_1/__23.html"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "hinweis": "Niemand wird verletzt, keine Anleitung.",
+    "lage": "Silvester, 18 Uhr. Du bringst Oma Erna nach Hause.",
+    "pruefungsfrage": "Wo ist Böllern immer verboten?",
+    "antworten": {
+     "A": "Nirgends, ist ja Silvester",
+     "B": "Direkt neben dem Altenheim",
+     "C": "Auf dem Mond",
+     "D": "Frag Rüdiger"
+    },
+    "richtig": "B",
+    "regel": "Verboten direkt neben Kirchen, Krankenhäusern, Kinder- und Altersheimen (§ 23 Abs. 1 der 1. SprengV)",
+    "betrag": "kein fester Betrag, im Bild steht das Verbot",
+    "eskalation_idee": "Ein Einkaufswagen voll Raketen, die Senioren bilden eine Löschkette, Wasserbomben, Rollator-Ballett, Oma Erna schreibt „Prosit“ mit einer einzigen Wunderkerze",
+    "figuren": "v5",
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   }
+  },
+  {
+   "datum": "2027-01-01",
+   "11:30": {
+    "serie": "kleingedruckt",
+    "folge": 37,
+    "test": "T14",
+    "format_test": "liste",
+    "thema": "Brückentage 2027: 4 Feiertage sind weg, so holst du sie zurück",
+    "suchfrage": "Wie liegen die Brückentage 2027?",
+    "titelidee": "Brückentage 2027: So holst du 4 Feiertage zurück",
+    "schlussfrage": "Welche Brücke nimmst du?",
+    "quellen": [
+     "selbst gerechnet aus dem Kalender 2027"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "hinweis": "1. Mai (Sa), 3. Oktober (So), 25.12. (Sa) und 26.12. (So) fallen aufs Wochenende.",
+    "einstieg": "2027 klaut dir vier Feiertage. So holst du sie dir zurück.",
+    "zeilen": [
+     "Neujahr: 1 Urlaubstag, 4 Tage frei",
+     "Ostern: 4 Urlaubstage, 10 Tage frei",
+     "Ostern lang: 8 Urlaubstage, 16 Tage frei",
+     "Himmelfahrt: 1 Urlaubstag, 4 Tage frei",
+     "Himmelfahrt lang: 4 Urlaubstage, 9 Tage frei",
+     "Pfingsten: 4 Urlaubstage, 9 Tage frei",
+     "Himmelfahrt bis Pfingsten: 6 Urlaubstage, 12 Tage frei",
+     "Fronleichnam (nicht überall): 1 Urlaubstag, 4 Tage frei"
+    ],
+    "karte_youtube": false,
+    "karte_instagram": true,
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   },
+   "17:30": {
+    "serie": "recht",
+    "folge": 10,
+    "test": "T14",
+    "format_test": "recht",
+    "thema": "Rakete trifft dein Auto: Wer zahlt?",
+    "suchfrage": "Rakete trifft Auto: Wer zahlt?",
+    "titelidee": "Rakete trifft Auto: Wer zahlt? | Wer hat recht?",
+    "schlussfrage": "Was hat Silvester bei dir kaputt gemacht?",
+    "quellen": [
+     "https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/silvester-boeller-haftung/",
+     "https://www.test.de/Silvester-Richtig-knallen-diese-Versicherung-zahlt-4652658-6269985/"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "hinweis": "Nur informieren, keine Tarif-Empfehlung.",
+    "lage": "Neujahr, dein Lack ist verbrannt. Der Nachbar sagt: „Zahlt doch deine Versicherung.“",
+    "irrtum": "„Dafür ist deine Kasko da.“",
+    "antwort": "Du. Wer die Rakete zündet, haftet. Kennst du ihn nicht, zahlt die Teilkasko Brand und Explosion, Vandalismus nur die Vollkasko.",
+    "betrag": "kein Bußgeld, es geht um den ganzen Schaden",
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   },
+   "20:00": {
+    "serie": "ruediger",
+    "folge": 17,
+    "test": "T14",
+    "format_test": "pruefung",
+    "thema": "Rüdiger mit dem Laubbläser am Neujahrsmorgen",
+    "suchfrage": "Darf man an Neujahr den Laubbläser benutzen?",
+    "titelidee": "Laubbläser am Feiertag: erlaubt? | Rüdiger",
+    "quellen": [
+     "https://www.umweltbundesamt.de/themen/wohin-dem-laub",
+     "https://www.gelsenkirchen.de/de/infrastruktur/umwelt/laerm/_doc/Informationen_zur_Nutzung_von_Laubsaugern_und_Laubbläsern.pdf"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "lage": "Neujahr, 7 Uhr. Du schläfst seit zwei Stunden.",
+    "pruefungsfrage": "Ab wann darf der Laubbläser heute laufen?",
+    "antworten": {
+     "A": "Ab sieben Uhr",
+     "B": "Nach dem ersten Kaffee",
+     "C": "Den ganzen Tag nicht",
+     "D": "Frag Rüdiger"
+    },
+    "richtig": "C",
+    "regel": "In Wohngebieten an Sonn- und Feiertagen ganz verboten, werktags nur 9 bis 13 und 15 bis 17 Uhr (32. BImSchV)",
+    "betrag": "bis zu 50.000 €",
+    "eskalation_idee": "Er bläst den Böllermüll zum Nachbarn, der bläst zurück, die ganze Straße, Konfetti-Tornado, der Dackel fliegt, am Ende ist nur Rüdigers Garten voll",
+    "figuren": "v5",
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   }
+  },
+  {
+   "datum": "2027-01-02",
+   "11:30": {
+    "serie": "kleingedruckt",
+    "folge": 38,
+    "test": "T14",
+    "format_test": "liste",
+    "thema": "Neu für Autofahrer 2027: 8 Änderungen",
+    "suchfrage": "Was ändert sich 2027 für Autofahrer?",
+    "titelidee": "Was ändert sich 2027 für Autofahrer? 8 Regeln",
+    "schlussfrage": "Welches Jahr steht auf deinem Führerschein?",
+    "quellen": [
+     "https://www.adac.de/news/neu-in-2027-aenderungen-fuer-autofahrer/",
+     "https://www.bundesregierung.de/breg-de/aktuelles/faq-fuehrerschein-umtausch-1842574"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "einstieg": "Schau auf deinen Führerschein. Steht da 2002, 2003 oder 2004?",
+    "zeilen": [
+     "Führerschein von 2002 bis 2004: bis 19. Januar umtauschen",
+     "Verpasst: 10 € Verwarnungsgeld",
+     "Digitaler Führerschein: gilt seit 16. Dezember in der i-Kfz-App",
+     "E-Scooter ab 1. März: Gehweg und Fahren zu zweit werden teurer",
+     "Österreich: Stoppschild überfahren 80 €",
+     "Österreich: Halteverbot 60 €",
+     "Österreich: Vignette nur noch digital",
+     "Auto beim Händler bar zahlen: ab 10. Juli nur bis 10.000 €"
+    ],
+    "karte_youtube": false,
+    "karte_instagram": true,
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   },
+   "17:30": {
+    "serie": "recht",
+    "folge": 11,
+    "test": "T14",
+    "format_test": "recht",
+    "thema": "Taschenkontrolle an der Kasse: Musst du sie öffnen?",
+    "suchfrage": "Ist Taschenkontrolle im Supermarkt erlaubt?",
+    "titelidee": "Taschenkontrolle im Supermarkt | Wer hat recht?",
+    "schlussfrage": "Machst du sie trotzdem auf?",
+    "quellen": [
+     "https://www.arag.com/medien/pdf/2025.03.13_arag_verbraucherinformation_rechte_beim_einkaufen.pdf",
+     "https://www.vzhh.de/themen/lebensmittel-ernaehrung/einkaufsfalle-supermarkt/was-ist-im-supermarkt-erlaubt-was-nicht"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "lage": "Die Kassiererin will in deine Tasche sehen und zeigt auf das Schild am Eingang.",
+    "irrtum": "„Wenn das Schild hängt, musst du.“",
+    "antwort": "Du. Ohne begründeten Verdacht musst du die Tasche nicht öffnen. Das Schild ändert daran nichts.",
+    "betrag": "0 €",
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   },
+   "20:00": {
+    "serie": "ruediger",
+    "folge": 18,
+    "test": "T14",
+    "format_test": "pruefung",
+    "thema": "Rüdiger fährt rückwärts durch die Einbahnstraße",
+    "suchfrage": "Darf man in der Einbahnstraße rückwärts fahren?",
+    "titelidee": "Rückwärts in der Einbahnstraße? | Rüdiger",
+    "quellen": [
+     "https://www.adac.de/news/einbahnstrassen-rueckwaertsfahren/",
+     "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "lage": "Samstag, 15 Uhr. Einbahnstraße, dir kommt ein Auto entgegen. Rückwärts.",
+    "pruefungsfrage": "Darfst du rückwärts zur Parklücke fahren?",
+    "antworten": {
+     "A": "Ja, wenn die Lücke frei ist",
+     "B": "Ja, mit Piepton",
+     "C": "Nein",
+     "D": "Frag Rüdiger"
+    },
+    "richtig": "C",
+    "regel": "Nur direktes Einparken und Ausfahren sind erlaubt (BGH, VI ZR 287/22)",
+    "betrag": "25 €",
+    "eskalation_idee": "Der Bus fährt rückwärts, der Postbote nimmt die Briefe zurück, die Turmuhr läuft rückwärts, plötzlich ist wieder Silvester",
+    "figuren": "v5",
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   }
+  },
+  {
+   "datum": "2027-01-03",
+   "11:30": {
+    "serie": "kleingedruckt",
+    "folge": 39,
+    "test": "T14",
+    "format_test": "liste",
+    "thema": "Falschparken: Was kostet was? 8 Beträge",
+    "suchfrage": "Was kostet Falschparken?",
+    "titelidee": "Falschparken: Was kostet was? 8 Beträge",
+    "schlussfrage": "Was sollte am teuersten sein?",
+    "quellen": [
+     "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "hinweis": "Überraschung: die zugeparkte Einfahrt ist am billigsten.",
+    "einstieg": "Eine Einfahrt zuparken ist billiger, als du denkst.",
+    "zeilen": [
+     "Einfahrt zugeparkt: ab 10 €",
+     "Ohne Parkschein: 20 bis 40 €",
+     "Im Halteverbot: 25 €",
+     "Auf Gehweg oder Radweg: 55 €",
+     "In zweiter Reihe: 55 €",
+     "Auf dem Behindertenparkplatz: 55 €",
+     "Auf dem E-Auto-Platz ohne E-Auto: 55 €",
+     "Feuerwehrzufahrt: 55 €, blockierst du einen Einsatz 100 €"
+    ],
+    "karte_youtube": true,
+    "karte_instagram": true,
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   },
+   "17:30": {
+    "serie": "recht",
+    "folge": 12,
+    "test": "T14",
+    "format_test": "recht",
+    "thema": "Rote Fußgängerampel, weit und breit kein Auto",
+    "suchfrage": "Was kostet zu Fuß bei Rot über die Ampel?",
+    "titelidee": "Zu Fuß bei Rot: Was kostet das? | Wer hat recht?",
+    "schlussfrage": "Gehst du, wenn wirklich niemand kommt?",
+    "quellen": [
+     "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "lage": "Sonntagmorgen, Straße leer. Du gehst. Ein Vater mit Kind schimpft.",
+    "irrtum": "„Kommt ja keiner.“",
+    "antwort": "Der Vater. Rot gilt auch, wenn nichts kommt.",
+    "betrag": "5 €",
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   },
+   "20:00": {
+    "serie": "ruediger",
+    "folge": 19,
+    "test": "T14",
+    "format_test": "pruefung",
+    "thema": "Rüdiger fährt Slalom um die Halbschranke",
+    "suchfrage": "Was kostet es, um die Schranke zu fahren?",
+    "titelidee": "Um die Halbschranke gefahren: Was droht? | Rüdiger",
+    "quellen": [
+     "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "hinweis": "Der Zug steht, bevor etwas passiert. Kein Unfall im Bild.",
+    "lage": "Sonntag, 17 Uhr. Rotes Blinklicht, die Schranke ist unten.",
+    "pruefungsfrage": "Was kostet der Slalom um die Schranke?",
+    "antworten": {
+     "A": "100 Euro",
+     "B": "700 Euro und drei Monate Fahrverbot",
+     "C": "Eine Bahncard",
+     "D": "Frag Rüdiger"
+    },
+    "richtig": "B",
+    "regel": "Bahnübergang trotz geschlossener Halbschranke (§ 19 StVO)",
+    "betrag": "700 € und 3 Monate Fahrverbot",
+    "eskalation_idee": "Er steckt zwischen den Schranken fest, der Zug hält, Fahrgäste picknicken, der Schaffner kontrolliert ihn, er wird Haltestelle mit Fahrplan",
+    "figuren": "v5",
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   }
+  },
+  {
+   "datum": "2027-01-04",
+   "11:30": {
+    "serie": "kleingedruckt",
+    "folge": 40,
+    "test": "T14",
+    "format_test": "liste",
+    "thema": "Krankenkasse: 8 Dinge, die jetzt mehr kosten",
+    "suchfrage": "Was wird 2027 bei der Krankenkasse teurer?",
+    "titelidee": "Krankenkasse 2027: Das wird jetzt teurer",
+    "schlussfrage": "Hast du es schon in der Apotheke gemerkt?",
+    "quellen": [
+     "https://www.verbraucherzentrale.de/node/127791",
+     "https://www.aok.de/pk/news/gkv-aenderungen-fuer-versicherte-ab-2027/",
+     "https://www.dihk.de/de/serviceportal/fuer-gewerbetreibende-unternehmer/recht-regeln-und-sicherheit/kinderkrankentage-ab-2027-wieder-reduziert-194638"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "pruefen": "Kinderkrankentage: 10 statt 15 gilt nach heutigem Recht automatisch; kurz prüfen, ob doch noch verlängert wurde.",
+    "einstieg": "Dein Rezept kostet ab jetzt mehr. Und das ist erst der Anfang.",
+    "zeilen": [
+     "Medikament: mindestens 7,50 € statt 5 €",
+     "Teure Medikamente: bis 15 € statt 10 €",
+     "Krankenhaus: 15 € am Tag statt 10 €",
+     "Kur: 15 € am Tag statt 10 €",
+     "Zahnersatz: 50 % statt 60 % Zuschuss",
+     "Mit Bonusheft: 60 statt 70 %, nach 10 Jahren 65 statt 75 %",
+     "Kinderkrankentage: 10 statt 15 je Kind und Elternteil",
+     "Homöopathie: zahlt die Kasse nicht mehr"
+    ],
+    "karte_youtube": false,
+    "karte_instagram": true,
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   },
+   "17:30": {
+    "serie": "recht",
+    "folge": 13,
+    "test": "T14",
+    "format_test": "recht",
+    "thema": "Reißverschluss: Einer fährt bis ganz nach vorn",
+    "suchfrage": "Wie geht das Reißverschlussverfahren richtig?",
+    "titelidee": "Reißverschluss: Bis ganz nach vorn? | Wer hat recht?",
+    "schlussfrage": "Lässt du ihn rein?",
+    "quellen": [
+     "https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/reissverschlussverfahren/",
+     "https://www.ace.de/ratgeber/verkehrssicherheit/reissverschlussverfahren/",
+     "https://www.gesetze-im-internet.de/stvo_2013/__7.html"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "lage": "Du stehst in der Schlange. Einer rauscht links vorbei bis zur Engstelle.",
+    "irrtum": "„Der Drängler spart sich die Schlange.“",
+    "antwort": "Er. Eingefädelt wird erst direkt vor der Engstelle, immer im Wechsel (§ 7 Abs. 4 StVO).",
+    "betrag": "20 € für den, der nicht einfädeln lässt",
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   },
+   "20:00": {
+    "serie": "ruediger",
+    "folge": 20,
+    "test": "T14",
+    "format_test": "pruefung",
+    "thema": "Rüdiger und die fünf Blitzer-Warner",
+    "suchfrage": "Ist eine Blitzer-App beim Fahren erlaubt?",
+    "titelidee": "Blitzer-App beim Fahren: erlaubt? | Rüdiger",
+    "quellen": [
+     "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "lage": "Montag, 7:40 Uhr, rote Ampel. Neben dir piept es.",
+    "pruefungsfrage": "Darf die Blitzer-App beim Fahren laufen?",
+    "antworten": {
+     "A": "Nein",
+     "B": "Ja, wenn sie leise piept",
+     "C": "Nur der Papagei",
+     "D": "Frag Rüdiger"
+    },
+    "richtig": "A",
+    "regel": "Geräte, die vor Blitzern warnen, sind am Steuer verboten (§ 23 Abs. 1c StVO)",
+    "betrag": "75 €",
+    "eskalation_idee": "Fünf Handys, drei Warner, ein Papagei, der „Blitzer!“ ruft, dann ein ganzer Schwarm, am Ende macht der Blitzer ein Familienfoto",
+    "figuren": "v5",
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   }
+  },
+  {
+   "datum": "2027-01-05",
+   "11:30": {
+    "serie": "kleingedruckt",
+    "folge": 41,
+    "test": "T14",
+    "format_test": "liste",
+    "thema": "8 Fehler, die dich sofort den Führerschein kosten",
+    "suchfrage": "Wann ist der Führerschein sofort weg?",
+    "titelidee": "Führerschein weg: 8 Fehler mit Fahrverbot",
+    "schlussfrage": "Welche Strafe findest du zu niedrig?",
+    "quellen": [
+     "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "einstieg": "Für einen dieser Fehler ist dein Führerschein drei Monate weg.",
+    "zeilen": [
+     "Handy in der Hand und jemanden gefährdet: 150 €, 1 Monat",
+     "Rot länger als eine Sekunde: 200 €, 1 Monat",
+     "Auf der Autobahn gewendet oder rückwärts gefahren: 200 €, 1 Monat",
+     "Blaulicht nicht durchgelassen: 240 €, 1 Monat",
+     "Trotz Warnlicht über den Bahnübergang: 240 €, 1 Monat",
+     "0,5 Promille: 500 €, 1 Monat",
+     "3,5 Nanogramm THC: 500 €, 1 Monat",
+     "Um die geschlossene Halbschranke: 700 €, 3 Monate"
+    ],
+    "karte_youtube": false,
+    "karte_instagram": true,
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   },
+   "17:30": {
+    "serie": "recht",
+    "folge": 14,
+    "test": "T14",
+    "format_test": "recht",
+    "thema": "Fremdes Auto auf deinem Stellplatz: abschleppen oder zuparken?",
+    "suchfrage": "Fremdes Auto auf meinem Stellplatz: Was darf ich?",
+    "titelidee": "Fremder auf deinem Stellplatz | Wer hat recht?",
+    "schlussfrage": "Zuparken, Zettel oder Abschlepper?",
+    "quellen": [
+     "https://www.test.de/Gerichtsurteile-zum-Falschparken-Rasch-Abschleppen-oft-erlaubt-5537320-0/",
+     "https://www.adac.de/news/urteil-abschleppen-privatgrund/",
+     "https://web.de/magazine/auto/aerger-falschparkern--32658518"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "lage": "Du mietest den Platz. Heute steht dort ein Fremder.",
+    "irrtum": "„Dann parke ich ihn eben zu.“",
+    "antwort": "Beide nicht ganz. Er darf dort nicht stehen, und abschleppen lassen darfst du ihn sofort (BGH, V ZR 144/08). Zuparken darfst du ihn nicht, das kann Nötigung sein.",
+    "betrag": "Abschleppkosten zahlt in der Regel der Falschparker, vorstrecken musst oft du",
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   },
+   "20:00": {
+    "serie": "ruediger",
+    "folge": 21,
+    "test": "T14",
+    "format_test": "pruefung",
+    "thema": "Rüdiger nimmt die Busspur",
+    "suchfrage": "Was kostet es, auf der Busspur zu fahren?",
+    "titelidee": "Auf der Busspur gefahren: Was droht? | Rüdiger",
+    "quellen": [
+     "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "lage": "Dienstag, 17 Uhr, Feierabendstau. Rechts von dir rauscht einer vorbei.",
+    "pruefungsfrage": "Was kostet die Busspur für Rüdiger?",
+    "antworten": {
+     "A": "100 Euro",
+     "B": "15 Euro",
+     "C": "Ein Kurzstrecken-Ticket",
+     "D": "Frag Rüdiger"
+    },
+    "richtig": "B",
+    "regel": "Busspur ohne Erlaubnis benutzt (Zeichen 245)",
+    "betrag": "15 €, mit Behinderung 35 €",
+    "eskalation_idee": "An der Haltestelle steigen Leute ein, Oma Erna will ein Seniorenticket, eine Schulklasse, der Kombi wird Gelenkbus, ein Kontrolleur, am Ende hat er einen eigenen Fahrplan",
+    "figuren": "v5",
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   }
+  },
+  {
+   "datum": "2027-01-06",
+   "11:30": {
+    "serie": "kleingedruckt",
+    "folge": 42,
+    "test": "T14",
+    "format_test": "liste",
+    "thema": "Fitnessstudio: 7 Regeln, die dein Geld retten",
+    "suchfrage": "Wie komme ich aus dem Fitnessstudio-Vertrag raus?",
+    "titelidee": "Fitnessstudio kündigen: 7 Regeln",
+    "schlussfrage": "Wie oft warst du letztes Jahr wirklich da?",
+    "quellen": [
+     "Verbraucherzentrale",
+     "BGB"
+    ],
+    "stand": "offen",
+    "hoc": true,
+    "pruefen": "Neujahrsvorsätze. Zahlen vor dem Bau bei der Verbraucherzentrale prüfen.",
+    "einstieg": "Dein Fitnessstudio darf dich nicht mehr jahrelang festhalten.",
+    "zeilen": [
+     "Längste erste Laufzeit",
+     "Wie lange sich der Vertrag verlängern darf",
+     "Kündigungsfrist",
+     "Kündigungsknopf im Internet",
+     "Umzug: kein Freifahrtschein",
+     "Krankheit mit Attest",
+     "Preiserhöhung mitten im Vertrag"
+    ],
+    "karte_youtube": false,
+    "karte_instagram": true,
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   },
+   "17:30": {
+    "serie": "recht",
+    "folge": 15,
+    "test": "T14",
+    "format_test": "recht",
+    "thema": "Radfahrer fährt über den Zebrastreifen",
+    "suchfrage": "Haben Radfahrer am Zebrastreifen Vorrang?",
+    "titelidee": "Radfahrer auf dem Zebrastreifen | Wer hat recht?",
+    "schlussfrage": "Hältst du trotzdem an?",
+    "quellen": [
+     "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html",
+     "https://www.gesetze-im-internet.de/stvo_2013/__26.html"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "lage": "Ein Radfahrer kommt von rechts und fährt einfach rüber.",
+    "irrtum": "„Am Zebrastreifen hat jeder Vorrang.“",
+    "antwort": "Du, solange er fährt. Schiebt er sein Rad, hat er Vorrang (§ 26 StVO).",
+    "betrag": "80 €, wenn du jemanden zu Fuß nicht rüberlässt",
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   },
+   "20:00": {
+    "serie": "ruediger",
+    "folge": 22,
+    "test": "T14",
+    "format_test": "pruefung",
+    "thema": "Rüdiger wirft den Weihnachtsbaum vom Balkon",
+    "suchfrage": "Darf man den Weihnachtsbaum auf die Straße werfen?",
+    "titelidee": "Weihnachtsbaum auf der Straße: Was droht? | Rüdiger",
+    "quellen": [
+     "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "lage": "Mittwoch, 9 Uhr. Du gehst zum Bäcker, über dir im vierten Stock: Rüdiger.",
+    "pruefungsfrage": "Was kostet ein Weihnachtsbaum auf der Straße?",
+    "antworten": {
+     "A": "60 Euro",
+     "B": "Nichts, den holt die Müllabfuhr",
+     "C": "Drei Tannenzapfen",
+     "D": "Frag Rüdiger"
+    },
+    "richtig": "A",
+    "regel": "Gegenstände auf der Straße, die andere gefährden können (§ 32 Abs. 1 StVO)",
+    "betrag": "60 €",
+    "eskalation_idee": "Der Baum landet auf seinem eigenen Kombi, die Nachbarn machen mit, es regnet Bäume, die Straße wird zum Wald, ein Hirsch zieht ein, der Förster kommt",
+    "figuren": "v5",
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   }
+  },
+  {
+   "datum": "2027-01-07",
+   "11:30": {
+    "serie": "kleingedruckt",
+    "folge": 43,
+    "test": "T14",
+    "format_test": "liste",
+    "thema": "8 Dinge, die dein Chef nicht darf",
+    "suchfrage": "Was darf mein Chef nicht?",
+    "titelidee": "Was darf dein Chef nicht? 8 Regeln",
+    "schlussfrage": "Was davon ist dir schon passiert?",
+    "quellen": [
+     "ArbZG, BUrlG, § 623 BGB, § 109 GewO",
+     "Bundesarbeitsministerium"
+    ],
+    "stand": "offen",
+    "hoc": true,
+    "pruefen": "Stand des Arbeitszeitgesetzes vor dem Bau prüfen. Ein ähnliches Thema holte bei einem Vergleichskanal 730.800 Aufrufe.",
+    "einstieg": "Per WhatsApp gekündigt? Das gilt nicht.",
+    "zeilen": [
+     "Pausen streichen",
+     "Weniger als elf Stunden Ruhe zwischen zwei Schichten",
+     "Genehmigten Urlaub einfach streichen",
+     "Mündlich oder per WhatsApp kündigen",
+     "Dich nach der Krankheit ausfragen",
+     "Lohn wegen eines Fehlers kürzen",
+     "Ein Zeugnis verweigern",
+     "Unter Mindestlohn zahlen: 14,60 €"
+    ],
+    "karte_youtube": false,
+    "karte_instagram": true,
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   },
+   "17:30": {
+    "serie": "recht",
+    "folge": 16,
+    "test": "T14",
+    "format_test": "recht",
+    "thema": "Autotür auf, Radfahrer kracht rein",
+    "suchfrage": "Wer hat Schuld, wenn die Autotür einen Radfahrer trifft?",
+    "titelidee": "Autotür trifft Radfahrer: Wer ist schuld? | Wer hat recht?",
+    "schlussfrage": "Schaust du vor dem Aussteigen nach hinten?",
+    "quellen": [
+     "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html",
+     "https://www.gesetze-im-internet.de/stvo_2013/__14.html"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "lage": "Du öffnest die Tür, ein Radfahrer fährt hinein.",
+    "irrtum": "„Der muss doch Abstand halten.“",
+    "antwort": "Der Radfahrer. Wer aussteigt, darf niemanden gefährden (§ 14 Abs. 1 StVO).",
+    "betrag": "40 €, mit Schaden 50 €",
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
+   },
+   "20:00": {
+    "serie": "ruediger",
+    "folge": 23,
+    "test": "T14",
+    "format_test": "pruefung",
+    "thema": "Rüdiger parkt in der Feuerwehrzufahrt",
+    "suchfrage": "Was kostet Parken in der Feuerwehrzufahrt?",
+    "titelidee": "Feuerwehrzufahrt zugeparkt: Was droht? | Rüdiger",
+    "quellen": [
+     "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html"
+    ],
+    "stand": "geprüft 22.12.2026",
+    "hoc": true,
+    "hinweis": "Es brennt nur ein Toaster, niemand ist in Gefahr.",
+    "lage": "Donnerstag, 18 Uhr. Du hörst die Sirene.",
+    "pruefungsfrage": "Was kostet es, die Feuerwehr zu blockieren?",
+    "antworten": {
+     "A": "35 Euro",
+     "B": "Eine Autowäsche",
+     "C": "100 Euro",
+     "D": "Frag Rüdiger"
+    },
+    "richtig": "C",
+    "regel": "Parken in der Feuerwehrzufahrt (§ 12 StVO)",
+    "betrag": "55 €, bei blockiertem Einsatz 100 €",
+    "eskalation_idee": "Nur kurz Brötchen holen: Der Schlauch geht durch seine Fenster, der Kombi läuft voll, Aquarium, Oma Erna schwimmt Bahnen, Bademeister pfeift",
+    "figuren": "v5",
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
    }
   }
  ],

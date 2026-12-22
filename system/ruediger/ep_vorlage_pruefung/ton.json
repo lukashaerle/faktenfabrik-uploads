@@ -1,0 +1,436 @@
+{
+ "dauer": 63.266666666666666,
+ "speed": 1.06,
+ "musik": [
+  {
+   "datei": "Sneaky_Snitch.mp3",
+   "ab": 5,
+   "von": 0.0,
+   "bis": 14.842,
+   "pegel": 0.055,
+   "fi": 0.02,
+   "fo": 0.15
+  },
+  {
+   "datei": "Volatile_Reaction.mp3",
+   "ab": 9,
+   "von": 14.792,
+   "bis": 40.78,
+   "pegel": 0.07,
+   "fi": 0.05,
+   "fo": 0.03
+  },
+  {
+   "datei": "Sneaky_Snitch.mp3",
+   "ab": 21,
+   "von": 40.980000000000004,
+   "bis": 45.736,
+   "pegel": 0.045,
+   "fi": 0.2,
+   "fo": 0.15
+  },
+  {
+   "datei": "Fluffing_a_Duck.mp3",
+   "ab": 1,
+   "von": 45.736,
+   "bis": 63.266666666666666,
+   "pegel": 0.052,
+   "fi": 0.05,
+   "fo": 1.5
+  }
+ ],
+ "sfx": [
+  {
+   "name": "reveal",
+   "t": 0,
+   "g": 0.36,
+   "rate": 1.0,
+   "wozu": "Prüfungsfrage"
+  },
+  {
+   "name": "hupe2",
+   "t": 0.283,
+   "g": 0.16,
+   "rate": 1.0,
+   "wozu": "Rennen"
+  },
+  {
+   "name": "whoosh1",
+   "t": 1.308,
+   "g": 0.24,
+   "rate": 1.0,
+   "wozu": "Schnitt"
+  },
+  {
+   "name": "pop1",
+   "t": 3.144,
+   "g": 0.32,
+   "rate": 1.0,
+   "wozu": "Schild"
+  },
+  {
+   "name": "pop2",
+   "t": 4.151,
+   "g": 0.26,
+   "rate": 1.0,
+   "wozu": "Kinder"
+  },
+  {
+   "name": "click",
+   "t": 5.358,
+   "g": 0.35,
+   "rate": 1.0,
+   "wozu": "Du"
+  },
+  {
+   "name": "pop3",
+   "t": 7.858,
+   "g": 0.28,
+   "rate": 1.0,
+   "wozu": "Rüdiger"
+  },
+  {
+   "name": "clownhorn",
+   "t": 9.434,
+   "g": 0.33,
+   "rate": 1.0,
+   "wozu": "Scheiß Rüdiger"
+  },
+  {
+   "name": "pop1",
+   "t": 10.792,
+   "g": 0.26,
+   "rate": 1.0,
+   "wozu": "Chaos-Level"
+  },
+  {
+   "name": "sizzle",
+   "t": 12.302,
+   "g": 0.16,
+   "rate": 1.0,
+   "wozu": "Gulasch"
+  },
+  {
+   "name": "pop2",
+   "t": 12.491,
+   "g": 0.24,
+   "rate": 1.0,
+   "wozu": "Mein Gulasch"
+  },
+  {
+   "name": "rutsch",
+   "t": 14.792,
+   "g": 0.42,
+   "rate": 1.0,
+   "wozu": "Gas"
+  },
+  {
+   "name": "whoosh2",
+   "t": 15.075,
+   "g": 0.3,
+   "rate": 1.0,
+   "wozu": "Gas"
+  },
+  {
+   "name": "pop3",
+   "t": 15.985,
+   "g": 0.28,
+   "rate": 1.0,
+   "wozu": "Merkt doch keiner"
+  },
+  {
+   "name": "whoosh3",
+   "t": 17.33,
+   "g": 0.28,
+   "rate": 1.0,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "boom",
+   "t": 18.038,
+   "g": 0.4,
+   "rate": 1.0,
+   "wozu": "Schneemann 1"
+  },
+  {
+   "name": "klonk",
+   "t": 19.094,
+   "g": 0.4,
+   "rate": 1.0,
+   "wozu": "Schneemann 2"
+  },
+  {
+   "name": "boom",
+   "t": 19.124,
+   "g": 0.3,
+   "rate": 1.25,
+   "wozu": "Schneemann 2"
+  },
+  {
+   "name": "klonk",
+   "t": 20.519,
+   "g": 0.5,
+   "rate": 0.85,
+   "wozu": "Briefkasten"
+  },
+  {
+   "name": "flap",
+   "t": 20.708,
+   "g": 0.35,
+   "rate": 1.0,
+   "wozu": "Briefe"
+  },
+  {
+   "name": "whoosh1",
+   "t": 22.189,
+   "g": 0.26,
+   "rate": 1.0,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "pop1",
+   "t": 24.83,
+   "g": 0.35,
+   "rate": 1.0,
+   "wozu": "Schilder"
+  },
+  {
+   "name": "pop2",
+   "t": 25.0,
+   "g": 0.3,
+   "rate": 1.0,
+   "wozu": "Schilder"
+  },
+  {
+   "name": "ding",
+   "t": 25.66,
+   "g": 0.42,
+   "rate": 1.0,
+   "wozu": "10 Punkte"
+  },
+  {
+   "name": "whoosh2",
+   "t": 26.792,
+   "g": 0.34,
+   "rate": 1.0,
+   "wozu": "Runde 2"
+  },
+  {
+   "name": "airhorn",
+   "t": 27.17,
+   "g": 0.2,
+   "rate": 1.0,
+   "wozu": "Runde 2"
+  },
+  {
+   "name": "chaching",
+   "t": 28.226,
+   "g": 0.3,
+   "rate": 1.0,
+   "wozu": "Eintrittskarten"
+  },
+  {
+   "name": "whoosh3",
+   "t": 29.66,
+   "g": 0.34,
+   "rate": 1.0,
+   "wozu": "Runde 3"
+  },
+  {
+   "name": "klonk",
+   "t": 30.906,
+   "g": 0.35,
+   "rate": 0.7,
+   "wozu": "Tribüne"
+  },
+  {
+   "name": "gasp",
+   "t": 31.189,
+   "g": 0.32,
+   "rate": 1.0,
+   "wozu": "Publikum"
+  },
+  {
+   "name": "whoosh1",
+   "t": 32.302,
+   "g": 0.36,
+   "rate": 1.0,
+   "wozu": "Runde 4"
+  },
+  {
+   "name": "flap",
+   "t": 33.283,
+   "g": 0.34,
+   "rate": 1.4,
+   "wozu": "Hubschrauber"
+  },
+  {
+   "name": "flap",
+   "t": 34.321,
+   "g": 0.3,
+   "rate": 1.5,
+   "wozu": "Hubschrauber"
+  },
+  {
+   "name": "beeps",
+   "t": 34.491,
+   "g": 0.14,
+   "rate": 1.0,
+   "wozu": "live"
+  },
+  {
+   "name": "stinger",
+   "t": 35.291,
+   "g": 0.36,
+   "rate": 1.0,
+   "wozu": "Großer Preis"
+  },
+  {
+   "name": "airhorn",
+   "t": 36.113,
+   "g": 0.24,
+   "rate": 1.0,
+   "wozu": "Publikum"
+  },
+  {
+   "name": "whoosh2",
+   "t": 36.302,
+   "g": 0.34,
+   "rate": 1.0,
+   "wozu": "Vorbeifahrt"
+  },
+  {
+   "name": "schellen",
+   "t": 38.642,
+   "g": 0.3,
+   "rate": 1.0,
+   "wozu": "Oma Erna"
+  },
+  {
+   "name": "ding",
+   "t": 38.755,
+   "g": 0.34,
+   "rate": 1.0,
+   "wozu": "1. Platz"
+  },
+  {
+   "name": "klonk",
+   "t": 39.925,
+   "g": 0.14,
+   "rate": 1.5,
+   "wozu": "Rollator"
+  },
+  {
+   "name": "scratch",
+   "t": 40.76,
+   "g": 0.5,
+   "rate": 1.0,
+   "wozu": "Musik bricht ab"
+  },
+  {
+   "name": "pop3",
+   "t": 41.21,
+   "g": 0.26,
+   "rate": 1.0,
+   "wozu": "Merkt … doch keiner"
+  },
+  {
+   "name": "boom",
+   "t": 41.962,
+   "g": 0.26,
+   "rate": 1.0,
+   "wozu": "Schneemann"
+  },
+  {
+   "name": "gavel",
+   "t": 43.849,
+   "g": 0.42,
+   "rate": 1.0,
+   "wozu": "Strafzettel"
+  },
+  {
+   "name": "chaching",
+   "t": 44.377,
+   "g": 0.34,
+   "rate": 1.0,
+   "wozu": "ab 15 Euro"
+  },
+  {
+   "name": "whoosh1",
+   "t": 45.736,
+   "g": 0.3,
+   "rate": 1.0,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "reveal",
+   "t": 46.113,
+   "g": 0.32,
+   "rate": 1.0,
+   "wozu": "Prüfungsfrage"
+  },
+  {
+   "name": "pop1",
+   "t": 47.849,
+   "g": 0.4,
+   "rate": 1.0,
+   "wozu": "A:"
+  },
+  {
+   "name": "pop2",
+   "t": 49.283,
+   "g": 0.4,
+   "rate": 1.0,
+   "wozu": "B:"
+  },
+  {
+   "name": "pop3",
+   "t": 51.245,
+   "g": 0.4,
+   "rate": 1.0,
+   "wozu": "C:"
+  },
+  {
+   "name": "pop1",
+   "t": 53.358,
+   "g": 0.4,
+   "rate": 1.0,
+   "wozu": "D:"
+  },
+  {
+   "name": "ding",
+   "t": 55.17,
+   "g": 0.34,
+   "rate": 1.0,
+   "wozu": "Chaos-Level"
+  },
+  {
+   "name": "pop2",
+   "t": 56.604,
+   "g": 0.3,
+   "rate": 1.0,
+   "wozu": "Like"
+  },
+  {
+   "name": "whoosh2",
+   "t": 47.79,
+   "g": 0.2,
+   "rate": 1.0,
+   "wozu": "Schnitt zu Rüdiger"
+  },
+  {
+   "name": "whoosh1",
+   "t": 56.57,
+   "g": 0.2,
+   "rate": 1.0,
+   "wozu": "Schnitt zu Rüdiger"
+  },
+  {
+   "name": "clownhorn",
+   "t": 61.35,
+   "g": 0.2,
+   "rate": 1.0,
+   "wozu": "crazier"
+  }
+ ]
+}
