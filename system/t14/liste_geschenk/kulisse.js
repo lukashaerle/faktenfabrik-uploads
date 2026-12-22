@@ -64,24 +64,24 @@ export default {
     c.staub = Array.from({ length: 10 }, (_, i) => S('circle', { r: 9 + 5 * (i % 3), fill: '#cfdbe8' }, svg)); return c;
   },
   bild(t, c, ctx) {
-    const { N, karte, tA, tW, tEnde, aktiv, tFrage, tKern, art } = ctx, a = aktiv(t);
+    const { N, karte, tA, tW, tEnde, aktiv, tQ, tKern, art } = ctx, a = aktiv(t);
     c.lampen.forEach((l, i) => { const an = karte || t >= tW[i] ? 1 : 0, p = puls(t, tKern + 0.05 * i, 0.3), f = an ? ART[art(i)] : p > 0.05 ? '#ffe28a' : '#24314f'; l.k.setAttribute('fill', f); l.s.setAttribute('fill', f); l.s.setAttribute('opacity', (an ? 0.2 + 0.05 * Math.sin(t * 5 + i) + 0.35 * puls(t, tW[i], 0.4) : 0.25 * p).toFixed(3)); });
-    const v = karte || t < tA[0] || t >= tFrage ? 1 : 0; let weg = 0, stoss = -1;
+    const v = karte || t < tA[0] || t >= tQ ? 1 : 0; let weg = 0, stoss = -1;
     c.dinge.forEach((d, i) => {
       let x = -9999, gest = karte || t >= tW[i], q = 0;
       if (karte) { const r = 300 * N; x = (((150 + i * 300 + 120 * t) % r) + r) % r - 160; }
       else if (t < tA[0]) { x = 120 + i * 330 + 95 * t; gest = false; if (i === 0 && t > tA[0] - 0.5) x += 0; }
-      else if (t >= tFrage) { const r = 300 * N; x = (((-140 - i * 300 + 330 * (t - tFrage)) % r) + r) % r - 160; }
+      else if (t >= tQ) { const r = 300 * N; x = (((-140 - i * 300 + 330 * (t - tQ)) % r) + r) % r - 160; }
       else { const ein = eo3(pr(t, tA[i], Math.max(0.7, tW[i] - tA[i] - 0.35))), aus = Math.pow(pr(t, tEnde(i) - 0.55, 0.75), 2);
         if (t >= tA[i] - 0.05 && t < tEnde(i) + 0.25) { x = lerp(-190, MITTE, ein) + 900 * aus; weg = x; }
         q = t >= tW[i] - 0.02 ? 0.34 * (1 - back(pr(t, tW[i], 0.34), 2.2)) : 0; if (i === a) stoss = i; }
       zeig(d.g, x > -260 && x < 1340); if (x <= -260 || x >= 1340) return;
       const h = ctx.extra.reduce((m, e) => m + 46 * puls(t, e, 0.45), 0); tf(d.g, x, Y - (i === a ? h : 0), 1); d.m.setAttribute('transform', `scale(${(1 + 0.35 * q).toFixed(3)},${(1 - q).toFixed(3)})`); d.set(t);
-      zeig(d.st, gest); d.st.setAttribute('transform', `translate(0,-86) rotate(-12) scale(${(karte || t >= tFrage ? 1 : 0.6 + 0.4 * back(pr(t, tW[i] + 0.04, 0.26), 2.6)).toFixed(3)})`);
+      zeig(d.st, gest); d.st.setAttribute('transform', `translate(0,-86) rotate(-12) scale(${(karte || t >= tQ ? 1 : 0.6 + 0.4 * back(pr(t, tW[i] + 0.04, 0.26), 2.6)).toFixed(3)})`);
     });
     if (v) weg = 95 * t; const nw = ((weg % 80) + 80) % 80; c.noppen.setAttribute('transform', `translate(${nw.toFixed(1)},0)`); c.rollen.forEach((g) => g.setAttribute('transform', `translate(${g._x},${Y + 70}) rotate(${(weg / 27 * 57.3).toFixed(1)})`));
     let hoch = 1; if (stoss >= 0) { const w = tW[stoss]; hoch = t < w ? 1 - Math.pow(pr(t, w - 0.2, 0.2), 3) : eo3(pr(t, w + 0.1, 0.55)); }
-    tf(c.presse, MITTE, lerp(Y - 176, 1520, hoch), 1); zeig(c.presse, !karte && t >= tA[0] - 0.3 && t < tFrage);
+    tf(c.presse, MITTE, lerp(Y - 176, 1520, hoch), 1); zeig(c.presse, !karte && t >= tA[0] - 0.3 && t < tQ);
     const w = stoss >= 0 ? tW[stoss] : -9, u = clamp((t - w) / 0.6); c.staub.forEach((s, i) => { zeig(s, t >= w && u < 1); const r = i % 2 ? 1 : -1; s.setAttribute('cx', (MITTE + r * (80 + (90 + 22 * i) * eo3(u))).toFixed(1)); s.setAttribute('cy', (Y - 10 - 34 * eo3(u) * ((i % 4) / 3)).toFixed(1)); s.setAttribute('opacity', (0.5 * (1 - u)).toFixed(2)); });
   },
 };

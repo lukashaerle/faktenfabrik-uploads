@@ -11,7 +11,7 @@ Gilt für Slots mit `"test": "T14"` in `themen.json`. Die Rahmen-Regeln (welche 
 ## 1. Für alle drei gleich
 
 - **Länge:** 145–155 Wörter und 950–1.100 Zeichen mit Regie-Tags ergeben 64–68 s. Unter 61 s nicht abgeben (TikTok zählt erst Videos über einer Minute), über 70 s kürzen. Vor der Aufnahme Wörter zählen.
-- **Stimme:** genau EINE Aufnahme, wie immer (11:30 und 17:30 Jesco, 20:00 Christian Plasa). Ein Video braucht rund 1.100 ElevenLabs-Zeichen. Abkürzungen lautschriftlich („Em-Pe-U“), Zahlen als Wörter; danach in `words.json` zurück auf Ziffern (`fix.json` für `tighten.py`).
+- **Stimme:** genau EINE Aufnahme, wie immer (11:30 und 17:30 Jesco, 20:00 Christian Plasa). Ein Video hat rund 1.000 Zeichen, das kostet rund 500 ElevenLabs-Credits. Abkürzungen lautschriftlich („Em-Pe-U“), Zahlen als Wörter; danach in `words.json` zurück auf Ziffern (`fix.json` für `tighten.py`).
 - **`hookcheck.py`:** Für T14 zählt nur `--hooks` (drei Varianten, die beste mit mindestens 70 Punkten). Die Skript-Prüfung (10 Zeilen, 750 Zeichen, Schleife) passt nicht zu diesen Formaten, ihre Meldungen ignorieren.
 - **Fakten:** Jede Zahl, jede Regel vor der Aufnahme an der Quelle aus dem Slot prüfen (Feld `quellen`, `pruefen`). Was sich nicht belegen lässt, fliegt raus. Bei Recht und Geld informieren, nie beraten; in die Caption „Nur zur Information, keine Rechtsberatung.“
 - **Kein** Kaltstart, kein gesprochener Vorspann, kein „Mehr Fakten frisch aus der Fabrik“, keine Folgen-Aufforderung (Ausnahme: der feste Like-Satz bei Rüdiger).
@@ -72,8 +72,9 @@ python3 system/stil3d/tools/render.py system/ep_<datum>_1130 --fps 60 && python3
 python3 system/stil3d/tools/render.py system/ep_<datum>_1130/karte --fps 60 && python3 system/stil3d/tools/fertig.py system/ep_<datum>_1130/karte <Name>_Karte
 ```
 - `daten.js` sagt bei jedem Feld, wie lang es sein darf. `wort` muss so in `words.json` stehen, wie es dort geschrieben ist (Zahlen als Ziffern). Findet die Mechanik ein Wort nicht, nennt die Fehlermeldung die Zeile.
+- Macht Satz 2 auf eine bestimmte Zeile neugierig, bekommt sie `geheim`: Dann leuchtet genau diese Zeile auf (Beispiel: Zeile 2 in `system/t14/liste_geschenk/daten.js`).
 - 6 bis 8 Zeilen. Farben (`art`): gelb = Betrag oder Frist, rot = verboten oder Strafe, grün = erlaubt oder gut für dich, weiß = neutral.
-- **Kulisse:** Platz oben y 0–230 und unten y 1480–1900, dazwischen bleibt es ruhig und dunkel. Bei jeder Zeile passiert unten etwas, das zu dieser Zeile gehört; der Höhepunkt liegt auf `ctx.tW[i]`. Zwei fertige Beispiele: `system/t14/liste/kulisse.js` (Straße: Fahrzeug fährt ein, Polizei stoppt es) und `system/t14/liste_geschenk/kulisse.js` (Fließband: Gegenstand fährt ein, Presse stempelt ihn, oben geht eine Lampe an; dort nur `GEGENSTAENDE` neu zeichnen). Nicht zwei Tage hintereinander dieselbe Kulisse. Weitere Ideen: Bahnsteig mit einfahrenden Zügen, Schreibtisch mit Aktenstapel, Kalenderwand, Ladentheke, Himmel mit Drohne.
+- **Kulisse:** Platz oben y 0–230 und unten y 1480–1900, dazwischen bleibt es ruhig und dunkel. Bei jeder Zeile passiert unten etwas, das zu dieser Zeile gehört; der Höhepunkt liegt auf `ctx.tW[i]`. Zwei fertige Beispiele: `system/t14/liste/kulisse.js` (Straße: Fahrzeug fährt ein, Polizei stoppt es) und `system/t14/liste_geschenk/kulisse.js` (Fließband: Gegenstand fährt ein, Presse stempelt ihn, oben geht eine Lampe an; dort nur `GEGENSTAENDE` neu zeichnen; lief am 24.12.). Nicht zwei Tage hintereinander dieselbe Kulisse. Weitere Ideen: Bahnsteig mit einfahrenden Zügen, Schreibtisch mit Aktenstapel, Kalenderwand, Ladentheke, Himmel mit Drohne.
 - Die Karte entsteht aus denselben Dateien (Ordner `karte/`), dort ist nichts anzupassen.
 
 ## 3. WER HAT RECHT? (17:30)

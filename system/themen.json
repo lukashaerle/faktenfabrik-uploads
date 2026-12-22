@@ -1648,18 +1648,18 @@
     "serie": "kleingedruckt",
     "test": "T14",
     "format_test": "liste",
-    "thema": "Geschenk kaputt? 8 Regeln, die dir im Laden keiner sagt",
+    "thema": "Geschenk kaputt? 8 Regeln, die dein Geld retten",
     "suchfrage": "Geschenk kaputt: Welche Rechte habe ich?",
     "titelidee": "Geschenk kaputt: Welche Rechte hast du? 8 Regeln",
-    "einstieg": "Geschenk kaputt? Acht Regeln, die dir im Laden keiner sagt.",
+    "einstieg": "Geschenk kaputt? Acht Regeln, die dein Geld retten.",
     "zeilen": [
      "Defekt gekauft: 2 Jahre Gewährleistung",
-     "Reparieren statt neu: daraus werden 3 Jahre (Kauf ab 31. Juli 2026)",
-     "Beweisen, dass es schon kaputt war: im ersten Jahr der Händler",
-     "Kassenbon weg: geht trotzdem, Kontoauszug oder Zeuge reicht",
-     "Verpackung weg: egal, wenn die Ware defekt ist",
+     "Reparieren statt neu: daraus werden 3 Jahre (Kauf ab 31.07.2026)",
+     "Beweisen muss im ersten Jahr der Händler",
+     "Kassenbon weg: Kontoauszug oder Zeuge reicht",
+     "Verpackung weg: bei einem Defekt egal",
      "„Gehen Sie zum Hersteller“: falsch, zuständig ist der Laden",
-     "Online bestellt: 14 Tage Widerruf ohne Grund",
+     "Online bestellt: in der Regel 14 Tage Widerruf, ohne Grund",
      "Gefällt nur nicht: im Laden reine Kulanz"
     ],
     "schlussfrage": "Welche Regel wusstest du noch nicht?",
@@ -1674,11 +1674,17 @@
     "kaltstart": false,
     "karte_instagram": true,
     "anlass": "Heiligabend: Geschenke werden ausgepackt",
-    "vorlage": "system/t14/liste_geschenk/ (daten.js, kulisse.js und Skript-Entwurf liegen fertig dort)",
-    "hinweis": "Umtausch bei Nichtgefallen lief am 30.11. einzeln, hier nur Zeile 8. Nicht „sechs Monate Beweislast“ sagen: Seit 2022 gilt ein Jahr.",
+    "hinweis": "FERTIG (Test T14, Tag 2). Kein Bau, keine Stimme. Auf Instagram läuft die stumme Karte (Datei „ig“), YouTube und TikTok bekommen die gesprochene Liste. Im Freigabe-Eintrag: video = 2026-12-24/1130.mp4 (gesprochene Liste), video_ig = 2026-12-24/1130_IG.mp4 (Karte), video_tiktok = 2026-12-24/1130_TT.mp4, ig_upload_id = Karte.",
     "dubletten_geprueft": "2026-12-22",
     "folge": 29,
-    "karte_youtube": false
+    "karte_youtube": false,
+    "fertig": {
+     "branch": "fertig-2026-12-24-1130",
+     "video": "FAKTENFABRIK_Geschenk_Liste.mp4",
+     "ig": "FAKTENFABRIK_Geschenk_Karte_IG.mp4",
+     "tiktok": "FAKTENFABRIK_Geschenk_Liste_TT.mp4",
+     "look": "flach"
+    }
    },
    "17:30": {
     "serie": "recht",

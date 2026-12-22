@@ -99,7 +99,7 @@ export function starte(DATA, D, KULISSE, { karte = false } = {}) {
     c.z.forEach((z, i) => {
       const auf = karte || t >= tW[i], dran = i === a, fertig = karte || t >= tEnde(i);
       const kA = dran ? eo3(pr(t, tA[i], 0.22)) * (1 - pr(t, tEnde(i) - 0.12, 0.12)) : 0, geheim = !!ZEILEN[i].geheim;
-      let o = 1, dx = 0, sc = 1 + 0.028 * kA + 0.05 * puls(t, tW[i], 0.3) * (karte ? 0 : 1);
+      let o = 1, dx = 0, sc = 1 + 0.028 * kA + 0.035 * puls(t, tW[i], 0.3) * (karte ? 0 : 1);
       if (!karte && t >= tA[0] && t < tQ) o = lerp(fertig ? 0.9 : 0.62, 1, kA);                          // wartend gedimmt, aktiv hell, erledigt ruhig
       if (!karte) {
         if (t < tA[0]) { sc += 0.02 * puls(t, tZaehl + 0.07 * i, 0.3);                                   // Zählwort: die Zeilen zählen durch

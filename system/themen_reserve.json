@@ -771,6 +771,32 @@
    "format_test": "pruefung",
    "serie": "ruediger",
    "test": "T14"
+  },
+  {
+   "serie": "ruediger",
+   "test": "T14",
+   "format_test": "pruefung",
+   "thema": "Rüdiger bringt das Sofa auf dem Dach nach Hause",
+   "suchfrage": "Wie sichere ich Ladung auf dem Autodach?",
+   "titelidee": "Sofa auf dem Autodach: Was droht? | Rüdiger",
+   "quellen": [
+    "https://presse.adac.de/meldungen/adac-ev/recht/die-zehn-groessten-autofahrer-irrtuemer-bei-eis-und-schnee.html"
+   ],
+   "stand": "geprüft",
+   "hoc": true,
+   "lage": "Samstag, 11 Uhr, Möbelhaus. Auf seinem Dach ein Sofa, obendrauf Oma Erna.",
+   "pruefungsfrage": "Wie sicherst du ein Sofa auf dem Dach?",
+   "antworten": {
+    "A": "Mit Spanngurten, bis nichts rutscht",
+    "B": "Mit der Hand aus dem Fenster",
+    "C": "Mit Oma Erna obendrauf",
+    "D": "Frag Rüdiger"
+   },
+   "richtig": "A",
+   "regel": "Ladung muss auch bei Vollbremsung halten (§ 22 Abs. 1 StVO)",
+   "betrag": "bis 75 € und ein Punkt",
+   "eskalation_idee": "Die Schnur reißt, das Sofa fährt allein weiter, überholt Rüdiger, wird geblitzt, bekommt einen Führerschein, parkt besser ein als er",
+   "figuren": "v5"
   }
  ]
 }
