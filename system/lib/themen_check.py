@@ -9,6 +9,8 @@ unter anderem Titel zählt als Wiederholung.
 
   Ausgabe:  „THEMEN-CHECK OK“ (Rückgabewert 0)  oder  „ÄHNLICH: …“ je Treffer (Rückgabewert 1).
   --alle    prüft stattdessen jeden geplanten Eintrag aus themen.json gegen Log und übrigen Plan.
+  Steht im geplanten Eintrag "dubletten_geprueft", hat die Zentrale ihn schon von Hand geprüft: Treffer erscheinen dann nur
+  als „INFO“, das Ergebnis bleibt „THEMEN-CHECK OK“ (mit --ohne <Datum>/<Slot> und unverändertem Thema, ebenso bei --alle).
 Ein Treffer heißt: ansehen. Ist es wirklich dasselbe Thema -> anderes Thema wählen. Bei „ÄHNLICH“ nie einfach bauen.
 """
 import json, os, re, sys
@@ -19,7 +21,8 @@ wird werden hat haben kann darf muss soll im in am an auf aus bei mit von vor na
 warum wenn dann doch mehr sehr dein deine deinen deiner dich dir du er es sie wir ihr man sich so bis ab pro je um ob dass denn
 mythos fakt kleingedruckt mach test teil folge wirklich immer nie alle alles viele wetten prozent euro cent jahr jahre tag tage
 uhr neu neue neuen ändert 2026 2027 heute jetzt gibt geht kommt macht sagen sagt laut mal ganz diese dieser dieses diesen
-erlaubt verboten droht strafe kostet kosten zahlt zahlen wieviel viel wenig schnell langsam groß klein""".split())
+erlaubt verboten droht strafe kostet kosten zahlt zahlen wieviel viel wenig schnell langsam groß klein
+rüdiger rüdigers fährt fahren rast durch regel regeln teuer retten geld seit drei vier sieben acht wochen holst zurück dinge""".split())
 
 def stamm(w):
     w = w.lower().replace('ä', 'a').replace('ö', 'o').replace('ü', 'u').replace('ß', 'ss')
@@ -64,6 +67,17 @@ def eintraege(ohne=None, ab=None):
         out.append((art, dat, slot, thema, titel))
     return out
 
+def geprueft(ohne, thema=None):
+    """Datum der Hand-Prüfung, wenn der geplante Eintrag <Datum>/<Slot> sie trägt und das Thema noch dasselbe ist."""
+    try:
+        dat, slot = ohne.split('/'); plan = json.load(open(os.path.join(SYS, 'themen.json'), encoding='utf-8'))
+        e = next(d for d in plan.get('tage', []) if d['datum'] == dat).get(slot) or {}
+    except Exception:
+        return None
+    if thema is not None and toks(thema) and len(toks(thema) & toks(e.get('thema'), e.get('titelidee'), e.get('suchfrage'))) < 0.5 * len(toks(thema)):
+        return None
+    return e.get('dubletten_geprueft')
+
 def aehnlich(thema, extra='', ohne=None, ab=None):
     q_kern, q_all = toks(thema), toks(thema, extra)
     treffer = []
@@ -87,7 +101,7 @@ def main():
         for d in plan.get('tage', []):
             for s in ('11:30', '17:30', '20:00'):
                 e = d.get(s)
-                if not e or (d['datum'], s) in gel: continue
+                if not e or (d['datum'], s) in gel or e.get('dubletten_geprueft'): continue
                 for _, art, dat, slot, th, gem in aehnlich(e['thema'], e.get('hook') or '', ohne=f"{d['datum']}/{s}"):
                     n += 1; print(f"ÄHNLICH: {d['datum']} {s} „{e['thema'][:60]}“  <->  {art} {dat} {slot} „{th[:60]}“  ({', '.join(gem)})")
         print('THEMEN-CHECK OK' if not n else f'{n} Treffer – ansehen'); sys.exit(1 if n else 0)
@@ -95,6 +109,10 @@ def main():
     if not words:
         sys.exit(__doc__)
     T = aehnlich(words[0], ' '.join(words[1:]), ohne, ab)
+    hand = geprueft(ohne, words[0]) if ohne else None
+    if hand:
+        for _, art, dat, slot, th, gem in T: print(f"INFO: {art} {dat} {slot} „{th[:90]}“  (gemeinsam: {', '.join(gem)})")
+        print(f'THEMEN-CHECK OK (von der Zentrale am {hand} von Hand geprüft)'); sys.exit(0)
     for _, art, dat, slot, th, gem in T:
         print(f"ÄHNLICH: {art} {dat} {slot} „{th[:90]}“  (gemeinsam: {', '.join(gem)})")
     print('THEMEN-CHECK OK' if not T else f'{len(T)} Treffer – ansehen; ist es dasselbe Thema, ein anderes wählen')
