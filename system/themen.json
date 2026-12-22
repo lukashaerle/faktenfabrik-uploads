@@ -1534,75 +1534,112 @@
    "11:30": {
     "serie": "kleingedruckt",
     "folge": 28,
-    "saeule": "A",
-    "thema": "Rettungsgasse nicht gebildet: Was kostet das?",
-    "anlass": "Reiseverkehr vor Weihnachten, Staus auf der Autobahn",
-    "titelidee": "Keine Rettungsgasse gebildet: Was droht? | Kleingedruckt",
-    "kernfakt": "Rettungsgasse bilden, sobald der Verkehr stockt oder Schrittgeschwindigkeit fährt (nicht erst im Stillstand): linke Spur nach links, alle anderen nach rechts (ADAC; § 11 Abs. 2 StVO). OLG Oldenburg 20.9.2022 (2 Ss OWi 137/22): sofort, keine Wartezeit. Nicht gebildet: 200 €, 2 Punkte, 1 Monat Fahrverbot; mit Behinderung 240 €; mit Gefährdung 280 €, 2 Punkte, 1 Monat Fahrverbot (ADAC, geprüft 17.12.2026). Nur informieren.",
-    "quellen": "ADAC „Rettungsgasse auf der Autobahn richtig bilden: Regeln und Bußgelder“ https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/rettungsgasse ; § 11 StVO https://www.gesetze-im-internet.de/stvo_2013/__11.html",
-    "hooks": [
-     "Keine Rettungsgasse gebildet? Das kostet 200 Euro.",
-     "Rettungsgasse nicht gebildet: 200 Euro, 2 Punkte, 1 Monat Fahrverbot.",
-     "Im Stau keine Rettungsgasse? Das droht dir."
+    "test": "T14",
+    "format_test": "liste",
+    "thema": "8 Promille-Regeln, die teuer werden",
+    "suchfrage": "Wie viel Promille darf man am Steuer haben?",
+    "titelidee": "Promille am Steuer: 8 Regeln, die teuer werden",
+    "schlussfrage": "Welche Nummer kanntest du nicht?",
+    "quellen": [
+     "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html",
+     "https://www.adac.de/gesundheit/gesund-unterwegs/strasse/alkohol-am-steuer/",
+     "https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/promillegrenze-fahrrad/",
+     "https://www.adac.de/news/reise-oktoberfest-2026/"
     ],
-    "hook": "Keine Rettungsgasse gebildet? Das kostet 200 Euro.",
-    "bitte": "teilen: „Schick das jemandem, der über Weihnachten Auto fährt“",
-    "loop": "Also, bild im Stau früh die Gasse und:",
-    "teilmoment": "Reiseverkehr – alle fahren Autobahn",
-    "spannung": "Autobahn im Stau von oben, linke Spur nach links, Rest nach rechts, Preisschild 200 €",
-    "hinweis": "Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
-    "visuell": "3D: Autobahn von oben, Fahrzeuge teilen sich wie ein Reißverschluss, Rettungswagen fährt durch, Bußgeld-Stempel. Muster: Strafe + Handlung.",
-    "suchfrage": "Rettungsgasse nicht gebildet Strafe",
+    "stand": "geprüft",
     "hoc": true,
-    "rahmen": "strafe"
+    "einstieg": "Acht Promille-Regeln, die teuer werden.",
+    "zeilen": [
+     "Probezeit oder unter 21: 0,0 Promille, sonst 250 €",
+     "Ab 0,3 mit Fahrfehler: Straftat",
+     "Ab 0,5: 500 € und 1 Monat Fahrverbot",
+     "Beim zweiten Mal: 1.000 € und 3 Monate",
+     "Beim dritten Mal: 1.500 € und 3 Monate",
+     "Ab 1,1: immer Straftat",
+     "E-Scooter: gleiche Grenzen wie im Auto",
+     "Fahrrad: ab 1,6 Straftat, dann droht die MPU"
+    ],
+    "karte_youtube": false,
+    "karte_instagram": true,
+    "fertig": {
+     "branch": "fertig-2026-12-23-1130",
+     "video": "FAKTENFABRIK_Promille_Liste.mp4",
+     "ig": "FAKTENFABRIK_Promille_Karte_IG.mp4",
+     "tiktok": "FAKTENFABRIK_Promille_Liste_TT.mp4",
+     "look": "flach"
+    },
+    "hinweis": "FERTIG (Test T14, Tag 1). Auf Instagram läuft die stumme Karte (Datei „ig“), YouTube und TikTok bekommen die gesprochene Liste. Im Freigabe-Eintrag: video = 2026-12-23/1130.mp4 (gesprochene Liste), video_ig = 2026-12-23/1130_IG.mp4 (Karte), video_tiktok = 2026-12-23/1130_TT.mp4, ig_upload_id = Karte.",
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22",
+    "anlass": "Feiertage: Weihnachtsfeiern, Glühwein, Heimfahrt"
    },
    "17:30": {
-    "serie": "mythos",
-    "saeule": "C",
-    "thema": "Streusalz taut jedes Eis – Mythos oder Fakt?",
-    "anlass": "Glatteis-Gefahr, Streusalz-Kauf vor den Feiertagen",
-    "titelidee": "Bis wie viel Grad wirkt Streusalz? | Mythos oder Fakt?",
-    "kernfakt": "MYTHOS. Kochsalz senkt den Gefrierpunkt von Wasser nur begrenzt: Je mehr Salz, desto tiefer, aber der tiefste Wert einer Kochsalzlösung liegt bei etwa −21 °C (eutektischer Punkt); praktisch lässt die Wirkung deutlich vorher nach (grob um −10 °C, Zahl vor Skript in Fachquelle belegen). Das UBA nennt keine Grenze, sagt nur: Tauwirkung hängt von Salzart, Temperatur, Konzentration und Feuchte ab; Städte regeln den privaten Winterdienst, viele verbieten Auftausalz auf Gehwegen (Satzung prüfen). ACHTUNG: Primärquelle für −21 °C und die Praxisgrenze vor dem Skript suchen (z. B. Chemie-Lehrbuch, Fachseite einer Uni oder des Straßenbaus). Findet sich keine, Thema tauschen und im hinweis begründen.",
-    "quellen": "Umweltbundesamt „Streumittel“ https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/haushalt-wohnen/streumittel-streusalz (nur Rechtslage/Hinweis) ; Fachquelle für eutektischen Punkt NaCl vor Skript ergänzen",
-    "hooks": [
-     "Streusalz taut jedes Eis. Mythos oder Fakt?",
-     "Bis wie viel Grad wirkt Streusalz? Mythos oder Fakt?",
-     "Bei minus 15 Grad hilft Streusalz noch. Mythos oder Fakt?"
+    "serie": "recht",
+    "folge": 1,
+    "test": "T14",
+    "format_test": "recht",
+    "thema": "Zwei Radfahrer fahren nebeneinander, du kommst nicht vorbei",
+    "suchfrage": "Dürfen Radfahrer nebeneinander fahren?",
+    "titelidee": "Dürfen Radfahrer nebeneinander fahren? | Wer hat recht?",
+    "schlussfrage": "Team Auto oder Team Fahrrad?",
+    "quellen": [
+     "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html",
+     "https://www.gesetze-im-internet.de/stvo_2013/__2.html"
     ],
-    "hook": "Bei minus 15 Grad hilft Streusalz noch. Mythos oder Fakt?",
-    "bitte": "kommentar: „Streust du Salz oder Splitt?“",
-    "loop": "Also: Mythos oder",
-    "teilmoment": "Glatteis betrifft jeden Fußgänger und Autofahrer",
-    "spannung": "Eisfläche, Salzstreuer, Thermometer fällt, Eiskristalle bleiben liegen",
-    "hinweis": "Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
-    "visuell": "3D: Gehweg mit Eisplatte, Salz-Körner, Thermometer sinkt in Stufen, Eis bleibt ab einer Grenze. Muster: Mythos gegen Gewissheit + Gegenstand.",
-    "suchfrage": "Bis wie viel Grad wirkt Streusalz?",
+    "stand": "geprüft",
     "hoc": true,
-    "rahmen": "mythos",
-    "folge": 27,
-    "aufloesung": "erst am Ende: Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts"
+    "lage": "Landstraße, du rollst mit 25 hinterher.",
+    "irrtum": "„Radfahrer müssen hintereinander fahren.“",
+    "antwort": "Die Radfahrer, solange sie niemanden behindern (§ 2 Abs. 4 StVO).",
+    "betrag": "20 € bei Behinderung, 30 € für zu knappes Überholen",
+    "fertig": {
+     "branch": "fertig-2026-12-23-1730",
+     "video": "FAKTENFABRIK_Radfahrer_WerHatRecht.mp4",
+     "ig": "FAKTENFABRIK_Radfahrer_WerHatRecht_IG.mp4",
+     "tiktok": "FAKTENFABRIK_Radfahrer_WerHatRecht_TT.mp4",
+     "look": "flach"
+    },
+    "hinweis": "FERTIG (Test T14, Tag 1). Kein Trend-Tausch, dieses Video läuft in jedem Fall.",
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
    },
    "20:00": {
     "serie": "ruediger",
     "folge": 8,
-    "thema": "Rüdiger fährt in der Dämmerung ohne Licht",
-    "suchfrage": "Wann muss das Licht am Auto an?",
-    "titelidee": "Licht am Auto in der Dämmerung: Pflicht? | Rüdiger",
-    "kernfakt": "§ 17 Abs. 1 StVO: Während der Dämmerung, bei Dunkelheit oder wenn die Sichtverhältnisse es erfordern, ist die vorgeschriebene Beleuchtung einzuschalten. Betrag nur nennen, wenn in einer Bußgeldkatalog-Quelle mit Datum belegt.",
+    "test": "T14",
+    "format_test": "pruefung",
+    "thema": "Rüdiger rast durch die Spielstraße",
+    "suchfrage": "Wie schnell darf man in der Spielstraße fahren?",
+    "titelidee": "Spielstraße: Wie schnell darf man? | Rüdiger",
     "quellen": [
-     "https://www.gesetze-im-internet.de/stvo_2013/__17.html (vor Bau Wortlaut prüfen)",
-     "ADAC Bußgeldkatalog Licht (Betrag vor Bau prüfen)"
+     "https://www.gesetze-im-internet.de/stvo_2013/anlage_3.html",
+     "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html"
     ],
-    "pruefungsfrage": "Wann musst du das Licht einschalten?",
+    "stand": "geprüft",
+    "hoc": true,
+    "lage": "Sonntag, 14 Uhr. Blaues Schild, spielende Kinder.",
+    "pruefungsfrage": "Wie schnell darfst du hier fahren?",
     "antworten": {
-     "A": "Erst wenn es ganz dunkel ist",
-     "B": "Schon in der Dämmerung",
-     "C": "Nur bei Regen",
-     "D": "Wenn Rüdiger blinzelt"
+     "A": "Dreißig",
+     "B": "Schrittgeschwindigkeit",
+     "C": "Bis der Schneemann fliegt",
+     "D": "Frag Rüdiger"
     },
     "richtig": "B",
-    "eskalation_idee": "Stadt geht Lampe für Lampe aus, Glühwürmchen-Konvoi, Rüdiger fährt als Schatten, Mond landet auf seiner Motorhaube",
-    "hoc": true
+    "regel": "Zeichen 325.1: Schrittgeschwindigkeit",
+    "betrag": "ab 15 €",
+    "eskalation_idee": "Schneemänner fliegen, Kinder geben Punkte, Tribüne, Hubschrauber, Oma Erna gewinnt mit dem Rollator",
+    "figuren": "v5",
+    "fertig": {
+     "branch": "fertig-2026-12-23-2000",
+     "video": "FAKTENFABRIK_Ruediger8_Spielstrasse.mp4",
+     "ig": "FAKTENFABRIK_Ruediger8_Spielstrasse_IG.mp4",
+     "tiktok": "FAKTENFABRIK_Ruediger8_Spielstrasse_TT.mp4",
+     "look": "ruediger_3d"
+    },
+    "hinweis": "FERTIG (Test T14, Tag 1). Das Video zeigt und spricht Chaos-Level 2. Bleibt so, auch wenn die Punkte heute Nacht höher liegen; dann steigt das Level erst in der nächsten Folge. Kein Bau, keine Stimme.",
+    "kaltstart": false,
+    "dubletten_geprueft": "2026-12-22"
    }
   },
   {

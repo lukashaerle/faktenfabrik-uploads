@@ -116,6 +116,80 @@
    "spannung": "Sparschwein, Zulage als Münzregen, Rechenbalken 1.800 → +540",
    "hinweis": "Am 15.12.2026 aus dem Plan genommen (Head-of-Content-Plan K2.4: keine Geldanlage-Empfehlung; Preis-/Geld-Themen höchstens 2× pro Woche). Nur wieder einplanen, wenn es als reine Information ohne Anlage-Tipp erzählt wird.",
    "visuell": "3D: gläsernes Sparschwein, Münzen fallen ins Licht, zweiter Münzstrom (Zulage) füllt es auf, Rechenbalken in Staffeln 360/1.440. Muster: Gegenstand + konkrete Summe."
+  },
+  {
+   "serie": "kleingedruckt",
+   "saeule": "A",
+   "thema": "Rettungsgasse nicht gebildet: Was kostet das?",
+   "anlass": "Reiseverkehr vor Weihnachten, Staus auf der Autobahn",
+   "titelidee": "Keine Rettungsgasse gebildet: Was droht? | Kleingedruckt",
+   "kernfakt": "Rettungsgasse bilden, sobald der Verkehr stockt oder Schrittgeschwindigkeit fährt (nicht erst im Stillstand): linke Spur nach links, alle anderen nach rechts (ADAC; § 11 Abs. 2 StVO). OLG Oldenburg 20.9.2022 (2 Ss OWi 137/22): sofort, keine Wartezeit. Nicht gebildet: 200 €, 2 Punkte, 1 Monat Fahrverbot; mit Behinderung 240 €; mit Gefährdung 280 €, 2 Punkte, 1 Monat Fahrverbot (ADAC, geprüft 17.12.2026). Nur informieren.",
+   "quellen": "ADAC „Rettungsgasse auf der Autobahn richtig bilden: Regeln und Bußgelder“ https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/rettungsgasse ; § 11 StVO https://www.gesetze-im-internet.de/stvo_2013/__11.html",
+   "hooks": [
+    "Keine Rettungsgasse gebildet? Das kostet 200 Euro.",
+    "Rettungsgasse nicht gebildet: 200 Euro, 2 Punkte, 1 Monat Fahrverbot.",
+    "Im Stau keine Rettungsgasse? Das droht dir."
+   ],
+   "hook": "Keine Rettungsgasse gebildet? Das kostet 200 Euro.",
+   "bitte": "teilen: „Schick das jemandem, der über Weihnachten Auto fährt“",
+   "loop": "Also, bild im Stau früh die Gasse und:",
+   "teilmoment": "Reiseverkehr – alle fahren Autobahn",
+   "spannung": "Autobahn im Stau von oben, linke Spur nach links, Rest nach rechts, Preisschild 200 €",
+   "hinweis": "Am 22.12.2026 durch den 14-Tage-Test T14 frei geworden. Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
+   "visuell": "3D: Autobahn von oben, Fahrzeuge teilen sich wie ein Reißverschluss, Rettungswagen fährt durch, Bußgeld-Stempel. Muster: Strafe + Handlung.",
+   "suchfrage": "Rettungsgasse nicht gebildet Strafe",
+   "hoc": true,
+   "rahmen": "strafe",
+   "frueher_geplant": "2026-12-23 11:30"
+  },
+  {
+   "serie": "mythos",
+   "saeule": "C",
+   "thema": "Streusalz taut jedes Eis – Mythos oder Fakt?",
+   "anlass": "Glatteis-Gefahr, Streusalz-Kauf vor den Feiertagen",
+   "titelidee": "Bis wie viel Grad wirkt Streusalz? | Mythos oder Fakt?",
+   "kernfakt": "MYTHOS. Kochsalz senkt den Gefrierpunkt von Wasser nur begrenzt: Je mehr Salz, desto tiefer, aber der tiefste Wert einer Kochsalzlösung liegt bei etwa −21 °C (eutektischer Punkt); praktisch lässt die Wirkung deutlich vorher nach (grob um −10 °C, Zahl vor Skript in Fachquelle belegen). Das UBA nennt keine Grenze, sagt nur: Tauwirkung hängt von Salzart, Temperatur, Konzentration und Feuchte ab; Städte regeln den privaten Winterdienst, viele verbieten Auftausalz auf Gehwegen (Satzung prüfen). ACHTUNG: Primärquelle für −21 °C und die Praxisgrenze vor dem Skript suchen (z. B. Chemie-Lehrbuch, Fachseite einer Uni oder des Straßenbaus). Findet sich keine, Thema tauschen und im hinweis begründen.",
+   "quellen": "Umweltbundesamt „Streumittel“ https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/haushalt-wohnen/streumittel-streusalz (nur Rechtslage/Hinweis) ; Fachquelle für eutektischen Punkt NaCl vor Skript ergänzen",
+   "hooks": [
+    "Streusalz taut jedes Eis. Mythos oder Fakt?",
+    "Bis wie viel Grad wirkt Streusalz? Mythos oder Fakt?",
+    "Bei minus 15 Grad hilft Streusalz noch. Mythos oder Fakt?"
+   ],
+   "hook": "Bei minus 15 Grad hilft Streusalz noch. Mythos oder Fakt?",
+   "bitte": "kommentar: „Streust du Salz oder Splitt?“",
+   "loop": "Also: Mythos oder",
+   "teilmoment": "Glatteis betrifft jeden Fußgänger und Autofahrer",
+   "spannung": "Eisfläche, Salzstreuer, Thermometer fällt, Eiskristalle bleiben liegen",
+   "hinweis": "Am 22.12.2026 durch den 14-Tage-Test T14 frei geworden. Alle Zahlen vor dem Skript an der Primärquelle gegenprüfen (Sicherheitsnetz 17.12.2026: Kernfakt per WebSearch/WebFetch geprüft, soweit unter „quellen“ als geprüft genannt).",
+   "visuell": "3D: Gehweg mit Eisplatte, Salz-Körner, Thermometer sinkt in Stufen, Eis bleibt ab einer Grenze. Muster: Mythos gegen Gewissheit + Gegenstand.",
+   "suchfrage": "Bis wie viel Grad wirkt Streusalz?",
+   "hoc": true,
+   "rahmen": "mythos",
+   "aufloesung": "erst am Ende: Frage am Anfang, Urteil bei ca. 80–90 %, Hook/Titel verraten nichts",
+   "frueher_geplant": "2026-12-23 17:30"
+  },
+  {
+   "serie": "ruediger",
+   "thema": "Rüdiger fährt in der Dämmerung ohne Licht",
+   "suchfrage": "Wann muss das Licht am Auto an?",
+   "titelidee": "Licht am Auto in der Dämmerung: Pflicht? | Rüdiger",
+   "kernfakt": "§ 17 Abs. 1 StVO: Während der Dämmerung, bei Dunkelheit oder wenn die Sichtverhältnisse es erfordern, ist die vorgeschriebene Beleuchtung einzuschalten. Betrag nur nennen, wenn in einer Bußgeldkatalog-Quelle mit Datum belegt.",
+   "quellen": [
+    "https://www.gesetze-im-internet.de/stvo_2013/__17.html (vor Bau Wortlaut prüfen)",
+    "ADAC Bußgeldkatalog Licht (Betrag vor Bau prüfen)"
+   ],
+   "pruefungsfrage": "Wann musst du das Licht einschalten?",
+   "antworten": {
+    "A": "Erst wenn es ganz dunkel ist",
+    "B": "Schon in der Dämmerung",
+    "C": "Nur bei Regen",
+    "D": "Wenn Rüdiger blinzelt"
+   },
+   "richtig": "B",
+   "eskalation_idee": "Stadt geht Lampe für Lampe aus, Glühwürmchen-Konvoi, Rüdiger fährt als Schatten, Mond landet auf seiner Motorhaube",
+   "hoc": true,
+   "frueher_geplant": "2026-12-23 20:00",
+   "hinweis": "Am 22.12.2026 durch den 14-Tage-Test T14 frei geworden."
   }
  ],
  "aktuell": [
@@ -530,5 +604,75 @@
   "Rüdiger grillt auf dem Balkon",
   "Rüdiger fährt ohne Licht in der Dämmerung",
   "Rüdiger blockiert die Rettungsgasse nicht – er baut sie falsch"
+ ],
+ "test_T14_hinweis": "Reservethemen für den 14-Tage-Test (23.12.2026–05.01.2027), je Format. Nur nehmen, wenn ein Test-Slot leer ist oder sein Thema platzt. Beleg vor dem Bau prüfen.",
+ "test_T14": [
+  {
+   "thema": "Freigeschaufelter Parkplatz, Stuhl drauf: reserviert?",
+   "betrag": "60 €, § 32 StVO",
+   "hinweis": "sobald Schnee liegt, vorziehen",
+   "format_test": "recht",
+   "serie": "recht",
+   "test": "T14"
+  },
+  {
+   "thema": "Glas fällt im Supermarkt runter: Musst du zahlen?",
+   "betrag": "nur den Einkaufspreis, Verbraucherzentrale NRW",
+   "hinweis": "",
+   "format_test": "recht",
+   "serie": "recht",
+   "test": "T14"
+  },
+  {
+   "thema": "Der Bus blinkt und fährt los: Musst du ihn lassen?",
+   "betrag": "5 €, § 20 Abs. 5 StVO",
+   "hinweis": "",
+   "format_test": "recht",
+   "serie": "recht",
+   "test": "T14"
+  },
+  {
+   "thema": "Böllermüll vor deiner Tür: Wer räumt?",
+   "betrag": "ARAG",
+   "hinweis": "",
+   "format_test": "recht",
+   "serie": "recht",
+   "test": "T14"
+  },
+  {
+   "thema": "Rüdiger fährt rückwärts auf der Autobahn",
+   "betrag": "200 € und 1 Monat Fahrverbot",
+   "format_test": "pruefung",
+   "serie": "ruediger",
+   "test": "T14"
+  },
+  {
+   "thema": "Rüdiger fährt geradeaus über den Kreisverkehr",
+   "betrag": "Betrag prüfen",
+   "format_test": "pruefung",
+   "serie": "ruediger",
+   "test": "T14"
+  },
+  {
+   "thema": "Rüdiger hängt sich an den Krankenwagen",
+   "betrag": "Betrag prüfen",
+   "format_test": "pruefung",
+   "serie": "ruediger",
+   "test": "T14"
+  },
+  {
+   "thema": "Rüdiger grillt auf dem Balkon",
+   "betrag": "Regel prüfen",
+   "format_test": "pruefung",
+   "serie": "ruediger",
+   "test": "T14"
+  },
+  {
+   "thema": "Sperrmüll ohne Termin",
+   "betrag": "Regel prüfen",
+   "format_test": "pruefung",
+   "serie": "ruediger",
+   "test": "T14"
+  }
  ]
 }
