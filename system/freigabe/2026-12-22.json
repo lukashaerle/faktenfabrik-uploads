@@ -38,7 +38,7 @@
     "laenge": 37.8,
     "quellen_antwort": "Quelle: IG Metall, „Muss ich Heiligabend und Silvester arbeiten?“ (24.12./31.12. keine gesetzlichen Feiertage, Metall NRW bis 13 Uhr, betriebliche Übung): https://www.igmetall.de/service/ratgeber/muss-ich-heiligabend-und-silvester-arbeiten"
    },
-   "status": "bereit"
+   "status": "online"
   },
   {
    "kanal": "faktenfabrik",
@@ -78,7 +78,7 @@
     "laenge": 37.2,
     "quellen_antwort": "Quelle: Technisches Museum Wien, Experiment „Kühle Haube“ (Haube erzeugt keine Wärme, sie hält warme Luft ab – das Eis bleibt länger kalt): https://www.technischesmuseum.at/uploads/Experimente/Eis/K%C3%BChle%20Haube.pdf"
    },
-   "status": "bereit"
+   "status": "geplant"
   },
   {
    "kanal": "faktenfabrik",
@@ -143,7 +143,7 @@
     },
     "quellen_antwort": "Quelle: Behindertenparkplatz – unberechtigt geparkt 55 €, Abschleppen möglich (bussgeldkatalog.org, Stand 01.08.2026): https://www.bussgeldkatalog.org/halten-parken/behindertenparkplatz/ · ACE (Stand 03.12.2026): https://www.ace.de/ratgeber/verkehrsrecht/rund-ums-parken/behindertenparkplatz/"
    },
-   "status": "bereit"
+   "status": "geplant"
   }
  ]
 }
