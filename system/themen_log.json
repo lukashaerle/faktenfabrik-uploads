@@ -1740,5 +1740,29 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7722134670195952918",
   "youtube_url": "https://youtube.com/shorts/9ft55P95xqE",
   "instagram_url": "https://www.instagram.com/reel/DhQwrqABpqQ/"
+ },
+ {
+  "datum": "2026-12-23",
+  "slot": "11:30",
+  "thema": "Kleingedruckt #28: 8 Promille-Regeln, die teuer werden – Fahranfänger/unter 21 0,0 ‰ (250 €), ab 0,3 ‰ mit Ausfall Straftat, ab 0,5 ‰ 500 €/1 Monat, Wiederholung 1.000 € bzw. 1.500 €/3 Monate, ab 1,1 ‰ Straftat, E-Scooter wie Auto, Fahrrad ab 1,6 ‰ Straftat + MPU (BKatV Nr. 241–241.2, 243b; ADAC)",
+  "titel": "Promille am Steuer: 8 Regeln, die teuer werden",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "A",
+  "serie": "kleingedruckt",
+  "folge": 28,
+  "vorspann": false,
+  "hook_formel": "zahl",
+  "rahmen": "strafe",
+  "kaltstart": false,
+  "laenge": 67.3,
+  "test": "T14",
+  "format_test": "liste",
+  "karte_youtube": false,
+  "quellen_antwort": "Quelle: Bußgeldkatalog-Verordnung, Anlage, Nr. 241 (0,5 Promille: 500 €, 1 Monat; Wiederholung 1.000 € und 1.500 €, je 3 Monate) und Nr. 243b (Fahranfänger 250 €), Abruf 22.12.2026: https://www.gesetze-im-internet.de/bkatv_2013/anlage.html",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7722487351456369942",
+  "youtube_url": "https://youtube.com/shorts/luXZKS1D-EM",
+  "instagram_url": "https://www.instagram.com/reel/DhStMEJhVm7/"
  }
 ]
