@@ -1,1 +1,408 @@
-[]
+[
+ {
+  "stand": "2026-12-23 01:35",
+  "plattform": "instagram",
+  "videos": [
+   {
+    "id": "17912702310656064",
+    "titel": "Rüdiger will nur kurz Glühwein holen. Geparkt hat er auf dem Behindertenparkplatz. Jetzt hängt sein Kombi am Weihnachtsb",
+    "datum": "2026-12-22",
+    "aufrufe": 1219,
+    "likes": 39,
+    "kommentare": 0
+   },
+   {
+    "id": "18088298954721582",
+    "titel": "Bei 5 Grad: Schmilzt dein Schneemann mit Jacke schneller? Mythos oder Fakt? #26 Schmilzt ein Schneemann mit Jacke schnel",
+    "datum": "2026-12-22",
+    "aufrufe": 130,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "id": "18009269307033091",
+    "titel": "Am 24. Dezember musst du arbeiten – kein Feiertag. Kleingedruckt #27 Ist Heiligabend ein Feiertag? Nein: Laut IG Metall ",
+    "datum": "2026-12-22",
+    "aufrufe": 1799,
+    "likes": 26,
+    "kommentare": 0
+   },
+   {
+    "id": "17955251841358302",
+    "titel": "Rüdiger knipst bei Nieselregen die Nebelschlussleuchte an. Jetzt hält ihn der Weihnachtsmann für eine Landebahn. 🎅🔴 Chao",
+    "datum": "2026-12-21",
+    "aufrufe": 1354,
+    "likes": 47,
+    "kommentare": 3
+   },
+   {
+    "id": "17983899071915449",
+    "titel": "Weiße Weihnachten kriegst du höchstens jedes fünfte Jahr. Kurz erklärt Warum gibt es fast nie weiße Weihnachten? Der Deu",
+    "datum": "2026-12-21",
+    "aufrufe": 256,
+    "likes": 3,
+    "kommentare": 0
+   },
+   {
+    "id": "18035924687920785",
+    "titel": "Mehr als 25 Euro Trinkgeld? Dein DHL-Bote muss ablehnen. Kleingedruckt #26 Darf der Paketbote Trinkgeld annehmen? Laut Ö",
+    "datum": "2026-12-21",
+    "aufrufe": 433,
+    "likes": 4,
+    "kommentare": 0
+   },
+   {
+    "id": "18418554898091837",
+    "titel": "Rüdiger hupt in der Stadt, nur weil die Ampel grün ist und keiner losfährt. Jetzt hupt ein Kreuzfahrtschiff zurück. 🚦🚢 C",
+    "datum": "2026-12-20",
+    "aufrufe": 1211,
+    "likes": 22,
+    "kommentare": 0
+   },
+   {
+    "id": "18080559095767197",
+    "titel": "Stimmt dein Weihnachtslied: Haben Rentiere eine rote Nase? Mythos oder Fakt? #25 Haben Rentiere wirklich eine rote Nase?",
+    "datum": "2026-12-20",
+    "aufrufe": 122,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "id": "18347735710274554",
+    "titel": "Kfz-Versicherung wird teurer? Du hast nur einen Monat. Kleingedruckt #25 Kfz-Versicherung teurer: Wie lange kündigen? Fü",
+    "datum": "2026-12-20",
+    "aufrufe": 304,
+    "likes": 2,
+    "kommentare": 0
+   },
+   {
+    "id": "17909680302356552",
+    "titel": "Rüdiger will nur kurz einen Kaffee. Gehalten hat er mitten auf dem Zebrastreifen. Jetzt steht ein Weihnachtsmarkt auf se",
+    "datum": "2026-12-19",
+    "aufrufe": 152,
+    "likes": 3,
+    "kommentare": 3
+   },
+   {
+    "id": "18114281891361653",
+    "titel": "Ab Februar kannst du jeden Handy-Akku selbst tauschen. Mythos oder Fakt? #24 Handy-Akku selbst tauschen ab 2027? So klin",
+    "datum": "2026-12-19",
+    "aufrufe": 987,
+    "likes": 18,
+    "kommentare": 0
+   },
+   {
+    "id": "17945612478385039",
+    "titel": "15 Minuten weg: Dein Adventskranz kann Tausende kosten. Kleingedruckt #24 Adventskranz brennt: Zahlt die Versicherung? I",
+    "datum": "2026-12-19",
+    "aufrufe": 144,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "id": "18114972935358691",
+    "titel": "Rüdiger will nur schnell Brötchen holen. Geparkt hat er direkt an der Kreuzung. Jetzt braucht die Stadt eine Brücke. 🥐🚒 ",
+    "datum": "2026-12-18",
+    "aufrufe": 1236,
+    "likes": 14,
+    "kommentare": 1
+   },
+   {
+    "id": "18102816752405782",
+    "titel": "Deine Rotweinsoße köchelt 15 Minuten: Ist der Alkohol weg? Mythos oder Fakt? #23 Verkocht Alkohol beim Kochen komplett? ",
+    "datum": "2026-12-18",
+    "aufrufe": 1485,
+    "likes": 14,
+    "kommentare": 0
+   },
+   {
+    "id": "18081530663453850",
+    "titel": "Strom ab Januar teurer? Du kommst trotzdem aus dem Vertrag. Kleingedruckt #23 Strompreis oder Gaspreis steigt: Bis wann ",
+    "datum": "2026-12-18",
+    "aufrufe": 161,
+    "likes": 1,
+    "kommentare": 0
+   },
+   {
+    "id": "18077404013785532",
+    "titel": "Rüdiger telefoniert am Steuer mit dem Handy in der Hand. Mutti ruft an, was soll schon passieren? 📱🕊️ Chaos-Level 1: Jed",
+    "datum": "2026-12-17",
+    "aufrufe": 1125,
+    "likes": 36,
+    "kommentare": 0
+   },
+   {
+    "id": "18036371408872451",
+    "titel": "Minus 30 Grad vor deiner Tür: zu kalt zum Schneien? Mythos oder Fakt? #22 Kann es zu kalt zum Schneien sein? Der Satz fä",
+    "datum": "2026-12-17",
+    "aufrufe": 927,
+    "likes": 9,
+    "kommentare": 0
+   },
+   {
+    "id": "17934948129427178",
+    "titel": "Dein Weihnachtsbaum aus dem Wald kann 300 Euro kosten. Kleingedruckt #22 Darf man einen Weihnachtsbaum im Wald schlagen?",
+    "datum": "2026-12-17",
+    "aufrufe": 1379,
+    "likes": 20,
+    "kommentare": 6
+   },
+   {
+    "id": "18122391494092532",
+    "titel": "Rüdiger will nur kurz Brötchen holen. Zweite Reihe, Warnblinker an. Was soll schon passieren? 🚗💥 Chaos-Level 1: Jeder Li",
+    "datum": "2026-12-16",
+    "aufrufe": 1268,
+    "likes": 31,
+    "kommentare": 0
+   },
+   {
+    "id": "18229793770337413",
+    "titel": "Mythos oder Fakt? #21: Eine Kanne heißes Wasser rettet deine Eisscheibe. Mythos oder Fakt? Autoscheibe vereist: Hilft he",
+    "datum": "2026-12-16",
+    "aufrufe": 193,
+    "likes": 2,
+    "kommentare": 0
+   },
+   {
+    "id": "17998842090052389",
+    "titel": "Kleingedruckt #21: Dein Deutschlandticket kostet ab Januar 3,80 Euro mehr. Deutschlandticket 2027: ab 1.1.2027 66,80 € s",
+    "datum": "2026-12-16",
+    "aufrufe": 1197,
+    "likes": 15,
+    "kommentare": 2
+   },
+   {
+    "id": "18118936886135271",
+    "titel": "Mach den Test #19: Wetten, du rechnest diesen 100-Euro-Mantel falsch? Erst 20 % teurer, dann 20 % Rabatt – kostet der Ma",
+    "datum": "2026-12-15",
+    "aufrufe": 1329,
+    "likes": 7,
+    "kommentare": 0
+   },
+   {
+    "id": "17918281101286063",
+    "titel": "Mythos oder Fakt? #20: Ein Blatt Weihnachtsstern tötet dich. Mythos oder Fakt? Ist der Weihnachtsstern giftig? Im Dezemb",
+    "datum": "2026-12-15",
+    "aufrufe": 158,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "id": "18004206237104587",
+    "titel": "Kleingedruckt #20: Ab Januar kostet dein Paket im Laden 60 Cent extra. Paketpreise 2027: Bis 2 kg online 6,19 €, am Scha",
+    "datum": "2026-12-15",
+    "aufrufe": 1218,
+    "likes": 6,
+    "kommentare": 0
+   },
+   {
+    "id": "18138622948680545",
+    "titel": "Mach den Test #18: Wetten, diese 2 Lichterketten sind für dich verschieden lang? Welche Lichterkette ist für dich länger",
+    "datum": "2026-12-14",
+    "aufrufe": 144,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "id": "18112809152293660",
+    "titel": "Mythos oder Fakt? #19: Heute Nacht siehst du Sterne fallen. Mythos oder Fakt? Geminiden 2026: Heute Nacht (14./15.12.) b",
+    "datum": "2026-12-14",
+    "aufrufe": 119,
+    "likes": 2,
+    "kommentare": 0
+   },
+   {
+    "id": "18104984399654183",
+    "titel": "Kleingedruckt #19: Dein Paket ist nur bis 500 Euro abgesichert. Weihnachtspaket 2026: DHL haftet bei Paketen bis 500 €, ",
+    "datum": "2026-12-14",
+    "aufrufe": 275,
+    "likes": 3,
+    "kommentare": 0
+   },
+   {
+    "id": "17921697276260943",
+    "titel": "Mach den Test #17: Wetten, diese 4 Zuckerstangen sind für dich schief? Laufen die vier Zuckerstangen für dich auseinande",
+    "datum": "2026-12-13",
+    "aufrufe": 1372,
+    "likes": 7,
+    "kommentare": 4
+   },
+   {
+    "id": "18160012138489317",
+    "titel": "Mythos oder Fakt? #18: Der 21. Dezember hat deinen frühesten Abend. Mythos oder Fakt? Kürzester Tag = frühester Sonnenun",
+    "datum": "2026-12-13",
+    "aufrufe": 1218,
+    "likes": 19,
+    "kommentare": 0
+   },
+   {
+    "id": "18159079114547608",
+    "titel": "Kleingedruckt #18: Ab Januar zahlst du auf mehr Gehalt Beiträge. Beitragsbemessungsgrenze 2027: Ab 1.1.2027 zahlst du Kr",
+    "datum": "2026-12-13",
+    "aufrufe": 1282,
+    "likes": 6,
+    "kommentare": 2
+   },
+   {
+    "id": "18049734830831089",
+    "titel": "Mach den Test #16: Wetten, du merkst dir nur sieben Zahlen? Wie viele der 9 Ziffern hattest du nach 3 Sekunden noch im K",
+    "datum": "2026-12-12",
+    "aufrufe": 1196,
+    "likes": 4,
+    "kommentare": 0
+   },
+   {
+    "id": "18124541348071982",
+    "titel": "Mythos oder Fakt? #17: Nach drei Sekunden vergisst dein Goldfisch alles. Mythos oder Fakt? Haben Goldfische wirklich nur",
+    "datum": "2026-12-12",
+    "aufrufe": 317,
+    "likes": 2,
+    "kommentare": 0
+   },
+   {
+    "id": "18019560908997491",
+    "titel": "Kleingedruckt #17: Nur zurücksenden reicht nicht – dein Widerruf hat 14 Tage. Online bestellt (auch Weihnachtsgeschenke)",
+    "datum": "2026-12-12",
+    "aufrufe": 285,
+    "likes": 4,
+    "kommentare": 0
+   },
+   {
+    "id": "17903587299609850",
+    "titel": "Mach den Test #15: Wetten, du verschätzt dich bei diesem Glas in 5 Sekunden? Wie viele Plätzchen waren für dich im Glas?",
+    "datum": "2026-12-11",
+    "aufrufe": 1322,
+    "likes": 9,
+    "kommentare": 8
+   },
+   {
+    "id": "18157302478543288",
+    "titel": "Mythos oder Fakt? #16: Über Nacht laden killt deinen Akku. Mythos oder Fakt? Neues Handy zu Weihnachten – und jede Nacht",
+    "datum": "2026-12-11",
+    "aufrufe": 174,
+    "likes": 2,
+    "kommentare": 0
+   },
+   {
+    "id": "18124664357091191",
+    "titel": "Kleingedruckt #14: Zwei Urteile: Deine Lichterkette kostet dich nicht die Wohnung. Darf dein Vermieter die Lichterkette ",
+    "datum": "2026-12-11",
+    "aufrufe": 416,
+    "likes": 5,
+    "kommentare": 0
+   },
+   {
+    "id": "18132771151847493",
+    "titel": "Mach den Test #11: Wetten, dein Auge löscht diesen Stern in 5 Sekunden? Linkes Auge zu, mit dem rechten auf den Baum sch",
+    "datum": "2026-12-10",
+    "aufrufe": 160,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "id": "18096359945300808",
+    "titel": "Mythos oder Fakt? #12: Ab Oktober brauchst du Winterreifen. Mythos oder Fakt? Gilt die Winterreifenpflicht wirklich ab O",
+    "datum": "2026-12-10",
+    "aufrufe": 327,
+    "likes": 7,
+    "kommentare": 0
+   },
+   {
+    "id": "18391101079232307",
+    "titel": "Kleingedruckt #13: Dein Gehweg nicht geräumt? Kann dich 50.000 Euro kosten. Wer muss bei Schnee räumen – Mieter oder Ver",
+    "datum": "2026-12-10",
+    "aufrufe": 134,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "id": "18123126736788170",
+    "titel": "Mach den Test #10: Wetten, du siehst diese 2 Kugeln verschieden hell? Welche Christbaumkugel war für dich heller – oben ",
+    "datum": "2026-12-09",
+    "aufrufe": 543,
+    "likes": 5,
+    "kommentare": 0
+   },
+   {
+    "id": "18176755021463584",
+    "titel": "Mythos oder Fakt? #11: Zwei Kaffee machen dich schneller nüchtern. Mythos oder Fakt? Macht Kaffee nach der Weihnachtsfei",
+    "datum": "2026-12-09",
+    "aufrufe": 178,
+    "likes": 1,
+    "kommentare": 0
+   },
+   {
+    "id": "17947094931385701",
+    "titel": "Kleingedruckt #12: Dein Böller zu früh? Kann dich 50.000 Euro kosten. Silvesterfeuerwerk (Kategorie F2) darfst du ohne E",
+    "datum": "2026-12-09",
+    "aufrufe": 2275,
+    "likes": 43,
+    "kommentare": 8
+   },
+   {
+    "id": "18058680002807280",
+    "titel": "Mach den Test #9: Tempo 50 auf Schnee – wie weit rutschst du? Welche Zahl hast du getippt? 1, 2, 3 oder 4? Auf trockener",
+    "datum": "2026-12-08",
+    "aufrufe": 1232,
+    "likes": 18,
+    "kommentare": 0
+   },
+   {
+    "id": "17947921641091865",
+    "titel": "Mythos oder Fakt? #10: Schau: Eine Schneeflocke ist weiß. Mythos oder Fakt? Warum ist Schnee weiß, obwohl Eis durchsicht",
+    "datum": "2026-12-08",
+    "aufrufe": 133,
+    "likes": 1,
+    "kommentare": 0
+   },
+   {
+    "id": "18142645210644518",
+    "titel": "Kleingedruckt #11: Nur ein Guckloch frei? Das kostet dich zehn Euro. Gilt für alle, die bei Frost morgens losfahren: Sch",
+    "datum": "2026-12-08",
+    "aufrufe": 1072,
+    "likes": 17,
+    "kommentare": 0
+   },
+   {
+    "id": "17932901133436548",
+    "titel": "Mach den Test #8: Wetten, du hältst das falsche Plätzchen für größer? Beide sind gleich groß. Die Ebbinghaus-Täuschung: ",
+    "datum": "2026-12-07",
+    "aufrufe": 402,
+    "likes": 2,
+    "kommentare": 0
+   },
+   {
+    "id": "18108060998562416",
+    "titel": "Mythos oder Fakt? #9: Wetten, dein weißer Schoko-Belag ist kein Schimmel? MYTHOS. Der Belag ist Reif: Fettreif (Schokola",
+    "datum": "2026-12-07",
+    "aufrufe": 117,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "id": "18141389755655243",
+    "titel": "Kleingedruckt #10: Ab 1. Januar ist dein Steuergeld von 2022 weg. Wer nicht zur Steuererklärung verpflichtet ist (z. B. ",
+    "datum": "2026-12-07",
+    "aufrufe": 117,
+    "likes": 0,
+    "kommentare": 0
+   },
+   {
+    "id": "17973400673964506",
+    "titel": "Dein Baum ragt über einen Meter raus? Ohne Fahne zahlst du. Mehr als 1 Meter Überstand nach hinten: hellrote Fahne, mind",
+    "datum": "2026-12-04",
+    "aufrufe": 378,
+    "likes": 4,
+    "kommentare": 0
+   },
+   {
+    "id": "17920026156537071",
+    "titel": "Stufe fünf heizt nicht schneller – sie kostet dich nur mehr. Ein Thermostat regelt die Zieltemperatur, nicht die Geschwi",
+    "datum": "2026-12-04",
+    "aufrufe": 257,
+    "likes": 3,
+    "kommentare": 0
+   }
+  ]
+ }
+]
