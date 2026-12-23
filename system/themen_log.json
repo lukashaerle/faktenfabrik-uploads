@@ -1787,5 +1787,30 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7722487742885596438",
   "youtube_url": "https://youtube.com/shorts/CuwYqWl-lnw",
   "instagram_url": "https://www.instagram.com/reel/DhTEAqotWRN/"
+ },
+ {
+  "datum": "2026-12-23",
+  "slot": "20:00",
+  "thema": "Rüdiger #8: Rüdiger rast durch die Spielstraße – Prüfungsfrage „Wie schnell darfst du hier fahren?“ (Lösung nicht verraten); zu schnell im verkehrsberuhigten Bereich ab 15 € (BKatV Nr. 157, StVO Anlage 3 Zeichen 325.1)",
+  "titel": "Spielstraße: Wie schnell darf man? | Rüdiger",
+  "format": "standard",
+  "look": "ruediger_3d",
+  "stil": "v3",
+  "saeule": "A",
+  "serie": "ruediger",
+  "folge": 8,
+  "vorspann": false,
+  "hook_formel": "pruefung",
+  "rahmen": "strafe",
+  "kaltstart": false,
+  "laenge": 63.3,
+  "test": "T14",
+  "format_test": "pruefung",
+  "figuren": "v5",
+  "chaos_level": 2,
+  "quellen_antwort": "Quelle: Bußgeldkatalog-Verordnung, Anlage, Nr. 157 – ab 15 € (Abruf 22.12.2026): https://www.gesetze-im-internet.de/bkatv_2013/anlage.html · Regel: Straßenverkehrsordnung, Anlage 3, Zeichen 325.1",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7722488165524622614",
+  "youtube_url": "https://youtube.com/shorts/rin9YKBpFTc",
+  "instagram_url": "https://www.instagram.com/reel/DhTVdGAANpk/"
  }
 ]
