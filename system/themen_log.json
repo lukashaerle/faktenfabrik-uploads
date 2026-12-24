@@ -1812,5 +1812,29 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7722488165524622614",
   "youtube_url": "https://youtube.com/shorts/rin9YKBpFTc",
   "instagram_url": "https://www.instagram.com/reel/DhTVdGAANpk/"
+ },
+ {
+  "datum": "2026-12-24",
+  "slot": "11:30",
+  "thema": "Kleingedruckt #29: Geschenk kaputt? 8 Regeln, die dein Geld retten – 2 Jahre Gewährleistung, Reparatur statt neu +12 Monate (Kauf ab 31.07.2026), Beweislast im 1. Jahr beim Händler, Bon/Verpackung nicht nötig, Laden statt Hersteller zuständig, 14 Tage Widerruf online, Umtausch im Laden nur Kulanz (Verbraucherzentrale, Stiftung Warentest)",
+  "titel": "Geschenk kaputt: Welche Rechte hast du? 8 Regeln",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "A",
+  "serie": "kleingedruckt",
+  "folge": 29,
+  "vorspann": false,
+  "hook_formel": "zahl",
+  "rahmen": "frist",
+  "kaltstart": false,
+  "laenge": 63.6,
+  "test": "T14",
+  "format_test": "liste",
+  "karte_youtube": false,
+  "quellen_antwort": "Quelle: Verbraucherzentrale – 2 Jahre Gewährleistung, im ersten Jahr muss der Händler beweisen (Abruf 22.12.2026): https://www.verbraucherzentrale.de/kundenrechte/gewaehrleistung-des-haendlers-5057 · Reparieren statt neu bringt 12 Monate mehr, bei Kauf ab 31.07.2026: https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/recht-auf-reparatur-mehr-rechte-seit-31-juli-2026-124253",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7722779195788496150",
+  "youtube_url": "https://youtube.com/shorts/6TYFJgAfDSY",
+  "instagram_url": "https://www.instagram.com/reel/DhU_pdpzOB-/"
  }
 ]
