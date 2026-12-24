@@ -3,12 +3,6 @@
  "videos": [
   {
    "kanal": "faktenfabrik",
-   "slot": "20:00",
-   "status": "in_arbeit",
-   "seit": "2026-12-24T23:30"
-  },
-  {
-   "kanal": "faktenfabrik",
    "slot": "11:30",
    "serie": "nachgerechnet",
    "folge": 1,
@@ -56,6 +50,74 @@
     "anfang": "v2",
     "kette": true,
     "quellen_antwort": "So ist gerechnet: 181 g Tragkraft pro Drohne (Test über DroneDJ, 2020: https://dronedj.com/2020/06/01/dji-mavic-air-2-can-lift-a-lot-more-than-its-body-weight/). 500 t Haus mit Keller (Beispiel des Landes Oberösterreich: 507,5 t). 500.000 kg ÷ 0,181 kg = 2.762.431. Regeln (120 m, Nummer auf jede Drohne): ADAC, Abruf 24.12.2026."
+   },
+   "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "20:00",
+   "serie": "ruediger",
+   "folge": 10,
+   "test": "T14",
+   "format_test": "pruefung",
+   "thema": "Rüdiger #10: Umweltzone ohne Plakette – Prüfungsfrage „Was kostet die Umweltzone ohne Plakette?“ (Bußgeldkatalog Nr. 153; 100 €, keine Punkte; UBA: noch 35 Umweltzonen)",
+   "titel": "Umweltzone ohne Plakette: Was droht? | Rüdiger",
+   "yt_titel": "Umweltzone ohne Plakette: Was droht? | Rüdiger #shorts",
+   "caption": "Rüdiger hat keine Plakette. Also malt er sich eine – und jetzt ist sein Kombi ein Sammelalbum. 🍅🚗\nChaos-Level 2: Jeder Like, jeder Kommentar und jedes Abo macht Rüdiger morgen noch crazier. 👀\nPrüfungsfrage: Was kostet die Umweltzone ohne Plakette? A, B, C oder D? 👇\nRüdigers Strafzettel: Bußgeldkatalog Nr. 153 – Einfahrt in die Umweltzone ohne gültige Plakette (Quelle: Bußgeldkatalog-Verordnung, Anlage; Abruf 25.12.2026).\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, 3D-Grafik per Code).\nJe mehr Likes, Kommentare und Abos, desto crazier wird Rüdiger in der nächsten Folge.\nMusik: Sneaky Snitch, Volatile Reaction, Monkeys Spinning Monkeys – Kevin MacLeod (incompetech.com), CC BY 4.0\n#faktenfabrik #rüdiger #umweltzone #führerschein #verkehr",
+   "yt_text": "Umweltzone ohne Plakette: Was droht? Rüdiger hat keine Plakette. Also malt er sich eine – und jetzt ist sein Kombi ein Sammelalbum.\nChaos-Level 2: Jeder Like, jeder Kommentar und jedes Abo macht Rüdiger morgen noch crazier. 👀\nPrüfungsfrage: Was kostet die Umweltzone ohne Plakette? A, B, C oder D? Schreib deinen Buchstaben in die Kommentare.\n\nRüdigers Strafzettel: Bußgeldkatalog Nr. 153 – Einfahrt in eine Umweltzone (Zeichen 270.1) ohne gültige Plakette. Laut Umweltbundesamt gibt es noch 35 Umweltzonen in Deutschland, viele wurden aufgehoben.\n\nQuellen (Abruf 25.12.2026):\n– Bußgeldkatalog-Verordnung, Anlage (Nr. 153): https://www.gesetze-im-internet.de/bkatv_2013/anlage.html\n– Umweltbundesamt, Umweltzonen in Deutschland: https://umweltbundesamt.de/themen/luft/luftschadstoffe/feinstaub/umweltzonen-in-deutschland\n– bussgeldkatalog.org, Feinstaubplakette: https://www.bussgeldkatalog.org/feinstaubplakette/\n\nRüdiger ist eine erfundene Figur. Nicht nachmachen.\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, 3D-Grafik per Code).\nMusik: „Sneaky Snitch“, „Volatile Reaction“ und „Monkeys Spinning Monkeys“ von Kevin MacLeod (incompetech.com), lizenziert unter Creative Commons: Namensnennung 4.0, https://creativecommons.org/licenses/by/4.0/\n#faktenfabrik #rüdiger #umweltzone #führerschein #verkehr #shorts",
+   "quellen_antwort": "Quelle: Bußgeldkatalog-Verordnung, Anlage, Nr. 153 – Umweltzone ohne Plakette (Abruf 25.12.2026): https://www.gesetze-im-internet.de/bkatv_2013/anlage.html · Umweltzonen in Deutschland (Umweltbundesamt): https://umweltbundesamt.de/themen/luft/luftschadstoffe/feinstaub/umweltzonen-in-deutschland",
+   "laenge": 64.4,
+   "hook": "Prüfungsfrage. Erster Feiertag, vierzehn Uhr. Eine der letzten Umweltzonen.",
+   "hook_punkte": null,
+   "kaltstart": false,
+   "originalitaet": "Thema fest nach T14/T1 (dubletten_geprueft 22.12.); themen_check OK, kein Umweltzonen-Thema im Log; WebSearch fand kein bekanntes Creator-Video dazu – eigene Eskalation (gemalte Tomaten-Plakette, Sticker-Sammelalbum, Plakettenbörse, Fernsehen).",
+   "hinweis": "ZUSATZLAUF am 24.12. abends (EIN TAG VORLAUF). Gebaut nach WORKFLOW: Slot 20:00 = Rüdiger, T14 „pruefung“, Vorlage ep_vorlage_pruefung, Figuren v5, Anfang nach T13 (ANFANG OK), Kette nach T15 (Aber/Also). Der ältere Auftragstext „Mach den Test“/Chill Wave/#machdentest gilt laut WORKFLOW nicht. Fakt gegengeprüft: UBA (Stand 01.10.2026) und bussgeldkatalog.org (Stand 28.07.2026): ohne Plakette 100 €, keine Punkte; Strafzettel zeigt nur „Bußgeldkatalog Nr. 153“, Betrag nur als Antwort C. Richtige Antwort C, nie veröffentlichen. Chaos-Level bleibt 2 (chaos.py: 382 Punkte, TikTok nicht abgelesen, keine Zahl im Video). TikTok laut WORKFLOW über TikTok Studio mit video_tiktok; im vidIQ-Entwurf nur die YouTube-publicationId (4f84cf99-8bea-463b-b237-326e94645ee2) veröffentlichen, NICHT die TikTok-publicationId (b70f25d8-39c3-4326-add9-29fa60e6e25d). YouTube-Titelbild = thumb.png im Entwurf. Ein ElevenLabs-Lauf (536 Credits), Wortzeiten per Scribe. Ton −14,7 LUFS. Rechte-Check: Musik Kevin MacLeod CC BY 4.0 mit Namensnennung, Effekte vidIQ-Bibliothek, Grafik per Code, Stimme ElevenLabs bezahlt, KI gekennzeichnet.",
+   "draft_id": "d7775258-bf57-4f68-be55-292d801a5d9b",
+   "draft_revision": "7636e751-bce362c5",
+   "youtube_publication_id": "4f84cf99-8bea-463b-b237-326e94645ee2",
+   "tiktok_publication_id": "b70f25d8-39c3-4326-add9-29fa60e6e25d",
+   "youtube_upload_id": "f6545db9-a827-4155-af0d-ff1c142ee31d",
+   "ig_upload_id": "26af8bde-216b-4d97-a9f2-2e991ca7638f",
+   "thumb_image_id": "ccde8795-92cf-4301-bc95-ce1ac083fe99",
+   "video": "2026-12-25/2000_IG.mp4",
+   "video_tiktok": "2026-12-25/2000_TT.mp4",
+   "vorschau": "2026-12-25/2000_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-25",
+    "slot": "20:00",
+    "thema": "Rüdiger #10: Umweltzone ohne Plakette – Prüfungsfrage „Was kostet die Umweltzone ohne Plakette?“ (Bußgeldkatalog Nr. 153; 100 €, keine Punkte; UBA: noch 35 Umweltzonen)",
+    "titel": "Umweltzone ohne Plakette: Was droht? | Rüdiger",
+    "format": "standard",
+    "look": "ruediger_3d",
+    "stil": "v3",
+    "serie": "ruediger",
+    "folge": 10,
+    "vorspann": false,
+    "hook_formel": "pruefung",
+    "rahmen": "strafe",
+    "kaltstart": false,
+    "laenge": 64.4,
+    "test": "T14",
+    "format_test": "pruefung",
+    "anfang": "v2",
+    "kette": true,
+    "figuren": "v5",
+    "stimme": "Christian Plasa nsFsExJHz4xV1sOX6Kdn",
+    "musik": [
+     "Sneaky Snitch",
+     "Volatile Reaction",
+     "Monkeys Spinning Monkeys"
+    ],
+    "richtig": "C",
+    "chaos_level": 2,
+    "chaos_punkte": 382,
+    "chaos_zahlen": {
+     "likes": 319,
+     "kommentare": 21,
+     "neue_abos": null,
+     "stand": "2026-12-24 01:45",
+     "hinweis": "T11 in diesem Lauf weggelassen (Auftrag); TikTok nicht abgelesen – Level bleibt 2, keine Zahl im Video"
+    }
    },
    "status": "bereit"
   }
