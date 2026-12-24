@@ -37,8 +37,8 @@ if len(sys.argv) > 1:
         n, f0, streu, harm, tief = ART[z['art']]; t = zeit(z['bis'] - z['von']); u = t / t[-1]; pk = np.interp(t + z['von'], [q[0] for q in z['hoehe']], [q[1] for q in z['hoehe']]) if 'hoehe' in z else np.ones(len(t)); x = np.zeros(len(t))
         for i in range(n):
             f = f0 * (1 + streu * (rs.rand() * 2 - 1)) * pk * (1 + .008 * np.sin(2 * np.pi * (.7 + 2 * rs.rand()) * t + 6 * rs.rand())); ph = 2 * np.pi * np.cumsum(f) / SR + 6.28 * rs.rand()
-            for k in range(1, harm): x += np.sin(k * ph) / k ** 1.05 * (1.25 if k == 2 else 1)
-        x /= np.std(x) + 1e-9; r = lp(rs.randn(len(t)), 9); x += .22 * r / np.std(r)
+            for k in range(1, harm): x += np.sin(k * ph) / k ** (1.05 + z.get('dumpf', 0)) * (1.25 if k == 2 and not z.get('dumpf') else 1)
+        x /= np.std(x) + 1e-9; r = lp(rs.randn(len(t)), 9); x += (.22 if not z.get('dumpf') else .07) * r / np.std(r)
         if tief: b = sum(np.sin(2 * np.pi * np.cumsum(f * pk) / SR + rs.rand() * 6) for f in (46, 51.5, 69, 92)) ; g = lp(lp(rs.randn(len(t)), 200), 120); x = x * (1 - .35 * tief) + tief * (.75 * b / np.std(b) + .6 * g / np.std(g))
         e = np.interp(t + z['von'], [q[0] for q in z['pegel']], [q[1] for q in z['pegel']]); a = int(z['von'] * SR); x = x / np.std(x) * e; m = min(len(x), N - a); aus[a:a + m] += x[:m]
     save(os.path.join(EP, 'summen.wav'), aus, None); print('summen.wav', round(cfg['dauer'], 2), 's')

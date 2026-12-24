@@ -36,15 +36,25 @@ Sätze mit 2 bis 8 Wörtern. Jede Zahl mit Quelle, Beispielwerte in der Beschrei
 
 Stimme: Christian Plasa (`nsFsExJHz4xV1sOX6Kdn`, `eleven_v4`), genau eine Aufnahme (rund 550 Credits), Abspielen mit Faktor 1,06.
 
-## 3. Bild
+## 3. Bild (Maßstab ist die zweite Fassung vom 24.12.2026 abends)
 
-- Welt, Figuren, Straße wie Rüdiger (`city.js`, `figuren.js`), dazu `welt.js` im Folgenordner: Haus mit offenem Keller, Drohnen (einzeln, Schwarm, geschlossene Decke), Seile, Wohnzimmer, Zollstock, Leiter.
+Lukas zur ersten Fassung (24.12., 19:36): „das sieht schon ganz gut aus aber noch nicht perfekt“. Darum gilt für jede neue Folge der Stand der zweiten Fassung:
+
+- **`welt2.js` im Folgenordner ist die Grundlage** (für eine neue Folge mitkopieren): `stadt()` gibt der Stadt Fassaden mit Fenstern, Fachwerk, Ziegeldächer, Schornsteine und Licht bei Nacht, `land()` Felder und Wälder bis zum Horizont, `haus()` Putz, Ecksteine, Vorhänge, Schnee oder Blumen, `wohnzimmer()`, `strassenschnee()`, `schneemann()`, `karton()`, `katze()`. `schwarm()` in drei Arten (nah, Bild für Tausende, liegend), `wolke()` ordnet einen Schwarm als Ballon, `decke()` als riesige Wolke.
+- **Farben:** `NeutralToneMapping`, Belichtung 1,2, Sonne tief von vorn links. Nachts (`licht('dunkel')`) gehen Fenster und Laternen an.
+- **Gesichter leben:** `FIG.person({ mimik: { name: {hoch, w, h, y}, … } })` und danach `userData.gesicht({ mund, lid, hoch, schraeg })`. „Du“ blinzelt, staunt, friert mit klappernden Zähnen. Kein starres Gesicht länger als eine Einstellung.
+- **Nichts ist leer:** Wo unten nur Boden wäre, steht etwas, das mitspielt (Katze, Schneemann verliert den Kopf, Kartons, Aufkleberbogen, Kühlbox).
+- **Die Katze ist Dauergast der Reihe:** orange mit blauem Halsband, in jeder Folge mehrmals versteckt, am Schluss ein Auftritt. In der Beschreibung wird gefragt, wie oft man sie gesehen hat.
+- Haus, Straße und Grundfiguren wie Rüdiger (`city.js`, `figuren.js`), dazu `welt.js` im Folgenordner: Rohbau, einzelne Drohne, Seile, Zollstock, Leiter.
 - „Du“ = `macheDu({ bart, kalt, not })`: Bademantel, Hausschuhe, Kaffeetasse. Bleibt die Hauptfigur der Reihe.
-- `FIG.person` kann seit 24.12. zusätzlich `mund`, `braue`, `lang`, `glatt`, `schal` (siehe Kommentar in `figuren.js`).
+- `FIG.person` kann seit 24.12. zusätzlich `mund`, `braue`, `lang`, `glatt`, `schal`, `mimik` (siehe Kommentar in `figuren.js`).
+- **Untertitel Wort für Wort:** Jedes Wort erscheint erst, wenn es gesprochen wird (`c.t` aus `words.json`), der Platz steht von Anfang an fest. So verrät der Text keine Pointe. Nur das allererste Bild zeigt den ganzen Satz, weil es das Titelbild ist.
 - **Bildaufteilung:** Kopfzeile y 205, Zähler y 252–374, Handlung y 400–1170, Untertitel höchstens zwei Zeilen bis y 1330. `KB(kamera, punkt, fov, y, x)` legt einen Punkt genau an eine Bildstelle; damit sitzt kein Gesicht hinter der Schrift.
 - 36 bis 40 Einstellungen, 0,8 bis 2,3 s, jede stellt ihre Szene selbst hin (`reset()` räumt vorher auf). In jeder passiert etwas, das man ohne Ton versteht.
 - **Kleine Gags am Rand** (kosten kaum Zeit, bringen Kommentare): „BESETZT“ am Klofenster, Krähe mit Schal kommt zweimal vor, das Loch wird zum Teich mit Ente.
 - Himmel als Kuppel in Nebelfarbe, sonst steht am Horizont eine Kante.
+
+**Ton:** Die Stimme liegt vorn. Summen nur an Höhepunkten und dumpf (`dumpf: .75` in `summen.json`), Effekte nur für Dinge, die man im Bild sieht (128 statt 273), Musik wechselt nur, wenn die Geschichte wechselt, nach dem großen Knall kurz Ruhe. `stimme_af` in `ton.json` macht die Stimme klarer.
 
 ## 4. Ablauf und Zeiten
 
@@ -53,9 +63,9 @@ python3 ton_bauen.py            # Schnitte, Effekte, Musik, Summen aus words.jso
 python3 ../klang_haus.py .      # eigene Geräusche und Summ-Spur
 python3 ../mix2.py .            # Mischung, −14 LUFS
 K=0.5 EP=ep_… node schnitte.mjs x 0.5     # schnelle Standbilder in halber Größe
-EP=ep_… PORT=… node segmente.mjs alle      # zwei Läufe nebeneinander
+EP=ep_… PORT=… node segmente.mjs alle      # zwei Läufe nebeneinander, K=1.5 für Weitwinkel mit Schwarm (ruhigere Kanten)
 ```
-Rendern rund 25 Minuten bei 56 s. Die Zentrale baut diese Folgen am Tag und legt sie als `fertig` in den Slot; der Nachtlauf baut sie nicht selbst.
+Rendern rund 60 Minuten bei 56 s. Die Zentrale baut diese Folgen am Tag und legt sie als `fertig` in den Slot; der Nachtlauf baut sie nicht selbst.
 
 ## 5. Auswerten
 

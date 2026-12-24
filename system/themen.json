@@ -1780,13 +1780,13 @@
     "folge": 1,
     "auftakt": "Dein Haus hängt mit offenem Keller an einer geschlossenen Decke aus Drohnen über der Stadt.",
     "fertig": {
-     "branch": "fertig-2026-12-25-1130-haus",
+     "branch": "fertig-2026-12-25-1130-haus2",
      "video": "FAKTENFABRIK_Dein_Haus_fliegt.mp4",
      "ig": "FAKTENFABRIK_Dein_Haus_fliegt_IG.mp4",
      "tiktok": "FAKTENFABRIK_Dein_Haus_fliegt_TT.mp4",
      "look": "figuren"
     },
-    "hinweis": "FERTIG von der Zentrale (neues Format „Nachgerechnet“, Lukas, 24.12., 16:08: die Liste war zu trocken). Kein Bau, keine Stimme. Alle drei Plattformen bekommen dasselbe Video: video = 2026-12-25/1130_IG.mp4, video_tiktok = 2026-12-25/1130_TT.mp4, kein video_ig, karte_youtube = false, hinweis „Neues Format: Dein Haus fliegt“. Das alte Paket fertig-2026-12-25-1130 (Liste) NICHT verwenden. Log: serie „nachgerechnet“, format_test „nachgerechnet“, anfang „v2“, kette true, laenge 56.5.",
+    "hinweis": "FERTIG von der Zentrale (neues Format „Nachgerechnet“, Lukas, 24.12., 16:08: die Liste war zu trocken). Kein Bau, keine Stimme. Alle drei Plattformen bekommen dasselbe Video: video = 2026-12-25/1130_IG.mp4, video_tiktok = 2026-12-25/1130_TT.mp4, kein video_ig, karte_youtube = false, hinweis „Neues Format: Dein Haus fliegt“. Das ist die überarbeitete zweite Fassung vom 24.12. abends (Lukas, 19:36: „noch nicht perfekt“). Die Pakete fertig-2026-12-25-1130 (Liste) und fertig-2026-12-25-1130-haus (erste Fassung) NICHT verwenden. Log: serie „nachgerechnet“, format_test „nachgerechnet“, anfang „v2“, kette true, laenge 56.5.",
     "ersetzt": {
      "serie": "kleingedruckt",
      "format_test": "liste",

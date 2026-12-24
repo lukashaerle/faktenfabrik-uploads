@@ -1,4 +1,5 @@
 // Rendert ein Video Einstellung für Einstellung: EP=… PORT=… node segmente.mjs <reihenfolge, z. B. 0,3,6-9,alle>
+// K=1.5 rechnet größer und verkleinert (ruhigere Kanten, etwa doppelte Zeit), nur wenn die Szene ?k= kennt.
 // Mehrere Läufe nebeneinander teilen sich die Arbeit (Sperrdatei je Einstellung). Fertige Segmente werden übersprungen.
 import puppeteer from 'puppeteer-core';
 import http from 'http';
@@ -10,7 +11,7 @@ const srv = http.createServer((q, r) => { fs.readFile(path.join(root, decodeURIC
 const b = await puppeteer.launch({ executablePath: '/usr/bin/google-chrome', protocolTimeout: 600000, args: ['--no-sandbox', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--window-size=1080,1920'] });
 const p = await b.newPage(); p.on('pageerror', e => console.log('ERR', e.message));
 await p.setViewport({ width: 1080, height: 1920 });
-await p.goto(`http://localhost:${PORT}/index.html?ep=${EP}`); await p.waitForFunction('window.ready', { timeout: 120000 }); await p.evaluate('window.ready');
+await p.goto(`http://localhost:${PORT}/index.html?ep=${EP}${process.env.K ? '&k=' + process.env.K : ''}`); await p.waitForFunction('window.ready', { timeout: 120000 }); await p.evaluate('window.ready');
 const info = await p.evaluate(() => ({ shots: window.SHOTS, dur: window.DUR, speed: window.SPEED || 1.06 }));
 const N = Math.round(info.dur * 30), starts = info.shots.map((s, i) => i ? Math.ceil(s[0] / info.speed * 30 - 1e-6) : 0), ende = i => i + 1 < starts.length ? Math.min(N, starts[i + 1]) : N;
 fs.mkdirSync(`${EP}/segs`, { recursive: true });

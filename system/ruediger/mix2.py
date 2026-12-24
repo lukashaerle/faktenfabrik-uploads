@@ -7,7 +7,7 @@ ton.json:
   "musik": [ {"datei": "Sneaky_Snitch.mp3", "ab": 5.0, "von": 0, "bis": 14.7, "pegel": 0.055, "fi": 0.02, "fo": 0.25}, ... ],
   "sfx":   [ {"name": "reveal", "t": 2.6, "g": 0.55}, {"name": "click", "t": 10.2, "g": 0.8, "rate": 1.0}, ... ],
   "spuren": [ {"datei": "summen.wav", "g": 1.0, "unter_stimme": 0.6} ],
-  "sfx_unter_stimme": 0.5,
+  "sfx_unter_stimme": 0.5,   "stimme_af": "highpass=f=75,…" (optional: ffmpeg-Filter nur für die Stimme),
   "blinker": {"von": 10.3, "bis": 20.9, "takt": 1.45, "mehr_ab": 13.4, "chaos_ab": 14.5} }
 Musik liegt in system/assets/musik/ruediger, Effekte in system/assets/sfx/ruediger (Namen ohne .wav).
 """
@@ -17,7 +17,7 @@ EP = sys.argv[1]; HERE = os.path.dirname(os.path.abspath(__file__)); ASSETS = os
 cfg = json.load(open(os.path.join(EP, 'ton.json')))
 SR = 48000; DUR = cfg['dauer']; SPEED = cfg.get('speed', 1.0); N = int(DUR * SR)
 dec = lambda p, af=None: np.frombuffer(subprocess.check_output(['ffmpeg', '-v', 'error', '-i', p] + (['-af', af] if af else []) + ['-ar', str(SR), '-ac', '1', '-f', 'f32le', '-']), np.float32).copy()
-voice = np.zeros(N, np.float32); v = dec(os.path.join(EP, 'vo.mp3'), f'atempo={SPEED}' if SPEED != 1 else None); voice[:min(N, len(v))] = v[:N]
+voice = np.zeros(N, np.float32); v = dec(os.path.join(EP, 'vo.mp3'), ','.join(([f'atempo={SPEED}'] if SPEED != 1 else []) + ([cfg['stimme_af']] if cfg.get('stimme_af') else [])) or None); voice[:min(N, len(v))] = v[:N]
 voice *= 0.13 / np.sqrt(np.mean(voice[np.abs(voice) > 1e-4] ** 2))
 music = np.zeros(N, np.float32)
 for m in cfg.get('musik', []):
