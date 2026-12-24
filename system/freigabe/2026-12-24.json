@@ -103,6 +103,72 @@
     "quellen_antwort": "Quelle: BGH, Urteil vom 22.11.2022, VI ZR 344/21 – auf öffentlichen Parkplätzen gilt rechts vor links grundsätzlich nicht, man muss sich verständigen (ADAC, Abruf 24.12.2026): https://www.adac.de/news/urteil-rechts-vor-links-parkplatz/"
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "20:00",
+   "serie": "ruediger",
+   "folge": 9,
+   "test": "T14",
+   "format_test": "pruefung",
+   "thema": "Rüdiger #9: Rechts überholen auf der Autobahn – Prüfungsfrage „Wann darfst du auf der Autobahn rechts überholen?“ (richtig nur bei Fahrzeugschlangen; links stehend/≤60 km/h rechts höchstens 20 km/h schneller); Strafe außerorts 100 € und 1 Punkt (ADAC, BKatV)",
+   "titel": "Rechts überholen: Wann ist es erlaubt? | Rüdiger",
+   "yt_titel": "Rechts überholen: Wann ist es erlaubt? | Rüdiger #shorts",
+   "caption": "Rüdiger muss zur Bescherung – mit Weihnachtsbaum quer auf dem Dach. Also zieht er auf der Autobahn rechts an dir vorbei. 🎄🚗\nChaos-Level 2: Jeder Like, jeder Kommentar und jedes Abo macht Rüdiger morgen noch crazier. 👀\nPrüfungsfrage: Wann darfst du auf der Autobahn rechts überholen? A, B, C oder D? 👇\nRüdigers Strafzettel: Rechts überholt außerorts kostet 100 € und 1 Punkt (Quelle: ADAC, Bußgeldkatalog, Abruf 24.12.2026).\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nJe mehr Likes, Kommentare und Abos, desto crazier wird Rüdiger in der nächsten Folge.\nMusik: Sneaky Snitch, Volatile Reaction, Monkeys Spinning Monkeys – Kevin MacLeod (incompetech.com), CC BY 4.0\n#faktenfabrik #rüdiger #autobahn #führerschein #verkehr",
+   "yt_text": "Rechts überholen auf der Autobahn: Wann ist es erlaubt? Rüdiger muss zur Bescherung – mit Weihnachtsbaum quer auf dem Dach.\nChaos-Level 2: Jeder Like, jeder Kommentar und jedes Abo macht Rüdiger morgen noch crazier. 👀\nPrüfungsfrage: Wann darfst du auf der Autobahn rechts überholen? A, B, C oder D? Schreib deinen Buchstaben in die Kommentare.\n\nRüdigers Strafzettel: Rechts überholt außerorts kostet 100 € und 1 Punkt in Flensburg.\n\nQuellen (Abruf 24.12.2026):\n– ADAC, Rechts überholen: https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/rechts-ueberholen/\n– Bußgeldkatalog-Verordnung, Anlage: https://www.gesetze-im-internet.de/bkatv_2013/anlage.html\n– Straßenverkehrsordnung, § 5 und § 7: https://www.gesetze-im-internet.de/stvo_2013/\n\nRüdiger ist eine erfundene Figur. Nicht nachmachen.\nDieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, Grafik per Code).\nMusik: „Sneaky Snitch“, „Volatile Reaction“ und „Monkeys Spinning Monkeys“ von Kevin MacLeod (incompetech.com), lizenziert unter Creative Commons: Namensnennung 4.0, https://creativecommons.org/licenses/by/4.0/\n#faktenfabrik #rüdiger #autobahn #führerschein #verkehr #shorts",
+   "quellen_antwort": "Quelle: ADAC – rechts überholen außerorts kostet 100 € und 1 Punkt (Abruf 24.12.2026): https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/rechts-ueberholen/ · Bußgeldkatalog: https://www.gesetze-im-internet.de/bkatv_2013/anlage.html",
+   "laenge": 68.9,
+   "hook": "Prüfungsfrage. Wann darfst du rechts überholen? Heiligabend, Autobahn.",
+   "hook_punkte": 95,
+   "kaltstart": false,
+   "originalitaet": "Thema fest nach T14/T1 (dubletten_geprueft 22.12.); themen_check: nur Treffer auf den eigenen Plan-Eintrag; eigene Eskalation (Baum sammelt Leitpfosten, Chor, Schlitten, Autobahnmeisterei), kein fremdes Material.",
+   "hinweis": "Nachtlauf gebaut nach WORKFLOW (Slot 20:00 = Rüdiger, T14 „pruefung“, Vorlage ep_vorlage_pruefung, Figuren v5) – der ältere Auftragstext „Mach den Test“/Chill Wave/#machdentest gilt laut WORKFLOW nicht mehr. Fakt gegengeprüft: ADAC (Stand 25.06.2026) – rechts schneller nur bei Fahrzeugschlangen bzw. links stehend/≤60 km/h mit höchstens 20 km/h Differenz; außerorts 100 € + 1 Punkt. Antwort A bewusst „Wenn links einer nicht Platz macht“ statt „trödelt“ (trödeln ≤60 km/h wäre teils erlaubt). Richtige Antwort C, nie veröffentlichen. Chaos-Level bleibt 2 (keine sicheren Zahlen aller Plattformen). TikTok laut WORKFLOW über TikTok Studio mit video_tiktok; im vidIQ-Entwurf nur die YouTube-publicationId (479f65f3-dc14-4f8a-8155-70fc48fbb883) veröffentlichen, NICHT die TikTok-publicationId (46097124-eafe-400f-898b-fe87a31f1ee3). YouTube-Titelbild = thumb.png im Entwurf. Ein ElevenLabs-Lauf (560 Credits), Wortzeiten per Scribe. Rechte-Check: Musik Kevin MacLeod CC BY 4.0 mit Namensnennung, Effekte vidIQ-Bibliothek, Grafik per Code, Stimme ElevenLabs bezahlt, KI gekennzeichnet.",
+   "draft_id": "d942f40e-a19d-4ca0-a5e2-e6ae87f55b74",
+   "draft_revision": "73e55e7b-c2515045",
+   "youtube_publication_id": "479f65f3-dc14-4f8a-8155-70fc48fbb883",
+   "tiktok_publication_id": "46097124-eafe-400f-898b-fe87a31f1ee3",
+   "youtube_upload_id": "b46e14f9-3cd3-4114-8e06-5c0f943e7420",
+   "ig_upload_id": "d729ae74-0e66-4f2c-a3ef-1b2bc23381ae",
+   "thumb_image_id": "9019c96d-85cd-4b1f-ab8e-ca8b26c7a714",
+   "video": "2026-12-24/2000_IG.mp4",
+   "video_tiktok": "2026-12-24/2000_TT.mp4",
+   "vorschau": "2026-12-24/2000_vorschau.png",
+   "themen_log": {
+    "datum": "2026-12-24",
+    "slot": "20:00",
+    "thema": "Rüdiger #9: Rechts überholen auf der Autobahn – Prüfungsfrage „Wann darfst du auf der Autobahn rechts überholen?“ (richtig nur bei Fahrzeugschlangen; links stehend/≤60 km/h rechts höchstens 20 km/h schneller); Strafe außerorts 100 € und 1 Punkt (ADAC, BKatV)",
+    "titel": "Rechts überholen: Wann ist es erlaubt? | Rüdiger",
+    "format": "standard",
+    "look": "ruediger_3d",
+    "stil": "v3",
+    "serie": "ruediger",
+    "folge": 9,
+    "vorspann": false,
+    "hook_formel": "pruefung",
+    "rahmen": "strafe",
+    "kaltstart": false,
+    "laenge": 68.9,
+    "test": "T14",
+    "format_test": "pruefung",
+    "figuren": "v5",
+    "stimme": "Christian Plasa nsFsExJHz4xV1sOX6Kdn",
+    "musik": [
+     "Sneaky Snitch",
+     "Volatile Reaction",
+     "Monkeys Spinning Monkeys"
+    ],
+    "richtig": "C",
+    "chaos_level": 2,
+    "chaos_punkte": null,
+    "chaos_zahlen": {
+     "likes": null,
+     "kommentare": null,
+     "neue_abos": null,
+     "stand": "24.12.2026 01:45",
+     "hinweis": "nur YouTube frisch abgelesen (T11), Summe über alle Plattformen nicht sicher – Level bleibt 2, keine Zahl im Video"
+    }
+   },
+   "status": "bereit"
   }
  ]
 }

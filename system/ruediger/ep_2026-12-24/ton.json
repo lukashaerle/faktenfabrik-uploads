@@ -1,0 +1,415 @@
+{
+ "dauer": 68.86666666666666,
+ "speed": 1.06,
+ "musik": [
+  {
+   "datei": "Sneaky_Snitch.mp3",
+   "ab": 5,
+   "von": 0.0,
+   "bis": 18.888,
+   "pegel": 0.055,
+   "fi": 0.02,
+   "fo": 0.15
+  },
+  {
+   "datei": "Volatile_Reaction.mp3",
+   "ab": 9,
+   "von": 18.838,
+   "bis": 41.388,
+   "pegel": 0.07,
+   "fi": 0.05,
+   "fo": 0.03
+  },
+  {
+   "datei": "Sneaky_Snitch.mp3",
+   "ab": 21,
+   "von": 41.608000000000004,
+   "bis": 48.981,
+   "pegel": 0.045,
+   "fi": 0.2,
+   "fo": 0.15
+  },
+  {
+   "datei": "Monkeys_Spinning_Monkeys.mp3",
+   "ab": 1,
+   "von": 48.981,
+   "bis": 68.86666666666666,
+   "pegel": 0.052,
+   "fi": 0.05,
+   "fo": 1.5
+  }
+ ],
+ "sfx": [
+  {
+   "name": "reveal",
+   "t": 0,
+   "g": 0.36,
+   "rate": 1.0,
+   "wozu": "Prüfungsfrage"
+  },
+  {
+   "name": "hupe2",
+   "t": 0.3,
+   "g": 0.16,
+   "rate": 1.0,
+   "wozu": "Parade"
+  },
+  {
+   "name": "whoosh1",
+   "t": 1.434,
+   "g": 0.24,
+   "rate": 1.0,
+   "wozu": "Schnitt"
+  },
+  {
+   "name": "pop1",
+   "t": 5.433,
+   "g": 0.3,
+   "rate": 1.0,
+   "wozu": "DU"
+  },
+  {
+   "name": "airhorn",
+   "t": 6.679,
+   "g": 0.16,
+   "rate": 1.0,
+   "wozu": "Laster"
+  },
+  {
+   "name": "pop3",
+   "t": 8.755,
+   "g": 0.28,
+   "rate": 1.0,
+   "wozu": "Rüdiger"
+  },
+  {
+   "name": "clownhorn",
+   "t": 9.685,
+   "g": 0.33,
+   "rate": 1.0,
+   "wozu": "Scheiß Rüdiger"
+  },
+  {
+   "name": "pop2",
+   "t": 11.508,
+   "g": 0.24,
+   "rate": 1.0,
+   "wozu": "Bescherung"
+  },
+  {
+   "name": "whoosh2",
+   "t": 16.34,
+   "g": 0.34,
+   "rate": 1.0,
+   "wozu": "rechts vorbei"
+  },
+  {
+   "name": "hupe",
+   "t": 16.64,
+   "g": 0.2,
+   "rate": 1.0,
+   "wozu": "Du hupst"
+  },
+  {
+   "name": "pop3",
+   "t": 17.415,
+   "g": 0.28,
+   "rate": 1.0,
+   "wozu": "Merkt doch keiner"
+  },
+  {
+   "name": "whoosh3",
+   "t": 18.838,
+   "g": 0.28,
+   "rate": 1.0,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "klonk",
+   "t": 19.168,
+   "g": 0.42,
+   "rate": 1.0,
+   "wozu": "Pfosten 1"
+  },
+  {
+   "name": "pop1",
+   "t": 20.868,
+   "g": 0.22,
+   "rate": 1.0,
+   "wozu": "Pfosten"
+  },
+  {
+   "name": "klonk",
+   "t": 20.962,
+   "g": 0.22,
+   "rate": 1.0,
+   "wozu": "Pfosten"
+  },
+  {
+   "name": "pop1",
+   "t": 21.057,
+   "g": 0.22,
+   "rate": 1.0,
+   "wozu": "Pfosten"
+  },
+  {
+   "name": "klonk",
+   "t": 21.151,
+   "g": 0.22,
+   "rate": 1.0,
+   "wozu": "Pfosten"
+  },
+  {
+   "name": "pop1",
+   "t": 21.245,
+   "g": 0.22,
+   "rate": 1.0,
+   "wozu": "Pfosten"
+  },
+  {
+   "name": "klonk",
+   "t": 21.34,
+   "g": 0.22,
+   "rate": 1.0,
+   "wozu": "Pfosten"
+  },
+  {
+   "name": "pop1",
+   "t": 21.434,
+   "g": 0.22,
+   "rate": 1.0,
+   "wozu": "Pfosten"
+  },
+  {
+   "name": "klonk",
+   "t": 21.528,
+   "g": 0.22,
+   "rate": 1.0,
+   "wozu": "Pfosten"
+  },
+  {
+   "name": "pop1",
+   "t": 21.623,
+   "g": 0.22,
+   "rate": 1.0,
+   "wozu": "Pfosten"
+  },
+  {
+   "name": "klonk",
+   "t": 21.717,
+   "g": 0.22,
+   "rate": 1.0,
+   "wozu": "Pfosten"
+  },
+  {
+   "name": "klonk",
+   "t": 22.547,
+   "g": 0.5,
+   "rate": 1.0,
+   "wozu": "Schild"
+  },
+  {
+   "name": "boom",
+   "t": 22.566,
+   "g": 0.25,
+   "rate": 1.0,
+   "wozu": "Schild"
+  },
+  {
+   "name": "whoosh1",
+   "t": 23.472,
+   "g": 0.26,
+   "rate": 1.0,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "pop1",
+   "t": 24.175,
+   "g": 0.32,
+   "rate": 1.0,
+   "wozu": "Schilder"
+  },
+  {
+   "name": "pop2",
+   "t": 24.325,
+   "g": 0.28,
+   "rate": 1.0,
+   "wozu": "Schilder"
+  },
+  {
+   "name": "ding",
+   "t": 25.66,
+   "g": 0.42,
+   "rate": 1.0,
+   "wozu": "10 Punkte"
+  },
+  {
+   "name": "whoosh2",
+   "t": 26.783,
+   "g": 0.32,
+   "rate": 1.0,
+   "wozu": "KM 2"
+  },
+  {
+   "name": "glocke",
+   "t": 27.925,
+   "g": 0.22,
+   "rate": 1.0,
+   "wozu": "Chor"
+  },
+  {
+   "name": "pop3",
+   "t": 29.434,
+   "g": 0.3,
+   "rate": 1.0,
+   "wozu": "KM 5"
+  },
+  {
+   "name": "schellen",
+   "t": 30.566,
+   "g": 0.3,
+   "rate": 1.0,
+   "wozu": "Schlitten"
+  },
+  {
+   "name": "pop1",
+   "t": 32.377,
+   "g": 0.3,
+   "rate": 1.0,
+   "wozu": "KM 10"
+  },
+  {
+   "name": "beeps",
+   "t": 33.509,
+   "g": 0.2,
+   "rate": 1.0,
+   "wozu": "Live"
+  },
+  {
+   "name": "stinger",
+   "t": 35.321,
+   "g": 0.32,
+   "rate": 1.0,
+   "wozu": "Parade"
+  },
+  {
+   "name": "whoosh3",
+   "t": 35.321,
+   "g": 0.2,
+   "rate": 1.0,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "whoosh1",
+   "t": 38.226,
+   "g": 0.24,
+   "rate": 1.0,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "ding",
+   "t": 39.623,
+   "g": 0.3,
+   "rate": 1.0,
+   "wozu": "Du"
+  },
+  {
+   "name": "scratch",
+   "t": 41.408,
+   "g": 0.4,
+   "rate": 1.0,
+   "wozu": "Musikabbruch"
+  },
+  {
+   "name": "piep",
+   "t": 43.974,
+   "g": 0.18,
+   "rate": 1.0,
+   "wozu": "Autobahnmeisterei"
+  },
+  {
+   "name": "gavel",
+   "t": 46.264,
+   "g": 0.4,
+   "rate": 1.0,
+   "wozu": "Strafzettel"
+  },
+  {
+   "name": "chaching",
+   "t": 46.864,
+   "g": 0.32,
+   "rate": 1.0,
+   "wozu": "100 Euro"
+  },
+  {
+   "name": "whoosh1",
+   "t": 48.981,
+   "g": 0.3,
+   "rate": 1.0,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "reveal",
+   "t": 49.281,
+   "g": 0.32,
+   "rate": 1.0,
+   "wozu": "Prüfungsfrage"
+  },
+  {
+   "name": "pop1",
+   "t": 51.245,
+   "g": 0.4,
+   "rate": 1.0,
+   "wozu": "A"
+  },
+  {
+   "name": "pop2",
+   "t": 53.887,
+   "g": 0.4,
+   "rate": 1.0,
+   "wozu": "B"
+  },
+  {
+   "name": "pop3",
+   "t": 55.849,
+   "g": 0.4,
+   "rate": 1.0,
+   "wozu": "C"
+  },
+  {
+   "name": "pop1",
+   "t": 58.566,
+   "g": 0.4,
+   "rate": 1.0,
+   "wozu": "D"
+  },
+  {
+   "name": "ding",
+   "t": 60.528,
+   "g": 0.34,
+   "rate": 1.0,
+   "wozu": "Chaos-Level"
+  },
+  {
+   "name": "whoosh2",
+   "t": 62.189,
+   "g": 0.2,
+   "rate": 1.0,
+   "wozu": "Schnitt"
+  },
+  {
+   "name": "pop2",
+   "t": 62.489,
+   "g": 0.3,
+   "rate": 1.0,
+   "wozu": "Like"
+  },
+  {
+   "name": "clownhorn",
+   "t": 66.038,
+   "g": 0.2,
+   "rate": 1.0,
+   "wozu": "crazier"
+  }
+ ]
+}
