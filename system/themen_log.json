@@ -1859,5 +1859,43 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7722779631467646230",
   "youtube_url": "https://youtube.com/shorts/zqR_EsXiKCI",
   "instagram_url": "https://www.instagram.com/reel/DhVoxcgtOCU/"
+ },
+ {
+  "datum": "2026-12-24",
+  "slot": "20:00",
+  "thema": "Rüdiger #9: Rechts überholen auf der Autobahn – Prüfungsfrage „Wann darfst du auf der Autobahn rechts überholen?“ (richtig nur bei Fahrzeugschlangen; links stehend/≤60 km/h rechts höchstens 20 km/h schneller); Strafe außerorts 100 € und 1 Punkt (ADAC, BKatV)",
+  "titel": "Rechts überholen: Wann ist es erlaubt? | Rüdiger",
+  "format": "standard",
+  "look": "ruediger_3d",
+  "stil": "v3",
+  "serie": "ruediger",
+  "folge": 9,
+  "vorspann": false,
+  "hook_formel": "pruefung",
+  "rahmen": "strafe",
+  "kaltstart": false,
+  "laenge": 68.9,
+  "test": "T14",
+  "format_test": "pruefung",
+  "figuren": "v5",
+  "stimme": "Christian Plasa nsFsExJHz4xV1sOX6Kdn",
+  "musik": [
+   "Sneaky Snitch",
+   "Volatile Reaction",
+   "Monkeys Spinning Monkeys"
+  ],
+  "richtig": "C",
+  "chaos_level": 2,
+  "chaos_punkte": null,
+  "chaos_zahlen": {
+   "likes": null,
+   "kommentare": null,
+   "neue_abos": null,
+   "stand": "24.12.2026 01:45",
+   "hinweis": "nur YouTube frisch abgelesen (T11), Summe über alle Plattformen nicht sicher – Level bleibt 2, keine Zahl im Video"
+  },
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7722779927841492246",
+  "youtube_url": "https://youtube.com/shorts/uLpTMuJmT8M",
+  "instagram_url": "https://www.instagram.com/reel/DhV6a5wBA5C/"
  }
 ]
