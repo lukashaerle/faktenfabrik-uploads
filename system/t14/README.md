@@ -4,15 +4,40 @@ Gilt für Slots mit `"test": "T14"` in `themen.json`. Die Rahmen-Regeln (welche 
 
 | Slot | `format_test` | Vorlage zum Kopieren | Skript | Ergebnis |
 |---|---|---|---|---|
-| 11:30 | `liste` | `system/t14/liste/` (Mechanik fertig, nur Inhalt und Bild neu) | 12 Absätze, rund 150 Wörter | 61–70 s + stumme Karte 8,5 s |
+| 11:30 | `liste` | `system/t14/liste/` (Mechanik fertig, nur Inhalt und Bild neu; **Muster mit Auftakt: `system/t14/liste_drohne/`**) | 12 Absätze, rund 150 Wörter | 61–70 s + stumme Karte 8,5 s |
 | 17:30 | `recht` | `system/t14/recht/` (Beispiel „Zwei Radfahrer“) | 14 Absätze, rund 150 Wörter | 61–70 s |
 | 20:00 | `pruefung` | `system/ruediger/ep_vorlage_pruefung/` (Folge Spielstraße) | 10 Absätze, rund 145 Wörter | 61–70 s |
+
+## 0. Der Anfang (neu ab 25.12.2026, WORKFLOW T13) – zuerst bauen, zuerst prüfen
+
+Die ersten drei Sekunden entscheiden: Dort gehen auf TikTok rund 60 von 100 Leuten, danach nur noch wenige pro Sekunde. Eigene Werte (33 Videos, 8.–24.12.2026):
+
+| Anfang | YouTube: bleibt | TikTok: noch da nach 3 s |
+|---|---|---|
+| erster Satz ist eine Aussage | 56 % | 48 % |
+| erster Satz ist eine Frage | 44 % | 38 % |
+| ein großer Gegenstand, dem etwas passiert | 56 % (Unterschied nicht gesichert) | 50 % |
+| Landschaft, wartende Person oder Texttafel | 51 % | 41 % |
+
+Stärkste Anfänge: „Eine Kanne heißes Wasser rettet deine Eisscheibe.“ (Wasser läuft über die vereiste Scheibe, 69 %), „Dein Weihnachtsbaum aus dem Wald kann dreihundert Euro kosten.“ (Säge im Stamm, Baum kippt, 68 %), „Ab Februar kannst du jeden Handy-Akku selbst tauschen.“ (63 %). Schwächste: „Geschenk kaputt? Acht Regeln, die dein Geld retten.“ (Texttafel, 23 %), „Kfz-Versicherung wird teurer?“ (Auto steht, 34 %).
+
+**Satz:** `einstieg` aus dem Slot wörtlich, höchstens 10 Wörter, sagt eine Folge für dich. Der Satz muss auch allein stimmen.
+**Bild:** `auftakt` aus dem Slot. Der Gegenstand ist mindestens ein Drittel des Bildes breit, steht in der Mitte (y 480–1250) und ist in Bild 0 schon in Bewegung. Bis Sekunde 1,5 ist sichtbar etwas passiert (gebrochen, gekippt, geplatzt, gerissen, gestempelt), bis Sekunde 3 kommt ein zweiter Schlag auf das stärkste Wort.
+**Takt (Beispiel Drohne):** 0–0,7 s Anlauf, 0,7 s Einschlag, auf dem stärksten Wort (rund 1,9 s) der zweite Schlag mit der Zahl, danach läuft etwas weiter, bis der Satz zu Ende ist (dort fliegen Geldscheine weg). Du-Sicht, wo es geht: Deine Hände halten die Fernbedienung.
+**Prüfen:** Zuerst nur den Auftakt bauen und ansehen (`bilder.py … --zeiten 0,0.3,0.7,1,1.5,2,2.5,3 --blatt auftakt`): Versteht man ohne Ton in einer Sekunde, worum es geht? Erst dann den Rest. Am fertigen Video `python3 system/t14/anfang.py <Video.mp4> "<erster Satz>"`, muss „ANFANG OK“ melden.
+
+- **Liste:** Der Auftakt ist eine eigene Szene über das ganze Bild (`KULISSE.auftakt` in `kulisse.js`, Titel dazu in `daten.js` → `auftakt`). Mit Satz 2 (`zweiter_satz`) wischt sie nach oben weg und die Zeilen der Tafel ploppen nacheinander auf; das macht `liste.js` von selbst. Beispiel: `system/t14/liste_drohne/` (`auftakt.jpg` zeigt den Ablauf). Die stumme Karte hat keinen Auftakt; ihr Titel (`titelKarte`) nennt ebenfalls zuerst die Folge („NEUE DROHNE: / BIS 50.000 € STRAFE“ statt „8 REGELN …“). Bausteine:
+  - `bau({ svg, defs, ctx })` zeichnet einmal alles und gibt die Teile zurück, `bild(t, c, ctx)` bewegt sie; `ctx.tKern` = Zeitpunkt von `einstieg.kernwort` (zweiter Schlag), `ctx.tAuf` = Ende der Szene.
+  - `toene(ctx)` gibt `[Zeit, Ton, Lautstärke]` zurück, `schnitte(ctx)` die Zeitpunkte der Kamera-Stöße, `texte({ ov, ctx, mitte })` optional einen Stempel oder eine Zahl.
+  - Untertitel-Band (y 1290–1420) und Titel (y 300–530) freihalten: Was dort nur durchfliegt, ist in Ordnung, stehen bleiben darf dort nichts.
+- **Wer hat recht?:** Der Streit ist in Bild 0 schon in vollem Gang, das Streitobjekt groß in der Mitte. Erst mit Absatz 3 weitet die Kamera auf. Der erste Satz (`einstieg`, steht in jedem Slot) sagt, was dir gerade passiert, und verrät nie, wer recht hat.
+- **Rüdiger:** „Prüfungsfrage.“ bleibt das erste Wort. Das verrückteste Bild bleibt rund drei Sekunden stehen (zwei bis drei Kamerawinkel derselben Szene, `w` vorgezogen), während Tag und Ort gesprochen werden. Erst mit „Du …“ kommt der ruhige Anfang. Unter „PRÜFUNGSFRAGE“ steht von Bild 0 an die Frage aus `pruefungsfrage` (`frageSchild` in der Vorlage). `hookcheck.py` hier nicht anwenden, der Wortlaut steht in Abschnitt 4 fest.
 
 ## 1. Für alle drei gleich
 
 - **Länge:** 145–155 Wörter und 950–1.100 Zeichen mit Regie-Tags ergeben 64–68 s. Unter 61 s nicht abgeben (TikTok zählt erst Videos über einer Minute), über 70 s kürzen. Vor der Aufnahme Wörter zählen.
 - **Stimme:** genau EINE Aufnahme, wie immer (11:30 und 17:30 Jesco, 20:00 Christian Plasa). Ein Video hat rund 1.000 Zeichen, das kostet rund 500 ElevenLabs-Credits. Abkürzungen lautschriftlich („Em-Pe-U“), Zahlen als Wörter; danach in `words.json` zurück auf Ziffern (`fix.json` für `tighten.py`).
-- **`hookcheck.py`:** Für T14 zählt nur `--hooks` (drei Varianten, die beste mit mindestens 70 Punkten). Die Skript-Prüfung (10 Zeilen, 750 Zeichen, Schleife) passt nicht zu diesen Formaten, ihre Meldungen ignorieren.
+- **`hookcheck.py`:** Steht `einstieg` im Slot, ist der erste Satz entschieden. Sonst zählt für T14 nur `--hooks` (drei Varianten, die beste mit mindestens 70 Punkten). Die Skript-Prüfung (10 Zeilen, 750 Zeichen, Schleife) passt nicht zu diesen Formaten, ihre Meldungen ignorieren.
 - **Fakten:** Jede Zahl, jede Regel vor der Aufnahme an der Quelle aus dem Slot prüfen (Feld `quellen`, `pruefen`). Was sich nicht belegen lässt, fliegt raus. Bei Recht und Geld informieren, nie beraten; in die Caption „Nur zur Information, keine Rechtsberatung.“
 - **Kein** Kaltstart, kein gesprochener Vorspann, kein „Mehr Fakten frisch aus der Fabrik“, keine Folgen-Aufforderung (Ausnahme: der feste Like-Satz bei Rüdiger).
 - **Alle 3 Sekunden passiert sichtbar etwas.** Jede Bewegung startet auf dem gesprochenen Wort.
@@ -52,8 +77,8 @@ Muster zum Abschreiben: `texte.json` in den Branches `fertig-2026-12-23-1130`, `
 ## 2. LISTE (11:30)
 
 **Skript (`script.txt`, ein Absatz pro Zeile):**
-1. Hook: „<Zahl> <Dinge>, die <Folge>.“ – höchstens 9 Wörter, das Zählwort und das stärkste Wort kommen vor (`einstieg.zaehlwort`, `einstieg.kernwort`).
-2. Ein Satz, der auf eine Zeile weiter unten neugierig macht („Zwei davon treffen dich sogar ohne Auto.“). Das muss stimmen.
+1. Hook = `einstieg` aus dem Slot: die eine Folge, die weh tut oder überrascht (Abschnitt 0). Sein stärkstes Wort kommt in `einstieg.kernwort`.
+2. `zweiter_satz`: kündigt die Liste an und nennt die Zahl („Acht Regeln vor dem ersten Flug.“ → `einstieg.zaehlwort`), dazu nach Möglichkeit ein halber Satz, der auf eine Zeile weiter unten neugierig macht. Das muss stimmen.
 3. bis 10. je Zeile ein Absatz: „Eins. <Fall>: <Folge>.“ Zuerst der Fall, dann die Folge – die Zahl springt genau auf ihr Wort auf. Die überraschendste Zeile nicht an den Anfang, sondern auf Platz 6 bis 8.
 11. optional: „Alle Beträge stehen im …“ (Quelle).
 12. Schlussfrage, auf die man mit einer Nummer antworten kann, plus „Schreib sie in die Kommentare.“
@@ -61,6 +86,7 @@ Muster zum Abschreiben: `texte.json` in den Branches `fertig-2026-12-23-1130`, `
 **Bauen:**
 ```
 cp -r system/t14/liste system/ep_<datum>_1130          # immer zuerst kopieren (die Pfade ../stil3d stimmen nur dort)
+cp system/t14/liste_drohne/kulisse.js system/ep_<datum>_1130/   # Kulisse MIT Auftakt als Ausgangspunkt, dann alles neu zeichnen
 # voice_orig.mp3 und words_raw.json ablegen, script.txt schreiben
 cd system/ep_<datum>_1130 && python3 ../lib/tighten.py && python3 ../lib/hookvoice.py && cd ../..
 python3 system/stil3d/tools/neu.py system/ep_<datum>_1130
@@ -71,10 +97,10 @@ python3 system/stil3d/tools/bilder.py system/ep_<datum>_1130/karte --zeiten 0,4,
 python3 system/stil3d/tools/render.py system/ep_<datum>_1130 --fps 60 && python3 system/stil3d/tools/fertig.py system/ep_<datum>_1130 <Name>
 python3 system/stil3d/tools/render.py system/ep_<datum>_1130/karte --fps 60 && python3 system/stil3d/tools/fertig.py system/ep_<datum>_1130/karte <Name>_Karte
 ```
-- `daten.js` sagt bei jedem Feld, wie lang es sein darf. `wort` muss so in `words.json` stehen, wie es dort geschrieben ist (Zahlen als Ziffern). Findet die Mechanik ein Wort nicht, nennt die Fehlermeldung die Zeile.
+- `daten.js` sagt bei jedem Feld, wie lang es sein darf. `auftakt` (Titel über der Auftakt-Szene) und `titelKarte` (Titel nur auf der stummen Karte) sind seit 25.12. dabei. `such`-Wörter treffen auch Wortanfänge: „25“ findet zuerst „250“, dann hilft `['25', 1]`. `wort` muss so in `words.json` stehen, wie es dort geschrieben ist (Zahlen als Ziffern). Findet die Mechanik ein Wort nicht, nennt die Fehlermeldung die Zeile.
 - Macht Satz 2 auf eine bestimmte Zeile neugierig, bekommt sie `geheim`: Dann leuchtet genau diese Zeile auf (Beispiel: Zeile 2 in `system/t14/liste_geschenk/daten.js`).
 - 6 bis 8 Zeilen. Farben (`art`): gelb = Betrag oder Frist, rot = verboten oder Strafe, grün = erlaubt oder gut für dich, weiß = neutral.
-- **Kulisse:** Platz oben y 0–230 und unten y 1480–1900, dazwischen bleibt es ruhig und dunkel. Bei jeder Zeile passiert unten etwas, das zu dieser Zeile gehört; der Höhepunkt liegt auf `ctx.tW[i]`. Zwei fertige Beispiele: `system/t14/liste/kulisse.js` (Straße: Fahrzeug fährt ein, Polizei stoppt es) und `system/t14/liste_geschenk/kulisse.js` (Fließband: Gegenstand fährt ein, Presse stempelt ihn, oben geht eine Lampe an; dort nur `GEGENSTAENDE` neu zeichnen; lief am 24.12.). Nicht zwei Tage hintereinander dieselbe Kulisse. Weitere Ideen: Bahnsteig mit einfahrenden Zügen, Schreibtisch mit Aktenstapel, Kalenderwand, Ladentheke, Himmel mit Drohne.
+- **Kulisse:** Platz oben y 0–230 und unten y 1480–1900, dazwischen bleibt es ruhig und dunkel. Bei jeder Zeile passiert unten etwas, das zu dieser Zeile gehört; der Höhepunkt liegt auf `ctx.tW[i]`. Drei fertige Beispiele: `system/t14/liste_drohne/kulisse.js` (Garten: Drohne macht zu jeder Zeile etwas anderes, mit Auftakt), `system/t14/liste/kulisse.js` (Straße: Fahrzeug fährt ein, Polizei stoppt es) und `system/t14/liste_geschenk/kulisse.js` (Fließband: Gegenstand fährt ein, Presse stempelt ihn, oben geht eine Lampe an; dort nur `GEGENSTAENDE` neu zeichnen; lief am 24.12.). Nicht zwei Tage hintereinander dieselbe Kulisse. Weitere Ideen: Bahnsteig mit einfahrenden Zügen, Schreibtisch mit Aktenstapel, Kalenderwand, Ladentheke, Himmel mit Drohne.
 - Die Karte entsteht aus denselben Dateien (Ordner `karte/`), dort ist nichts anzupassen.
 
 ## 3. WER HAT RECHT? (17:30)
@@ -110,7 +136,7 @@ python3 system/stil3d/tools/render.py system/ep_<datum>_1130/karte --fps 60 && p
 Es gilt `system/ruediger/README.md` (Figuren v5, Schnitt, Musik, Chaos-Level, Kamera, Rendern) mit diesen Änderungen:
 
 - **Erste Worte „Prüfungsfrage.“** statt „Das ist Rüdiger.“, und keine Chaos-Level-Ansage am Anfang. Das Schild „PRÜFUNGSFRAGE“ steht von Bild 0 bis zu Rüdigers Auftritt oben im Bild.
-- **Erstes Bild = das verrückteste Bild der Folge** mit Rüdigers Gesicht groß (im Beispiel das Rennen auf dem Höhepunkt, `w`-Weltzeit vorgezogen), nach rund 1,2 s harter Schnitt an den ruhigen Anfang.
+- **Erstes Bild = das verrückteste Bild der Folge** (`auftakt`) mit Rüdigers Gesicht groß, `w`-Weltzeit vorgezogen. Seit 25.12. bleibt diese Szene rund 3 s mit zwei bis drei Winkeln stehen, erst mit „Du …“ kommt der harte Schnitt an den ruhigen Anfang (Abschnitt 0).
 - **Du-Sicht:** Du sitzt im roten Auto (Schild „DU“) oder stehst als Nachbar daneben, Rüdiger ist vor dir.
 - **Länge 61–70 s, rund 35 Einstellungen,** 5 bis 6 Stufen der Eskalation.
 
@@ -145,4 +171,4 @@ Chaos-Level <n>. [excited] Jeder Like, jeder Kommentar und jedes Abo macht Rüdi
 
 ## 6. Prüfliste vor der Übergabe
 
-1. Länge 61–70 s, Karte 8,5 s. 2. Bild 0 zeigt Titel oder Frage und die Szene. 3. Jede Zahl im Bild stimmt mit Stimme, Caption und Quelle überein. 4. Bei „Wer hat recht?“ und Rüdiger verrät nichts vor der Zeit die Antwort. 5. `bilder.py` meldet PRUEFUNG OK, Kontaktbogen angesehen. 6. Ton −14 bis −15 LUFS. 7. `_TT`-Datei höchstens 3,7 MB. 8. Freigabe-Eintrag mit `video`, `video_tiktok`, bei der Liste `video_ig`, dazu `test`, `format_test`.
+0. Anfang nach Abschnitt 0 geprüft (Aussage, großer Gegenstand, Bewegung ab Bild 0). 1. Länge 61–70 s, Karte 8,5 s. 2. Bild 0 zeigt Titel oder Frage und die Szene. 3. Jede Zahl im Bild stimmt mit Stimme, Caption und Quelle überein. 4. Bei „Wer hat recht?“ und Rüdiger verrät nichts vor der Zeit die Antwort. 5. `bilder.py` meldet PRUEFUNG OK, Kontaktbogen angesehen. 6. Ton −14 bis −15 LUFS. 7. `_TT`-Datei höchstens 3,7 MB. 8. Freigabe-Eintrag mit `video`, `video_tiktok`, bei der Liste `video_ig`, dazu `test`, `format_test`.

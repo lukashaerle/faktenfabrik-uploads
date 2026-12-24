@@ -240,6 +240,17 @@ function label(text, cx, cy, size, alpha = 1, bg = '#ff7a12', fg = '#ffffff') {
   ctx.shadowColor = 'rgba(0,0,0,0.35)'; ctx.shadowBlur = 14; ctx.shadowOffsetY = 5; ctx.fillStyle = bg; ctx.fill(); ctx.shadowColor = 'transparent';
   ctx.fillStyle = fg; ctx.fillText(text, cx - tw / 2, cy + size * 0.04); ctx.restore();
 }
+// Schild „PRÜFUNGSFRAGE“, darunter bis zum ersten „Du“ die Frage der Folge (höchstens zwei Zeilen)
+function zweiZeilen(text, f) {   // eine Zeile, sonst die gleichmäßigste Teilung in zwei
+  ctx.font = `800 ${f}px ${FONT}`; const w = text.split(' '), br = l => ctx.measureText(l.join(' ')).width; if (br(w) <= W - 300) return [w];
+  let best = null; for (let i = 1; i < w.length; i++) { const z = [w.slice(0, i), w.slice(i)], m = Math.max(br(z[0]), br(z[1])); if (!best || m < best.m) best = { z, m }; } return best.z;
+}
+function frageSchild(p, bis) {
+  if (p < bis) { const f = 54, zl = zweiZeilen(FRAGE, f), bw = Math.max(...zl.map(l => ctx.measureText(l.join(' ')).width)) + 76, bh = zl.length * f * 1.16 + 62, x0 = W / 2 - bw / 2;
+    ctx.save(); roundRect(x0, 372, bw, bh, 26); ctx.shadowColor = 'rgba(0,0,0,0.35)'; ctx.shadowBlur = 14; ctx.shadowOffsetY = 5; ctx.fillStyle = 'rgba(255,255,255,0.97)'; ctx.fill(); ctx.shadowColor = 'transparent';
+    ctx.font = `800 ${f}px ${FONT}`; ctx.textBaseline = 'middle'; ctx.fillStyle = '#1a1a1a'; zl.forEach((l, i) => { const t = l.join(' '); ctx.fillText(t, W / 2 - ctx.measureText(t).width / 2, 372 + 50 + f * .5 + i * f * 1.16); }); ctx.restore(); }
+  label('PRÜFUNGSFRAGE', W / 2, 330, 72, 1, '#ffd33d', '#1a1a1a');
+}
 function popA(p, p0, p1) { if (p < p0 || p > p1) return 0; return Math.min(1, (p - p0) / 0.18, (p1 - p) / 0.18); }
 function popS(p, p0) { const a = (p - p0) / SPEED; if (a < 0) return 0; if (a > 0.3) return 1; const k = a / 0.3; return 1 + Math.sin(k * Math.PI) * 0.12 * (1 - k) + (k < 0.4 ? (k / 0.4 - 1) * 0.2 : 0); }
 function project(v) { const q = v.clone().project(camera); return [(q.x + 1) / 2 * W, (1 - q.y) / 2 * H]; }
@@ -251,11 +262,15 @@ const steck = (a, b, fov) => fix(V(ST.x, 0, ST.z).add(a), V(ST.x, 0, ST.z).add(a
 function quizKam(D, fov, px) { rCar.updateMatrixWorld(true); const h = rCar.localToWorld(V(.05, 1.81, -.33)), c = rCar.localToWorld(V(1.05, 1.81, -2.75)), d = c.sub(h); d.y = 0; d.normalize(); return { pos: h.clone().addScaledVector(d, D).add(V(0, .16, 0)), tgt: h.clone().add(V(0, px / 1920 * 2 * D * Math.tan(fov * Math.PI / 360), 0)), fov }; }
 // Rüdigers Kopf dreht sich zur Kamera (k = 0..1, kipp = Neigung zur Seite)
 function blickZu(ziel, k, kipp = 0) { if (k <= 0) return; const h = rCar.userData.rued.userData.haupt; rCar.updateMatrixWorld(true); const d = ziel.clone().sub(h.getWorldPosition(new THREE.Vector3())).normalize(), z = new THREE.Vector3().crossVectors(d, V(0, 1, 0)).normalize(), y = new THREE.Vector3().crossVectors(z, d), q = new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(d, y, z)).multiply(new THREE.Quaternion().setFromAxisAngle(V(1, 0, 0), kipp)); h.quaternion.slerp(h.parent.getWorldQuaternion(new THREE.Quaternion()).invert().multiply(q), k); }
+// AUFTAKT (seit 25.12.2026, t14/README Abschnitt 0): Bis zum ersten „Du“ läuft der Höhepunkt der Folge in Zeitlupe weiter, drei bis vier Winkel, je rund 1 s.
+// Tag, Ort und Lage werden darüber gesprochen. AUF = Weltzeit des Höhepunkts. FRAGE steht von Bild 0 an im Schild (frageSchild).
+const AUF = p => T.gro + .3 + p * .28;
+const FRAGE = 'Wie schnell darfst du hier fahren?';   // = pruefungsfrage aus dem Slot
 const shots = [
-  [0, T.so, mit(V(1.15, 1.86, -3.35), V(.2, 1.72, -.3), 40), { w: p => T.gro + .3 + p * .28, nach: (u, p) => { heli.visible = false; const r = rCar.userData; r.mimik({ mund: .82 + .12 * Math.sin(p * 11), braue: 1, lidL: .95, lidR: .95, blick: [.02, .02], brille: .8, schief: .1, kopf: [-.02 + .03 * Math.sin(p * 9), .92, .07 * Math.sin(p * 5 + 1)], bart: Math.sin(p * 26) }); } }],
-  [T.so, T.sch, fix(V(13.5, 4.6, -8.6), V(15, 4.1, -8.0), V(24.5, .2, 1.2), V(25.5, .4, 1.2), 50), {}],
-  [T.sch, T.kin, fix(V(5.6, 2.5, 3.6), V(6.1, 2.6, 3.8), V(9.5, 2.95, 5.68), V(9.5, 2.95, 5.68), 42), { sunB: 1 }],
-  [T.kin, T.du, fix(V(22.9, 1.3, -3.2), V(23.3, 1.3, -3.0), V(28.4, .8, .3), V(28.4, .8, .3), 42), {}],
+  [0, T.so, mit(V(1.15, 1.86, -3.35), V(.2, 1.72, -.3), 40), { w: AUF, nach: (u, p) => { heli.visible = false; const r = rCar.userData; r.mimik({ mund: .82 + .12 * Math.sin(p * 11), braue: 1, lidL: .95, lidR: .95, blick: [.02, .02], brille: .8, schief: .1, kopf: [-.02 + .03 * Math.sin(p * 9), .92, .07 * Math.sin(p * 5 + 1)], bart: Math.sin(p * 26) }); } }],
+  [T.so, T.sch, mit(V(6.6, .95, -3.9), V(.9, 1.75, .3), 50), { w: AUF, whip: 1 }],
+  [T.sch, T.kin, fix(V(5.6, 2.5, 3.6), V(6.1, 2.6, 3.8), V(9.5, 2.95, 5.68), V(9.5, 2.95, 5.68), 42), { w: AUF, sunB: 1 }],
+  [T.kin, T.du, fix(V(16.9, 1.8, -1.2), V(16.9, 1.8, -.9), V(16.9, 2.0, 7), V(16.9, 2.0, 7), 54), { w: AUF }],
   [T.du, T.vor - .15, (u, p, w) => { const x = duCar.position.x; return { pos: V(x - 4.7 + .4 * u, 2.05, LANE - 2.7), tgt: V(x + 3.4, 1.0, LANE + .35), fov: 48 }; }, { sunB: 1 }],
   [T.vor - .15, T.sr1, mit(V(-3.35, 1.98, -3.75), V(.12, 1.5, -.62), 41), { nach: (u, p, w, cam) => { const k = ease((w - T.vor - .2) / .45); lehnen(k); blickZu(cam.pos, .95 * k, .16 + .06 * Math.sin(w * 4)); } }],
   [T.sr1, T.haus, mit(V(3.35, 2.06, -.86), V(.1, 1.56, -.34), 31), {}],
@@ -307,7 +322,7 @@ function brand() { ctx.save(); ctx.font = `900 30px ${FONT}`; ctx.textBaseline =
   roundRect(x - 18, y - 26, wa + 36, 52, 14); ctx.fillStyle = 'rgba(20,23,31,0.82)'; ctx.fill(); ctx.fillStyle = '#ffd33d'; ctx.fillText(a, x, y + 1); roundRect(x + wa + 34, y - 26, wb + 36, 52, 14); ctx.fillStyle = '#ff7a12'; ctx.fill(); ctx.fillStyle = '#fff'; ctx.fillText(b, x + wa + 52, y + 1); ctx.restore(); }
 function drawLabels(p) {
   let al; const WH = ['#ffffff', '#1a1a1a'], RD = '#e8312a', BL = '#1f5fbf', on = (a, b, txt, y, s, ...c) => { if ((al = popA(p, a, b)) > 0) label(txt, W / 2, y, s * popS(p, a), al, ...c); };
-  if (p < T.haus) label('PRÜFUNGSFRAGE', W / 2, 330, 72, 1, '#ffd33d', '#1a1a1a');
+  if (p < T.haus) frageSchild(p, T.du);
   if (p >= T.haus && p < T.ch) label('CHAOS-LEVEL 2', 210, 290, 34, Math.min(1, (p - T.haus) / .3), '#ff7a12');
   if ((al = popA(p, T.du + .2, T.vor - .15)) > 0) { const [x, y] = project(duCar.position.clone().add(V(-.5, 2.22, 0))); label('DU', x, clamp(y, 460, 1050), 60 * popS(p, T.du + .2), al, RD); }
   on(T.vor + .3, T.sr1, 'Rüdiger', 480, 62);

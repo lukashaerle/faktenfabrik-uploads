@@ -20,7 +20,8 @@ IMPERATIV = {'halte', 'halt', 'mach', 'schau', 'guck', 'achte', 'kauf', 'streck'
              'drück', 'leg', 'stell', 'nimm', 'prüf', 'prüfe', 'check', 'lies', 'hör', 'öffne', 'vergiss', 'merk', 'klick', 'tipp'}
 ZAHLWORT = {'null', 'ein', 'eine', 'einen', 'eins', 'zwei', 'drei', 'vier', 'fünf', 'sechs', 'sieben', 'acht', 'neun', 'zehn', 'elf', 'zwölf',
             'zwanzig', 'dreißig', 'vierzig', 'fünfzig', 'hundert', 'tausend', 'million', 'millionen', 'milliarde', 'milliarden',
-            'halb', 'halbe', 'doppelt', 'dreimal', 'zweimal', 'prozent', 'euro', 'cent', 'sekunden', 'minuten', 'stunden', 'tage', 'kilometer'}
+            'halb', 'halbe', 'doppelt', 'dreimal', 'zweimal', 'prozent', 'euro', 'cent', 'sekunden', 'minuten', 'stunden', 'tage', 'kilometer',
+            'sekunde', 'minute', 'stunde', 'tag', 'monat', 'monate', 'jahr', 'jahre', 'jahrelang', 'liter', 'gramm', 'meter', 'übermorgen'}
 ZEIT = {'heute', 'morgen', 'jetzt', 'montag', 'dienstag', 'mittwoch', 'donnerstag', 'freitag', 'samstag', 'sonntag', 'januar', 'februar',
         'märz', 'april', 'mai', 'juni', 'juli', 'august', 'september', 'oktober', 'november', 'dezember', 'silvester', 'weihnachten',
         'woche', 'nacht', 'abend', 'früh'}
@@ -28,7 +29,9 @@ EINSATZ = {'weg', 'kostet', 'kosten', 'teurer', 'teuer', 'verlierst', 'verlieren
            'fehler', 'lügt', 'trick', 'fake', 'nur', 'nie', 'niemals', 'verboten', 'gefährlich', 'sparst', 'spart', 'sparen', 'zahlst',
            'zahlen', 'geld', 'abzocke', 'endet', 'riesig', 'kaputt', 'illegal', 'pflicht', 'musst', 'darfst', 'recht', 'unrecht',
            'irrtum', 'mythos', 'stimmt', 'wetten', 'schaffst', 'kannst', 'betrogen', 'umsonst', 'gratis', 'doppelt', 'mehr', 'weniger',
-           'kleiner', 'größer', 'schneller', 'langsamer', 'bevor', 'statt', 'täuscht', 'trickst', 'lüge', 'warnung', 'achtung', 'stopp'}
+           'kleiner', 'größer', 'schneller', 'langsamer', 'bevor', 'statt', 'täuscht', 'trickst', 'lüge', 'warnung', 'achtung', 'stopp',
+           'rettet', 'killt', 'tötet', 'brennt', 'platzt', 'bricht', 'löscht', 'klaut', 'schuldet', 'vergisst', 'gilt', 'ungültig',
+           'darf', 'kein', 'keine', 'keinen', 'nicht', 'straftat', 'straftäter', 'strafbar', 'steuerfrei', 'feuern', 'gefeuert'}
 FUELLSTART = ['wusstest du', 'hast du dich', 'heute geht', 'in diesem video', 'hallo', 'hey ', 'stell dir vor', 'was ist ', 'wer ist ',
               'warum ', 'wieso ', 'weshalb ', 'kennst du', 'schon mal gefragt', 'willkommen', 'ich zeige', 'ich erkläre']
 FLOSKEL = ['kommt am schluss', 'kommt ganz am schluss', 'aber warte', 'bleib dran', 'bleib bis zum', 'gleich verrate', 'am ende verrate',
@@ -56,6 +59,10 @@ def vorspann(line):
     """(Vorspann, Rest) – Vorspann leer, wenn keiner da ist."""
     m = VORSPANN.match(line)
     return (m.group(0), line[m.end():]) if m else ('', line)
+
+
+# „Acht Regeln, die …", „8 Dinge, die …" als erster Satz (24.12.2026)
+LISTENKOPF = re.compile(r'^(?:\d+|zwei|drei|vier|fünf|sechs|sieben|acht|neun|zehn|elf|zwölf)\s+[\wäöüß-]+(?:\s[\wäöüß-]+)?,\s+(?:die|bei denen|mit denen|damit)\b', re.I)
 
 
 def konkret(w):
@@ -94,6 +101,13 @@ def hook_score(line):
         pts -= 30; notes.append('Füll-Einstieg (Wissensfrage/„Wusstest du") – verboten')
     else:
         pts += 10
+    # Nacheichung vom 24.12.2026 an 33 eigenen Videos (8.–24.12., Bleibequote YouTube, noch da nach 3 s TikTok):
+    # Aussage 56 % / 48 %, Frage 44 % / 38 %. Vorher bekam „Geschenk kaputt? …" 100 Punkte und hielt nur 23 %.
+    kern = re.sub(r'^prüfungsfrage\.\s*', '', clean(line), flags=re.I)   # Rüdiger im Test: das erste Wort steht fest
+    if re.match(r'^[^.!?…]*\?', kern):
+        pts -= 40; notes.append('erster Satz ist eine Frage – wer „nein" oder „nicht mein Thema" denkt, wischt weg: als Aussage schreiben')
+    if LISTENKOPF.match(kern):
+        pts -= 25; notes.append('beginnt wie eine Überschrift („Acht Regeln, die …") – zuerst die eine Folge, die weh tut, dann die Liste ankündigen')
     return max(0, min(100, pts)), notes
 
 

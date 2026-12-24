@@ -1,12 +1,14 @@
 // INHALT DER LISTE – pro Folge neu ausfüllen. Beispiel: Folge vom 23.12.2026 (Promille).
 export default {
   chip: 'Kleingedruckt',
-  titel: ['8 PROMILLE-REGELN', 'FÜR DIE FEIERTAGE'],        // steht ab Bild 0: zwei Zeilen, je höchstens 19 Zeichen, zweite wird gelb
+  // auftakt: ['NEUE DROHNE?', 'BIS 50.000 €'],            // PFLICHT seit 25.12.2026: Titel über der Auftakt-Szene (Satz 1), je höchstens 15 Zeichen; Beispiel: ../liste_drohne/
+  titel: ['8 PROMILLE-REGELN', 'FÜR DIE FEIERTAGE'],        // Titel der Tafel ab Satz 2 (auf der Karte ab Bild 0): zwei Zeilen, je höchstens 19 Zeichen, zweite wird gelb
+  // titelKarte: ['NEUE DROHNE:', 'BIS 50.000 € STRAFE'],  // Titel nur für die stumme Karte: zuerst die Folge, je höchstens 19 Zeichen
   frage: ['WELCHE NUMMER', 'KANNTEST DU NICHT?'],           // ersetzt den Titel bei der Schlussfrage
   quelle: 'QUELLEN: BKATV · STVG · ADAC — STAND 22.12.2026', // höchstens 52 Zeichen, immer mit Stand
   merk: 'SPEICHERN FÜR DIE FEIERTAGE',                      // nur auf der stummen Karte
   farben: ['#050814', '#0b1430', '#172a55', '#22386a'],     // Verlauf oben -> unten, immer dunkel (die Liste muss lesbar bleiben)
-  einstieg: { zaehlwort: 'Acht', kernwort: 'teuer' },       // Wörter aus Satz 1: Zeilen zählen durch / alle Fragezeichen wackeln
+  einstieg: { zaehlwort: 'Acht', kernwort: 'teuer' },       // zaehlwort aus Satz 2 (Zeilen zählen durch), kernwort aus Satz 1 (stärkstes Wort, zweiter Schlag im Auftakt)
   ersterAbsatz: 3,                                          // in welchem Absatz von script.txt Zeile 1 beginnt (danach ein Absatz pro Zeile)
   quelleAbsatz: 11, frageAbsatz: 12, bitteWort: 'Schreib',  // quelleAbsatz weglassen, wenn die Quelle nicht gesprochen wird
   leuchte: { wort: 'dort', absatz: 9, zeile: 3 },           // optional: eine frühere Zeile leuchtet noch einmal auf

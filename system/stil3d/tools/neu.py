@@ -24,9 +24,10 @@ def main():
     raw = json.load(open(os.path.join(ep, 'words.json'), encoding='utf-8')); raw = raw['words'] if isinstance(raw, dict) else raw
     W = [w for w in raw if w.get('type', 'word') == 'word' and not w['text'].startswith('[') and not w['text'].endswith(']') and w['text'] not in ('—', '-', '–')]
     paras = json.load(open(os.path.join(ep, 'paras.json'), encoding='utf-8'))
+    fp = os.path.join(ep, 'fix.json'); fix = {norm(k): v for k, v in json.load(open(fp, encoding='utf-8')).items()} if os.path.exists(fp) else {}   # „zweihundertfünfzig“ steht in words.json schon als „250“
     PI, i = [], 0
     for p in paras:
-        first = [norm(x) for x in p.split() if norm(x)][:3]; found = None
+        first = [norm(fix.get(norm(x), x)) for x in p.split() if norm(x)][:3]; found = None
         for k in range(i, len(W)):
             if [norm(W[j]['text']) for j in range(k, min(k + len(first), len(W)))] == first:
                 found = k; break

@@ -1754,32 +1754,44 @@
     "format_test": "liste",
     "thema": "Drohne geschenkt: 8 Regeln vor dem ersten Flug",
     "suchfrage": "Drohne geschenkt: Was muss ich beachten?",
-    "titelidee": "Drohne geschenkt: 8 Regeln vor dem ersten Flug",
-    "einstieg": "Drohne geschenkt? Acht Regeln, sonst wird der erste Flug teuer.",
+    "titelidee": "Neue Drohne: 8 Regeln, sonst bis 50.000 € Strafe",
+    "einstieg": "Deine neue Drohne kann dich bis zu fünfzigtausend Euro kosten.",
     "zeilen": [
-     "Ab 250 Gramm oder mit Kamera: registrieren",
-     "Registriernummer (e-ID): muss auf die Drohne",
-     "Ab 250 Gramm: kleiner Drohnenführerschein, 25 €",
-     "Versicherung: Pflicht für jede Drohne",
-     "Höhe: höchstens 120 Meter",
-     "Immer in Sichtweite",
+     "Ab 250 g oder mit Kamera: beim Luftfahrt-Bundesamt registrieren (Ausnahme: Spielzeug-Drohnen)",
+     "Deine Nummer (e-ID): muss auf jede deiner Drohnen",
+     "Ab 250 g: kleiner Drohnenführerschein, 25 €, ab 16 Jahren (jünger nur unter Aufsicht)",
+     "Haftpflicht: Pflicht, egal wie klein die Drohne ist",
+     "Flughöhe: höchstens 120 m",
+     "Immer in Sichtweite bleiben",
      "Über Menschenmengen: verboten",
-     "Verstoß: bis zu 50.000 €"
+     "Mit Kamera über Nachbars Garten: ohne Erlaubnis verboten (§ 21h LuftVO)"
     ],
-    "schlussfrage": "Wusstest du, dass du eine Nummer brauchst?",
+    "schlussfrage": "Welche Nummer kanntest du nicht?",
     "quellen": [
      "https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/drohnen-fuehrerschein-registrierung/",
+     "https://www.gesetze-im-internet.de/luftvo_2015/__21h.html",
      "https://www.lba.de/DE/Drohnen/FAQ/01_FAQ_Allgemein/FAQ_node.html"
     ],
-    "stand": "geprüft 22.12.2026",
+    "stand": "geprüft 24.12.2026 (ADAC, § 21h LuftVO), LBA 22.12.2026",
     "hoc": true,
     "kaltstart": false,
     "karte_instagram": true,
     "anlass": "Weihnachtsgeschenke",
     "karte_youtube": true,
-    "hinweis": "Betrag für den Führerschein und Mindestalter (16) vor dem Skript auf der ADAC-Seite noch einmal lesen. Kulisse: Himmel mit Drohne, die bei jeder Zeile etwas anderes macht.",
+    "hinweis": "FERTIG (Test T14, Tag 3, erstes Video mit neuem Anfang „v2“). Kein Bau, keine Stimme. YouTube UND Instagram bekommen die stumme Karte (Dateien „youtube“ und „ig“), nur TikTok die gesprochene Liste. Im Freigabe-Eintrag: video = 2026-12-25/1130.mp4 (gesprochene Liste), video_ig = 2026-12-25/1130_IG.mp4 (Karte), video_tiktok = 2026-12-25/1130_TT.mp4, karte_youtube = true, ig_upload_id = Karte, hinweis „YouTube heute mit stummer Karte“. Log: anfang „v2“, laenge 63.4, karte_youtube true.",
     "dubletten_geprueft": "2026-12-22",
-    "folge": 30
+    "folge": 30,
+    "einstieg_alt": "Drohne geschenkt? Acht Regeln, sonst wird der erste Flug teuer.",
+    "zweiter_satz": "Acht Regeln vor dem ersten Flug. Eine musst du sogar draufkleben.",
+    "auftakt": "Eine große Drohne startet mitten im Wohnzimmer, kippt und kracht in den Weihnachtsbaum: Kugeln platzen, Nadeln fliegen. „BIS 50.000 €“ knallt auf das gesprochene Wort ins Bild.",
+    "fertig": {
+     "branch": "fertig-2026-12-25-1130",
+     "video": "FAKTENFABRIK_Drohne_Liste.mp4",
+     "youtube": "FAKTENFABRIK_Drohne_Karte.mp4",
+     "ig": "FAKTENFABRIK_Drohne_Karte_IG.mp4",
+     "tiktok": "FAKTENFABRIK_Drohne_Liste_TT.mp4",
+     "look": "flach"
+    }
    },
    "17:30": {
     "serie": "recht",
@@ -1788,10 +1800,10 @@
     "thema": "Trennung: Er will die Diamantohrringe zurück",
     "suchfrage": "Muss man Geschenke nach der Trennung zurückgeben?",
     "titelidee": "Trennung: Geschenke zurückgeben? | Wer hat recht?",
-    "einstieg": "Er schenkt ihr Diamantohrringe. Dann ist Schluss – und er will sie zurück.",
-    "lage": "Zwei sind zusammen, er schenkt ihr teuren Schmuck. Nach der Trennung verlangt er alles zurück.",
+    "einstieg": "Dein Ex will die Diamantohrringe zurück.",
+    "lage": "Dein Ex hat dir teuren Schmuck geschenkt. Nach der Trennung verlangt er alles zurück.",
     "irrtum": "„Ist Schluss, gibt man die Geschenke zurück.“",
-    "antwort": "Sie. Geschenkt ist geschenkt: Zurück muss sie es nur bei grobem Undank (§ 530 BGB). Schluss machen allein reicht dafür nicht (OLG Frankfurt, 12.10.2022, 17 U 125/21).",
+    "antwort": "Du. Geschenkt ist geschenkt: Zurückgeben musst du es nur bei grobem Undank (§ 530 BGB). Schluss machen allein reicht dafür nicht (OLG Frankfurt, 12.10.2022, 17 U 125/21).",
     "betrag": "Im echten Fall ging es um Diamantohrringe und 200.000 €",
     "schlussfrage": "Würdest du die Ohrringe behalten?",
     "quellen": [
@@ -1802,9 +1814,12 @@
     "hoc": true,
     "kaltstart": false,
     "anlass": "Bescherung",
-    "hinweis": "Echter Fall, aber keine echten Personen zeigen oder nachahmen: zwei neutrale Figuren, das Streitobjekt in der Mitte. Gilt für Paare ohne Trauschein; Ehe und Geld für ein Haus sind anders.",
+    "hinweis": "Du-Sicht: Du hast die Ohrringe, dein Ex will sie zurück. Echter Fall, aber keine echten Personen zeigen oder nachahmen: zwei neutrale Figuren, das Streitobjekt in der Mitte. Gilt für Paare ohne Trauschein; Ehe und Geld für ein Haus sind anders.",
     "dubletten_geprueft": "2026-12-22",
-    "folge": 3
+    "folge": 3,
+    "auftakt": "Riesige Diamantohrringe in der Bildmitte, zwei Hände zerren von links und rechts daran, Funken fliegen.",
+    "einstieg_alt": "Er schenkt ihr Diamantohrringe. Dann ist Schluss – und er will sie zurück.",
+    "zweiter_satz": "Er hat sie dir geschenkt. Jetzt ist Schluss, und er will sie wiederhaben."
    },
    "20:00": {
     "serie": "ruediger",
@@ -1834,7 +1849,8 @@
     "figuren": "v5",
     "hinweis": "Frage nach dem Betrag: Betrag NICHT sprechen oder zeigen, der Strafzettel zeigt nur „Bußgeldkatalog Nr. 153“. „Wo es noch eine Umweltzone gibt“ sagen, viele wurden abgeschafft.",
     "dubletten_geprueft": "2026-12-22",
-    "folge": 10
+    "folge": 10,
+    "auftakt": "Rüdigers Kombi ist von vorn bis hinten mit Plaketten beklebt wie ein Sammelalbum, ein Kind klebt ihm die nächste auf die Brille."
    }
   },
   {
@@ -1846,7 +1862,7 @@
     "thema": "Bahn zu spät: 8 Rechte, die du kennen musst",
     "suchfrage": "Bahn zu spät: Welche Rechte habe ich?",
     "titelidee": "Bahn zu spät: Wann gibt es Geld zurück? 8 Rechte",
-    "einstieg": "Dein Zug ist zu spät? Acht Rechte, die dir Geld bringen.",
+    "einstieg": "Ab einer Stunde Verspätung schuldet dir die Bahn Geld.",
     "zeilen": [
      "Ab 20 Minuten: Zugbindung weg, du nimmst einen anderen Zug",
      "Ab 60 Minuten: 25 % zurück",
@@ -1872,7 +1888,10 @@
     "hinweis": "Taxi nur, wenn die Ankunft zwischen 0 und 5 Uhr läge oder der letzte Zug ausfällt und du sonst nicht bis Mitternacht ankommst. Bei höherer Gewalt gibt es kein Geld (ein Satz im Skript). Keine Marke, kein Logo zeigen. Kulisse: Bahnsteig, Anzeigetafel zählt die Minuten hoch.",
     "dubletten_geprueft": "2026-12-22",
     "folge": 31,
-    "karte_youtube": false
+    "karte_youtube": false,
+    "einstieg_alt": "Dein Zug ist zu spät? Acht Rechte, die dir Geld bringen.",
+    "zweiter_satz": "Acht Rechte, wenn dein Zug zu spät kommt.",
+    "auftakt": "Eine große Bahnsteiguhr: Der Zeiger springt auf plus 60, das Glas zerspringt, Münzen prasseln heraus."
    },
    "17:30": {
     "serie": "recht",
@@ -1881,7 +1900,7 @@
     "thema": "Deine Schwester schläft seit drei Wochen bei dir, der Vermieter sagt: Das geht nicht",
     "suchfrage": "Wie lange darf Besuch in der Mietwohnung bleiben?",
     "titelidee": "Wie lange darf Besuch bleiben? | Wer hat recht?",
-    "einstieg": "Deine Schwester schläft seit drei Wochen bei dir. Der Vermieter sagt: Raus.",
+    "einstieg": "Dein Vermieter wirft deine Schwester raus.",
     "lage": "Mietwohnung, Gästebett im Wohnzimmer. Im Mietvertrag steht „Übernachtungsbesuch verboten“.",
     "irrtum": "„Der Vermieter muss Besuch erlauben.“",
     "antwort": "Du. Besuch darf dir der Vermieter nicht verbieten, auch nicht im Mietvertrag. Erst ab rund sechs Wochen am Stück gilt ein Gast als Mitbewohner, dann redet der Vermieter mit.",
@@ -1897,7 +1916,10 @@
     "anlass": "Weihnachtsbesuch",
     "hinweis": "„Richtwert der Gerichte“ sagen, kein Gesetz. Manche Quellen nennen sechs bis acht Wochen.",
     "dubletten_geprueft": "2026-12-22",
-    "folge": 4
+    "folge": 4,
+    "auftakt": "Ein Koffer fliegt aus der Wohnungstür, die Schwester klammert sich ans Gästebett, von der Tür aus zieht der Vermieter am anderen Ende.",
+    "einstieg_alt": "Deine Schwester schläft seit drei Wochen bei dir. Der Vermieter sagt: Raus.",
+    "zweiter_satz": "Sie schläft seit drei Wochen bei dir auf dem Gästebett. Er sagt: Das steht so im Mietvertrag."
    },
    "20:00": {
     "serie": "ruediger",
@@ -1928,7 +1950,8 @@
     "figuren": "v5",
     "hinweis": "Frage nach der Regel: Betrag darf gesprochen werden, die Zahl 80 vorher nie zeigen oder sagen. Die Ausnahme mit Plakette (100 km/h) nur in die Beschreibung, wenn sie die Lösung nicht verrät. Niemand wird verletzt.",
     "dubletten_geprueft": "2026-12-22",
-    "folge": 11
+    "folge": 11,
+    "auftakt": "Der Anhänger fliegt über die Autobahn und zieht Rüdigers Kombi hinter sich her, ein Schaffner winkt aus dem Fenster."
    }
   },
   {
@@ -1940,7 +1963,7 @@
     "thema": "8 Dinge, die dein Vermieter nicht darf",
     "suchfrage": "Was darf der Vermieter nicht?",
     "titelidee": "Was darf dein Vermieter nicht? 8 Regeln",
-    "einstieg": "Acht Dinge, die dein Vermieter nicht darf.",
+    "einstieg": "Ohne dein Ok darf dein Vermieter keinen Schlüssel behalten.",
     "zeilen": [
      "Mehr als drei Kaltmieten Kaution verlangen",
      "Die Kaution auf einmal fordern: Du darfst in drei Raten zahlen",
@@ -1967,7 +1990,10 @@
     "hinweis": "Zeile 7: gemeint sind zwölf Monate nach Ende des Abrechnungszeitraums (§ 556 Abs. 3 BGB). Zeile 8: Er braucht ein berechtigtes Interesse, etwa Eigenbedarf (§ 573 BGB); das Zweifamilienhaus mit dem Vermieter ist eine Ausnahme. Kulisse: Hausschnitt, in jeder Zeile öffnet sich ein anderes Fenster.",
     "dubletten_geprueft": "2026-12-22",
     "folge": 32,
-    "karte_youtube": false
+    "karte_youtube": false,
+    "einstieg_alt": "Acht Dinge, die dein Vermieter nicht darf.",
+    "zweiter_satz": "Acht Dinge, die dein Vermieter nicht darf.",
+    "auftakt": "Ein riesiger Schlüssel dreht sich von selbst im Schloss deiner Wohnungstür, die Tür geht auf, eine Hand reißt ihn heraus."
    },
    "17:30": {
     "serie": "recht",
@@ -1977,6 +2003,7 @@
     "thema": "Grüner Pfeil: Hinter dir wird gehupt",
     "suchfrage": "Muss man beim grünen Pfeil fahren?",
     "titelidee": "Grüner Pfeil: Musst du fahren? | Wer hat recht?",
+    "einstieg": "Grüner Pfeil, du stehst – und hinter dir hupt einer.",
     "schlussfrage": "Hupst du da auch?",
     "quellen": [
      "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html"
@@ -1988,7 +2015,8 @@
     "antwort": "Du. Der Pfeil erlaubt das Abbiegen nur, er verpflichtet dich nicht. Und vorher musst du anhalten.",
     "betrag": "70 €, wer ohne Halt abbiegt",
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Rote Ampel mit grünem Pfeil groß im Bild, das Auto hinter dir hupt so laut, dass Spiegel und Kaffeebecher wackeln."
    },
    "20:00": {
     "serie": "ruediger",
@@ -2018,7 +2046,8 @@
     "eskalation_idee": "Campingtisch, Grill, Oma Erna spielt Federball, andere stellen sich dazu, Bierbänke, Blaskapelle, Volksfest mit Riesenrad, die Polizei schneidet das Band durch",
     "figuren": "v5",
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Ein Riesenrad dreht sich auf dem Standstreifen, davor steht Rüdiger am lodernden Grill."
    }
   },
   {
@@ -2056,7 +2085,8 @@
     "karte_instagram": true,
     "hinweis": "Handwerkerbonus NICHT nennen: Die Kürzung auf 15 % ist nicht beschlossen (Stand 22.12.2026). Gutschein und Steuererklärung liefen schon einzeln.",
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Ein Kalenderblatt „31“ brennt von unten nach oben weg, dahinter fallen Geldscheine in die Glut."
    },
    "17:30": {
     "serie": "recht",
@@ -2066,6 +2096,7 @@
     "thema": "Regal 1,99 €, Kasse 2,99 €: Welcher Preis gilt?",
     "suchfrage": "Welcher Preis gilt: Regal oder Kasse?",
     "titelidee": "Regal oder Kasse: Welcher Preis gilt? | Wer hat recht?",
+    "einstieg": "Die Kasse will einen Euro mehr, als am Regal steht.",
     "schlussfrage": "Zahlst du oder lässt du es liegen?",
     "quellen": [
      "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/ihre-rechte-im-supermarkt-11-fakten-fuer-den-einkauf-39910"
@@ -2077,7 +2108,8 @@
     "antwort": "Die Kasse. Der Kauf entsteht erst dort. Du darfst die Ware aber liegen lassen.",
     "betrag": "1 € Unterschied, den du nicht einfordern kannst",
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Das Preisschild 1,99 € wird beim Piepen der Kasse von 2,99 € überstempelt, die Ware ruckt auf dem Band zurück."
    },
    "20:00": {
     "serie": "ruediger",
@@ -2107,7 +2139,8 @@
     "eskalation_idee": "Schneeball, Eisplatte segelt als Ufo, Kinder rodeln, Skilift aufs Dach, Oma Erna verkauft Glühwein auf der Hütte",
     "figuren": "v5",
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Kinder rodeln eine Piste vom Dach des fahrenden Kombis herunter, daneben läuft ein Skilift."
    }
   },
   {
@@ -2130,7 +2163,7 @@
     "stand": "geprüft 22.12.2026",
     "hoc": true,
     "hinweis": "Verkaufsstart ist an diesem Tag. Zeile 3 lief am 09.12. einzeln. Nimmt die Termin-Themen „Böller aus Polen“ und „Wo ist Böllern verboten?“ auf.",
-    "einstieg": "Heute startet der Böllerverkauf. Acht Regeln, die richtig teuer werden.",
+    "einstieg": "Ein Böller ohne Zulassung macht dich strafbar.",
     "zeilen": [
      "Kaufen: nur vom 29. bis 31. Dezember",
      "Raketen und Böller: erst ab 18",
@@ -2144,7 +2177,10 @@
     "karte_youtube": false,
     "karte_instagram": true,
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "einstieg_alt": "Heute startet der Böllerverkauf. Acht Regeln, die richtig teuer werden.",
+    "zweiter_satz": "Heute startet der Verkauf. Acht Regeln für Silvester.",
+    "auftakt": "Ein Böller steht groß in der Mitte, die Lunte brennt ab, Knall – im Rauch klicken Handschellen zu."
    },
    "17:30": {
     "serie": "recht",
@@ -2154,6 +2190,7 @@
     "thema": "Eine Frau steht in der Parklücke und hält sie frei",
     "suchfrage": "Darf man eine Parklücke freihalten?",
     "titelidee": "Parklücke freihalten: Darf man das? | Wer hat recht?",
+    "einstieg": "Eine Frau steht in der Parklücke und lässt dich nicht rein.",
     "schlussfrage": "Was machst du: warten, hupen, weiterfahren?",
     "quellen": [
      "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html",
@@ -2168,7 +2205,8 @@
     "antwort": "Du. Vorrang an der Lücke hat, wer sie zuerst mit dem Fahrzeug erreicht (§ 12 Abs. 5 StVO). Zu Fuß freihalten ist nicht erlaubt und kann Nötigung sein. Drängelst du sie weg, bist du aber selbst dran.",
     "betrag": "10 €, wer den Vorrang missachtet",
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Eine Frau steht mit ausgebreiteten Armen in der Parklücke, dein Auto bremst direkt vor ihr, die Reifen qualmen."
    },
    "20:00": {
     "serie": "ruediger",
@@ -2197,7 +2235,8 @@
     "eskalation_idee": "Er probt für die Silvesterparty: Polizeipferd grüßt, Kutscher fragt nach dem Preis, Karotten, Hufschmied, er gewinnt das Pferderennen",
     "figuren": "v5",
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Rüdiger galoppiert mit Pferdekopf im Kombi als Erster über die Ziellinie einer Rennbahn."
    }
   },
   {
@@ -2220,7 +2259,7 @@
     "stand": "geprüft 22.12.2026",
     "hoc": true,
     "pruefen": "Kurz vor dem Bau prüfen: Ist ein Spritpreisdeckel oder eine Verlängerung des Tankrabatts beschlossen? Hat der Bundestag Kindergeld oder Grundfreibetrag doch noch geändert?",
-    "einstieg": "In zwei Tagen ändern sich acht Beträge. Einer davon trifft fast jeden.",
+    "einstieg": "Übermorgen fällt dein Tankrabatt weg: rund siebzehn Cent pro Liter.",
     "zeilen": [
      "Medikamente: 7,50 bis 15 € Zuzahlung statt 5 bis 10 €",
      "Krankenhaus: 15 € am Tag statt 10 €",
@@ -2235,7 +2274,10 @@
     "karte_instagram": true,
     "hinweis": "Grundfreibetrag und höheres Kindergeld NICHT als beschlossen nennen: Der Bundestag stimmt erst im Januar ab (Stand 22.12.2026).",
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "einstieg_alt": "In zwei Tagen ändern sich acht Beträge. Einer davon trifft fast jeden.",
+    "zweiter_satz": "Acht Beträge, die sich am ersten Januar ändern.",
+    "auftakt": "Eine Zapfpistole steckt im Tank, die Zahl an der Säule rattert hoch und platzt aus der Anzeige."
    },
    "17:30": {
     "serie": "recht",
@@ -2245,6 +2287,7 @@
     "thema": "Eine Traube probiert: Darf man das?",
     "suchfrage": "Darf man im Supermarkt Trauben probieren?",
     "titelidee": "Trauben probieren im Supermarkt | Wer hat recht?",
+    "einstieg": "Du probierst eine Traube – und der Marktleiter steht hinter dir.",
     "schlussfrage": "Ehrlich: Hast du schon mal probiert?",
     "quellen": [
      "https://www.oekotest.de/geld-versicherungen/Darf-ich-im-Supermarkt-Trauben-naschen-Einkaufsmythen-im-Faktencheck_15761_1.html"
@@ -2256,7 +2299,8 @@
     "antwort": "Der Marktleiter. Probieren ist ohne Erlaubnis nicht drin, auch nicht bei offenen Trauben.",
     "betrag": "eine Traube, ein paar Cent",
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Eine riesige Traube fliegt Richtung Mund, da schnappt eine Hand das Handgelenk und ein Alarmlicht geht an."
    },
    "20:00": {
     "serie": "ruediger",
@@ -2285,7 +2329,8 @@
     "eskalation_idee": "Er steckt das Kabel in den Auspuff, der Kombi lädt sich auf, leuchtet, schwebt, die ganze Stadt hat Strom, dein Auto rollt nach Hause",
     "figuren": "v5",
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Der Kombi schwebt hell leuchtend über der Ladesäule, Blitze zucken aus dem Kabel."
    }
   },
   {
@@ -2306,7 +2351,7 @@
     "stand": "geprüft 22.12.2026",
     "hoc": true,
     "hinweis": "Klarstellen: Steuerfrei heißt nicht, dass der Chef zahlen muss.",
-    "einstieg": "Du arbeitest heute Nacht? Dann schau auf diese sieben Zahlen.",
+    "einstieg": "Dein Silvester-Zuschlag ist heute bis hundertfünfundzwanzig Prozent steuerfrei.",
     "zeilen": [
      "Silvester ab 14 Uhr: bis 125 %",
      "Neujahr: bis 125 %",
@@ -2319,7 +2364,10 @@
     "karte_youtube": true,
     "karte_instagram": true,
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "einstieg_alt": "Du arbeitest heute Nacht? Dann schau auf diese sieben Zahlen.",
+    "zweiter_satz": "Sieben Zahlen für alle, die heute Nacht arbeiten.",
+    "auftakt": "Eine Stechuhr stempelt deine Karte, aus dem Schlitz schießen Geldscheine wie Konfetti."
    },
    "17:30": {
     "serie": "recht",
@@ -2329,6 +2377,7 @@
     "thema": "Silvesterparty: Der Nachbar klingelt um 1 Uhr",
     "suchfrage": "Gilt an Silvester Nachtruhe?",
     "titelidee": "Gilt an Silvester Nachtruhe? | Wer hat recht?",
+    "einstieg": "Silvester, ein Uhr: Der Nachbar hämmert an deine Tür.",
     "schlussfrage": "Bis wann muss man das heute aushalten?",
     "quellen": [
      "https://www.test.de/Partyrecht-Was-beim-Feiern-erlaubt-ist-und-was-nicht-5098142-0/",
@@ -2342,7 +2391,8 @@
     "antwort": "Der Nachbar. Die Nachtruhe ab 22 Uhr gilt auch an Silvester. Rund um Mitternacht wird Feiern meist geduldet, einen Freibrief für die ganze Nacht gibt es nicht.",
     "betrag": "bis zu 5.000 € (§ 117 OWiG)",
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Eine Faust hämmert gegen die Wohnungstür, auf dem Tisch hüpfen die Gläser, die Uhr zeigt 1:00."
    },
    "20:00": {
     "serie": "ruediger",
@@ -2372,7 +2422,8 @@
     "eskalation_idee": "Ein Einkaufswagen voll Raketen, die Senioren bilden eine Löschkette, Wasserbomben, Rollator-Ballett, Oma Erna schreibt „Prosit“ mit einer einzigen Wunderkerze",
     "figuren": "v5",
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Senioren tanzen mit Rollatoren und Wunderkerzen durch einen Regen aus Wasserbomben, mittendrin steht Rüdiger klatschnass."
    }
   },
   {
@@ -2406,7 +2457,8 @@
     "karte_youtube": false,
     "karte_instagram": true,
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Ein großer Kalender 2027, eine Hand reißt vier rote Tage heraus und verschwindet damit."
    },
    "17:30": {
     "serie": "recht",
@@ -2416,6 +2468,7 @@
     "thema": "Rakete trifft dein Auto: Wer zahlt?",
     "suchfrage": "Rakete trifft Auto: Wer zahlt?",
     "titelidee": "Rakete trifft Auto: Wer zahlt? | Wer hat recht?",
+    "einstieg": "Die Rakete vom Nachbarn hat deinen Lack verbrannt.",
     "schlussfrage": "Was hat Silvester bei dir kaputt gemacht?",
     "quellen": [
      "https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/silvester-boeller-haftung/",
@@ -2429,7 +2482,8 @@
     "antwort": "Du. Wer die Rakete zündet, haftet. Kennst du ihn nicht, zahlt die Teilkasko Brand und Explosion, Vandalismus nur die Vollkasko.",
     "betrag": "kein Bußgeld, es geht um den ganzen Schaden",
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Eine Rakete schlägt in deine Motorhaube ein, Funken sprühen, der Lack wirft Blasen."
    },
    "20:00": {
     "serie": "ruediger",
@@ -2459,7 +2513,8 @@
     "eskalation_idee": "Er bläst den Böllermüll zum Nachbarn, der bläst zurück, die ganze Straße, Konfetti-Tornado, der Dackel fliegt, am Ende ist nur Rüdigers Garten voll",
     "figuren": "v5",
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Ein Tornado aus Konfetti fegt durch die Straße, der Dackel fliegt vorbei, Rüdiger klammert sich an seinen Laubbläser."
    }
   },
   {
@@ -2493,7 +2548,8 @@
     "karte_youtube": false,
     "karte_instagram": true,
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Ein Führerschein im Kartenformat rutscht in einen Aktenvernichter, Streifen quellen unten heraus."
    },
    "17:30": {
     "serie": "recht",
@@ -2503,6 +2559,7 @@
     "thema": "Taschenkontrolle an der Kasse: Musst du sie öffnen?",
     "suchfrage": "Ist Taschenkontrolle im Supermarkt erlaubt?",
     "titelidee": "Taschenkontrolle im Supermarkt | Wer hat recht?",
+    "einstieg": "Die Kassiererin will in deine Tasche sehen.",
     "schlussfrage": "Machst du sie trotzdem auf?",
     "quellen": [
      "https://www.arag.com/medien/pdf/2025.03.13_arag_verbraucherinformation_rechte_beim_einkaufen.pdf",
@@ -2515,7 +2572,8 @@
     "antwort": "Du. Ohne begründeten Verdacht musst du die Tasche nicht öffnen. Das Schild ändert daran nichts.",
     "betrag": "0 €",
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Zwei Hände zerren an deiner Einkaufstasche, Äpfel kullern heraus."
    },
    "20:00": {
     "serie": "ruediger",
@@ -2545,7 +2603,8 @@
     "eskalation_idee": "Der Bus fährt rückwärts, der Postbote nimmt die Briefe zurück, die Turmuhr läuft rückwärts, plötzlich ist wieder Silvester",
     "figuren": "v5",
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Alles läuft rückwärts, Bus, Postbote und Turmuhr, nur Rüdiger grinst in die Kamera."
    }
   },
   {
@@ -2579,7 +2638,8 @@
     "karte_youtube": true,
     "karte_instagram": true,
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Ein Strafzettel klatscht riesig auf die Windschutzscheibe, dahinter hebt der Haken das Auto schon an."
    },
    "17:30": {
     "serie": "recht",
@@ -2589,6 +2649,7 @@
     "thema": "Rote Fußgängerampel, weit und breit kein Auto",
     "suchfrage": "Was kostet zu Fuß bei Rot über die Ampel?",
     "titelidee": "Zu Fuß bei Rot: Was kostet das? | Wer hat recht?",
+    "einstieg": "Rote Ampel, kein Auto, du gehst – und einer schimpft.",
     "schlussfrage": "Gehst du, wenn wirklich niemand kommt?",
     "quellen": [
      "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html"
@@ -2600,7 +2661,8 @@
     "antwort": "Der Vater. Rot gilt auch, wenn nichts kommt.",
     "betrag": "5 €",
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Ein Schuh tritt bei Rot auf die Straße, das rote Ampelmännchen springt aus der Ampel und breitet die Arme aus."
    },
    "20:00": {
     "serie": "ruediger",
@@ -2630,7 +2692,8 @@
     "eskalation_idee": "Er steckt zwischen den Schranken fest, der Zug hält, Fahrgäste picknicken, der Schaffner kontrolliert ihn, er wird Haltestelle mit Fahrplan",
     "figuren": "v5",
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Rüdigers Kombi klemmt quer zwischen den Schranken, der Zug steht Nase an Nase davor."
    }
   },
   {
@@ -2666,7 +2729,8 @@
     "karte_youtube": false,
     "karte_instagram": true,
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Der Preis auf einer Medikamentenpackung springt von 5 auf 7,50 €, die Packung platzt auf, Tabletten rollen durchs Bild."
    },
    "17:30": {
     "serie": "recht",
@@ -2676,6 +2740,7 @@
     "thema": "Reißverschluss: Einer fährt bis ganz nach vorn",
     "suchfrage": "Wie geht das Reißverschlussverfahren richtig?",
     "titelidee": "Reißverschluss: Bis ganz nach vorn? | Wer hat recht?",
+    "einstieg": "Du stehst in der Schlange – und einer rauscht links vorbei.",
     "schlussfrage": "Lässt du ihn rein?",
     "quellen": [
      "https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/reissverschlussverfahren/",
@@ -2689,7 +2754,8 @@
     "antwort": "Er. Eingefädelt wird erst direkt vor der Engstelle, immer im Wechsel (§ 7 Abs. 4 StVO).",
     "betrag": "20 € für den, der nicht einfädeln lässt",
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Eine Autoschlange steht, einer schießt links vorbei, alle Hupen und Fäuste gehen hoch."
    },
    "20:00": {
     "serie": "ruediger",
@@ -2718,7 +2784,8 @@
     "eskalation_idee": "Fünf Handys, drei Warner, ein Papagei, der „Blitzer!“ ruft, dann ein ganzer Schwarm, am Ende macht der Blitzer ein Familienfoto",
     "figuren": "v5",
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Ein ganzer Schwarm Papageien schreit „Blitzer!“, an Rüdigers Scheibe kleben fünf Handys."
    }
   },
   {
@@ -2751,7 +2818,8 @@
     "karte_youtube": false,
     "karte_instagram": true,
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Eine Hand zieht dir den Führerschein aus den Fingern, eine Tresortür fällt davor zu."
    },
    "17:30": {
     "serie": "recht",
@@ -2761,6 +2829,7 @@
     "thema": "Fremdes Auto auf deinem Stellplatz: abschleppen oder zuparken?",
     "suchfrage": "Fremdes Auto auf meinem Stellplatz: Was darf ich?",
     "titelidee": "Fremder auf deinem Stellplatz | Wer hat recht?",
+    "einstieg": "Auf deinem Stellplatz steht ein fremdes Auto.",
     "schlussfrage": "Zuparken, Zettel oder Abschlepper?",
     "quellen": [
      "https://www.test.de/Gerichtsurteile-zum-Falschparken-Rasch-Abschleppen-oft-erlaubt-5537320-0/",
@@ -2774,7 +2843,8 @@
     "antwort": "Beide nicht ganz. Er darf dort nicht stehen, und abschleppen lassen darfst du ihn sofort (BGH, V ZR 144/08). Zuparken darfst du ihn nicht, das kann Nötigung sein.",
     "betrag": "Abschleppkosten zahlt in der Regel der Falschparker, vorstrecken musst oft du",
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Du biegst auf deinen Stellplatz ein und bremst mit quietschenden Reifen: Ein fremdes Auto steht drauf, dein Schild kippt um."
    },
    "20:00": {
     "serie": "ruediger",
@@ -2803,7 +2873,8 @@
     "eskalation_idee": "An der Haltestelle steigen Leute ein, Oma Erna will ein Seniorenticket, eine Schulklasse, der Kombi wird Gelenkbus, ein Kontrolleur, am Ende hat er einen eigenen Fahrplan",
     "figuren": "v5",
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Rüdigers Kombi ist so lang wie ein Gelenkbus, aus jedem Fenster winken Fahrgäste."
    }
   },
   {
@@ -2837,7 +2908,8 @@
     "karte_youtube": false,
     "karte_instagram": true,
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Eine Hantel hängt mit einer Kette an deinem Fußgelenk, die Kette spannt sich und reißt."
    },
    "17:30": {
     "serie": "recht",
@@ -2847,6 +2919,7 @@
     "thema": "Radfahrer fährt über den Zebrastreifen",
     "suchfrage": "Haben Radfahrer am Zebrastreifen Vorrang?",
     "titelidee": "Radfahrer auf dem Zebrastreifen | Wer hat recht?",
+    "einstieg": "Ein Radfahrer schießt über den Zebrastreifen, du bremst gerade noch.",
     "schlussfrage": "Hältst du trotzdem an?",
     "quellen": [
      "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html",
@@ -2859,7 +2932,8 @@
     "antwort": "Du, solange er fährt. Schiebt er sein Rad, hat er Vorrang (§ 26 StVO).",
     "betrag": "80 €, wenn du jemanden zu Fuß nicht rüberlässt",
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Ein Radfahrer schießt über den Zebrastreifen, dein Auto macht eine Vollbremsung, der Kaffee klatscht an die Scheibe."
    },
    "20:00": {
     "serie": "ruediger",
@@ -2888,7 +2962,8 @@
     "eskalation_idee": "Der Baum landet auf seinem eigenen Kombi, die Nachbarn machen mit, es regnet Bäume, die Straße wird zum Wald, ein Hirsch zieht ein, der Förster kommt",
     "figuren": "v5",
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Es regnet Weihnachtsbäume, einer landet auf Rüdigers Kombi."
    }
   },
   {
@@ -2909,7 +2984,7 @@
     "stand": "offen",
     "hoc": true,
     "pruefen": "Stand des Arbeitszeitgesetzes vor dem Bau prüfen. Ein ähnliches Thema holte bei einem Vergleichskanal 730.800 Aufrufe.",
-    "einstieg": "Per WhatsApp gekündigt? Das gilt nicht.",
+    "einstieg": "Per WhatsApp kann dich dein Chef nicht feuern.",
     "zeilen": [
      "Pausen streichen",
      "Weniger als elf Stunden Ruhe zwischen zwei Schichten",
@@ -2923,7 +2998,10 @@
     "karte_youtube": false,
     "karte_instagram": true,
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "einstieg_alt": "Per WhatsApp gekündigt? Das gilt nicht.",
+    "zweiter_satz": "Acht Dinge, die dein Chef nicht darf.",
+    "auftakt": "Ein Handy zeigt die Nachricht „Du bist gekündigt“, der Stempel „UNGÜLTIG“ kracht darauf, das Display splittert."
    },
    "17:30": {
     "serie": "recht",
@@ -2933,6 +3011,7 @@
     "thema": "Autotür auf, Radfahrer kracht rein",
     "suchfrage": "Wer hat Schuld, wenn die Autotür einen Radfahrer trifft?",
     "titelidee": "Autotür trifft Radfahrer: Wer ist schuld? | Wer hat recht?",
+    "einstieg": "Du öffnest die Autotür – und ein Radfahrer kracht hinein.",
     "schlussfrage": "Schaust du vor dem Aussteigen nach hinten?",
     "quellen": [
      "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html",
@@ -2945,7 +3024,8 @@
     "antwort": "Der Radfahrer. Wer aussteigt, darf niemanden gefährden (§ 14 Abs. 1 StVO).",
     "betrag": "40 €, mit Schaden 50 €",
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Eine Autotür schwingt auf, das Fahrrad bremst quer davor, die Klingel springt ab."
    },
    "20:00": {
     "serie": "ruediger",
@@ -2975,7 +3055,8 @@
     "eskalation_idee": "Nur kurz Brötchen holen: Der Schlauch geht durch seine Fenster, der Kombi läuft voll, Aquarium, Oma Erna schwimmt Bahnen, Bademeister pfeift",
     "figuren": "v5",
     "kaltstart": false,
-    "dubletten_geprueft": "2026-12-22"
+    "dubletten_geprueft": "2026-12-22",
+    "auftakt": "Rüdigers Kombi steht bis zum Dach voll Wasser, Oma Erna schwimmt darin ihre Bahnen."
    }
   }
  ],
