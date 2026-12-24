@@ -11,12 +11,15 @@ Auslöser: Lukas, 24.12.2026, 16:08: „die videos sind so trocken da wird jeder
 | malkurzgesagt (Instagram, 44.600 Follower) | 3D-Satire, kolossales Ding in deutscher Wohnstraße | 42 | 424.500 | 2,6 Mio. |
 | „Meine Güte“ (YouTube, 2.440 Abos) | absurde Geschichte | 12 | 33.900 | 596.000 |
 | „Meine Güte“ (derselbe Kanal) | Fakten erklärt | 10 | 4.300 | – |
-| „Was wäre wenn?“ (YouTube, 7.770 Abos) | Gedankenspiel | – | 35.600 | 403.000 |
+| „Was wäre wenn?“ (YouTube, 7.770 Abos) | Gedankenspiel | 54 lesbare von 91 | 35.600 | 403.000 |
+| causafilms3d (Instagram) | schönere 3D-Grafik, aber Regeln erklärt | 13 | 12.500 | 63.000 |
 | „wasdannpassiert“ (YouTube, 141 Abos) | Infografik erklärt | 16 | 1.300 | – |
 | „wasdannpassiert“ (derselbe Kanal) | 3D, Du-Sicht, laufender Zähler | 2 | – | 205.600 und 56.100 |
 | Faktenfabrik (YouTube) | bisher | alle | 1.066 | – |
 
 **Grenzen:** Das sind Kanäle, die man findet, weil sie gut laufen. Viele Nachmacher liegen auch mit 3D-Satire nur bei 1.000 bis 5.000, und malkurzgesagt kommt auf YouTube meist nur auf 1.400 bis 13.000. Das Format erhöht die Chance, es garantiert nichts.
+
+3D allein reicht nicht: causafilms3d erklärt dieselben Regeln in besserer Grafik und liegt bei einem Bruchteil von malkurzgesagt.
 
 Gemeinsam haben die Treffer: unmögliches Bild an einem normalen Ort in Bild 0 · „Aber … also …“ statt Aufzählung · jede Stufe größer · mitlaufende Zahl · Wendung am Schluss · alle 1 bis 2 Sekunden ein neues Bild.
 
