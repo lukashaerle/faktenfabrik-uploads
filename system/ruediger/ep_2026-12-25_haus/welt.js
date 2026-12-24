@@ -83,7 +83,7 @@ export function decke() {
   u.akku = k => u.lagen.forEach(m => { m.material.map = k ? u.rot : u.gruen; }); return g;
 }
 // Seile: je zwei Punkte
-export function seile(n, farbe = '#e9eef4', op = .6) { const g = new THREE.BufferGeometry(), a = new Float32Array(n * 6); g.setAttribute('position', new THREE.BufferAttribute(a, 3)); const l = new THREE.LineSegments(g, new THREE.LineBasicMaterial({ color: farbe, transparent: true, opacity: op })); l.frustumCulled = false; l.userData = { setze: (i, p, q) => { a.set([p.x, p.y, p.z, q.x, q.y, q.z], i * 6); }, fertig: k => { g.setDrawRange(0, k * 2); g.attributes.position.needsUpdate = true; } }; return l; }
+export function seile(n, farbe = '#ffffff', op = .95) { const g = new THREE.BufferGeometry(), a = new Float32Array(n * 6); g.setAttribute('position', new THREE.BufferAttribute(a, 3)); const l = new THREE.LineSegments(g, new THREE.LineBasicMaterial({ color: farbe, transparent: true, opacity: op })); l.frustumCulled = false; l.userData = { setze: (i, p, q) => { a.set([p.x, p.y, p.z, q.x, q.y, q.z], i * 6); }, fertig: k => { g.setDrawRange(0, k * 2); g.attributes.position.needsUpdate = true; } }; return l; }
 
 // ---------- Wohnzimmer (Heiligabend). Ursprung = Boden vor dem Baum
 export function wohnzimmer() {

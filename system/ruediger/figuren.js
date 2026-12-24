@@ -33,6 +33,8 @@ export function umgebung(renderer, scene, k = .5) { const p = new THREE.PMREMGen
 
 // ---------- Geometrie-Bausteine
 const rein = g => { g.deleteAttribute('uv'); g.deleteAttribute('normal'); const m = mergeVertices(g, 1e-5); m.computeVertexNormals(); return m; };
+// Feinheit der Warnweste: 1 wie bisher, 3 = scharfe Streifen für Großaufnahmen (vor dem Bauen setzen)
+export const FEIN = { weste: 1 };
 const BC = new Map(); export function kugel(n = 20) { if (!BC.has(n)) BC.set(n, rein(new THREE.SphereGeometry(1, n, Math.round(n * .75)))); return BC.get(n); }
 // Schlauch mit veränderlichem Radius und runden Enden. fl = [quer, hoch] staucht den Querschnitt
 export function schlauch(pts, rad, { n = 10, m = 14, zu = false, welle = null, fl = null } = {}) {
@@ -132,7 +134,7 @@ export function ruediger() {
   const R = new Bau(), hemd = '#3f74bd', w = '#ff6a10'; R.add('haut', schlauch([V(-.04, 1.4, 0), V(-.02, 1.52, 0), V(.0, 1.62, 0)], [.15, .152, .16], { n: 18, m: 8 }), '#dd9b78');
   const prof = [[.72, .3, .02], [.86, .37, .06], [1.02, .39, .08], [1.18, .35, .04], [1.32, .27, 0], [1.42, .18, -.02], [1.47, .12, -.03]], fal = (h, f) => .012 * Math.sin(f * 7 + h * 9) * sm(.9, .2, h) + .01 * Math.sin(h * 34 + Math.cos(f) * 3);
   R.add('stoff', mantel(prof, { zs: 1.14, farbe: (h, f) => misch(hemd, '#2c558f', .3 + .3 * Math.sin(h * 30 + f * 3)), falte: fal }), null);
-  const pw = prof.slice(0, 6).map(([y, r, x]) => [y, r + .022, x]); R.add('stoff', mantel(pw, { zs: 1.15, gap: .2, nh: 60, np: 64, falte: (h, f) => fal(h, f) * .8, farbe: (h, f) => { const re = (h > .3 && h < .4) || (h > .56 && h < .66) || (h > .4 && Math.abs(Math.abs(f - PI) - 1.95) < .13); const naht = Math.min(f, 2 * PI - f) < .28; return naht ? '#2a2d33' : re ? '#e9eef0' : misch(w, '#ffae1f', ((h > .27 && h < .43) || (h > .53 && h < .69)) ? .75 : 0); } }), null);
+  const pw = prof.slice(0, 6).map(([y, r, x]) => [y, r + .022, x]); R.add('stoff', mantel(pw, { zs: 1.15, gap: .2, nh: 60 * FEIN.weste, np: 64 * FEIN.weste, falte: (h, f) => fal(h, f) * .8, farbe: (h, f) => { const re = (h > .3 && h < .4) || (h > .56 && h < .66) || (h > .4 && Math.abs(Math.abs(f - PI) - 1.95) < .13); const naht = Math.min(f, 2 * PI - f) < .28; return naht ? '#2a2d33' : re ? '#e9eef0' : misch(w, '#ffae1f', ((h > .27 && h < .43) || (h > .53 && h < .69)) ? .75 : 0); } }), null);
   for (const s of [1, -1]) R.add('stoff', schlauch([V(-.12, 1.47, s * .1), V(-.0, 1.485, s * .165), V(.1, 1.45, s * .12), V(.16, 1.37, s * .05)], [.028, .034, .032, .012], { n: 10, m: 14, fl: [1, .5] }), '#5a8fd6'); for (let i = 0; i < 4; i++) R.add('glanz', kugel(10), '#f4f4f4', { p: V(.2 + i * .07 - (i > 2 ? .02 : 0), 1.36 - i * .09, 0), s: [.008, .014, .014] }); R.fertig(g);
   // Schnee auf dem Kopf (für das Ende)
   const schnee = new THREE.Group(); h.add(schnee); { const S = new Bau(); for (let i = 0; i < 46; i++) { const a = rnd() * 2 * PI, q = .78 * Math.sqrt(rnd()), d = V(q * Math.cos(a), Math.sqrt(1 - q * q), q * Math.sin(a)); S.add('strick', kugel(12), '#ffffff', { p: K.auf(d).addScaledVector(d, .004), s: [.05 + .03 * rnd(), .035 + .02 * rnd(), .05 + .03 * rnd()] }); } for (let i = 0; i < 9; i++) S.add('strick', kugel(10), '#ffffff', { p: K.ort(-.1 - .05 * rnd(), (rnd() - .5) * .2, .035), s: .014 + .012 * rnd() }); S.fertig(schnee); } schnee.visible = false;
