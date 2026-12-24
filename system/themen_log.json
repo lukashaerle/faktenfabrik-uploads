@@ -1836,5 +1836,28 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7722779195788496150",
   "youtube_url": "https://youtube.com/shorts/6TYFJgAfDSY",
   "instagram_url": "https://www.instagram.com/reel/DhU_pdpzOB-/"
+ },
+ {
+  "datum": "2026-12-24",
+  "slot": "17:30",
+  "thema": "Wer hat recht? #2: Supermarkt-Parkplatz – du kommst von rechts, der andere fährt durch – auf öffentlichen Parkplätzen gilt rechts vor links in der Regel nicht (BGH 22.11.2022, VI ZR 344/21), außer bei eindeutigem Straßencharakter; verständigen; im BGH-Fall 70 : 30 zulasten des zu Schnellen",
+  "titel": "Gilt auf dem Parkplatz rechts vor links? | Wer hat recht?",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "A",
+  "serie": "recht",
+  "folge": 2,
+  "vorspann": false,
+  "hook_formel": "frage",
+  "rahmen": "mythos",
+  "kaltstart": false,
+  "laenge": 67.7,
+  "test": "T14",
+  "format_test": "recht",
+  "quellen_antwort": "Quelle: BGH, Urteil vom 22.11.2022, VI ZR 344/21 – auf öffentlichen Parkplätzen gilt rechts vor links grundsätzlich nicht, man muss sich verständigen (ADAC, Abruf 24.12.2026): https://www.adac.de/news/urteil-rechts-vor-links-parkplatz/",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7722779631467646230",
+  "youtube_url": "https://youtube.com/shorts/zqR_EsXiKCI",
+  "instagram_url": "https://www.instagram.com/reel/DhVoxcgtOCU/"
  }
 ]
