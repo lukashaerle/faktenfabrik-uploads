@@ -53,7 +53,8 @@ const lerp = (a, b, k) => a + (b - a) * k;
 const V = (x, y, z) => new THREE.Vector3(x, y, z);
 function canvasTex(w, h, fn) { const c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d'); fn(g, w, h); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; }
 function rr(g, x, y, w, h, r) { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); }
-function tafel(tex, w, h, basic = true) { return new THREE.Mesh(new THREE.PlaneGeometry(w, h), basic ? new THREE.MeshBasicMaterial({ map: tex, side: THREE.DoubleSide }) : new THREE.MeshLambertMaterial({ map: tex, side: THREE.DoubleSide })); }
+// Schild: vorn die Schrift, hinten graues Blech (sonst steht der Text von hinten spiegelverkehrt im Bild)
+function tafel(tex, w, h, basic = true) { const g = new THREE.PlaneGeometry(w, h), m = new THREE.Mesh(g, basic ? new THREE.MeshBasicMaterial({ map: tex }) : new THREE.MeshLambertMaterial({ map: tex })), r = new THREE.Mesh(g, new THREE.MeshLambertMaterial({ color: '#a3a9b0' })); r.rotation.y = Math.PI; r.position.z = -.012; m.add(r); return m; }
 const FF = '"FF Inter"';
 const PAL = ['#d9483b', '#2f6fd6', '#3aa35b', '#e8a13a', '#1f9ab0', '#c74f8a', '#ffd33d', '#7d5bd0'];
 const walkP = (g, ph, amp = 0.5) => { const s = Math.sin(ph) * amp, u = g.userData; u.leg[0].rotation.z = s; u.leg[1].rotation.z = -s; u.arm[0].rotation.set(0, 0, -s); u.arm[1].rotation.set(0, 0, s); };
@@ -197,7 +198,7 @@ function updateWelt(w) {
   const flott = !rast(w) && w > 1; spr.forEach(s => { const i = s.userData.i, a = (w * 1.7 + i / 20) % 1; s.visible = flott; s.position.set(R0.x - 2.6 - a * 5, .25 + a * 1.2 * (.5 + (i % 5) / 5), R0.z + ((i % 2) * 2 - 1) * (.7 + a * .8)); const k = .4 + a * 1.4; s.scale.set(k, k, 1); s.material.opacity = .55 * (1 - a); });
   arbeiter.forEach((g, i) => { const a = clamp((w - T.die - i * .4) / 2.2, 0, 1), from = V(RPOS.x - .5 + i * .9, 0, RPOS.z + 1.9), to = V(XR + 7.5, 0, 17.8 + i * .5); g.position.lerpVectors(from, to, ease(a)); g.position.y = .07; const geht = a > .01 && a < .99; g.rotation.y = geht ? -Math.atan2(to.z - from.z, to.x - from.x) : Math.PI / 2 + (i - 1) * .4; walkP(g, w * 9 + i, geht ? .55 : 0); g.userData.trag.visible = w > T.die - .1 && a < .98; const h = g.userData.trag.visible ? 2.6 : 1.0; g.userData.arm[0].rotation.z = h; g.userData.arm[1].rotation.z = h; g.visible = rast(w); });
   stapel.forEach((p, i) => p.visible = i < 2 + Math.floor(clamp((w - T.die - 1.5) / 2.5, 0, 1) * 6)); amw.userData.bl.material.color.set(Math.floor(w * 4) % 2 ? '#ffb21a' : '#7a4a00');
-  zettel.visible = w >= T.ko - .15; zettel.position.set(RPOS.x + 2.6, 1.85, RPOS.z - 3.2);
+  zettel.visible = w >= T.ko - .15 && w < T.q - .02; zettel.position.set(RPOS.x + 2.6, 1.85, RPOS.z - 3.2);
 }
 function nah(w, cpos) {
   for (let i = 0; i < 12; i++) { const x = cpos.x + 260 - ((w * 30 + i * 47) % 520), z = i % 2 ? -2.5 : -6.2; VK.setze(i, x, 0, z, Math.PI, 1); } VK.zeichne(cpos);

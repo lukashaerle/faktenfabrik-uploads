@@ -89,7 +89,8 @@ const duCar = FIG.wagen({ farbe: '#b8140e', dach: -1.15, holz: false, traeger: f
 // Rüdiger lehnt sich aus dem Fenster (Drehpunkt Hüfte), k = 0..1
 function lehnen(k) { const r = rCar.userData.rued, th = -.92 * k, h = .855; r.rotation.set(th, 1.0 * k, 0); r.position.set(0, .19 + h - h * Math.cos(th), -.35 - h * Math.sin(th)); }
 const FINISH = 36, ST = { x: 29.5, z: 8.4 };                                  // Ziellinie, Riesen-Schneemann
-function tafel(tex, w, h, basic = true) { return new THREE.Mesh(new THREE.PlaneGeometry(w, h), basic ? new THREE.MeshBasicMaterial({ map: tex, side: THREE.DoubleSide }) : new THREE.MeshLambertMaterial({ map: tex, side: THREE.DoubleSide })); }
+// Schild: vorn die Schrift, hinten graues Blech. hinten = 'text': Banner, das von beiden Seiten lesbar ist. Nie DoubleSide mit Text: Von hinten steht die Schrift spiegelverkehrt im Bild.
+function tafel(tex, w, h, basic = true, hinten = 'blech') { const g = new THREE.PlaneGeometry(w, h), m = new THREE.Mesh(g, basic ? new THREE.MeshBasicMaterial({ map: tex }) : new THREE.MeshLambertMaterial({ map: tex })), r = new THREE.Mesh(g, hinten === 'text' ? m.material : new THREE.MeshLambertMaterial({ color: '#a3a9b0' })); r.rotation.y = Math.PI; r.position.z = -.012; m.add(r); return m; }
 // Blaues Schild (Zeichen 325.1, eigene vereinfachte Zeichnung): Haus, Auto, Erwachsener, Kind mit Ball
 { const t = canvasTex(1024, 680, (g, w, h) => { g.fillStyle = '#1756b0'; rr(g, 0, 0, w, h, 50); g.fill(); g.strokeStyle = '#fff'; g.lineWidth = 16; rr(g, 20, 20, w - 40, h - 40, 36); g.stroke(); g.fillStyle = '#fff'; g.strokeStyle = '#fff'; g.lineCap = 'round';
     g.beginPath(); g.moveTo(640, 330); g.lineTo(790, 200); g.lineTo(940, 330); g.lineTo(940, 560); g.lineTo(640, 560); g.closePath(); g.fill(); g.fillStyle = '#1756b0'; g.fillRect(760, 420, 60, 140); g.fillStyle = '#fff';
@@ -123,7 +124,7 @@ for (let r = 0; r < 4; r++) { const b = mesh(new THREE.BoxGeometry(9.6, .7 * (r 
 // Zielbogen und Ziellinie
 const ziel = new THREE.Group(); scene.add(ziel);
 { const t = canvasTex(1600, 260, (g, w, h) => { g.fillStyle = '#ffd33d'; g.fillRect(0, 0, w, h); for (let i = 0; i < 40; i++) for (let j = 0; j < 2; j++) { g.fillStyle = (i + j) % 2 ? '#111' : '#fff'; g.fillRect(i * 40, j * 24, 40, 24); g.fillRect(i * 40, h - 48 + j * 24, 40, 24); } g.fillStyle = '#111'; g.font = `900 112px ${FF}`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('GROSSER PREIS VON RÜDIGER', w / 2, h / 2 + 6, 1520); });
-  const s = tafel(t, 10.6, 1.72); s.rotation.y = -Math.PI / 2; s.position.set(FINISH, 5.6, 0); ziel.add(s); for (const z of [-5.35, 5.35]) { const p = mesh(new THREE.BoxGeometry(.3, 6.5, .3), '#e8312a'); p.position.set(FINISH + .1, 3.25, z); ziel.add(p); }
+  const s = tafel(t, 10.6, 1.72, true, 'text'); s.rotation.y = -Math.PI / 2; s.position.set(FINISH, 5.6, 0); ziel.add(s); for (const z of [-5.35, 5.35]) { const p = mesh(new THREE.BoxGeometry(.3, 6.5, .3), '#e8312a'); p.position.set(FINISH + .1, 3.25, z); ziel.add(p); }
   const lt = canvasTex(256, 1024, (g) => { for (let i = 0; i < 4; i++) for (let j = 0; j < 16; j++) { g.fillStyle = (i + j) % 2 ? '#15171c' : '#ffffff'; g.fillRect(i * 64, j * 64, 64, 64); } }); const l = tafel(lt, 1.8, 9.6, false); l.rotation.x = -Math.PI / 2; l.position.set(FINISH, .09, 0); l.receiveShadow = true; ziel.add(l); }
 // Hubschrauber mit Pilot und Kameramann
 const heli = new THREE.Group(); scene.add(heli); let rotor, rotor2;
@@ -182,7 +183,7 @@ function updateWelt(w) {
   ziel.visible = w > T.r3; riese.visible = w > T.r3;
   oma.visible = w >= T.wer; { const x = FINISH - 1.6 + 1.0 * Math.min(w - T.erna, 3.2), geht = 1 - ease((w - T.erna - 3.0) / .3); oma.position.set(x, .07, -1.7); oma.userData.medaille.visible = w > T.und; oma.rotation.y = 0; const sw = Math.sin(w * 5) * .28 * geht; oma.userData.leg[0].rotation.z = sw; oma.userData.leg[1].rotation.z = -sw; oma.position.y += Math.abs(Math.cos(w * 5)) * .012 * geht; const jub = ease((w - T.erna - .1) / .35), bl = ((w + .4) % 2.3) < .12 ? 0 : 1; if (w > T.q - .1) oma.userData.mimik({ mund: .28 + .06 * Math.sin(w * 3), braue: 1, lid: .85 * bl, blick: [.02, 0], kopf: [-.03 - .05 * ease((w - T.wie) / .4), .34, .13 * Math.sin((w - T.q) * 1.6)] }); else oma.userData.mimik({ mund: .15 + .75 * jub + .1 * Math.sin(w * 9) * jub, braue: jub, lid: .82 * bl, blick: [w > T.mit ? .5 : -.05, 0], kopf: [-.05 + .04 * Math.sin(w * 5), w > T.mit ? .75 * ease((w - T.mit) / .4) : .3 * jub, .05 * Math.sin(w * 2.5)] }); }
   const kf = w > T.gro - .5 && w < T.A - .03; konf.visible = kf; if (kf) { const m = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler(), one = V(1, 1, 1); kB.forEach((b, i) => { const y = (((b[1] - w * b[4] * 1.5) % 9) + 9) % 9; e.set(w * 3 + b[3], w * 2 + i, b[3]); q.setFromEuler(e); m.compose(V(b[0] + .5 * Math.sin(w + b[3]), y, b[2]), q, one); konf.setMatrixAt(i, m); }); konf.instanceMatrix.needsUpdate = true; }
-  zettel.visible = w >= T.ko - .15; zettel.position.set(ST.x - 4.05, 2.45, ST.z - 6.0);
+  zettel.visible = w >= T.ko - .15 && w < T.q - .02; zettel.position.set(ST.x - 4.05, 2.45, ST.z - 6.0);
   const a = snow.geometry.attributes.position.array; snB.forEach((b, i) => { a[i * 3] = b[0] + .4 * Math.sin(w + b[3]); a[i * 3 + 1] = (((b[1] - w * b[4] * 1.2) % 26) + 26) % 26; a[i * 3 + 2] = b[2]; }); snow.geometry.attributes.position.needsUpdate = true;
 }
 // Rüdigers Mimik auf die Wörter

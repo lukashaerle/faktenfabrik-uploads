@@ -41,6 +41,8 @@ Bewährt: „Scheiß Rüdiger.“ böse (`braue −.95, brille 1, lid .66`) · �
 
 - `FIG.kameraGesicht(figur, { D, fov, seite, px })` stellt die Kamera vor das Gesicht; `px` = so viele Pixel sitzt es unter der Bildmitte. Im Auto durchs Fahrerfenster: `figur = rCar.userData.rued`, `seite: 1.2`, `D: 3.2`, `fov: 40`, Kopf mit `kopf: [.., .95, ..]` zur Kamera drehen. Von vorn durch die Scheibe: `near(V(3.35, 2.06, -.86), V(.1, 1.56, -.34), 31)`. Zu Fuß: `figur = walk`, `seite` 0 bis .3, `D` 2,7–3,2, `fov` 38–44.
 - **Das erste Bild zeigt Rüdigers Gesicht groß** (in v5 die erste Einstellung). Mindestens fünf weitere Einstellungen zeigen sein Gesicht nah.
+- **Schilder nie spiegelverkehrt (24.12., Folge 9):** Text-Tafeln nur mit `tafel(tex, w, h)` aus `ep_vorlage_pruefung/` bauen: vorn Schrift, hinten graues Blech. Banner, die man von beiden Seiten sieht: `tafel(tex, w, h, true, 'text')`. Den Strafzettel ausblenden, sobald seine Einstellung vorbei ist (`zettel.visible = w >= T.ko - .15 && w < T.q - .02`). Beim Kontaktbogen jede Einstellung, in der die Kamera gegen die Fahrtrichtung schaut, auf Spiegelschrift prüfen.
+- **Einzelne Einstellung nachbessern:** neu rendern (`node segmente.mjs 13,14`) und mit `python3 system/ruediger/tausch.py <Hauptvideo> <EP>/segs <Ziel> 13,14 <Startzeiten>` verlustfrei einsetzen, statt alles neu zu rendern. Danach `_IG`- und `_TT`-Datei neu ableiten.
 - **Quiz und Like-Satz:** Rüdiger steht unter den Antworten im Bild (`px: 430`, Like-Satz 500 → 445) und reagiert auf Frage, Antworten, Like, Kommentar, Abo. Dafür sitzen Schild „Prüfungsfrage“ bei y 388, Frage bei 0,305·H, Antworten ab y 770, im Like-Satz „Morgen: Chaos-Level …?“ bei y 322, Symbole bei y 420, Untertitel bei 0,32·H.
 
 ### Vor dem Rendern alle Standbilder ansehen
