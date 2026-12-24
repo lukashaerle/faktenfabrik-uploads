@@ -1778,20 +1778,22 @@
     "karte_instagram": true,
     "anlass": "Weihnachtsgeschenke",
     "karte_youtube": true,
-    "hinweis": "FERTIG (Test T14, Tag 3, erstes Video mit neuem Anfang „v2“). Kein Bau, keine Stimme. YouTube UND Instagram bekommen die stumme Karte (Dateien „youtube“ und „ig“), nur TikTok die gesprochene Liste. Im Freigabe-Eintrag: video = 2026-12-25/1130.mp4 (gesprochene Liste), video_ig = 2026-12-25/1130_IG.mp4 (Karte), video_tiktok = 2026-12-25/1130_TT.mp4, karte_youtube = true, ig_upload_id = Karte, hinweis „YouTube heute mit stummer Karte“. Log: anfang „v2“, laenge 63.4, karte_youtube true.",
+    "hinweis": "Lukas, 24.12., 16:08: zu trocken. Das Paket fertig-2026-12-25-1130 (Liste) NICHT verwenden. Die Zentrale baut das Video neu und trägt das neue Paket hier ein; steht hier kein Feld „fertig“, fällt der Slot aus.",
     "dubletten_geprueft": "2026-12-22",
     "folge": 30,
     "einstieg_alt": "Drohne geschenkt? Acht Regeln, sonst wird der erste Flug teuer.",
     "zweiter_satz": "Acht Regeln vor dem ersten Flug. Eine musst du sogar draufkleben.",
     "auftakt": "Eine große Drohne startet mitten im Wohnzimmer, kippt und kracht in den Weihnachtsbaum: Kugeln platzen, Nadeln fliegen. „BIS 50.000 €“ knallt auf das gesprochene Wort ins Bild.",
-    "fertig": {
+    "fertig_alt": {
      "branch": "fertig-2026-12-25-1130",
      "video": "FAKTENFABRIK_Drohne_Liste.mp4",
      "youtube": "FAKTENFABRIK_Drohne_Karte.mp4",
      "ig": "FAKTENFABRIK_Drohne_Karte_IG.mp4",
      "tiktok": "FAKTENFABRIK_Drohne_Liste_TT.mp4",
      "look": "flach"
-    }
+    },
+    "zentrale": true,
+    "hinweis_alt": "FERTIG (Test T14, Tag 3, erstes Video mit neuem Anfang „v2“). Kein Bau, keine Stimme. YouTube UND Instagram bekommen die stumme Karte (Dateien „youtube“ und „ig“), nur TikTok die gesprochene Liste. Im Freigabe-Eintrag: video = 2026-12-25/1130.mp4 (gesprochene Liste), video_ig = 2026-12-25/1130_IG.mp4 (Karte), video_tiktok = 2026-12-25/1130_TT.mp4, karte_youtube = true, ig_upload_id = Karte, hinweis „YouTube heute mit stummer Karte“. Log: anfang „v2“, laenge 63.4, karte_youtube true."
    },
    "17:30": {
     "serie": "recht",
