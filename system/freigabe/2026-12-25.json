@@ -120,6 +120,12 @@
     }
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "17:30",
+   "status": "in_arbeit",
+   "seit": "2026-12-25T00:45"
   }
  ]
 }
