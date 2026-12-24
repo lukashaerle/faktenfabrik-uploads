@@ -1749,51 +1749,76 @@
   {
    "datum": "2026-12-25",
    "11:30": {
-    "serie": "kleingedruckt",
+    "serie": "nachgerechnet",
     "test": "T14",
-    "format_test": "liste",
-    "thema": "Drohne geschenkt: 8 Regeln vor dem ersten Flug",
-    "suchfrage": "Drohne geschenkt: Was muss ich beachten?",
-    "titelidee": "Neue Drohne: 8 Regeln, sonst bis 50.000 € Strafe",
-    "einstieg": "Deine neue Drohne kann dich bis zu fünfzigtausend Euro kosten.",
-    "zeilen": [
-     "Ab 250 g oder mit Kamera: beim Luftfahrt-Bundesamt registrieren (Ausnahme: Spielzeug-Drohnen)",
-     "Deine Nummer (e-ID): muss auf jede deiner Drohnen",
-     "Ab 250 g: kleiner Drohnenführerschein, 25 €, ab 16 Jahren (jünger nur unter Aufsicht)",
-     "Haftpflicht: Pflicht, egal wie klein die Drohne ist",
-     "Flughöhe: höchstens 120 m",
-     "Immer in Sichtweite bleiben",
-     "Über Menschenmengen: verboten",
-     "Mit Kamera über Nachbars Garten: ohne Erlaubnis verboten (§ 21h LuftVO)"
+    "format_test": "nachgerechnet",
+    "thema": "Wie viele Drohnen braucht dein Haus, um zu fliegen?",
+    "suchfrage": "Wie viele Drohnen braucht ein Haus zum Fliegen?",
+    "titelidee": "Wie viele Drohnen braucht dein Haus, um zu fliegen?",
+    "einstieg": "Dein Haus fliegt.",
+    "schlussfrage": "Was lässt du zuerst fliegen?",
+    "rechnung": [
+     "1 Drohne (249 g) trägt 181 g",
+     "80 kg ÷ 181 g = 442",
+     "1.500 kg ÷ 181 g = 8.288",
+     "500.000 kg ÷ 181 g = 2.762.431",
+     "2.762.431 × 5 s = rund 160 Tage"
     ],
-    "schlussfrage": "Welche Nummer kanntest du nicht?",
     "quellen": [
+     "https://dronedj.com/2020/06/01/dji-mavic-air-2-can-lift-a-lot-more-than-its-body-weight/",
+     "https://www.land-oberoesterreich.gv.at/Mediendateien/Formulare/Dokumente%20UWD%20Abt_WW/Beispiel_Gebaeudelast.pdf",
      "https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/drohnen-fuehrerschein-registrierung/",
-     "https://www.gesetze-im-internet.de/luftvo_2015/__21h.html",
-     "https://www.lba.de/DE/Drohnen/FAQ/01_FAQ_Allgemein/FAQ_node.html"
+     "https://www.bmv.de/SharedDocs/DE/Artikel/LF/drohnen.html"
     ],
-    "stand": "geprüft 24.12.2026 (ADAC, § 21h LuftVO), LBA 22.12.2026",
+    "stand": "geprüft 24.12.2026",
     "hoc": true,
     "kaltstart": false,
-    "karte_instagram": true,
+    "karte_instagram": false,
+    "karte_youtube": false,
     "anlass": "Weihnachtsgeschenke",
-    "karte_youtube": true,
-    "hinweis": "Lukas, 24.12., 16:08: zu trocken. Das Paket fertig-2026-12-25-1130 (Liste) NICHT verwenden. Die Zentrale baut das Video neu und trägt das neue Paket hier ein; steht hier kein Feld „fertig“, fällt der Slot aus.",
-    "dubletten_geprueft": "2026-12-22",
-    "folge": 30,
-    "einstieg_alt": "Drohne geschenkt? Acht Regeln, sonst wird der erste Flug teuer.",
-    "zweiter_satz": "Acht Regeln vor dem ersten Flug. Eine musst du sogar draufkleben.",
-    "auftakt": "Eine große Drohne startet mitten im Wohnzimmer, kippt und kracht in den Weihnachtsbaum: Kugeln platzen, Nadeln fliegen. „BIS 50.000 €“ knallt auf das gesprochene Wort ins Bild.",
-    "fertig_alt": {
-     "branch": "fertig-2026-12-25-1130",
-     "video": "FAKTENFABRIK_Drohne_Liste.mp4",
-     "youtube": "FAKTENFABRIK_Drohne_Karte.mp4",
-     "ig": "FAKTENFABRIK_Drohne_Karte_IG.mp4",
-     "tiktok": "FAKTENFABRIK_Drohne_Liste_TT.mp4",
-     "look": "flach"
+    "dubletten_geprueft": "2026-12-24",
+    "folge": 1,
+    "auftakt": "Dein Haus hängt mit offenem Keller an einer geschlossenen Decke aus Drohnen über der Stadt.",
+    "fertig": {
+     "branch": "fertig-2026-12-25-1130-haus",
+     "video": "FAKTENFABRIK_Dein_Haus_fliegt.mp4",
+     "ig": "FAKTENFABRIK_Dein_Haus_fliegt_IG.mp4",
+     "tiktok": "FAKTENFABRIK_Dein_Haus_fliegt_TT.mp4",
+     "look": "figuren"
     },
-    "zentrale": true,
-    "hinweis_alt": "FERTIG (Test T14, Tag 3, erstes Video mit neuem Anfang „v2“). Kein Bau, keine Stimme. YouTube UND Instagram bekommen die stumme Karte (Dateien „youtube“ und „ig“), nur TikTok die gesprochene Liste. Im Freigabe-Eintrag: video = 2026-12-25/1130.mp4 (gesprochene Liste), video_ig = 2026-12-25/1130_IG.mp4 (Karte), video_tiktok = 2026-12-25/1130_TT.mp4, karte_youtube = true, ig_upload_id = Karte, hinweis „YouTube heute mit stummer Karte“. Log: anfang „v2“, laenge 63.4, karte_youtube true."
+    "hinweis": "FERTIG von der Zentrale (neues Format „Nachgerechnet“, Lukas, 24.12., 16:08: die Liste war zu trocken). Kein Bau, keine Stimme. Alle drei Plattformen bekommen dasselbe Video: video = 2026-12-25/1130_IG.mp4, video_tiktok = 2026-12-25/1130_TT.mp4, kein video_ig, karte_youtube = false, hinweis „Neues Format: Dein Haus fliegt“. Das alte Paket fertig-2026-12-25-1130 (Liste) NICHT verwenden. Log: serie „nachgerechnet“, format_test „nachgerechnet“, anfang „v2“, kette true, laenge 56.5.",
+    "ersetzt": {
+     "serie": "kleingedruckt",
+     "format_test": "liste",
+     "thema": "Drohne geschenkt: 8 Regeln vor dem ersten Flug",
+     "suchfrage": "Drohne geschenkt: Was muss ich beachten?",
+     "titelidee": "Neue Drohne: 8 Regeln, sonst bis 50.000 € Strafe",
+     "einstieg": "Deine neue Drohne kann dich bis zu fünfzigtausend Euro kosten.",
+     "zeilen": [
+      "Ab 250 g oder mit Kamera: beim Luftfahrt-Bundesamt registrieren (Ausnahme: Spielzeug-Drohnen)",
+      "Deine Nummer (e-ID): muss auf jede deiner Drohnen",
+      "Ab 250 g: kleiner Drohnenführerschein, 25 €, ab 16 Jahren (jünger nur unter Aufsicht)",
+      "Haftpflicht: Pflicht, egal wie klein die Drohne ist",
+      "Flughöhe: höchstens 120 m",
+      "Immer in Sichtweite bleiben",
+      "Über Menschenmengen: verboten",
+      "Mit Kamera über Nachbars Garten: ohne Erlaubnis verboten (§ 21h LuftVO)"
+     ],
+     "schlussfrage": "Welche Nummer kanntest du nicht?",
+     "folge": 30,
+     "zweiter_satz": "Acht Regeln vor dem ersten Flug. Eine musst du sogar draufkleben.",
+     "auftakt": "Eine große Drohne startet mitten im Wohnzimmer, kippt und kracht in den Weihnachtsbaum: Kugeln platzen, Nadeln fliegen. „BIS 50.000 €“ knallt auf das gesprochene Wort ins Bild.",
+     "fertig_alt": {
+      "branch": "fertig-2026-12-25-1130",
+      "video": "FAKTENFABRIK_Drohne_Liste.mp4",
+      "youtube": "FAKTENFABRIK_Drohne_Karte.mp4",
+      "ig": "FAKTENFABRIK_Drohne_Karte_IG.mp4",
+      "tiktok": "FAKTENFABRIK_Drohne_Liste_TT.mp4",
+      "look": "flach"
+     },
+     "karte_instagram": true,
+     "karte_youtube": true
+    }
    },
    "17:30": {
     "serie": "recht",

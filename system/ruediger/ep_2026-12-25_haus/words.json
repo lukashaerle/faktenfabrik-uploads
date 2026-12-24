@@ -1,0 +1,734 @@
+{
+"words": [
+{
+"text": "Dein",
+"start": 0.08,
+"end": 0.32
+},
+{
+"text": "Haus",
+"start": 0.48,
+"end": 0.8
+},
+{
+"text": "fliegt.",
+"start": 0.88,
+"end": 1.56
+},
+{
+"text": "An",
+"start": 1.96,
+"end": 2.0
+},
+{
+"text": "zwei",
+"start": 2.04,
+"end": 2.24
+},
+{
+"text": "Komma",
+"start": 2.32,
+"end": 2.56
+},
+{
+"text": "acht",
+"start": 2.72,
+"end": 2.8
+},
+{
+"text": "Millionen",
+"start": 2.96,
+"end": 3.36
+},
+{
+"text": "Drohnen.",
+"start": 3.44,
+"end": 4.32
+},
+{
+"text": "Angefangen",
+"start": 4.4,
+"end": 4.88
+},
+{
+"text": "hat",
+"start": 4.96,
+"end": 5.04
+},
+{
+"text": "es",
+"start": 5.12,
+"end": 5.2
+},
+{
+"text": "mit",
+"start": 5.28,
+"end": 5.36
+},
+{
+"text": "einer.",
+"start": 5.44,
+"end": 6.08
+},
+{
+"text": "Die",
+"start": 6.213,
+"end": 6.24
+},
+{
+"text": "lag",
+"start": 6.36,
+"end": 6.48
+},
+{
+"text": "unterm",
+"start": 6.52,
+"end": 6.72
+},
+{
+"text": "Weihnachtsbaum.",
+"start": 6.8,
+"end": 7.76
+},
+{
+"text": "Sie",
+"start": 7.84,
+"end": 7.92
+},
+{
+"text": "trägt",
+"start": 8.08,
+"end": 8.24
+},
+{
+"text": "hunderteinundachtzig",
+"start": 8.28,
+"end": 9.2
+},
+{
+"text": "Gramm.",
+"start": 9.36,
+"end": 10.0
+},
+{
+"text": "Eine",
+"start": 10.08,
+"end": 10.16
+},
+{
+"text": "Tafel",
+"start": 10.24,
+"end": 10.48
+},
+{
+"text": "Schokolade.",
+"start": 10.56,
+"end": 11.44
+},
+{
+"text": "Eine",
+"start": 11.52,
+"end": 11.76
+},
+{
+"text": "zweite",
+"start": 11.84,
+"end": 12.16
+},
+{
+"text": "schafft",
+"start": 12.24,
+"end": 12.48
+},
+{
+"text": "sie",
+"start": 12.56,
+"end": 12.64
+},
+{
+"text": "nicht.",
+"start": 12.8,
+"end": 13.173
+},
+{
+"text": "Du",
+"start": 13.227,
+"end": 13.28
+},
+{
+"text": "wiegst",
+"start": 13.333,
+"end": 13.52
+},
+{
+"text": "achtzig",
+"start": 13.6,
+"end": 13.92
+},
+{
+"text": "Kilo.",
+"start": 13.96,
+"end": 14.64
+},
+{
+"text": "Also",
+"start": 14.8,
+"end": 14.96
+},
+{
+"text": "holst",
+"start": 15.04,
+"end": 15.2
+},
+{
+"text": "du",
+"start": 15.28,
+"end": 15.36
+},
+{
+"text": "dir",
+"start": 15.48,
+"end": 15.6
+},
+{
+"text": "vierhundertzweiundvierzig.",
+"start": 15.68,
+"end": 17.2
+},
+{
+"text": "Und",
+"start": 17.28,
+"end": 17.52
+},
+{
+"text": "du",
+"start": 17.64,
+"end": 17.76
+},
+{
+"text": "fliegst!",
+"start": 17.84,
+"end": 18.72
+},
+{
+"text": "Aber",
+"start": 18.79,
+"end": 18.88
+},
+{
+"text": "es",
+"start": 18.96,
+"end": 19.04
+},
+{
+"text": "ist",
+"start": 19.12,
+"end": 19.2
+},
+{
+"text": "Dezember.",
+"start": 19.32,
+"end": 20.16
+},
+{
+"text": "Da",
+"start": 20.2,
+"end": 20.24
+},
+{
+"text": "oben",
+"start": 20.32,
+"end": 20.48
+},
+{
+"text": "ist",
+"start": 20.56,
+"end": 20.64
+},
+{
+"text": "es",
+"start": 20.72,
+"end": 20.8
+},
+{
+"text": "scheißkalt.",
+"start": 20.84,
+"end": 21.92
+},
+{
+"text": "Also",
+"start": 22.126,
+"end": 22.16
+},
+{
+"text": "nimmst",
+"start": 22.2,
+"end": 22.427
+},
+{
+"text": "du",
+"start": 22.453,
+"end": 22.48
+},
+{
+"text": "das",
+"start": 22.56,
+"end": 22.72
+},
+{
+"text": "Auto",
+"start": 22.8,
+"end": 23.04
+},
+{
+"text": "mit.",
+"start": 23.16,
+"end": 23.52
+},
+{
+"text": "Das",
+"start": 23.6,
+"end": 23.68
+},
+{
+"text": "hat",
+"start": 23.76,
+"end": 23.84
+},
+{
+"text": "Sitzheizung.",
+"start": 23.92,
+"end": 24.8
+},
+{
+"text": "Achttausenddreihundert",
+"start": 24.88,
+"end": 25.92
+},
+{
+"text": "Drohnen.",
+"start": 26.08,
+"end": 26.8
+},
+{
+"text": "Aber",
+"start": 26.869,
+"end": 27.04
+},
+{
+"text": "nach",
+"start": 27.093,
+"end": 27.2
+},
+{
+"text": "zehn",
+"start": 27.28,
+"end": 27.48
+},
+{
+"text": "Minuten",
+"start": 27.52,
+"end": 27.84
+},
+{
+"text": "musst",
+"start": 27.88,
+"end": 28.0
+},
+{
+"text": "du",
+"start": 28.08,
+"end": 28.12
+},
+{
+"text": "aufs",
+"start": 28.16,
+"end": 28.36
+},
+{
+"text": "Klo.",
+"start": 28.4,
+"end": 29.04
+},
+{
+"text": "Also",
+"start": 29.12,
+"end": 29.36
+},
+{
+"text": "nimmst",
+"start": 29.413,
+"end": 29.6
+},
+{
+"text": "du",
+"start": 29.64,
+"end": 29.68
+},
+{
+"text": "das",
+"start": 29.76,
+"end": 29.84
+},
+{
+"text": "Haus",
+"start": 29.88,
+"end": 30.08
+},
+{
+"text": "mit.",
+"start": 30.16,
+"end": 30.64
+},
+{
+"text": "Fünfhundert",
+"start": 30.68,
+"end": 31.12
+},
+{
+"text": "Tonnen.",
+"start": 31.2,
+"end": 31.84
+},
+{
+"text": "Mit",
+"start": 31.92,
+"end": 32.0
+},
+{
+"text": "Keller.",
+"start": 32.08,
+"end": 32.64
+},
+{
+"text": "Aber",
+"start": 32.707,
+"end": 32.8
+},
+{
+"text": "auf",
+"start": 32.88,
+"end": 32.96
+},
+{
+"text": "jede",
+"start": 33.04,
+"end": 33.2
+},
+{
+"text": "Drohne",
+"start": 33.28,
+"end": 33.6
+},
+{
+"text": "muss",
+"start": 33.653,
+"end": 33.76
+},
+{
+"text": "deine",
+"start": 33.8,
+"end": 34.0
+},
+{
+"text": "Nummer.",
+"start": 34.08,
+"end": 34.48
+},
+{
+"text": "Ist",
+"start": 34.52,
+"end": 34.64
+},
+{
+"text": "Vorschrift.",
+"start": 34.68,
+"end": 35.44
+},
+{
+"text": "Du",
+"start": 35.58,
+"end": 35.6
+},
+{
+"text": "klebst",
+"start": 35.68,
+"end": 36.08
+},
+{
+"text": "bis",
+"start": 36.2,
+"end": 36.32
+},
+{
+"text": "Juni.",
+"start": 36.4,
+"end": 37.2
+},
+{
+"text": "Dann",
+"start": 37.271,
+"end": 37.44
+},
+{
+"text": "hebst",
+"start": 37.52,
+"end": 37.76
+},
+{
+"text": "du",
+"start": 37.84,
+"end": 37.92
+},
+{
+"text": "ab.",
+"start": 38.0,
+"end": 38.48
+},
+{
+"text": "Und",
+"start": 38.52,
+"end": 38.56
+},
+{
+"text": "in",
+"start": 38.64,
+"end": 38.72
+},
+{
+"text": "der",
+"start": 38.76,
+"end": 38.8
+},
+{
+"text": "Stadt",
+"start": 38.96,
+"end": 39.2
+},
+{
+"text": "wird",
+"start": 39.24,
+"end": 39.36
+},
+{
+"text": "es",
+"start": 39.44,
+"end": 39.6
+},
+{
+"text": "dunkel.",
+"start": 39.64,
+"end": 40.32
+},
+{
+"text": "Mittags",
+"start": 40.389,
+"end": 40.72
+},
+{
+"text": "um",
+"start": 40.8,
+"end": 40.88
+},
+{
+"text": "zwölf.",
+"start": 40.96,
+"end": 41.68
+},
+{
+"text": "Scheiß",
+"start": 41.76,
+"end": 42.08
+},
+{
+"text": "Rüdiger",
+"start": 42.16,
+"end": 42.56
+},
+{
+"text": "ruft",
+"start": 42.6,
+"end": 42.72
+},
+{
+"text": "das",
+"start": 42.8,
+"end": 42.96
+},
+{
+"text": "Ordnungsamt.",
+"start": 43.04,
+"end": 43.92
+},
+{
+"text": "Die",
+"start": 43.987,
+"end": 44.0
+},
+{
+"text": "messen",
+"start": 44.08,
+"end": 44.32
+},
+{
+"text": "nach.",
+"start": 44.36,
+"end": 44.8
+},
+{
+"text": "Erlaubt",
+"start": 44.88,
+"end": 45.16
+},
+{
+"text": "sind",
+"start": 45.2,
+"end": 45.36
+},
+{
+"text": "hundertzwanzig",
+"start": 45.4,
+"end": 46.0
+},
+{
+"text": "Meter.",
+"start": 46.08,
+"end": 46.72
+},
+{
+"text": "Du",
+"start": 46.789,
+"end": 46.8
+},
+{
+"text": "hängst",
+"start": 46.88,
+"end": 47.12
+},
+{
+"text": "auf",
+"start": 47.2,
+"end": 47.28
+},
+{
+"text": "hundertneunzehn.",
+"start": 47.32,
+"end": 48.4
+},
+{
+"text": "Aber",
+"start": 48.469,
+"end": 48.56
+},
+{
+"text": "der",
+"start": 48.64,
+"end": 48.8
+},
+{
+"text": "Akku",
+"start": 48.88,
+"end": 49.04
+},
+{
+"text": "hält",
+"start": 49.12,
+"end": 49.28
+},
+{
+"text": "nur",
+"start": 49.333,
+"end": 49.44
+},
+{
+"text": "dreißig",
+"start": 49.48,
+"end": 49.76
+},
+{
+"text": "Minuten.",
+"start": 49.84,
+"end": 50.64
+},
+{
+"text": "Also",
+"start": 50.846,
+"end": 50.88
+},
+{
+"text": "landest",
+"start": 50.96,
+"end": 51.28
+},
+{
+"text": "du.",
+"start": 51.36,
+"end": 51.813
+},
+{
+"text": "Da,",
+"start": 51.867,
+"end": 51.96
+},
+{
+"text": "wo",
+"start": 52.0,
+"end": 52.08
+},
+{
+"text": "gerade",
+"start": 52.16,
+"end": 52.48
+},
+{
+"text": "Platz",
+"start": 52.52,
+"end": 52.8
+},
+{
+"text": "ist.",
+"start": 52.92,
+"end": 53.28
+},
+{
+"text": "Auf",
+"start": 53.4,
+"end": 53.52
+},
+{
+"text": "Rüdiger.",
+"start": 53.56,
+"end": 54.32
+},
+{
+"text": "Und",
+"start": 55.12,
+"end": 55.2
+},
+{
+"text": "Scheiß",
+"start": 55.28,
+"end": 55.6
+},
+{
+"text": "Rüdiger?",
+"start": 55.64,
+"end": 56.48
+},
+{
+"text": "Verlangt",
+"start": 56.617,
+"end": 56.84
+},
+{
+"text": "jetzt",
+"start": 56.88,
+"end": 57.12
+},
+{
+"text": "Miete.",
+"start": 57.16,
+"end": 57.84
+}
+]
+}

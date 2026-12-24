@@ -6,6 +6,8 @@ ton.json:
 { "dauer": 43.3, "speed": 1.06,
   "musik": [ {"datei": "Sneaky_Snitch.mp3", "ab": 5.0, "von": 0, "bis": 14.7, "pegel": 0.055, "fi": 0.02, "fo": 0.25}, ... ],
   "sfx":   [ {"name": "reveal", "t": 2.6, "g": 0.55}, {"name": "click", "t": 10.2, "g": 0.8, "rate": 1.0}, ... ],
+  "spuren": [ {"datei": "summen.wav", "g": 1.0, "unter_stimme": 0.6} ],
+  "sfx_unter_stimme": 0.5,
   "blinker": {"von": 10.3, "bis": 20.9, "takt": 1.45, "mehr_ab": 13.4, "chaos_ab": 14.5} }
 Musik liegt in system/assets/musik/ruediger, Effekte in system/assets/sfx/ruediger (Namen ohne .wav).
 """
@@ -26,11 +28,13 @@ for m in cfg.get('musik', []):
 venv = np.convolve(np.abs(voice), np.ones(2400) / 2400, 'same')
 music *= np.convolve(np.where(venv > 0.012, 0.55, 1.0), np.ones(9600) / 9600, 'same').astype(np.float32)
 fx = np.zeros(N + SR * 6, np.float32); cache = {}
-def sfx(name, t, g, rate=1.0):
+def sfx(name, t, g, rate=1.0, d=None):
     if name not in cache:
         x = dec(os.path.join(ASSETS, 'sfx', 'ruediger', name + '.wav')); cache[name] = x / (np.max(np.abs(x)) + 1e-9)
     x = cache[name]
     if rate != 1.0: x = np.interp(np.arange(0, len(x) - 1, rate), np.arange(len(x)), x).astype(np.float32)
+    if d and len(x) > int(d * SR):  # lange Effekte kürzen, weich ausgeblendet
+        x = x[:int(d * SR)].copy(); k = min(len(x), int(.18 * SR)); x[-k:] *= np.linspace(1, 0, k)
     i = int(max(0, t) * SR); fx[i:i + len(x)] += x * g
 b = cfg.get('blinker')
 if b:  # Warnblinker-Ticken: erst ein Auto, dann mehr, dann Chaos (dichter, verstimmt)
@@ -42,7 +46,10 @@ if b:  # Warnblinker-Ticken: erst ein Auto, dann mehr, dann Chaos (dichter, vers
             rs = np.random.RandomState(k)
             for j in range(int(2 + (t - b['chaos_ab']) * 1.5)): sfx('click', t + rs.rand() * per, 0.07, 0.8 + rs.rand() * 0.6)
         t += per; k += 1
-for e in cfg.get('sfx', []): sfx(e['name'], e['t'], e.get('g', 0.35), e.get('rate', 1.0))
+for e in cfg.get('sfx', []): sfx(e['name'], e['t'], e.get('g', 0.35), e.get('rate', 1.0), e.get('d'))
+if cfg.get('sfx_unter_stimme', 1.0) != 1.0: fx[:N] *= np.convolve(np.where(venv > 0.012, cfg['sfx_unter_stimme'], 1.0), np.ones(4800) / 4800, 'same').astype(np.float32)  # Effekte leiser, solange gesprochen wird
+for sp in cfg.get('spuren', []):  # fertige Tonspuren aus dem Folgenordner (z. B. Drohnen-Summen), unter der Stimme leiser
+    x = dec(os.path.join(EP, sp['datei']))[:N]; x = np.pad(x, (0, N - len(x))); fx[:N] += x * sp.get('g', 1.0) / 0.7 * np.convolve(np.where(venv > 0.012, sp.get('unter_stimme', 0.6), 1.0), np.ones(7200) / 7200, 'same').astype(np.float32)
 mx = voice + music + fx[:N] * 0.7; mx /= max(1.0, np.max(np.abs(mx)) / 0.97)
 raw = os.path.join(EP, 'mix_raw.wav')
 with wave.open(raw, 'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(mx, -1, 1) * 32767).astype(np.int16).tobytes())

@@ -35,6 +35,8 @@ Stärkste Anfänge: „Eine Kanne heißes Wasser rettet deine Eisscheibe.“ (Wa
 
 ## 1. Für alle drei gleich
 
+- **Zuerst WORKFLOW T15 lesen („Nicht trocken“):** „Aber … also …“ statt Aufzählung, jede Stufe größer, bis zur letzten Sekunde neue Bilder, Pointe am Schluss. Die Absatz-Pläne unten sagen, WAS vorkommt; T15 sagt, WIE es verbunden wird.
+
 - **Länge:** 145–155 Wörter und 950–1.100 Zeichen mit Regie-Tags ergeben 64–68 s. Unter 61 s nicht abgeben (TikTok zählt erst Videos über einer Minute), über 70 s kürzen. Vor der Aufnahme Wörter zählen.
 - **Stimme:** genau EINE Aufnahme, wie immer (11:30 und 17:30 Jesco, 20:00 Christian Plasa). Ein Video hat rund 1.000 Zeichen, das kostet rund 500 ElevenLabs-Credits. Abkürzungen lautschriftlich („Em-Pe-U“), Zahlen als Wörter; danach in `words.json` zurück auf Ziffern (`fix.json` für `tighten.py`).
 - **`hookcheck.py`:** Steht `einstieg` im Slot, ist der erste Satz entschieden. Sonst zählt für T14 nur `--hooks` (drei Varianten, die beste mit mindestens 70 Punkten). Die Skript-Prüfung (10 Zeilen, 750 Zeichen, Schleife) passt nicht zu diesen Formaten, ihre Meldungen ignorieren.
@@ -131,6 +133,8 @@ python3 system/stil3d/tools/render.py system/ep_<datum>_1130/karte --fps 60 && p
 - Beträge als Anzeige-Block (`ro`): Etikett, große Zahl, Zeile mit Fundstelle und Stand.
 - Vergleichsbild für Absatz 11: zwei Felder nebeneinander, darunter „PASST“ grün und „ZU ENG“ rot (oder passende Wörter).
 
+**So wird der Streit nicht trocken (ab 25.12.2026, T15):** Zwischen Absatz 2 und dem Countdown eskaliert der Streit in drei Stufen, jede größer und jede die Folge der vorigen. Beispiel Ohrringe: Er will sie zurück. **Also** nimmst du sie nicht mehr ab, nicht mal beim Schlafen. **Aber** er kommt mit dem Anwalt. **Also** kommst du mit deiner Oma. Die Absätze 6–7 (warum das falsche Gefühl plausibel klingt) stecken in diesen Stufen, nicht als eigene Erklärung. Die Fundstelle (Absatz 10) steht nur als Tafel im Bild; ihre Zeit bekommt die Eskalation. Nach dem Urteil kippt der Streit noch einmal, der letzte Satz vor der Schlussfrage ist eine Pointe. Die Regel, ihre Grenze und der Betrag müssen trotzdem vorkommen und stimmen.
+
 ## 4. RÜDIGER ALS PRÜFUNGSFRAGE (20:00)
 
 Es gilt `system/ruediger/README.md` (Figuren v5, Schnitt, Musik, Chaos-Level, Kamera, Rendern) mit diesen Änderungen:
@@ -154,6 +158,8 @@ Es gilt `system/ruediger/README.md` (Figuren v5, Schnitt, Musik, Chaos-Level, Ka
 Chaos-Level <n>. [excited] Jeder Like, jeder Kommentar und jedes Abo macht Rüdiger morgen noch crazier.
 ```
 - Antworten: eine richtige, eine glaubhafte falsche, ein Witz, D ist immer „Frag Rüdiger“. Die richtige Antwort wechselt den Platz (steht im Feld `richtig`).
+- **Jede Stufe folgt aus der vorigen (ab 25.12.2026, T15):** Zwischen den Stufen steht „Aber …“ oder „Also …“, nie „Dann“. Beispiel: Die Plakette fehlt. **Also** malt er eine. **Aber** die Farbe tropft. **Also** klebt er noch eine drüber. Fällt eine Stufe weg und niemand merkt es, war sie überflüssig.
+- **Das Ende läuft weiter (ab 25.12.2026, T15):** Frage, Antworten und Like-Satz dauern bei Folge 9 rund 20 s, und dort passierte nichts Neues mehr. Jetzt: Frage und Antworten höchstens 10 s, Like-Satz höchstens 5 s, und hinter der Schrift geht die Eskalation weiter, mit einem neuen Winkel oder Ereignis alle zwei Sekunden (auf jede Antwort eines). Die Schrift bleibt, wo sie ist.
 - **Nichts verraten:** Fragt die Folge nach der Regel, darf der Betrag gesprochen werden. Fragt sie nach dem Betrag, zeigt der Strafzettel nur den Paragrafen, und Absatz 8 endet ohne Zahl.
 - Niemand wird verletzt, kein Unfall mit Menschen, nichts, was zum Nachmachen einlädt. Die Übertreibung ist auf den ersten Blick erfunden.
 - „Merkt doch keiner.“ einmal, „Scheiß Rüdiger“ drei- bis fünfmal, nie im Titel.

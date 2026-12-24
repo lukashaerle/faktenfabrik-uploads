@@ -1,0 +1,2005 @@
+{
+ "dauer": 56.46666666666667,
+ "speed": 1.06,
+ "musik": [
+  {
+   "datei": "Volatile_Reaction.mp3",
+   "ab": 30,
+   "von": 0,
+   "bis": 4.038,
+   "pegel": 0.05,
+   "fi": 0.03,
+   "fo": 0.12
+  },
+  {
+   "datei": "Fluffing_a_Duck.mp3",
+   "ab": 0,
+   "von": 4.138,
+   "bis": 20.798,
+   "pegel": 0.05,
+   "fi": 0.03,
+   "fo": 0.12
+  },
+  {
+   "datei": "Monkeys_Spinning_Monkeys.mp3",
+   "ab": 29,
+   "von": 20.798,
+   "bis": 30.799,
+   "pegel": 0.052,
+   "fi": 0.03,
+   "fo": 0.12
+  },
+  {
+   "datei": "Sneaky_Snitch.mp3",
+   "ab": 5,
+   "von": 30.799,
+   "bis": 35.086,
+   "pegel": 0.052,
+   "fi": 0.05,
+   "fo": 0.1
+  },
+  {
+   "datei": "Five_Armies.mp3",
+   "ab": 14,
+   "von": 35.086,
+   "bis": 39.321,
+   "pegel": 0.06,
+   "fi": 0.02,
+   "fo": 0.08
+  },
+  {
+   "datei": "Sneaky_Snitch.mp3",
+   "ab": 50,
+   "von": 39.321,
+   "bis": 45.631,
+   "pegel": 0.054,
+   "fi": 0.02,
+   "fo": 0.08
+  },
+  {
+   "datei": "Volatile_Reaction.mp3",
+   "ab": 44,
+   "von": 45.631,
+   "bis": 51.221,
+   "pegel": 0.054,
+   "fi": 0.02,
+   "fo": 0.02
+  },
+  {
+   "datei": "Sneaky_Snitch.mp3",
+   "ab": 5,
+   "von": 52.623,
+   "bis": 56.467,
+   "pegel": 0.056,
+   "fi": 0.05,
+   "fo": 0.7
+  }
+ ],
+ "spuren": [
+  {
+   "datei": "summen.wav",
+   "g": 0.8,
+   "unter_stimme": 0.5
+  }
+ ],
+ "sfx_unter_stimme": 0.42,
+ "sfx": [
+  {
+   "name": "boom",
+   "t": 0,
+   "g": 0.5,
+   "rate": 1,
+   "wozu": "Haus am Himmel"
+  },
+  {
+   "name": "wind",
+   "t": 0,
+   "g": 0.16,
+   "rate": 1,
+   "wozu": "Höhe"
+  },
+  {
+   "name": "whoosh1",
+   "t": 1.385,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "zurück"
+  },
+  {
+   "name": "click",
+   "t": 1.943,
+   "g": 0.15,
+   "rate": 1.3,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 2.162,
+   "g": 0.15,
+   "rate": 1.33,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 2.272,
+   "g": 0.15,
+   "rate": 1.36,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 2.36,
+   "g": 0.15,
+   "rate": 1.3900000000000001,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 2.437,
+   "g": 0.15,
+   "rate": 1.42,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 2.507,
+   "g": 0.15,
+   "rate": 1.45,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 2.57,
+   "g": 0.15,
+   "rate": 1.48,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 2.63,
+   "g": 0.15,
+   "rate": 1.51,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 2.686,
+   "g": 0.15,
+   "rate": 1.54,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 2.739,
+   "g": 0.15,
+   "rate": 1.57,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 2.79,
+   "g": 0.15,
+   "rate": 1.6,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 2.839,
+   "g": 0.15,
+   "rate": 1.63,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 2.886,
+   "g": 0.15,
+   "rate": 1.66,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 2.932,
+   "g": 0.15,
+   "rate": 1.69,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 2.976,
+   "g": 0.15,
+   "rate": 1.72,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 3.019,
+   "g": 0.15,
+   "rate": 1.75,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 3.06,
+   "g": 0.15,
+   "rate": 1.78,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 3.101,
+   "g": 0.15,
+   "rate": 1.81,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 3.14,
+   "g": 0.15,
+   "rate": 1.8399999999999999,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 3.179,
+   "g": 0.15,
+   "rate": 1.8699999999999999,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "ding",
+   "t": 3.217,
+   "g": 0.26,
+   "rate": 1,
+   "wozu": "Zähler steht"
+  },
+  {
+   "name": "schluerf",
+   "t": 3.423,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "Kaffee"
+  },
+  {
+   "name": "whoosh2",
+   "t": 3.988,
+   "g": 0.3,
+   "rate": 1.0,
+   "wozu": ""
+  },
+  {
+   "name": "pop2",
+   "t": 4.198,
+   "g": 0.5,
+   "rate": 0.8,
+   "wozu": "Deckel"
+  },
+  {
+   "name": "rutsch",
+   "t": 4.849,
+   "g": 0.14,
+   "rate": 1.7,
+   "wozu": "Zähler zurück"
+  },
+  {
+   "name": "ding",
+   "t": 5.132,
+   "g": 0.3,
+   "rate": 1.2,
+   "wozu": "eine Drohne"
+  },
+  {
+   "name": "schellen",
+   "t": 5.786,
+   "g": 0.16,
+   "rate": 1,
+   "wozu": "Weihnachten"
+  },
+  {
+   "name": "pop1",
+   "t": 7.811,
+   "g": 0.34,
+   "rate": 1,
+   "wozu": "181 g"
+  },
+  {
+   "name": "whoosh3",
+   "t": 9.603,
+   "g": 0.2,
+   "rate": 1.0,
+   "wozu": ""
+  },
+  {
+   "name": "gasp",
+   "t": 10.003,
+   "g": 0.16,
+   "rate": 1.2,
+   "wozu": "",
+   "d": 1.2
+  },
+  {
+   "name": "pop1",
+   "t": 11.028,
+   "g": 0.34,
+   "rate": 0.8,
+   "wozu": "200 g"
+  },
+  {
+   "name": "rutsch",
+   "t": 11.569,
+   "g": 0.2,
+   "rate": 1.25,
+   "wozu": "Absturz"
+  },
+  {
+   "name": "klonk",
+   "t": 12.109,
+   "g": 0.34,
+   "rate": 1.35,
+   "wozu": "Kiste"
+  },
+  {
+   "name": "whoosh1",
+   "t": 12.344,
+   "g": 0.3,
+   "rate": 1.0,
+   "wozu": ""
+  },
+  {
+   "name": "klonk",
+   "t": 12.484,
+   "g": 0.16,
+   "rate": 1.9,
+   "wozu": "Waage"
+  },
+  {
+   "name": "ding",
+   "t": 12.84,
+   "g": 0.3,
+   "rate": 0.9,
+   "wozu": "80 kg"
+  },
+  {
+   "name": "click",
+   "t": 14.104,
+   "g": 0.14,
+   "rate": 1.3,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 14.316,
+   "g": 0.14,
+   "rate": 1.3333333333333335,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 14.423,
+   "g": 0.14,
+   "rate": 1.3666666666666667,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 14.508,
+   "g": 0.14,
+   "rate": 1.4,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 14.583,
+   "g": 0.14,
+   "rate": 1.4333333333333333,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 14.65,
+   "g": 0.14,
+   "rate": 1.4666666666666668,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 14.712,
+   "g": 0.14,
+   "rate": 1.5,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 14.77,
+   "g": 0.14,
+   "rate": 1.5333333333333332,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 14.824,
+   "g": 0.14,
+   "rate": 1.5666666666666667,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 14.876,
+   "g": 0.14,
+   "rate": 1.6,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 14.925,
+   "g": 0.14,
+   "rate": 1.6333333333333333,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 14.972,
+   "g": 0.14,
+   "rate": 1.6666666666666667,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "pop1",
+   "t": 14.981,
+   "g": 0.26,
+   "rate": 1.2,
+   "wozu": ""
+  },
+  {
+   "name": "click",
+   "t": 15.018,
+   "g": 0.14,
+   "rate": 1.7,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 15.062,
+   "g": 0.14,
+   "rate": 1.7333333333333334,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 15.105,
+   "g": 0.14,
+   "rate": 1.7666666666666666,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 15.146,
+   "g": 0.14,
+   "rate": 1.7999999999999998,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 15.186,
+   "g": 0.14,
+   "rate": 1.8333333333333333,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 15.226,
+   "g": 0.14,
+   "rate": 1.8666666666666667,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "whoosh3",
+   "t": 15.658,
+   "g": 0.34,
+   "rate": 0.8,
+   "wozu": "hebt ab"
+  },
+  {
+   "name": "whoosh2",
+   "t": 16.178,
+   "g": 0.34,
+   "rate": 1.0,
+   "wozu": ""
+  },
+  {
+   "name": "wind",
+   "t": 16.208,
+   "g": 0.26,
+   "rate": 1.0,
+   "wozu": ""
+  },
+  {
+   "name": "rutsch",
+   "t": 16.708,
+   "g": 0.2,
+   "rate": 1.1,
+   "wozu": "Hausschuh"
+  },
+  {
+   "name": "hupe2",
+   "t": 17.328,
+   "g": 0.12,
+   "rate": 1.1,
+   "wozu": "Hausschuh trifft"
+  },
+  {
+   "name": "wind",
+   "t": 17.651,
+   "g": 0.3,
+   "rate": 0.9,
+   "wozu": ""
+  },
+  {
+   "name": "zaehne",
+   "t": 19.1,
+   "g": 0.34,
+   "rate": 1,
+   "wozu": "Zähne"
+  },
+  {
+   "name": "pop1",
+   "t": 19.66,
+   "g": 0.26,
+   "rate": 1.3,
+   "wozu": ""
+  },
+  {
+   "name": "coo",
+   "t": 19.75,
+   "g": 0.2,
+   "rate": 1.3,
+   "wozu": "Krähe"
+  },
+  {
+   "name": "whoosh1",
+   "t": 20.758,
+   "g": 0.3,
+   "rate": 1.0,
+   "wozu": ""
+  },
+  {
+   "name": "hupe",
+   "t": 20.898,
+   "g": 0.16,
+   "rate": 1.0,
+   "wozu": ""
+  },
+  {
+   "name": "click",
+   "t": 21.062,
+   "g": 0.09,
+   "rate": 1.3,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "whoosh3",
+   "t": 21.098,
+   "g": 0.34,
+   "rate": 0.7,
+   "wozu": "Auto hebt ab"
+  },
+  {
+   "name": "hupe3",
+   "t": 21.218,
+   "g": 0.12,
+   "rate": 1.0,
+   "wozu": ""
+  },
+  {
+   "name": "click",
+   "t": 21.506,
+   "g": 0.09,
+   "rate": 1.325,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 21.73,
+   "g": 0.09,
+   "rate": 1.35,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 21.91,
+   "g": 0.09,
+   "rate": 1.375,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 22.066,
+   "g": 0.09,
+   "rate": 1.4,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 22.207,
+   "g": 0.09,
+   "rate": 1.425,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 22.337,
+   "g": 0.09,
+   "rate": 1.45,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "sizzle",
+   "t": 22.358,
+   "g": 0.2,
+   "rate": 1,
+   "wozu": "Sitzheizung"
+  },
+  {
+   "name": "click",
+   "t": 22.458,
+   "g": 0.09,
+   "rate": 1.475,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 22.572,
+   "g": 0.09,
+   "rate": 1.5,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "pop1",
+   "t": 22.594,
+   "g": 0.3,
+   "rate": 1.0,
+   "wozu": ""
+  },
+  {
+   "name": "click",
+   "t": 22.68,
+   "g": 0.09,
+   "rate": 1.525,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 22.783,
+   "g": 0.09,
+   "rate": 1.55,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 22.883,
+   "g": 0.09,
+   "rate": 1.575,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 22.978,
+   "g": 0.09,
+   "rate": 1.6,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 23.071,
+   "g": 0.09,
+   "rate": 1.625,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 23.16,
+   "g": 0.09,
+   "rate": 1.65,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 23.247,
+   "g": 0.09,
+   "rate": 1.6749999999999998,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 23.332,
+   "g": 0.09,
+   "rate": 1.7,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "whoosh2",
+   "t": 23.385,
+   "g": 0.24,
+   "rate": 1.0,
+   "wozu": ""
+  },
+  {
+   "name": "click",
+   "t": 23.414,
+   "g": 0.09,
+   "rate": 1.725,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 23.494,
+   "g": 0.09,
+   "rate": 1.75,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 23.573,
+   "g": 0.09,
+   "rate": 1.775,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 23.65,
+   "g": 0.09,
+   "rate": 1.7999999999999998,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 23.725,
+   "g": 0.09,
+   "rate": 1.825,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 23.799,
+   "g": 0.09,
+   "rate": 1.8499999999999999,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 23.872,
+   "g": 0.09,
+   "rate": 1.875,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "ding",
+   "t": 23.991,
+   "g": 0.28,
+   "rate": 1.0,
+   "wozu": ""
+  },
+  {
+   "name": "pop3",
+   "t": 25.573,
+   "g": 0.1,
+   "rate": 1.5,
+   "wozu": "Zappeln"
+  },
+  {
+   "name": "pop3",
+   "t": 25.783,
+   "g": 0.1,
+   "rate": 1.6,
+   "wozu": "Zappeln"
+  },
+  {
+   "name": "pop3",
+   "t": 25.993,
+   "g": 0.1,
+   "rate": 1.5,
+   "wozu": "Zappeln"
+  },
+  {
+   "name": "pop3",
+   "t": 26.203,
+   "g": 0.1,
+   "rate": 1.6,
+   "wozu": "Zappeln"
+  },
+  {
+   "name": "pop3",
+   "t": 26.413,
+   "g": 0.1,
+   "rate": 1.5,
+   "wozu": "Zappeln"
+  },
+  {
+   "name": "pop3",
+   "t": 26.623,
+   "g": 0.1,
+   "rate": 1.6,
+   "wozu": "Zappeln"
+  },
+  {
+   "name": "beeps",
+   "t": 26.651,
+   "g": 0.24,
+   "rate": 1.1,
+   "wozu": "dringend"
+  },
+  {
+   "name": "pop3",
+   "t": 26.833,
+   "g": 0.1,
+   "rate": 1.5,
+   "wozu": "Zappeln"
+  },
+  {
+   "name": "whoosh1",
+   "t": 27.337,
+   "g": 0.3,
+   "rate": 1.0,
+   "wozu": ""
+  },
+  {
+   "name": "schritt",
+   "t": 27.457,
+   "g": 0.34,
+   "rate": 1.3,
+   "wozu": "rennt"
+  },
+  {
+   "name": "schritt",
+   "t": 27.542,
+   "g": 0.34,
+   "rate": 1.45,
+   "wozu": "rennt"
+  },
+  {
+   "name": "schritt",
+   "t": 27.627,
+   "g": 0.34,
+   "rate": 1.3,
+   "wozu": "rennt"
+  },
+  {
+   "name": "schritt",
+   "t": 27.712,
+   "g": 0.34,
+   "rate": 1.45,
+   "wozu": "rennt"
+  },
+  {
+   "name": "click",
+   "t": 27.755,
+   "g": 0.1,
+   "rate": 1.3,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "schritt",
+   "t": 27.797,
+   "g": 0.34,
+   "rate": 1.3,
+   "wozu": "rennt"
+  },
+  {
+   "name": "schritt",
+   "t": 27.882,
+   "g": 0.34,
+   "rate": 1.45,
+   "wozu": "rennt"
+  },
+  {
+   "name": "schritt",
+   "t": 27.967,
+   "g": 0.34,
+   "rate": 1.3,
+   "wozu": "rennt"
+  },
+  {
+   "name": "schritt",
+   "t": 28.052,
+   "g": 0.34,
+   "rate": 1.45,
+   "wozu": "rennt"
+  },
+  {
+   "name": "click",
+   "t": 28.084,
+   "g": 0.1,
+   "rate": 1.325,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "beben",
+   "t": 28.127,
+   "g": 0.26,
+   "rate": 1,
+   "wozu": ""
+  },
+  {
+   "name": "schritt",
+   "t": 28.137,
+   "g": 0.34,
+   "rate": 1.3,
+   "wozu": "rennt"
+  },
+  {
+   "name": "klonk",
+   "t": 28.237,
+   "g": 0.2,
+   "rate": 1.5,
+   "wozu": "Tür"
+  },
+  {
+   "name": "click",
+   "t": 28.249,
+   "g": 0.1,
+   "rate": 1.35,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "pop1",
+   "t": 28.368,
+   "g": 0.34,
+   "rate": 0.9,
+   "wozu": "besetzt"
+  },
+  {
+   "name": "click",
+   "t": 28.382,
+   "g": 0.1,
+   "rate": 1.375,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 28.498,
+   "g": 0.1,
+   "rate": 1.4,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 28.602,
+   "g": 0.1,
+   "rate": 1.425,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 28.698,
+   "g": 0.1,
+   "rate": 1.45,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 28.788,
+   "g": 0.1,
+   "rate": 1.475,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 28.872,
+   "g": 0.1,
+   "rate": 1.5,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "boom",
+   "t": 28.887,
+   "g": 0.4,
+   "rate": 0.9,
+   "wozu": "500 t"
+  },
+  {
+   "name": "beben",
+   "t": 28.937,
+   "g": 0.22,
+   "rate": 0.9,
+   "wozu": ""
+  },
+  {
+   "name": "click",
+   "t": 28.952,
+   "g": 0.1,
+   "rate": 1.525,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 29.029,
+   "g": 0.1,
+   "rate": 1.55,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 29.102,
+   "g": 0.1,
+   "rate": 1.575,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 29.173,
+   "g": 0.1,
+   "rate": 1.6,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 29.241,
+   "g": 0.1,
+   "rate": 1.625,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 29.308,
+   "g": 0.1,
+   "rate": 1.65,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 29.372,
+   "g": 0.1,
+   "rate": 1.6749999999999998,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 29.435,
+   "g": 0.1,
+   "rate": 1.7,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 29.496,
+   "g": 0.1,
+   "rate": 1.725,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 29.555,
+   "g": 0.1,
+   "rate": 1.75,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 29.613,
+   "g": 0.1,
+   "rate": 1.775,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 29.67,
+   "g": 0.1,
+   "rate": 1.7999999999999998,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 29.726,
+   "g": 0.1,
+   "rate": 1.825,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 29.781,
+   "g": 0.1,
+   "rate": 1.8499999999999999,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "click",
+   "t": 29.834,
+   "g": 0.1,
+   "rate": 1.875,
+   "wozu": "Zähler"
+  },
+  {
+   "name": "ding",
+   "t": 29.934,
+   "g": 0.26,
+   "rate": 1.0,
+   "wozu": ""
+  },
+  {
+   "name": "klonk",
+   "t": 30.019,
+   "g": 0.24,
+   "rate": 0.8,
+   "wozu": "Keller"
+  },
+  {
+   "name": "whoosh2",
+   "t": 30.769,
+   "g": 0.26,
+   "rate": 1.0,
+   "wozu": ""
+  },
+  {
+   "name": "patsch",
+   "t": 31.535,
+   "g": 0.8,
+   "rate": 1,
+   "wozu": "Aufkleber"
+  },
+  {
+   "name": "pop1",
+   "t": 31.752,
+   "g": 0.3,
+   "rate": 0.9,
+   "wozu": "noch"
+  },
+  {
+   "name": "gavel",
+   "t": 32.512,
+   "g": 0.5,
+   "rate": 1,
+   "wozu": "Vorschrift"
+  },
+  {
+   "name": "patsch",
+   "t": 33.519,
+   "g": 0.22,
+   "rate": 1.2,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 33.601,
+   "g": 0.22,
+   "rate": 1.214705882352941,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 33.661,
+   "g": 0.22,
+   "rate": 1.2294117647058822,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 33.715,
+   "g": 0.22,
+   "rate": 1.2441176470588236,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 33.766,
+   "g": 0.22,
+   "rate": 1.2588235294117647,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 33.815,
+   "g": 0.22,
+   "rate": 1.2735294117647058,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 33.861,
+   "g": 0.22,
+   "rate": 1.288235294117647,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 33.906,
+   "g": 0.22,
+   "rate": 1.3029411764705883,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 33.95,
+   "g": 0.22,
+   "rate": 1.3176470588235294,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 33.992,
+   "g": 0.22,
+   "rate": 1.3323529411764705,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 34.034,
+   "g": 0.22,
+   "rate": 1.3470588235294116,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 34.074,
+   "g": 0.22,
+   "rate": 1.361764705882353,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 34.115,
+   "g": 0.22,
+   "rate": 1.3764705882352941,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 34.154,
+   "g": 0.22,
+   "rate": 1.3911764705882352,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 34.193,
+   "g": 0.22,
+   "rate": 1.4058823529411764,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 34.231,
+   "g": 0.22,
+   "rate": 1.4205882352941175,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 34.269,
+   "g": 0.22,
+   "rate": 1.4352941176470588,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 34.306,
+   "g": 0.22,
+   "rate": 1.45,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 34.343,
+   "g": 0.22,
+   "rate": 1.464705882352941,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 34.379,
+   "g": 0.22,
+   "rate": 1.4794117647058824,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 34.415,
+   "g": 0.22,
+   "rate": 1.4941176470588236,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 34.451,
+   "g": 0.22,
+   "rate": 1.5088235294117647,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 34.486,
+   "g": 0.22,
+   "rate": 1.5235294117647058,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 34.521,
+   "g": 0.22,
+   "rate": 1.538235294117647,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 34.556,
+   "g": 0.22,
+   "rate": 1.5529411764705883,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 34.59,
+   "g": 0.22,
+   "rate": 1.5676470588235294,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 34.624,
+   "g": 0.22,
+   "rate": 1.5823529411764705,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 34.658,
+   "g": 0.22,
+   "rate": 1.5970588235294116,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 34.692,
+   "g": 0.22,
+   "rate": 1.611764705882353,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 34.725,
+   "g": 0.22,
+   "rate": 1.6264705882352941,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 34.758,
+   "g": 0.22,
+   "rate": 1.6411764705882352,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 34.791,
+   "g": 0.22,
+   "rate": 1.6558823529411764,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 34.824,
+   "g": 0.22,
+   "rate": 1.6705882352941175,
+   "wozu": "kleben"
+  },
+  {
+   "name": "patsch",
+   "t": 34.857,
+   "g": 0.22,
+   "rate": 1.6852941176470588,
+   "wozu": "kleben"
+  },
+  {
+   "name": "ding",
+   "t": 34.906,
+   "g": 0.3,
+   "rate": 1.1,
+   "wozu": "Juni"
+  },
+  {
+   "name": "whoosh1",
+   "t": 35.046,
+   "g": 0.36,
+   "rate": 0.8,
+   "wozu": ""
+  },
+  {
+   "name": "boom",
+   "t": 35.086,
+   "g": 0.42,
+   "rate": 0.8,
+   "wozu": "hebt ab"
+  },
+  {
+   "name": "beben",
+   "t": 35.136,
+   "g": 0.24,
+   "rate": 1.0,
+   "wozu": ""
+  },
+  {
+   "name": "coo",
+   "t": 36.414,
+   "g": 0.12,
+   "rate": 1.6,
+   "wozu": "Sommer"
+  },
+  {
+   "name": "heulen",
+   "t": 37.491,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Hunde: Nacht"
+  },
+  {
+   "name": "glocke",
+   "t": 38.106,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "zwölf Uhr"
+  },
+  {
+   "name": "glocke",
+   "t": 38.726,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "zwölf Uhr"
+  },
+  {
+   "name": "stinger",
+   "t": 39.321,
+   "g": 0.4,
+   "rate": 1,
+   "wozu": "Rüdiger",
+   "d": 0.95
+  },
+  {
+   "name": "ring",
+   "t": 40.172,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Telefon"
+  },
+  {
+   "name": "whoosh2",
+   "t": 41.392,
+   "g": 0.3,
+   "rate": 1.0,
+   "wozu": ""
+  },
+  {
+   "name": "klonk",
+   "t": 41.482,
+   "g": 0.12,
+   "rate": 2.1,
+   "wozu": "Zollstock"
+  },
+  {
+   "name": "klonk",
+   "t": 41.612,
+   "g": 0.12,
+   "rate": 2.3000000000000003,
+   "wozu": "Zollstock"
+  },
+  {
+   "name": "klonk",
+   "t": 41.742,
+   "g": 0.12,
+   "rate": 2.5,
+   "wozu": "Zollstock"
+  },
+  {
+   "name": "klonk",
+   "t": 41.872,
+   "g": 0.12,
+   "rate": 2.7,
+   "wozu": "Zollstock"
+  },
+  {
+   "name": "klonk",
+   "t": 42.002,
+   "g": 0.12,
+   "rate": 2.9000000000000004,
+   "wozu": "Zollstock"
+  },
+  {
+   "name": "click",
+   "t": 42.383,
+   "g": 0.16,
+   "rate": 1.0,
+   "wozu": "Meter"
+  },
+  {
+   "name": "click",
+   "t": 42.443,
+   "g": 0.16,
+   "rate": 1.036,
+   "wozu": "Meter"
+  },
+  {
+   "name": "click",
+   "t": 42.503,
+   "g": 0.16,
+   "rate": 1.072,
+   "wozu": "Meter"
+  },
+  {
+   "name": "click",
+   "t": 42.563,
+   "g": 0.16,
+   "rate": 1.108,
+   "wozu": "Meter"
+  },
+  {
+   "name": "whoosh3",
+   "t": 42.583,
+   "g": 0.22,
+   "rate": 0.7,
+   "wozu": ""
+  },
+  {
+   "name": "click",
+   "t": 42.623,
+   "g": 0.16,
+   "rate": 1.1440000000000001,
+   "wozu": "Meter"
+  },
+  {
+   "name": "click",
+   "t": 42.683,
+   "g": 0.16,
+   "rate": 1.18,
+   "wozu": "Meter"
+  },
+  {
+   "name": "click",
+   "t": 42.743,
+   "g": 0.16,
+   "rate": 1.216,
+   "wozu": "Meter"
+  },
+  {
+   "name": "click",
+   "t": 42.803,
+   "g": 0.16,
+   "rate": 1.252,
+   "wozu": "Meter"
+  },
+  {
+   "name": "click",
+   "t": 42.863,
+   "g": 0.16,
+   "rate": 1.288,
+   "wozu": "Meter"
+  },
+  {
+   "name": "click",
+   "t": 42.923,
+   "g": 0.16,
+   "rate": 1.324,
+   "wozu": "Meter"
+  },
+  {
+   "name": "click",
+   "t": 42.983,
+   "g": 0.16,
+   "rate": 1.36,
+   "wozu": "Meter"
+  },
+  {
+   "name": "click",
+   "t": 43.043,
+   "g": 0.16,
+   "rate": 1.396,
+   "wozu": "Meter"
+  },
+  {
+   "name": "click",
+   "t": 43.103,
+   "g": 0.16,
+   "rate": 1.432,
+   "wozu": "Meter"
+  },
+  {
+   "name": "click",
+   "t": 43.163,
+   "g": 0.16,
+   "rate": 1.468,
+   "wozu": "Meter"
+  },
+  {
+   "name": "click",
+   "t": 43.223,
+   "g": 0.16,
+   "rate": 1.504,
+   "wozu": "Meter"
+  },
+  {
+   "name": "click",
+   "t": 43.283,
+   "g": 0.16,
+   "rate": 1.54,
+   "wozu": "Meter"
+  },
+  {
+   "name": "click",
+   "t": 43.343,
+   "g": 0.16,
+   "rate": 1.576,
+   "wozu": "Meter"
+  },
+  {
+   "name": "click",
+   "t": 43.403,
+   "g": 0.16,
+   "rate": 1.612,
+   "wozu": "Meter"
+  },
+  {
+   "name": "click",
+   "t": 43.463,
+   "g": 0.16,
+   "rate": 1.6480000000000001,
+   "wozu": "Meter"
+  },
+  {
+   "name": "click",
+   "t": 43.523,
+   "g": 0.16,
+   "rate": 1.6840000000000002,
+   "wozu": "Meter"
+  },
+  {
+   "name": "click",
+   "t": 43.583,
+   "g": 0.16,
+   "rate": 1.7200000000000002,
+   "wozu": "Meter"
+  },
+  {
+   "name": "click",
+   "t": 43.643,
+   "g": 0.16,
+   "rate": 1.756,
+   "wozu": "Meter"
+  },
+  {
+   "name": "click",
+   "t": 43.703,
+   "g": 0.16,
+   "rate": 1.792,
+   "wozu": "Meter"
+  },
+  {
+   "name": "coo",
+   "t": 43.745,
+   "g": 0.3,
+   "rate": 1.35,
+   "wozu": "Krähe"
+  },
+  {
+   "name": "click",
+   "t": 43.763,
+   "g": 0.16,
+   "rate": 1.828,
+   "wozu": "Meter"
+  },
+  {
+   "name": "click",
+   "t": 43.823,
+   "g": 0.16,
+   "rate": 1.8639999999999999,
+   "wozu": "Meter"
+  },
+  {
+   "name": "click",
+   "t": 43.883,
+   "g": 0.16,
+   "rate": 1.9,
+   "wozu": "Meter"
+  },
+  {
+   "name": "klonk",
+   "t": 44.065,
+   "g": 0.3,
+   "rate": 1.1,
+   "wozu": "stößt an"
+  },
+  {
+   "name": "reveal",
+   "t": 44.642,
+   "g": 0.36,
+   "rate": 1,
+   "wozu": "119 m",
+   "d": 1.5
+  },
+  {
+   "name": "chaching",
+   "t": 45.019,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "erlaubt",
+   "d": 1.6
+  },
+  {
+   "name": "zap",
+   "t": 46.189,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "Akku leer"
+  },
+  {
+   "name": "piep",
+   "t": 46.208,
+   "g": 0.13,
+   "rate": 1.15,
+   "wozu": "Alarm"
+  },
+  {
+   "name": "piep",
+   "t": 46.588,
+   "g": 0.13,
+   "rate": 1.15,
+   "wozu": "Alarm"
+  },
+  {
+   "name": "wind",
+   "t": 46.821,
+   "g": 0.22,
+   "rate": 1.1,
+   "wozu": ""
+  },
+  {
+   "name": "piep",
+   "t": 46.968,
+   "g": 0.13,
+   "rate": 1.15,
+   "wozu": "Alarm"
+  },
+  {
+   "name": "klonk",
+   "t": 46.971,
+   "g": 0.07,
+   "rate": 1.6,
+   "wozu": "Drohnen fallen"
+  },
+  {
+   "name": "klonk",
+   "t": 47.111,
+   "g": 0.08,
+   "rate": 1.8,
+   "wozu": "Drohnen fallen"
+  },
+  {
+   "name": "klonk",
+   "t": 47.251,
+   "g": 0.09000000000000001,
+   "rate": 2.0,
+   "wozu": "Drohnen fallen"
+  },
+  {
+   "name": "piep",
+   "t": 47.348,
+   "g": 0.13,
+   "rate": 1.15,
+   "wozu": "Alarm"
+  },
+  {
+   "name": "klonk",
+   "t": 47.391,
+   "g": 0.1,
+   "rate": 1.6,
+   "wozu": "Drohnen fallen"
+  },
+  {
+   "name": "klonk",
+   "t": 47.531,
+   "g": 0.11000000000000001,
+   "rate": 1.8,
+   "wozu": "Drohnen fallen"
+  },
+  {
+   "name": "klonk",
+   "t": 47.671,
+   "g": 0.12000000000000001,
+   "rate": 2.0,
+   "wozu": "Drohnen fallen"
+  },
+  {
+   "name": "piep",
+   "t": 47.728,
+   "g": 0.13,
+   "rate": 1.15,
+   "wozu": "Alarm"
+  },
+  {
+   "name": "klonk",
+   "t": 47.811,
+   "g": 0.13,
+   "rate": 1.6,
+   "wozu": "Drohnen fallen"
+  },
+  {
+   "name": "rutsch",
+   "t": 47.892,
+   "g": 0.2,
+   "rate": 0.62,
+   "wozu": "fällt"
+  },
+  {
+   "name": "klonk",
+   "t": 47.951,
+   "g": 0.14,
+   "rate": 1.8,
+   "wozu": "Drohnen fallen"
+  },
+  {
+   "name": "piep",
+   "t": 48.108,
+   "g": 0.13,
+   "rate": 1.15,
+   "wozu": "Alarm"
+  },
+  {
+   "name": "whoosh3",
+   "t": 48.242,
+   "g": 0.3,
+   "rate": 0.6,
+   "wozu": ""
+  },
+  {
+   "name": "piep",
+   "t": 48.488,
+   "g": 0.13,
+   "rate": 1.15,
+   "wozu": "Alarm"
+  },
+  {
+   "name": "quietsch",
+   "t": 49.139,
+   "g": 0.34,
+   "rate": 1,
+   "wozu": "Ente"
+  },
+  {
+   "name": "pop1",
+   "t": 49.61,
+   "g": 0.32,
+   "rate": 0.9,
+   "wozu": ""
+  },
+  {
+   "name": "ding",
+   "t": 49.686,
+   "g": 0.3,
+   "rate": 1.1,
+   "wozu": "frei"
+  },
+  {
+   "name": "rutsch",
+   "t": 50.341,
+   "g": 0.24,
+   "rate": 0.82,
+   "wozu": "fällt"
+  },
+  {
+   "name": "whoosh1",
+   "t": 50.821,
+   "g": 0.42,
+   "rate": 0.7,
+   "wozu": "von oben"
+  },
+  {
+   "name": "rumms",
+   "t": 51.211,
+   "g": 0.95,
+   "rate": 1,
+   "wozu": "AUF RÜDIGER"
+  },
+  {
+   "name": "boom",
+   "t": 51.221,
+   "g": 0.6,
+   "rate": 0.8,
+   "wozu": ""
+  },
+  {
+   "name": "klonk",
+   "t": 51.421,
+   "g": 0.13,
+   "rate": 1.7,
+   "wozu": "Drohnen regnen"
+  },
+  {
+   "name": "klonk",
+   "t": 51.511,
+   "g": 0.13,
+   "rate": 2.1,
+   "wozu": "Drohnen regnen"
+  },
+  {
+   "name": "klonk",
+   "t": 51.581,
+   "g": 0.13,
+   "rate": 1.5,
+   "wozu": "Drohnen regnen"
+  },
+  {
+   "name": "klonk",
+   "t": 51.651,
+   "g": 0.13,
+   "rate": 1.9,
+   "wozu": "Drohnen regnen"
+  },
+  {
+   "name": "klonk",
+   "t": 51.721,
+   "g": 0.13,
+   "rate": 2.3,
+   "wozu": "Drohnen regnen"
+  },
+  {
+   "name": "klonk",
+   "t": 51.781,
+   "g": 0.13,
+   "rate": 1.6,
+   "wozu": "Drohnen regnen"
+  },
+  {
+   "name": "klonk",
+   "t": 51.851,
+   "g": 0.13,
+   "rate": 2.0,
+   "wozu": "Drohnen regnen"
+  },
+  {
+   "name": "gasp",
+   "t": 51.956,
+   "g": 0.26,
+   "rate": 0.8,
+   "wozu": "Rüdiger",
+   "d": 1.2
+  },
+  {
+   "name": "ding",
+   "t": 52.623,
+   "g": 0.36,
+   "rate": 0.8,
+   "wozu": "Idee"
+  },
+  {
+   "name": "whoosh2",
+   "t": 53.288,
+   "g": 0.3,
+   "rate": 1.0,
+   "wozu": ""
+  },
+  {
+   "name": "pop2",
+   "t": 53.518,
+   "g": 0.34,
+   "rate": 0.8,
+   "wozu": "taucht auf"
+  },
+  {
+   "name": "chaching",
+   "t": 53.925,
+   "g": 0.5,
+   "rate": 1,
+   "wozu": "Miete",
+   "d": 1.6
+  },
+  {
+   "name": "ding",
+   "t": 54.443,
+   "g": 0.2,
+   "rate": 1.6,
+   "wozu": "zwinkert"
+  },
+  {
+   "name": "pop1",
+   "t": 54.632,
+   "g": 0.34,
+   "rate": 1,
+   "wozu": "Frage"
+  }
+ ]
+}

@@ -19,11 +19,11 @@ const srv = http.createServer((req, res) => {
 
 const mode = process.argv[2];
 const b = await puppeteer.launch({ executablePath: '/usr/bin/google-chrome', args: ['--no-sandbox', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--window-size=1080,1920'] });
-const p = await b.newPage();
+const p = await b.newPage(); const KQ = process.env.K ? '&k=' + process.env.K : '';
 p.on('console', m => console.log('PAGE', m.text()));
 p.on('pageerror', e => console.log('ERR', e.message));
 await p.setViewport({ width: 1080, height: 1920 });
-await p.goto(`http://localhost:${PORT}/index.html?ep=${EP}`);
+await p.goto(`http://localhost:${PORT}/index.html?ep=${EP}${KQ}`);
 await p.waitForFunction('window.ready', { timeout: 60000 });
 await p.evaluate('window.ready');
 

@@ -4,7 +4,7 @@
   python3 system/lib/tiktok_klein.py <video.mp4> [<ziel_TT.mp4>]
 
 Rechnet die Bitrate aus der Länge aus (der feste Befehl in der Sammel-Freigabe reicht nur bis rund 45 Sekunden) und
-kodiert in zwei Durchgängen mit x265, 30 Bilder/s. Ist wenig Platz pro Sekunde, wird in 720x1280 statt 1080x1920 kodiert
+kodiert in zwei Durchgängen mit x265, 30 Bilder/s; die ersten 4 Sekunden bekommen die 1,5-fache Datenmenge (dort entscheidet sich, wer bleibt). Ist wenig Platz pro Sekunde, wird in 720x1280 statt 1080x1920 kodiert
 (sieht bei dieser Größe sauberer aus). Ergebnis: <video>_TT.mp4 daneben. Rückgabewert 1, wenn die Datei zu groß bleibt.
 """
 import os, subprocess, sys, tempfile
@@ -26,7 +26,7 @@ def main():
             log = os.path.join(tmp, 'x265.log')
             vf = f'fps=30,scale={b}:{h}:flags=lanczos,format=yuv420p'
             gem = ['-c:v', 'libx265', '-preset', 'medium', '-b:v', f'{bild}k', '-tag:v', 'hvc1']
-            par = f'log-level=error:stats={log}:vbv-maxrate={bild * 4}:vbv-bufsize={bild * 8}'
+            par = f'log-level=error:stats={log}:vbv-maxrate={bild * 4}:vbv-bufsize={bild * 8}:zones=0,{min(119, int(d * 30) - 1)},b=1.5'
             subprocess.check_call(['ffmpeg', '-y', '-v', 'error', '-i', src, '-vf', vf, *gem, '-x265-params', 'pass=1:' + par, '-an', '-f', 'null', os.devnull])
             subprocess.check_call(['ffmpeg', '-y', '-v', 'error', '-i', src, '-vf', vf, *gem, '-x265-params', 'pass=2:' + par,
                                    '-c:a', 'aac', '-b:a', f'{ton}k', '-ar', '44100', '-movflags', '+faststart', ziel])
