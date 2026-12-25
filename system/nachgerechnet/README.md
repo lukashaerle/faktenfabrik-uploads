@@ -36,9 +36,13 @@ Sätze mit 2 bis 8 Wörtern. Jede Zahl mit Quelle, Beispielwerte in der Beschrei
 
 Stimme: Christian Plasa (`nsFsExJHz4xV1sOX6Kdn`, `eleven_v4`), genau eine Aufnahme (rund 550 Credits), Abspielen mit Faktor 1,06.
 
-## 3. Bild (Maßstab ist die dritte Fassung vom 24.12.2026 abends)
+## 3. Bild (Maßstab ist die vierte Fassung vom 25.12.2026 nachts)
 
-Lukas zur ersten Fassung (24.12., 19:36): „das sieht schon ganz gut aus aber noch nicht perfekt“. Zur zweiten Fassung (21:00): „aber die figuren sind noch nicht so schlecht“, gelesen als: Die Figuren reichen noch nicht. Darum gilt für jede neue Folge der Stand der dritten Fassung:
+Lukas zur ersten Fassung (24.12., 19:36): „das sieht schon ganz gut aus aber noch nicht perfekt“. Zur zweiten Fassung (21:00): „aber die figuren sind noch nicht so schlecht“, gelesen als: Die Figuren reichen noch nicht. Zur dritten Fassung (23:04): „ist das wirklich schon alles was du mit opus 5.6 schaffst?“. Darum gilt für jede neue Folge der Stand der vierten Fassung:
+
+- **Gerendert wird mit dem eigenen Strahlenrechner** (`system/ruediger/strahl/`, Anleitung dort in der README): weiche Schatten, zurückfallendes Licht, echte Haare, Fell, Plüsch, Teppich und Gras aus einzelnen Fasern, Tiefenschärfe. Der alte Weg über `segmente.mjs` ist nur noch die Rückfallebene.
+- **Schatten sind jetzt ehrlich.** Wer schwebt, fällt auf. Vor dem Rechnen bei jeder stehenden Figur den Bodenkontakt vergrößert ansehen (Gehweg y rund .36, Straße y rund .1).
+- **Figuren federn und atmen** über `lebe()` in `scene.js`: Einfedern nach dem Schnitt, Gewichtsverlagerung, Bart und Gürtel schwingen nach, im Flug flattert der Bademantel. Läuft automatisch für alle Figuren in `LEUTE`.
 
 - **`welt2.js` im Folgenordner ist die Grundlage** (für eine neue Folge mitkopieren): `stadt()` gibt der Stadt Fassaden mit Fenstern, Fachwerk, Ziegeldächer, Schornsteine und Licht bei Nacht, `land()` Felder und Wälder bis zum Horizont, `haus()` Putz, Ecksteine, Vorhänge, Schnee oder Blumen, `wohnzimmer()`, `strassenschnee()`, `schneemann()`, `karton()`, `katze()`. `schwarm()` in drei Arten (nah, Bild für Tausende, liegend), `wolke()` ordnet einen Schwarm als Ballon, `decke()` als riesige Wolke.
 - **Farben:** `NeutralToneMapping`, Belichtung 1,2, Sonne tief von vorn links. Nachts (`licht('dunkel')`) gehen Fenster und Laternen an.
@@ -69,7 +73,9 @@ python3 ../mix2.py .            # Mischung, −14 LUFS
 K=0.5 EP=ep_… node schnitte.mjs x 0.5     # schnelle Standbilder in halber Größe
 EP=ep_… PORT=… node segmente.mjs alle      # zwei Läufe nebeneinander, K=1.5 für ruhigere Kanten an Haaren und Schwarm
 ```
-Rendern rund 60 Minuten bei 56 s. Höchstens drei Läufe nebeneinander und dabei keine Standbilder zeichnen: Beim vierten Chrome reichen die 8 GB Speicher nicht, und ein Lauf wird beendet. Die Zentrale baut diese Folgen am Tag und legt sie als `fertig` in den Slot; der Nachtlauf baut sie nicht selbst.
+**Seit der vierten Fassung statt `segmente.mjs`:** `node strahl/strahl.mjs segmente …` aus `system/ruediger`, immer nur drei Einstellungen je Aufruf und nur ein Lauf gleichzeitig (Muster: Schleife über Gruppen; vorhandene Stücke werden übersprungen). Gut zwei Stunden für 56 s. Danach Stücke wie bisher zusammensetzen.
+
+Alter Weg: Rendern rund 60 Minuten bei 56 s. Höchstens drei Läufe nebeneinander und dabei keine Standbilder zeichnen: Beim vierten Chrome reichen die 8 GB Speicher nicht, und ein Lauf wird beendet. Die Zentrale baut diese Folgen am Tag und legt sie als `fertig` in den Slot; der Nachtlauf baut sie nicht selbst.
 
 ## 5. Auswerten
 

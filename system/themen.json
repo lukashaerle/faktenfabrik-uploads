@@ -1780,13 +1780,13 @@
     "folge": 1,
     "auftakt": "Dein Haus hängt mit offenem Keller an einer geschlossenen Decke aus Drohnen über der Stadt.",
     "fertig": {
-     "branch": "fertig-2026-12-25-1130-haus3",
+     "branch": "fertig-2026-12-25-1130-haus4",
      "video": "FAKTENFABRIK_Dein_Haus_fliegt.mp4",
      "ig": "FAKTENFABRIK_Dein_Haus_fliegt_IG.mp4",
      "tiktok": "FAKTENFABRIK_Dein_Haus_fliegt_TT.mp4",
      "look": "figuren"
     },
-    "hinweis": "FERTIG von der Zentrale (neues Format „Nachgerechnet“, Lukas, 24.12., 16:08: die Liste war zu trocken). Kein Bau, keine Stimme. Alle drei Plattformen bekommen dasselbe Video: video = 2026-12-25/1130_IG.mp4, video_tiktok = 2026-12-25/1130_TT.mp4, kein video_ig, karte_youtube = false, hinweis „Neues Format: Dein Haus fliegt“. Das ist die dritte Fassung vom 24.12. spätabends mit neu gebauten Figuren (Lukas, 21:00, zu den Figuren). Die Pakete fertig-2026-12-25-1130 (Liste), fertig-2026-12-25-1130-haus (erste Fassung) und fertig-2026-12-25-1130-haus2 (zweite Fassung) NICHT verwenden. Log: serie „nachgerechnet“, format_test „nachgerechnet“, anfang „v2“, kette true, laenge 56.5.",
+    "hinweis": "FERTIG von der Zentrale (neues Format „Nachgerechnet“, Lukas, 24.12., 16:08: die Liste war zu trocken). Kein Bau, keine Stimme. Alle drei Plattformen bekommen dasselbe Video: video = 2026-12-25/1130_IG.mp4, video_tiktok = 2026-12-25/1130_TT.mp4, kein video_ig, karte_youtube = false, hinweis „Neues Format: Dein Haus fliegt“. Das ist die vierte Fassung vom 25.12. nachts mit eigenem Renderer, echten Haaren und Plüsch (Lukas, 24.12., 23:04). Die Pakete fertig-2026-12-25-1130 (Liste), …-haus, …-haus2 und …-haus3 (frühere Fassungen) NICHT verwenden. Log: serie „nachgerechnet“, format_test „nachgerechnet“, anfang „v2“, kette true, laenge 56.5.",
     "ersetzt": {
      "serie": "kleingedruckt",
      "format_test": "liste",
