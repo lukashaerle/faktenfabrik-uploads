@@ -56,7 +56,7 @@
     "kette": true,
     "quellen_antwort": "Quelle: bahn.de, Regelungen zu den Fahrgastrechten (ab 60 Minuten 25 %, ab 120 Minuten 50 %, Taxi bis 120 €; Abruf 25.12.2026): https://www.bahn.de/bahnbusiness/faq/pk/service/buchung/fahrgastrechte/regelungen · Deutschlandticket 1,50 € je Fall: https://www.bahn.de/faq/deutschlandticket-verspaetung-erstattung"
    },
-   "status": "bereit"
+   "status": "geplant"
   },
   {
    "kanal": "faktenfabrik",
@@ -108,7 +108,7 @@
     "kette": true,
     "quellen_antwort": "Quelle: R+V-Infocenter, „Gast oder Untermieter“ (12.08.2025) – Besuchsverbote im Mietvertrag sind in der Regel unwirksam, Richtwert sechs Wochen am Stück (Abruf 25.12.2026): https://www.ruv.de/newsroom/infocenter/gast-oder-untermieter"
    },
-   "status": "bereit"
+   "status": "geplant"
   },
   {
    "kanal": "faktenfabrik",
@@ -176,7 +176,7 @@
     },
     "quellen_antwort": "Quelle: Straßenverkehrs-Ordnung, § 18 (Abruf 25.12.2026): https://www.gesetze-im-internet.de/stvo_2013/__18.html · Bußgeld mit Anhänger: https://www.bussgeldrechner.org/anhaenger.html"
    },
-   "status": "bereit"
+   "status": "geplant"
   }
  ]
 }

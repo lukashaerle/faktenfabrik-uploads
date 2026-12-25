@@ -51,7 +51,7 @@
     "kette": true,
     "quellen_antwort": "So ist gerechnet: 181 g Tragkraft pro Drohne (Test über DroneDJ, 2020: https://dronedj.com/2020/06/01/dji-mavic-air-2-can-lift-a-lot-more-than-its-body-weight/). 500 t Haus mit Keller (Beispiel des Landes Oberösterreich: 507,5 t). 500.000 kg ÷ 0,181 kg = 2.762.431. Regeln (120 m, Nummer auf jede Drohne): ADAC, Abruf 24.12.2026."
    },
-   "status": "bereit"
+   "status": "geplant"
   },
   {
    "kanal": "faktenfabrik",
@@ -103,7 +103,7 @@
     "kette": true,
     "quellen_antwort": "Quelle: OLG Frankfurt, Urteil vom 12.10.2022, 17 U 125/21 – Trennung allein ist kein grober Undank, die Ohrringe durften behalten werden (LTO, Abruf 25.12.2026): https://www.lto.de/recht/nachrichten/n/olg-frankfurt-am-main-17u12521-grober-undank-schenkung-widerruf-trennung-beziehung-diamantohrringe-reich-lebensstil-rueckforderung-kein-ausgleichsanspruch"
    },
-   "status": "bereit"
+   "status": "geplant"
   },
   {
    "kanal": "faktenfabrik",
@@ -171,7 +171,7 @@
      "hinweis": "T11 in diesem Lauf weggelassen (Auftrag); TikTok nicht abgelesen – Level bleibt 2, keine Zahl im Video"
     }
    },
-   "status": "bereit"
+   "status": "geplant"
   }
  ]
 }
