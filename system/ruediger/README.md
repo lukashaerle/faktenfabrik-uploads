@@ -217,3 +217,11 @@ Weltraum-, Luft- und Stadtaufnahmen sind teuer (bis 4 s pro Bild). Mit den neuen
 - Achtung Fakt: Kurzes Halten (höchstens 3 Minuten, Fahrer bleibt im Auto) gilt nach bussgeldkatalog.org nicht als Parken – Rüdiger steigt deshalb aus und geht weg (= Parken, 55 €, Abschleppen möglich).
 - Wiederverwendbar in `scene.js`: Behindertenparkplatz (blaue Bucht mit Rollstuhl-Piktogramm `rolli()`, Schild Zeichen 314 + Zusatzzeichen), Kombi parkt seitlich in eine Bucht ein (`kind: 'park'`), Auto-Baukasten mit Glas (`glasAuto`), Frau Berg am Steuer mit Parkausweis hinter der Scheibe (Fantasie-Muster), Abschleppwagen mit Rundumleuchten (`absG`), Mobilkran mit Ausleger, Seil und Haken, der ein Auto anhebt (`kranState`, `liftY`), Riesen-Weihnachtsbaum mit Auto als „Kugel“ am Seil (`TB`, `AST`, `HANG`), Glühwein-Bude mit Dampf, Glühweintasse in Rüdigers Hand (`mug`), „TÜT!“-Schilder über dem Stau, Untertitel mit Trennstelle (`&shy;` im Wort).
 - Quiz-Musik zur Abwechslung wieder „Monkeys Spinning Monkeys“.
+
+## Bausteine aus Folge 11 (`ep_2026-12-26/`, Tempo mit Anhänger)
+
+- **Chaos-Level 3 erreicht** (534 Punkte: 453 Likes, 27 Kommentare, Stand 25.12.2026). Level-Detail ab jetzt immer dabei: zweite, gelbe Warnweste über der orangen (Block „Level 3: zweite Warnweste“ in `scene.js`). Level 4 braucht 1.500 Punkte.
+- 160 Wörter ergaben 67,7 s Aufnahme und 65,9 s Video. Richtige Antwort: siehe `themen_log`.
+- Wiederverwendbar in `scene.js`: Autobahn bei Sonnenuntergang mit Stadt am Horizont, Rückspiegel-Einstellung (`spiegel: 1` rendert ein zweites Bild nach hinten), Anhänger mit Klößen (`makeAnh`, wird zur Lok), Kette aus Gliedern, fliegender Zug auf einer Höhenlinie (`Hf`), Wohnwagen mit winkenden Leuten (`ww`), Schaffner auf dem Trittbrett (`schaff`), Bahnhof in der Luft (`bhf`), stehender Stau, der mit der Kamera mitwandert (`nah`).
+- `FIG.verkehr()` muss mit `scene.add(VK.g)` in die Szene, sonst sind die Autos unsichtbar (fehlte in Folge 9).
+- `ton_bauen.py` im Folgenordner legt alle Effekte aus `words.json` auf die Wörter.

@@ -1,0 +1,869 @@
+{
+  "words": [
+    {
+      "text": "[curious]",
+      "start": 0,
+      "end": 0.064
+    },
+    {
+      "text": "Prüfungsfrage.",
+      "start": 0.08,
+      "end": 1.24
+    },
+    {
+      "text": "Zweiter",
+      "start": 1.52,
+      "end": 1.84
+    },
+    {
+      "text": "Feiertag,",
+      "start": 1.92,
+      "end": 2.8
+    },
+    {
+      "text": "sechzehn",
+      "start": 2.88,
+      "end": 3.28
+    },
+    {
+      "text": "Uhr.",
+      "start": 3.36,
+      "end": 3.84
+    },
+    {
+      "text": "Autobahn.",
+      "start": 4.08,
+      "end": 4.88
+    },
+    {
+      "text": "Du",
+      "start": 5.12,
+      "end": 5.2
+    },
+    {
+      "text": "rollst",
+      "start": 5.32,
+      "end": 5.52
+    },
+    {
+      "text": "gemütlich",
+      "start": 5.64,
+      "end": 6.16
+    },
+    {
+      "text": "nach",
+      "start": 6.213,
+      "end": 6.32
+    },
+    {
+      "text": "Hause.",
+      "start": 6.4,
+      "end": 6.92
+    },
+    {
+      "text": "[annoyed]",
+      "start": 7.12,
+      "end": 7.187
+    },
+    {
+      "text": "Und",
+      "start": 7.2,
+      "end": 7.28
+    },
+    {
+      "text": "im",
+      "start": 7.36,
+      "end": 7.44
+    },
+    {
+      "text": "Rückspiegel:",
+      "start": 7.52,
+      "end": 8.48
+    },
+    {
+      "text": "Rüdiger.",
+      "start": 8.64,
+      "end": 9.36
+    },
+    {
+      "text": "Scheiß",
+      "start": 9.6,
+      "end": 10
+    },
+    {
+      "text": "Rüdiger.",
+      "start": 10.08,
+      "end": 10.8
+    },
+    {
+      "text": "[fast]",
+      "start": 11.04,
+      "end": 11.088
+    },
+    {
+      "text": "Rüdiger",
+      "start": 11.104,
+      "end": 11.44
+    },
+    {
+      "text": "hat",
+      "start": 11.56,
+      "end": 11.68
+    },
+    {
+      "text": "fünfhundert",
+      "start": 11.733,
+      "end": 12.16
+    },
+    {
+      "text": "Klöße",
+      "start": 12.24,
+      "end": 12.48
+    },
+    {
+      "text": "von",
+      "start": 12.56,
+      "end": 12.72
+    },
+    {
+      "text": "Mutti",
+      "start": 12.8,
+      "end": 12.96
+    },
+    {
+      "text": "im",
+      "start": 13.04,
+      "end": 13.12
+    },
+    {
+      "text": "Anhänger.",
+      "start": 13.2,
+      "end": 13.92
+    },
+    {
+      "text": "Aber",
+      "start": 13.96,
+      "end": 14.08
+    },
+    {
+      "text": "die",
+      "start": 14.12,
+      "end": 14.16
+    },
+    {
+      "text": "werden",
+      "start": 14.24,
+      "end": 14.48
+    },
+    {
+      "text": "kalt.",
+      "start": 14.587,
+      "end": 15.12
+    },
+    {
+      "text": "[annoyed]",
+      "start": 15.131,
+      "end": 15.189
+    },
+    {
+      "text": "Also",
+      "start": 15.2,
+      "end": 15.44
+    },
+    {
+      "text": "gibt",
+      "start": 15.52,
+      "end": 15.68
+    },
+    {
+      "text": "Scheiß",
+      "start": 15.76,
+      "end": 16.08
+    },
+    {
+      "text": "Rüdiger",
+      "start": 16.12,
+      "end": 16.56
+    },
+    {
+      "text": "Vollgas.",
+      "start": 16.6,
+      "end": 17.44
+    },
+    {
+      "text": "[mocking]",
+      "start": 17.453,
+      "end": 17.493
+    },
+    {
+      "text": "„Merkt",
+      "start": 17.507,
+      "end": 17.76
+    },
+    {
+      "text": "doch",
+      "start": 17.84,
+      "end": 18
+    },
+    {
+      "text": "keiner.“",
+      "start": 18.08,
+      "end": 18.8
+    },
+    {
+      "text": "[fast]",
+      "start": 18.813,
+      "end": 18.853
+    },
+    {
+      "text": "Aber",
+      "start": 18.867,
+      "end": 18.96
+    },
+    {
+      "text": "der",
+      "start": 19.04,
+      "end": 19.12
+    },
+    {
+      "text": "Anhänger",
+      "start": 19.2,
+      "end": 19.52
+    },
+    {
+      "text": "merkt",
+      "start": 19.6,
+      "end": 19.76
+    },
+    {
+      "text": "es.",
+      "start": 19.84,
+      "end": 20.347
+    },
+    {
+      "text": "Also",
+      "start": 20.453,
+      "end": 20.56
+    },
+    {
+      "text": "überholt",
+      "start": 20.68,
+      "end": 21.04
+    },
+    {
+      "text": "er",
+      "start": 21.12,
+      "end": 21.2
+    },
+    {
+      "text": "Rüdiger.",
+      "start": 21.24,
+      "end": 21.92
+    },
+    {
+      "text": "Aber",
+      "start": 22,
+      "end": 22.24
+    },
+    {
+      "text": "er",
+      "start": 22.28,
+      "end": 22.32
+    },
+    {
+      "text": "hängt",
+      "start": 22.4,
+      "end": 22.56
+    },
+    {
+      "text": "noch",
+      "start": 22.64,
+      "end": 22.72
+    },
+    {
+      "text": "dran.",
+      "start": 22.76,
+      "end": 23.387
+    },
+    {
+      "text": "Also",
+      "start": 23.493,
+      "end": 23.6
+    },
+    {
+      "text": "hebt",
+      "start": 23.64,
+      "end": 23.76
+    },
+    {
+      "text": "er",
+      "start": 23.84,
+      "end": 23.92
+    },
+    {
+      "text": "ab.",
+      "start": 24.16,
+      "end": 24.48
+    },
+    {
+      "text": "Mit",
+      "start": 24.56,
+      "end": 24.64
+    },
+    {
+      "text": "Rüdiger.",
+      "start": 24.72,
+      "end": 25.52
+    },
+    {
+      "text": "Unten",
+      "start": 25.6,
+      "end": 25.76
+    },
+    {
+      "text": "ist",
+      "start": 25.84,
+      "end": 26
+    },
+    {
+      "text": "Stau.",
+      "start": 26.08,
+      "end": 26.64
+    },
+    {
+      "text": "Also",
+      "start": 26.8,
+      "end": 26.96
+    },
+    {
+      "text": "wollen",
+      "start": 27,
+      "end": 27.28
+    },
+    {
+      "text": "alle",
+      "start": 27.36,
+      "end": 27.52
+    },
+    {
+      "text": "mit.",
+      "start": 27.64,
+      "end": 28.08
+    },
+    {
+      "text": "[building",
+      "start": 28.116,
+      "end": 28.187
+    },
+    {
+      "text": "intensity]",
+      "start": 28.222,
+      "end": 28.329
+    },
+    {
+      "text": "Also",
+      "start": 28.364,
+      "end": 28.4
+    },
+    {
+      "text": "hängen",
+      "start": 28.48,
+      "end": 28.64
+    },
+    {
+      "text": "sie",
+      "start": 28.72,
+      "end": 28.88
+    },
+    {
+      "text": "Wohnwagen",
+      "start": 28.92,
+      "end": 29.44
+    },
+    {
+      "text": "dran.",
+      "start": 29.48,
+      "end": 29.96
+    },
+    {
+      "text": "Also",
+      "start": 30,
+      "end": 30.24
+    },
+    {
+      "text": "ist",
+      "start": 30.32,
+      "end": 30.4
+    },
+    {
+      "text": "es",
+      "start": 30.48,
+      "end": 30.56
+    },
+    {
+      "text": "ein",
+      "start": 30.64,
+      "end": 30.72
+    },
+    {
+      "text": "Zug.",
+      "start": 30.8,
+      "end": 31.307
+    },
+    {
+      "text": "Aber",
+      "start": 31.333,
+      "end": 31.52
+    },
+    {
+      "text": "ohne",
+      "start": 31.56,
+      "end": 31.76
+    },
+    {
+      "text": "Fahrkarten?",
+      "start": 31.8,
+      "end": 32.747
+    },
+    {
+      "text": "Also",
+      "start": 32.853,
+      "end": 32.96
+    },
+    {
+      "text": "kommt",
+      "start": 33.04,
+      "end": 33.2
+    },
+    {
+      "text": "ein",
+      "start": 33.32,
+      "end": 33.44
+    },
+    {
+      "text": "Schaffner.",
+      "start": 33.48,
+      "end": 34.12
+    },
+    {
+      "text": "Also",
+      "start": 34.16,
+      "end": 34.4
+    },
+    {
+      "text": "baut",
+      "start": 34.48,
+      "end": 34.64
+    },
+    {
+      "text": "die",
+      "start": 34.68,
+      "end": 34.72
+    },
+    {
+      "text": "Stadt",
+      "start": 34.8,
+      "end": 35.04
+    },
+    {
+      "text": "einen",
+      "start": 35.12,
+      "end": 35.28
+    },
+    {
+      "text": "Bahnhof",
+      "start": 35.36,
+      "end": 35.76
+    },
+    {
+      "text": "in",
+      "start": 35.8,
+      "end": 35.84
+    },
+    {
+      "text": "die",
+      "start": 35.92,
+      "end": 36
+    },
+    {
+      "text": "Luft.",
+      "start": 36.08,
+      "end": 36.491
+    },
+    {
+      "text": "[shouting]",
+      "start": 36.503,
+      "end": 36.549
+    },
+    {
+      "text": "Das",
+      "start": 36.56,
+      "end": 36.72
+    },
+    {
+      "text": "ist",
+      "start": 36.8,
+      "end": 36.88
+    },
+    {
+      "text": "der",
+      "start": 36.96,
+      "end": 37.12
+    },
+    {
+      "text": "Kloß-Express",
+      "start": 37.16,
+      "end": 38
+    },
+    {
+      "text": "von",
+      "start": 38.12,
+      "end": 38.24
+    },
+    {
+      "text": "Rüdiger!",
+      "start": 38.28,
+      "end": 39.14
+    },
+    {
+      "text": "[excited]",
+      "start": 39.16,
+      "end": 39.24
+    },
+    {
+      "text": "Und",
+      "start": 39.26,
+      "end": 39.28
+    },
+    {
+      "text": "die",
+      "start": 39.32,
+      "end": 39.36
+    },
+    {
+      "text": "Klöße?",
+      "start": 39.44,
+      "end": 40.16
+    },
+    {
+      "text": "Landen",
+      "start": 40.24,
+      "end": 40.4
+    },
+    {
+      "text": "bei",
+      "start": 40.48,
+      "end": 40.56
+    },
+    {
+      "text": "dir.",
+      "start": 40.64,
+      "end": 41.147
+    },
+    {
+      "text": "Noch",
+      "start": 41.173,
+      "end": 41.36
+    },
+    {
+      "text": "warm.",
+      "start": 41.68,
+      "end": 42.02
+    },
+    {
+      "text": "[deadpan]",
+      "start": 42.04,
+      "end": 42.12
+    },
+    {
+      "text": "Und",
+      "start": 42.14,
+      "end": 42.16
+    },
+    {
+      "text": "Scheiß",
+      "start": 42.213,
+      "end": 42.4
+    },
+    {
+      "text": "Rüdiger?",
+      "start": 42.48,
+      "end": 43.227
+    },
+    {
+      "text": "Sitzt",
+      "start": 43.253,
+      "end": 43.48
+    },
+    {
+      "text": "im",
+      "start": 43.52,
+      "end": 43.6
+    },
+    {
+      "text": "eigenen",
+      "start": 43.68,
+      "end": 44
+    },
+    {
+      "text": "Zug.",
+      "start": 44.08,
+      "end": 44.6
+    },
+    {
+      "text": "Ohne",
+      "start": 44.64,
+      "end": 44.88
+    },
+    {
+      "text": "Fahrkarte.",
+      "start": 44.92,
+      "end": 45.8
+    },
+    {
+      "text": "Sechzehn",
+      "start": 45.84,
+      "end": 46.24
+    },
+    {
+      "text": "zu",
+      "start": 46.32,
+      "end": 46.4
+    },
+    {
+      "text": "viel:",
+      "start": 46.48,
+      "end": 46.987
+    },
+    {
+      "text": "hundertvierzig",
+      "start": 47.013,
+      "end": 47.68
+    },
+    {
+      "text": "Euro",
+      "start": 47.76,
+      "end": 48.16
+    },
+    {
+      "text": "und",
+      "start": 48.28,
+      "end": 48.4
+    },
+    {
+      "text": "ein",
+      "start": 48.48,
+      "end": 48.64
+    },
+    {
+      "text": "Punkt.",
+      "start": 48.68,
+      "end": 49.44
+    },
+    {
+      "text": "[curious]",
+      "start": 49.456,
+      "end": 49.504
+    },
+    {
+      "text": "Also:",
+      "start": 49.52,
+      "end": 50.24
+    },
+    {
+      "text": "Wie",
+      "start": 50.32,
+      "end": 50.4
+    },
+    {
+      "text": "schnell",
+      "start": 50.48,
+      "end": 50.72
+    },
+    {
+      "text": "darfst",
+      "start": 50.76,
+      "end": 50.96
+    },
+    {
+      "text": "du",
+      "start": 51,
+      "end": 51.04
+    },
+    {
+      "text": "mit",
+      "start": 51.16,
+      "end": 51.28
+    },
+    {
+      "text": "Anhänger",
+      "start": 51.36,
+      "end": 51.68
+    },
+    {
+      "text": "auf",
+      "start": 51.76,
+      "end": 51.84
+    },
+    {
+      "text": "der",
+      "start": 51.88,
+      "end": 51.92
+    },
+    {
+      "text": "Autobahn",
+      "start": 52,
+      "end": 52.4
+    },
+    {
+      "text": "fahren?",
+      "start": 52.48,
+      "end": 53.16
+    },
+    {
+      "text": "A:",
+      "start": 53.2,
+      "end": 53.76
+    },
+    {
+      "text": "Achtzig.",
+      "start": 53.84,
+      "end": 54.64
+    },
+    {
+      "text": "B:",
+      "start": 54.76,
+      "end": 55.28
+    },
+    {
+      "text": "Neunzig.",
+      "start": 55.32,
+      "end": 56.24
+    },
+    {
+      "text": "C:",
+      "start": 56.36,
+      "end": 56.8
+    },
+    {
+      "text": "Bis",
+      "start": 56.853,
+      "end": 56.96
+    },
+    {
+      "text": "der",
+      "start": 57.04,
+      "end": 57.12
+    },
+    {
+      "text": "Anhänger",
+      "start": 57.2,
+      "end": 57.52
+    },
+    {
+      "text": "überholt.",
+      "start": 57.64,
+      "end": 58.4
+    },
+    {
+      "text": "D:",
+      "start": 58.52,
+      "end": 58.96
+    },
+    {
+      "text": "Frag",
+      "start": 59,
+      "end": 59.2
+    },
+    {
+      "text": "Rüdiger.",
+      "start": 59.28,
+      "end": 60.32
+    },
+    {
+      "text": "Chaos-Level",
+      "start": 60.4,
+      "end": 61.12
+    },
+    {
+      "text": "drei!",
+      "start": 61.2,
+      "end": 61.84
+    },
+    {
+      "text": "Dank",
+      "start": 61.88,
+      "end": 62.08
+    },
+    {
+      "text": "euch.",
+      "start": 62.16,
+      "end": 62.731
+    },
+    {
+      "text": "[excited]",
+      "start": 62.743,
+      "end": 62.789
+    },
+    {
+      "text": "Jeder",
+      "start": 62.8,
+      "end": 63.04
+    },
+    {
+      "text": "Like,",
+      "start": 63.12,
+      "end": 63.52
+    },
+    {
+      "text": "jeder",
+      "start": 63.6,
+      "end": 63.84
+    },
+    {
+      "text": "Kommentar",
+      "start": 63.92,
+      "end": 64.4
+    },
+    {
+      "text": "und",
+      "start": 64.52,
+      "end": 64.64
+    },
+    {
+      "text": "jedes",
+      "start": 64.72,
+      "end": 65.04
+    },
+    {
+      "text": "Abo",
+      "start": 65.12,
+      "end": 65.36
+    },
+    {
+      "text": "macht",
+      "start": 65.4,
+      "end": 65.6
+    },
+    {
+      "text": "Rüdiger",
+      "start": 65.68,
+      "end": 66.08
+    },
+    {
+      "text": "morgen",
+      "start": 66.12,
+      "end": 66.48
+    },
+    {
+      "text": "noch",
+      "start": 66.6,
+      "end": 66.72
+    },
+    {
+      "text": "crazier.",
+      "start": 66.8,
+      "end": 67.76
+    }
+  ]
+}
