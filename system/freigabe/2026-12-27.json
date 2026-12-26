@@ -63,6 +63,12 @@
    "slot": "17:30",
    "status": "in_arbeit",
    "seit": "2026-12-26T00:45"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "20:00",
+   "status": "in_arbeit",
+   "seit": "2026-12-26T01:18"
   }
  ]
 }
