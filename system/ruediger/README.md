@@ -225,3 +225,12 @@ Weltraum-, Luft- und Stadtaufnahmen sind teuer (bis 4 s pro Bild). Mit den neuen
 - Wiederverwendbar in `scene.js`: Autobahn bei Sonnenuntergang mit Stadt am Horizont, Rückspiegel-Einstellung (`spiegel: 1` rendert ein zweites Bild nach hinten), Anhänger mit Klößen (`makeAnh`, wird zur Lok), Kette aus Gliedern, fliegender Zug auf einer Höhenlinie (`Hf`), Wohnwagen mit winkenden Leuten (`ww`), Schaffner auf dem Trittbrett (`schaff`), Bahnhof in der Luft (`bhf`), stehender Stau, der mit der Kamera mitwandert (`nah`).
 - `FIG.verkehr()` muss mit `scene.add(VK.g)` in die Szene, sonst sind die Autos unsichtbar (fehlte in Folge 9).
 - `ton_bauen.py` im Folgenordner legt alle Effekte aus `words.json` auf die Wörter.
+
+## Bausteine aus Folge 12 (`ep_2026-12-27/`, Parken auf dem Standstreifen)
+
+- Chaos-Level bleibt 3 (592 Punkte: 508 Likes, 28 Kommentare, Stand 26.12.2026). Level 4 braucht 1.500 Punkte. Quiz-Musik „Monkeys Spinning Monkeys“, Aufbau „Investigations“.
+- 163 Wörter ergaben 69,4 s Aufnahme und 67,5 s Video. Richtige Antwort: siehe `themen_log`.
+- Wiederverwendbar in `scene.js`: stehender Stau mit festen Plätzen (`autoX`, `nah` blendet Autos zwischen Kamera und Ziel von selbst aus), Grill mit Flammen und Rauch, Bratwurst (`wurst(k)`), „1 WURST“-Schilder, Bierbänke mit 24 sitzenden Gästen (`sets`, `gast`), Blaskapelle mit Tuba, Trompeten, Trommel (`kap`), Riesenrad auf Rollen mit Gondeln (`rad`, `turn`, `gond`; Rüdiger steht in `gond[0]`), Polizeiauto mit Blaulicht (`pol`, `polizist(i)`), Schere und Band, Festschild, Lichterketten, Steppenhexe, Ballons mit Fracht (`ballon`), Feuerwerk (`feuer`).
+- Traurige Kinder: `FIG.person({ kind: true, mund: { hoch: -.16, w: .26, h: .1 }, braue: .35 })`.
+- Fragt die Folge nach dem Betrag: Strafzettel zeigt „??? €“ und nur den Paragrafen, Caption ohne Betrag.
+- Bau von der Stimme bis zum fertigen Video rund 45 Minuten, davon Rendern rund 28 Minuten (54 Einstellungen, zwei Läufe).

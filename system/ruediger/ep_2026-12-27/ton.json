@@ -1,0 +1,853 @@
+{
+ "dauer": 67.5,
+ "speed": 1.06,
+ "musik": [
+  {
+   "datei": "Investigations.mp3",
+   "ab": 2,
+   "von": 0.0,
+   "bis": 28.604,
+   "pegel": 0.055,
+   "fi": 0.02,
+   "fo": 0.1
+  },
+  {
+   "datei": "Volatile_Reaction.mp3",
+   "ab": 9,
+   "von": 28.557,
+   "bis": 43.478,
+   "pegel": 0.07,
+   "fi": 0.05,
+   "fo": 0.03
+  },
+  {
+   "datei": "Investigations.mp3",
+   "ab": 20,
+   "von": 43.714,
+   "bis": 48.604,
+   "pegel": 0.045,
+   "fi": 0.2,
+   "fo": 0.15
+  },
+  {
+   "datei": "Monkeys_Spinning_Monkeys.mp3",
+   "ab": 1,
+   "von": 48.604,
+   "bis": 67.5,
+   "pegel": 0.052,
+   "fi": 0.05,
+   "fo": 1.5
+  }
+ ],
+ "sfx": [
+  {
+   "name": "reveal",
+   "t": 0,
+   "g": 0.36,
+   "rate": 1,
+   "wozu": "Prüfungsfrage"
+  },
+  {
+   "name": "sizzle",
+   "t": 0,
+   "g": 0.2,
+   "rate": 1,
+   "wozu": "Grill lodert",
+   "d": 2.2
+  },
+  {
+   "name": "airhorn",
+   "t": 0.283,
+   "g": 0.1,
+   "rate": 1.2,
+   "wozu": "Fest",
+   "d": 0.5
+  },
+  {
+   "name": "whoosh1",
+   "t": 1.358,
+   "g": 0.26,
+   "rate": 1,
+   "wozu": "Schnitt"
+  },
+  {
+   "name": "schellen",
+   "t": 1.547,
+   "g": 0.18,
+   "rate": 1,
+   "wozu": "Riesenrad",
+   "d": 0.7
+  },
+  {
+   "name": "sizzle",
+   "t": 2.038,
+   "g": 0.24,
+   "rate": 0.9,
+   "wozu": "Flammen",
+   "d": 1.3
+  },
+  {
+   "name": "pop2",
+   "t": 3.509,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Gesicht"
+  },
+  {
+   "name": "click",
+   "t": 4.377,
+   "g": 0.35,
+   "rate": 1,
+   "wozu": "Du"
+  },
+  {
+   "name": "pop1",
+   "t": 4.566,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Schild DU"
+  },
+  {
+   "name": "hupe2",
+   "t": 5.104,
+   "g": 0.18,
+   "rate": 1,
+   "wozu": "Stau",
+   "d": 0.5
+  },
+  {
+   "name": "hupe3",
+   "t": 5.434,
+   "g": 0.16,
+   "rate": 1.1,
+   "wozu": "Stau",
+   "d": 0.5
+  },
+  {
+   "name": "whoosh3",
+   "t": 6.224,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Kombi rollt neben dich"
+  },
+  {
+   "name": "pop3",
+   "t": 7.321,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "Rüdiger"
+  },
+  {
+   "name": "clownhorn",
+   "t": 8.226,
+   "g": 0.33,
+   "rate": 1,
+   "wozu": "Scheiß Rüdiger"
+  },
+  {
+   "name": "pop1",
+   "t": 9.664,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Chaos-Level"
+  },
+  {
+   "name": "beben",
+   "t": 10.16,
+   "g": 0.3,
+   "rate": 1.7,
+   "wozu": "Magen knurrt",
+   "d": 0.6
+  },
+  {
+   "name": "whoosh1",
+   "t": 10.717,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "pop2",
+   "t": 11.047,
+   "g": 0.24,
+   "rate": 0.8,
+   "wozu": "Schild 40 km"
+  },
+  {
+   "name": "wind",
+   "t": 12.528,
+   "g": 0.2,
+   "rate": 1.2,
+   "wozu": "Kombi zieht rüber",
+   "d": 1.2
+  },
+  {
+   "name": "quietsch",
+   "t": 13.953,
+   "g": 0.26,
+   "rate": 1,
+   "wozu": "bremst",
+   "d": 0.7
+  },
+  {
+   "name": "pop3",
+   "t": 14.236,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Standstreifen"
+  },
+  {
+   "name": "whoosh2",
+   "t": 15.17,
+   "g": 0.26,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "sizzle",
+   "t": 15.217,
+   "g": 0.42,
+   "rate": 1,
+   "wozu": "Grill an",
+   "d": 1.1
+  },
+  {
+   "name": "pop3",
+   "t": 16.211,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "Merkt doch keiner"
+  },
+  {
+   "name": "wind",
+   "t": 17.589,
+   "g": 0.16,
+   "rate": 0.8,
+   "wozu": "Rauch zieht",
+   "d": 1.2
+  },
+  {
+   "name": "schluerf",
+   "t": 18.557,
+   "g": 0.24,
+   "rate": 1.2,
+   "wozu": "schnuppert",
+   "d": 0.6
+  },
+  {
+   "name": "pop1",
+   "t": 19.538,
+   "g": 0.26,
+   "rate": 1,
+   "wozu": "Bestellung"
+  },
+  {
+   "name": "whoosh3",
+   "t": 20.208,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Wurst fliegt"
+  },
+  {
+   "name": "patsch",
+   "t": 20.774,
+   "g": 0.26,
+   "rate": 1,
+   "wozu": "Wurst landet"
+  },
+  {
+   "name": "whoosh1",
+   "t": 21.132,
+   "g": 0.26,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "pop1",
+   "t": 21.245,
+   "g": 0.2,
+   "rate": 0.9,
+   "wozu": "1 WURST 1"
+  },
+  {
+   "name": "pop2",
+   "t": 21.354,
+   "g": 0.21000000000000002,
+   "rate": 0.96,
+   "wozu": "1 WURST 2"
+  },
+  {
+   "name": "pop3",
+   "t": 21.462,
+   "g": 0.22,
+   "rate": 1.02,
+   "wozu": "1 WURST 3"
+  },
+  {
+   "name": "pop1",
+   "t": 21.571,
+   "g": 0.23,
+   "rate": 1.08,
+   "wozu": "1 WURST 4"
+  },
+  {
+   "name": "pop2",
+   "t": 21.679,
+   "g": 0.24000000000000002,
+   "rate": 1.1400000000000001,
+   "wozu": "1 WURST 5"
+  },
+  {
+   "name": "pop3",
+   "t": 21.788,
+   "g": 0.25,
+   "rate": 1.2,
+   "wozu": "1 WURST 6"
+  },
+  {
+   "name": "pop1",
+   "t": 21.896,
+   "g": 0.26,
+   "rate": 1.26,
+   "wozu": "1 WURST 7"
+  },
+  {
+   "name": "pop2",
+   "t": 22.005,
+   "g": 0.27,
+   "rate": 1.32,
+   "wozu": "1 WURST 8"
+  },
+  {
+   "name": "pop3",
+   "t": 22.113,
+   "g": 0.28,
+   "rate": 1.38,
+   "wozu": "1 WURST 9"
+  },
+  {
+   "name": "hupe",
+   "t": 22.16,
+   "g": 0.14,
+   "rate": 0.9,
+   "wozu": "Stau",
+   "d": 0.5
+  },
+  {
+   "name": "chaching",
+   "t": 22.443,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "312 Bestellungen"
+  },
+  {
+   "name": "gasp",
+   "t": 22.972,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Wohin?"
+  },
+  {
+   "name": "whoosh2",
+   "t": 24.679,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "klonk",
+   "t": 25.009,
+   "g": 0.22,
+   "rate": 0.8,
+   "wozu": "Bänke"
+  },
+  {
+   "name": "rumms",
+   "t": 25.604,
+   "g": 0.26,
+   "rate": 1.0,
+   "wozu": "Bierbank 1",
+   "d": 0.4
+  },
+  {
+   "name": "klonk",
+   "t": 25.745,
+   "g": 0.26,
+   "rate": 1.06,
+   "wozu": "Bierbank 2",
+   "d": 0.4
+  },
+  {
+   "name": "rumms",
+   "t": 25.887,
+   "g": 0.26,
+   "rate": 1.12,
+   "wozu": "Bierbank 3",
+   "d": 0.4
+  },
+  {
+   "name": "klonk",
+   "t": 26.028,
+   "g": 0.26,
+   "rate": 1.18,
+   "wozu": "Bierbank 4",
+   "d": 0.4
+  },
+  {
+   "name": "rumms",
+   "t": 26.17,
+   "g": 0.26,
+   "rate": 1.24,
+   "wozu": "Bierbank 5",
+   "d": 0.4
+  },
+  {
+   "name": "klonk",
+   "t": 26.311,
+   "g": 0.26,
+   "rate": 1.3,
+   "wozu": "Bierbank 6",
+   "d": 0.4
+  },
+  {
+   "name": "heulen",
+   "t": 26.774,
+   "g": 0.07,
+   "rate": 0.7,
+   "wozu": "Stille",
+   "d": 0.8
+  },
+  {
+   "name": "whoosh1",
+   "t": 28.604,
+   "g": 0.26,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "pop1",
+   "t": 28.623,
+   "g": 0.22,
+   "rate": 0.9,
+   "wozu": "Musiker 1"
+  },
+  {
+   "name": "pop3",
+   "t": 28.689,
+   "g": 0.22,
+   "rate": 0.98,
+   "wozu": "Musiker 2"
+  },
+  {
+   "name": "pop2",
+   "t": 28.755,
+   "g": 0.22,
+   "rate": 1.06,
+   "wozu": "Musiker 3"
+  },
+  {
+   "name": "pop1",
+   "t": 28.821,
+   "g": 0.22,
+   "rate": 1.1400000000000001,
+   "wozu": "Musiker 4"
+  },
+  {
+   "name": "pop3",
+   "t": 28.887,
+   "g": 0.22,
+   "rate": 1.22,
+   "wozu": "Musiker 5"
+  },
+  {
+   "name": "schiffshorn",
+   "t": 29.283,
+   "g": 0.2,
+   "rate": 2.2,
+   "wozu": "Tuba",
+   "d": 0.2
+  },
+  {
+   "name": "patsch",
+   "t": 29.519,
+   "g": 0.22,
+   "rate": 0.8,
+   "wozu": "Trommel"
+  },
+  {
+   "name": "schiffshorn",
+   "t": 29.755,
+   "g": 0.2,
+   "rate": 2.9,
+   "wozu": "Tuba",
+   "d": 0.2
+  },
+  {
+   "name": "patsch",
+   "t": 29.991,
+   "g": 0.22,
+   "rate": 0.8,
+   "wozu": "Trommel"
+  },
+  {
+   "name": "schiffshorn",
+   "t": 30.226,
+   "g": 0.2,
+   "rate": 2.2,
+   "wozu": "Tuba",
+   "d": 0.2
+  },
+  {
+   "name": "patsch",
+   "t": 30.462,
+   "g": 0.22,
+   "rate": 0.8,
+   "wozu": "Trommel"
+  },
+  {
+   "name": "whoosh3",
+   "t": 30.331,
+   "g": 0.22,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "gasp",
+   "t": 30.803,
+   "g": 0.2,
+   "rate": 0.7,
+   "wozu": "gelangweilt"
+  },
+  {
+   "name": "whoosh2",
+   "t": 32.151,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "boom",
+   "t": 32.623,
+   "g": 0.42,
+   "rate": 1,
+   "wozu": "Riesenrad landet",
+   "d": 1.2
+  },
+  {
+   "name": "rumms",
+   "t": 32.623,
+   "g": 0.34,
+   "rate": 0.8,
+   "wozu": "Riesenrad landet"
+  },
+  {
+   "name": "schellen",
+   "t": 32.83,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Riesenrad",
+   "d": 0.9
+  },
+  {
+   "name": "siren",
+   "t": 33.774,
+   "g": 0.22,
+   "rate": 1,
+   "wozu": "Tatütata",
+   "d": 1.7
+  },
+  {
+   "name": "scratch",
+   "t": 34.528,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "Schreck"
+  },
+  {
+   "name": "gasp",
+   "t": 34.66,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "Schreck"
+  },
+  {
+   "name": "klonk",
+   "t": 35.491,
+   "g": 0.24,
+   "rate": 1.5,
+   "wozu": "Schere"
+  },
+  {
+   "name": "zaehne",
+   "t": 36.038,
+   "g": 0.34,
+   "rate": 1.4,
+   "wozu": "Schnipp",
+   "d": 0.15
+  },
+  {
+   "name": "stinger",
+   "t": 36.198,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "Band durch"
+  },
+  {
+   "name": "airhorn",
+   "t": 36.387,
+   "g": 0.16,
+   "rate": 1,
+   "wozu": "Jubel",
+   "d": 0.6
+  },
+  {
+   "name": "whoosh1",
+   "t": 37.175,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "boom",
+   "t": 37.642,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "Festschild",
+   "d": 1.2
+  },
+  {
+   "name": "airhorn",
+   "t": 38.642,
+   "g": 0.18,
+   "rate": 1,
+   "wozu": "Jubel",
+   "d": 0.7
+  },
+  {
+   "name": "whoosh3",
+   "t": 39.752,
+   "g": 0.26,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "wind",
+   "t": 39.846,
+   "g": 0.22,
+   "rate": 0.8,
+   "wozu": "leere Autobahn",
+   "d": 2.2
+  },
+  {
+   "name": "rutsch",
+   "t": 40.767,
+   "g": 0.14,
+   "rate": 1.4,
+   "wozu": "Steppenhexe",
+   "d": 0.5
+  },
+  {
+   "name": "gasp",
+   "t": 42.245,
+   "g": 0.18,
+   "rate": 1,
+   "wozu": "Noch eine Wurst"
+  },
+  {
+   "name": "scratch",
+   "t": 43.478,
+   "g": 0.5,
+   "rate": 1,
+   "wozu": "Musik bricht ab"
+  },
+  {
+   "name": "pop3",
+   "t": 43.856,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Merkt … doch keiner?"
+  },
+  {
+   "name": "klonk",
+   "t": 44.654,
+   "g": 0.3,
+   "rate": 0.7,
+   "wozu": "Rad klemmt"
+  },
+  {
+   "name": "quietsch",
+   "t": 45.031,
+   "g": 0.18,
+   "rate": 0.7,
+   "wozu": "Rad klemmt",
+   "d": 0.6
+  },
+  {
+   "name": "gavel",
+   "t": 46.415,
+   "g": 0.42,
+   "rate": 1,
+   "wozu": "Strafzettel"
+  },
+  {
+   "name": "beben",
+   "t": 47.594,
+   "g": 0.3,
+   "rate": 1.7,
+   "wozu": "Magen knurrt",
+   "d": 0.6
+  },
+  {
+   "name": "whoosh1",
+   "t": 48.604,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "reveal",
+   "t": 48.887,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "Prüfungsfrage"
+  },
+  {
+   "name": "whoosh2",
+   "t": 49.962,
+   "g": 0.2,
+   "rate": 1,
+   "wozu": "Schnitt"
+  },
+  {
+   "name": "pop1",
+   "t": 51.811,
+   "g": 0.4,
+   "rate": 1,
+   "wozu": "A"
+  },
+  {
+   "name": "whoosh3",
+   "t": 52.377,
+   "g": 0.2,
+   "rate": 1,
+   "wozu": "Wurst schwebt vorbei"
+  },
+  {
+   "name": "gasp",
+   "t": 52.755,
+   "g": 0.18,
+   "rate": 1,
+   "wozu": "greift daneben"
+  },
+  {
+   "name": "pop2",
+   "t": 53.623,
+   "g": 0.4,
+   "rate": 1,
+   "wozu": "B"
+  },
+  {
+   "name": "boom",
+   "t": 54.047,
+   "g": 0.2,
+   "rate": 1.4,
+   "wozu": "Feuerwerk",
+   "d": 0.8
+  },
+  {
+   "name": "pop3",
+   "t": 55.396,
+   "g": 0.4,
+   "rate": 1,
+   "wozu": "C"
+  },
+  {
+   "name": "rutsch",
+   "t": 55.962,
+   "g": 0.2,
+   "rate": 1.4,
+   "wozu": "Nudelsalat schwebt",
+   "d": 0.5
+  },
+  {
+   "name": "pop1",
+   "t": 57.396,
+   "g": 0.4,
+   "rate": 1,
+   "wozu": "D"
+  },
+  {
+   "name": "schellen",
+   "t": 57.821,
+   "g": 0.2,
+   "rate": 1,
+   "wozu": "Oma Erna schwebt vorbei",
+   "d": 0.8
+  },
+  {
+   "name": "stinger",
+   "t": 59.245,
+   "g": 0.26,
+   "rate": 1,
+   "wozu": "Level 3"
+  },
+  {
+   "name": "boom",
+   "t": 59.811,
+   "g": 0.2,
+   "rate": 1.3,
+   "wozu": "Feuerwerk",
+   "d": 0.8
+  },
+  {
+   "name": "whoosh2",
+   "t": 60.755,
+   "g": 0.2,
+   "rate": 1,
+   "wozu": "Schnitt"
+  },
+  {
+   "name": "pop2",
+   "t": 61.057,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "Like"
+  },
+  {
+   "name": "pop3",
+   "t": 61.811,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "Kommentar"
+  },
+  {
+   "name": "pop1",
+   "t": 62.943,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "Abo"
+  },
+  {
+   "name": "clownhorn",
+   "t": 64.962,
+   "g": 0.2,
+   "rate": 1,
+   "wozu": "crazier"
+  },
+  {
+   "name": "klonk",
+   "t": 64.538,
+   "g": 0.3,
+   "rate": 0.7,
+   "wozu": "Rad löst sich"
+  },
+  {
+   "name": "rutsch",
+   "t": 65.34,
+   "g": 0.26,
+   "rate": 0.7,
+   "wozu": "Rad rollt davon",
+   "d": 0.9
+  }
+ ]
+}
