@@ -1897,5 +1897,31 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7722779927841492246",
   "youtube_url": "https://youtube.com/shorts/uLpTMuJmT8M",
   "instagram_url": "https://www.instagram.com/reel/DhV6a5wBA5C/"
+ },
+ {
+  "datum": "2026-12-26",
+  "slot": "11:30",
+  "thema": "Kleingedruckt #31: Bahn zu spät – 8 Rechte: ab 20 Min. Zugbindung weg, ab 60 Min. 25 % und Essen/Getränke, ab 120 Min. 50 %, Hotel, Taxi bis 120 €, Deutschlandticket 1,50 € je Fall, unter 4 € keine Auszahlung (EU 2021/782, bahn.de, Verbraucherzentrale, EVZ)",
+  "titel": "Bahn zu spät: Wann gibt es Geld zurück? 8 Rechte",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "A",
+  "serie": "kleingedruckt",
+  "folge": 31,
+  "vorspann": false,
+  "hook_formel": "zahl",
+  "rahmen": "preis",
+  "kaltstart": false,
+  "laenge": 67.4,
+  "test": "T14",
+  "format_test": "liste",
+  "karte_youtube": false,
+  "anfang": "v2",
+  "kette": true,
+  "quellen_antwort": "Quelle: bahn.de, Regelungen zu den Fahrgastrechten (ab 60 Minuten 25 %, ab 120 Minuten 50 %, Taxi bis 120 €; Abruf 25.12.2026): https://www.bahn.de/bahnbusiness/faq/pk/service/buchung/fahrgastrechte/regelungen · Deutschlandticket 1,50 € je Fall: https://www.bahn.de/faq/deutschlandticket-verspaetung-erstattung",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7723183536777301270",
+  "youtube_url": "https://youtube.com/shorts/SSJ8Knq_zlY",
+  "instagram_url": "https://www.instagram.com/reel/DhaJEwgxaHX/"
  }
 ]
