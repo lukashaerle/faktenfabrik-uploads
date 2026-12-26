@@ -26,6 +26,23 @@ def lum_drops(fr, fps):
     return bad
 
 
+def extra_toene(SR):
+    """Selbst erzeugte Zusatz-Töne (seit 27.12.2026): hupe (kurz), hupelang (0,9 s), hupe2 (andere Tonhöhe), tuba, tatue (Martinshorn-artig), klick (Blitz).
+    Sie liegen unter der Stimme und dürfen sich mit anderen Tönen überlappen."""
+    import numpy as np
+    def ton(fs, d, ob=5, ab=1.7, a=0.045, r=0.07, vib=0.0):      # weicher Ein-/Ausschwung, sonst meldet der Rausch-Check die Kanten
+        t = np.arange(int(d * SR)) / SR; y = np.zeros_like(t)
+        for f in fs:
+            ph = 2 * np.pi * f * (t + vib * np.sin(2 * np.pi * 5.5 * t))
+            for k in range(1, ob + 1): y += np.sin(k * ph) / k ** ab
+        h = np.sin(np.pi / 2 * np.clip(t / a, 0, 1)) ** 2 * np.sin(np.pi / 2 * np.clip((d - t) / r, 0, 1)) ** 2; y = y * h
+        return (y / np.max(np.abs(y)) * 0.42).astype(np.float32)
+    ta = np.concatenate([ton([435], .3), ton([580], .3), ton([435], .3)])
+    tu = np.concatenate([ton([87.3], .24, 9, 1.0, .03, .06), ton([87.3], .2, 9, 1.0, .03, .06), ton([65.4], .24, 9, 1.0, .03, .07, .0006)])
+    kl = np.concatenate([ton([1500], .03, 3, a=.012, r=.012), np.zeros(int(.03 * SR), np.float32), ton([900], .05, 3, a=.012, r=.02)])
+    return {'hupe': ton([392, 494], .26), 'hupelang': ton([392, 494], .9), 'hupe2': ton([330, 415], .32), 'hupe3': ton([466, 587], .22), 'tuba': tu, 'tatue': ta, 'klick': kl}
+
+
 def mix(ep, dur):
     import numpy as np
     sys.path.insert(0, LIB); import pipeline as PL
@@ -39,7 +56,8 @@ def mix(ep, dur):
     S = PL.sfx_sounds(SR); sfx = np.zeros(N + SR, np.float32)
     BUSY = {'ink': 0.27, 'hit': 0.17, 'thud': 0.20, 'whoosh': 0.19, 'ding': 0.25, 'cut': 0.09, 'swipe': 0.15, 'type': 0.15, 'tick': 0.03, 'pop': 0.085}
     RANK = {'ink': 0, 'hit': 1, 'thud': 2, 'whoosh': 3, 'ding': 4, 'cut': 5, 'swipe': 6, 'type': 6, 'tick': 6, 'pop': 7}
-    ev = json.load(open(os.path.join(ep, 'sfx.json')))['sounds']
+    EXTRA = extra_toene(SR)
+    ev = json.load(open(os.path.join(ep, 'sfx.json')))['sounds']; extra = [e for e in ev if e[1] in EXTRA and e[0] < dur - 0.3]
     taken, keep = [], []
     for te, kind, g in sorted(ev, key=lambda e: (RANK.get(e[1], 9), e[0])):
         if kind not in S or te < 0.15 or te > dur - 0.3: continue
@@ -50,7 +68,11 @@ def mix(ep, dur):
         sg = np.array(S[kind], np.float32) * g * (PL.TRANS_GAIN if kind in ('whoosh', 'ink', 'cut') else 1.0)
         r = min(len(sg) // 4, int(0.006 * SR)); ramp = np.sin(np.linspace(0, np.pi / 2, r)) ** 2; sg[:r] *= ramp; sg[len(sg) - r:] *= ramp[::-1]
         i0 = int(te * SR); sfx[i0:i0 + len(sg)] += sg[:len(sfx) - i0]
-    print('Töne:', len(keep), '·', ' '.join(f'{te:.2f}:{k}' for te, k, _ in sorted(keep)))
+    # Zusatz-Töne nie lauter als die Stimme: wo gesprochen wird, auf 16 % zurücknehmen (weich, damit nichts pumpt)
+    va = np.convolve(np.abs(np.concatenate([voice, np.zeros(SR, np.float32)])), np.ones(6615) / 6615, 'same'); leise = np.convolve(np.where(va > 0.006, 0.16, 1.0), np.ones(6615) / 6615, 'same')
+    for te, kind, g in extra:
+        i0 = int(te * SR); sg = (EXTRA[kind] * g)[:len(sfx) - i0]; sfx[i0:i0 + len(sg)] += sg * leise[i0:i0 + len(sg)]
+    print('Töne:', len(keep) + len(extra), '·', ' '.join(f'{te:.2f}:{k}' for te, k, _ in sorted(keep)))
     PL.noise_check(sfx, SR, [])
     venv = np.convolve(np.abs(voice), np.ones(4410) / 4410, 'same'); duck = np.convolve(np.where(venv > 0.01, 0.45, 1.0), np.ones(8820) / 8820, 'same')
     mx = voice + m * duck * 0.9 + sfx[:N] * 0.6
