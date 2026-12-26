@@ -1948,5 +1948,45 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7723183756810538262",
   "youtube_url": "https://youtube.com/shorts/JZvPfVh8SNk",
   "instagram_url": "https://www.instagram.com/reel/DhayVECqPRG/"
+ },
+ {
+  "datum": "2026-12-26",
+  "slot": "20:00",
+  "thema": "Rüdiger #11: Tempo mit Anhänger auf der Autobahn – Prüfungsfrage „Wie schnell darfst du mit Anhänger auf der Autobahn fahren?“ (§ 18 Abs. 5 StVO: 80 km/h; 16–20 km/h zu viel: 140 € und 1 Punkt)",
+  "titel": "Anhänger: Wie schnell auf der Autobahn? | Rüdiger",
+  "format": "standard",
+  "look": "ruediger_3d",
+  "stil": "v3",
+  "serie": "ruediger",
+  "folge": 11,
+  "vorspann": false,
+  "hook_formel": "pruefung",
+  "rahmen": "strafe",
+  "kaltstart": false,
+  "laenge": 65.9,
+  "test": "T14",
+  "format_test": "pruefung",
+  "anfang": "v2",
+  "kette": true,
+  "figuren": "v5",
+  "stimme": "Christian Plasa nsFsExJHz4xV1sOX6Kdn",
+  "musik": [
+   "Sneaky Snitch",
+   "Volatile Reaction",
+   "Fluffing a Duck"
+  ],
+  "richtig": "A",
+  "chaos_level": 3,
+  "chaos_punkte": 534,
+  "chaos_zahlen": {
+   "likes": 453,
+   "kommentare": 27,
+   "neue_abos": null,
+   "stand": "2026-12-25 01:15"
+  },
+  "quellen_antwort": "Quelle: Straßenverkehrs-Ordnung, § 18 (Abruf 25.12.2026): https://www.gesetze-im-internet.de/stvo_2013/__18.html · Bußgeld mit Anhänger: https://www.bussgeldrechner.org/anhaenger.html",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7723184016198765846",
+  "youtube_url": "https://youtube.com/shorts/LWV57Yc1F2Y",
+  "instagram_url": "https://www.instagram.com/reel/DhbDw7_PNIV/"
  }
 ]
