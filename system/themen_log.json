@@ -1923,5 +1923,30 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7723183536777301270",
   "youtube_url": "https://youtube.com/shorts/SSJ8Knq_zlY",
   "instagram_url": "https://www.instagram.com/reel/DhaJEwgxaHX/"
+ },
+ {
+  "datum": "2026-12-26",
+  "slot": "17:30",
+  "thema": "Wer hat recht? #4: Vermieter will die Schwester nach drei Wochen rauswerfen – Besuchsverbot im Mietvertrag in der Regel unwirksam, Richtwert sechs Wochen am Stück (kein Gesetz), danach informieren/Erlaubnis, sonst im Extremfall Kündigung; Hund darf zu Besuch mit (R+V)",
+  "titel": "Wie lange darf Besuch bleiben? | Wer hat recht?",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "A",
+  "serie": "recht",
+  "folge": 4,
+  "vorspann": false,
+  "hook_formel": "aussage",
+  "rahmen": "mythos",
+  "kaltstart": false,
+  "laenge": 62.4,
+  "test": "T14",
+  "format_test": "recht",
+  "anfang": "v2",
+  "kette": true,
+  "quellen_antwort": "Quelle: R+V-Infocenter, „Gast oder Untermieter“ (12.08.2025) – Besuchsverbote im Mietvertrag sind in der Regel unwirksam, Richtwert sechs Wochen am Stück (Abruf 25.12.2026): https://www.ruv.de/newsroom/infocenter/gast-oder-untermieter",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7723183756810538262",
+  "youtube_url": "https://youtube.com/shorts/JZvPfVh8SNk",
+  "instagram_url": "https://www.instagram.com/reel/DhayVECqPRG/"
  }
 ]
