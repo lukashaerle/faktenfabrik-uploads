@@ -112,6 +112,12 @@
     "quellen_antwort": "Quelle: Verbraucherzentrale, „Ihre Rechte im Supermarkt“ (es gilt der Preis an der Kasse, kaufen musst du nicht; Stand 22.07.2026, Abruf 27.12.2026): https://www.verbraucherzentrale.de/kundenrechte/ihre-rechte-im-supermarkt-11-fakten-fuer-den-einkauf-39910 · Bußgeld: § 20 PAngV, https://www.gesetze-im-internet.de/pangv_2022/__20.html"
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "20:00",
+   "status": "in_arbeit",
+   "seit": "2026-12-27T01:27"
   }
  ]
 }
