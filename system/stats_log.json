@@ -4800,6 +4800,813 @@
      "hinweis": "keine Daten (Apify Monatslimit erreicht; vidIQ-Videotools kosten Credits)"
     }
    ]
+  },
+  {
+   "datum": "2026-12-27",
+   "stand": "21:02 Berlin (Wochenreview Mo 21.12. bis So 27.12.)",
+   "zeitraum": {
+    "von": "2026-12-21",
+    "bis": "2026-12-27"
+   },
+   "kanaele": {
+    "tiktok": {
+     "follower": 48,
+     "herzen_gesamt": 1376,
+     "videos": 120,
+     "aufrufe_letzte25": 11678,
+     "likes_letzte25": 254,
+     "kommentare_letzte25": 5,
+     "aufrufe_woche": 8528,
+     "likes_woche": 212,
+     "kommentare_woche": 4,
+     "shares_woche": 7,
+     "median_letzte25": 304,
+     "quelle": "Apify clockworks/tiktok-profile-scraper"
+    },
+    "youtube": {
+     "abonnenten": 131,
+     "aufrufe_gesamt": 122814,
+     "videos": 117,
+     "aufrufe_letzte25_shorts": 28196,
+     "likes_letzte25_shorts": 357,
+     "kommentare_letzte25_shorts": 39,
+     "aufrufe_woche": 23516,
+     "likes_woche": 308,
+     "kommentare_woche": 35,
+     "median_letzte25": 1079,
+     "quelle": "vidIQ user_channels + Apify grow_media"
+    },
+    "instagram": {
+     "aufrufe_letzte25": 18030,
+     "likes_letzte25": 286,
+     "kommentare_letzte25": 14,
+     "aufrufe_woche": 16235,
+     "likes_woche": 259,
+     "kommentare_woche": 11,
+     "median_letzte25": 374,
+     "hinweis": "Follower nicht abrufbar (Reel-Scraper liefert sie nicht; apify/instagram-scraper lieferte sie am 18.12. in metaData.followersCount)",
+     "quelle": "Apify apify/instagram-reel-scraper"
+    }
+   },
+   "trend_radar": [
+    {
+     "begriff": "Hollow Purple / Gojo-Filter",
+     "suchfrage": "Was ist Hollow Purple?",
+     "quelle_trend": "https://virlo.ai/trends/gojo-hollow-purple-imaginary-mass",
+     "alter_tage": 7,
+     "fakt": "Purpur ist keine Spektralfarbe",
+     "quelle_fakt": "https://www.snexplores.org/article/color-purple-exists-only-in-brain",
+     "erfuellt": [
+      1,
+      3,
+      5
+     ]
+    },
+    {
+     "begriff": "2027-Vogel (Opium Bird)",
+     "suchfrage": "Was bedeutet der 2027-Vogel?",
+     "quelle_trend": "https://trendrundown.com/x/what-is-the-2027-bird-meme",
+     "alter_tage": 1202,
+     "fakt": "Größter bekannter Vogel: Vorombe titan, rund 3 m hoch",
+     "quelle_fakt": "https://www.spektrum.de/news/der-groesste-vogel-aller-zeiten/1594088",
+     "erfuellt": [
+      1,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "begriff": "I want a hamburger, please sir",
+     "suchfrage": "Dürfen Hunde Hamburger essen?",
+     "quelle_trend": "https://songseek.com/meme/i-want-a-hamburger-please-sir",
+     "alter_tage": 32,
+     "fakt": "Zwiebeln sind für Hunde giftig, roh und gekocht",
+     "quelle_fakt": "https://www.royalcanin.com/at/dogs/health-and-wellbeing/10-toxic-foods-you-shouldnt-give-your-dog",
+     "erfuellt": [
+      1,
+      3,
+      4,
+      5
+     ]
+    }
+   ],
+   "videos": [
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "kleingedruckt",
+     "folge": 26,
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "laenge": 35.6,
+     "format": "standard",
+     "datum": "2026-12-21",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #26: Weihnachtstrinkgeld für Paketboten – DHL/Deutsche Post erlauben Trinkgeld und kleine Sachge",
+     "tiktok": {
+      "id": "7721676706456538390",
+      "aufrufe": 248,
+      "likes": 10,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DhNRLUHAwip",
+      "aufrufe": 434,
+      "likes": 4,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "POu0_40jHUI",
+      "aufrufe": 1043,
+      "likes": 9,
+      "kommentare": 4
+     },
+     "nachmessung": "48h"
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "erklaert",
+     "saeule": "C",
+     "hook_formel": "zahl",
+     "laenge": 38.6,
+     "format": "standard",
+     "datum": "2026-12-21",
+     "slot": "17:30",
+     "thema": "Kurz erklärt: Warum gibt es fast nie weiße Weihnachten? – DWD-Definition: an allen drei Tagen 24.–26.12. mind.",
+     "tiktok": {
+      "id": "7721676981133151510",
+      "aufrufe": 233,
+      "likes": 8,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DhN6X3QBQMj",
+      "aufrufe": 260,
+      "likes": 3,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "K4m7wt-iqx4",
+      "aufrufe": 1485,
+      "likes": 16,
+      "kommentare": 0
+     },
+     "nachmessung": "48h"
+    },
+    {
+     "stil": "v3",
+     "look": "ruediger_3d",
+     "serie": "ruediger",
+     "folge": 6,
+     "hook_formel": "figur",
+     "laenge": 36.3,
+     "format": "standard",
+     "datum": "2026-12-21",
+     "slot": "20:00",
+     "thema": "Rüdiger #6: Nebelschlussleuchte bei Nieselregen (§ 17 Abs. 3 StVO: nur wenn durch Nebel die Sichtweite unter 5",
+     "tiktok": {
+      "id": "7721677237950500118",
+      "aufrufe": 231,
+      "likes": 7,
+      "kommentare": 1,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DhOL6OOBoSU",
+      "aufrufe": 1355,
+      "likes": 47,
+      "kommentare": 3
+     },
+     "youtube": {
+      "id": "RKxlNjd0dvs",
+      "aufrufe": 1129,
+      "likes": 14,
+      "kommentare": 0
+     },
+     "nachmessung": "48h"
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "kleingedruckt",
+     "folge": 27,
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "laenge": 37.8,
+     "format": "standard",
+     "datum": "2026-12-22",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #27: Ist Heiligabend ein Feiertag? – 24.12. und 31.12. sind keine gesetzlichen Feiertage, sonder",
+     "tiktok": {
+      "id": "7722133601923599639",
+      "aufrufe": 338,
+      "likes": 18,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DhQQYGLKW1R",
+      "aufrufe": 1913,
+      "likes": 27,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "jsf7WzDwTmg",
+      "aufrufe": 1695,
+      "likes": 21,
+      "kommentare": 0
+     },
+     "nachmessung": "48h"
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "mythos",
+     "folge": 26,
+     "saeule": "C",
+     "hook_formel": "zahl",
+     "laenge": 37.2,
+     "format": "standard",
+     "datum": "2026-12-22",
+     "slot": "17:30",
+     "thema": "Mythos oder Fakt? #26: Schmilzt ein Schneemann mit Jacke schneller? – MYTHOS. Jacke erzeugt keine Wärme, sie d",
+     "tiktok": {
+      "id": "7722134221245910294",
+      "aufrufe": 264,
+      "likes": 7,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DhQfLxFiRrV",
+      "aufrufe": 142,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "yvjoXfW49AI",
+      "aufrufe": 1049,
+      "likes": 15,
+      "kommentare": 0
+     },
+     "nachmessung": "48h"
+    },
+    {
+     "stil": "v3",
+     "look": "ruediger_3d",
+     "serie": "ruediger",
+     "folge": 7,
+     "hook_formel": "figur",
+     "laenge": 35.9,
+     "format": "standard",
+     "datum": "2026-12-22",
+     "slot": "20:00",
+     "thema": "Rüdiger #7: Parken auf dem Behindertenparkplatz „nur kurz“ (nur mit gut sichtbar ausgelegtem Parkausweis; unbe",
+     "tiktok": {
+      "id": "7722134670195952918",
+      "aufrufe": 256,
+      "likes": 18,
+      "kommentare": 1,
+      "shares": 1
+     },
+     "instagram": {
+      "shortcode": "DhQwrqABpqQ",
+      "aufrufe": 1273,
+      "likes": 40,
+      "kommentare": 1
+     },
+     "youtube": {
+      "id": "9ft55P95xqE",
+      "aufrufe": 1089,
+      "likes": 13,
+      "kommentare": 3
+     },
+     "nachmessung": "48h"
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "kleingedruckt",
+     "folge": 28,
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "laenge": 67.3,
+     "test": "T14",
+     "format_test": "liste",
+     "format": "standard",
+     "datum": "2026-12-23",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #28: 8 Promille-Regeln, die teuer werden – Fahranfänger/unter 21 0,0 ‰ (250 €), ab 0,3 ‰ mit Aus",
+     "tiktok": {
+      "id": "7722487351456369942",
+      "aufrufe": 249,
+      "likes": 4,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DhStMEJhVm7",
+      "aufrufe": 171,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "luXZKS1D-EM",
+      "aufrufe": 1014,
+      "likes": 12,
+      "kommentare": 2
+     },
+     "nachmessung": "48h",
+     "instagram_fassung": "stumme Karte"
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "recht",
+     "folge": 1,
+     "saeule": "A",
+     "hook_formel": "streit",
+     "laenge": 67.9,
+     "test": "T14",
+     "format_test": "recht",
+     "format": "standard",
+     "datum": "2026-12-23",
+     "slot": "17:30",
+     "thema": "Wer hat recht? #1: Zwei Radfahrer nebeneinander, du kommst nicht vorbei – nebeneinander erlaubt, solange niema",
+     "tiktok": {
+      "id": "7722487742885596438",
+      "aufrufe": 246,
+      "likes": 6,
+      "kommentare": 0,
+      "shares": 2
+     },
+     "instagram": {
+      "shortcode": "DhTEAqotWRN",
+      "aufrufe": 1386,
+      "likes": 16,
+      "kommentare": 5
+     },
+     "youtube": {
+      "id": "CuwYqWl-lnw",
+      "aufrufe": 1846,
+      "likes": 33,
+      "kommentare": 2
+     },
+     "nachmessung": "48h"
+    },
+    {
+     "stil": "v3",
+     "look": "ruediger_3d",
+     "serie": "ruediger",
+     "folge": 8,
+     "saeule": "A",
+     "hook_formel": "pruefung",
+     "laenge": 63.3,
+     "test": "T14",
+     "format_test": "pruefung",
+     "format": "standard",
+     "datum": "2026-12-23",
+     "slot": "20:00",
+     "thema": "Rüdiger #8: Rüdiger rast durch die Spielstraße – Prüfungsfrage „Wie schnell darfst du hier fahren?“ (Lösung ni",
+     "tiktok": {
+      "id": "7722488165524622614",
+      "aufrufe": 245,
+      "likes": 14,
+      "kommentare": 0,
+      "shares": 1
+     },
+     "instagram": {
+      "shortcode": "DhTVdGAANpk",
+      "aufrufe": 168,
+      "likes": 4,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "rin9YKBpFTc",
+      "aufrufe": 1079,
+      "likes": 12,
+      "kommentare": 8
+     },
+     "nachmessung": "48h"
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "kleingedruckt",
+     "folge": 29,
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "laenge": 63.6,
+     "test": "T14",
+     "format_test": "liste",
+     "format": "standard",
+     "datum": "2026-12-24",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #29: Geschenk kaputt? 8 Regeln, die dein Geld retten – 2 Jahre Gewährleistung, Reparatur statt n",
+     "tiktok": {
+      "id": "7722779195788496150",
+      "aufrufe": 252,
+      "likes": 2,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DhU_pdpzOB-",
+      "aufrufe": 150,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "6TYFJgAfDSY",
+      "aufrufe": 607,
+      "likes": 8,
+      "kommentare": 0
+     },
+     "nachmessung": "48h",
+     "instagram_fassung": "stumme Karte"
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "recht",
+     "folge": 2,
+     "saeule": "A",
+     "hook_formel": "frage",
+     "laenge": 67.7,
+     "test": "T14",
+     "format_test": "recht",
+     "format": "standard",
+     "datum": "2026-12-24",
+     "slot": "17:30",
+     "thema": "Wer hat recht? #2: Supermarkt-Parkplatz – du kommst von rechts, der andere fährt durch – auf öffentlichen Park",
+     "tiktok": {
+      "id": "7722779631467646230",
+      "aufrufe": 232,
+      "likes": 2,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DhVoxcgtOCU",
+      "aufrufe": 1469,
+      "likes": 16,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "zqR_EsXiKCI",
+      "aufrufe": 1091,
+      "likes": 13,
+      "kommentare": 2
+     },
+     "nachmessung": "48h"
+    },
+    {
+     "stil": "v3",
+     "look": "ruediger_3d",
+     "serie": "ruediger",
+     "folge": 9,
+     "hook_formel": "pruefung",
+     "laenge": 68.9,
+     "test": "T14",
+     "format_test": "pruefung",
+     "format": "standard",
+     "datum": "2026-12-24",
+     "slot": "20:00",
+     "thema": "Rüdiger #9: Rechts überholen auf der Autobahn – Prüfungsfrage „Wann darfst du auf der Autobahn rechts überhole",
+     "tiktok": {
+      "id": "7722779927841492246",
+      "aufrufe": 238,
+      "likes": 6,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DhV6a5wBA5C",
+      "aufrufe": 1051,
+      "likes": 33,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "uLpTMuJmT8M",
+      "aufrufe": 980,
+      "likes": 16,
+      "kommentare": 3
+     },
+     "nachmessung": "48h"
+    },
+    {
+     "stil": "v3",
+     "look": "figuren",
+     "serie": "nachgerechnet",
+     "folge": 1,
+     "hook_formel": "unmoeglich",
+     "laenge": 56.5,
+     "test": "T14",
+     "format_test": "nachgerechnet",
+     "format": "standard",
+     "datum": "2026-12-25",
+     "slot": "11:30",
+     "thema": "Nachgerechnet #1: Wie viele Drohnen braucht dein Haus, um zu fliegen? – 1 Drohne (249 g) trägt 181 g, du 442, ",
+     "tiktok": {
+      "id": "7723177870901841175",
+      "aufrufe": 701,
+      "likes": 29,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DhXkVfUIZZn",
+      "aufrufe": 1529,
+      "likes": 9,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "Du_MFo3eOKg",
+      "aufrufe": 2362,
+      "likes": 21,
+      "kommentare": 0
+     },
+     "nachmessung": "48h"
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "recht",
+     "folge": 3,
+     "saeule": "A",
+     "hook_formel": "aussage",
+     "laenge": 65.3,
+     "test": "T14",
+     "format_test": "recht",
+     "format": "standard",
+     "datum": "2026-12-25",
+     "slot": "17:30",
+     "thema": "Wer hat recht? #3: Trennung, er will die Diamantohrringe zurück – Trennung allein ist kein grober Undank (§ 53",
+     "tiktok": {
+      "id": "7723178200028794134",
+      "aufrufe": 753,
+      "likes": 7,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DhYNh6MqYpE",
+      "aufrufe": 1356,
+      "likes": 13,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "WWuAH8evCqM",
+      "aufrufe": 1502,
+      "likes": 22,
+      "kommentare": 0
+     },
+     "nachmessung": "48h"
+    },
+    {
+     "stil": "v3",
+     "look": "ruediger_3d",
+     "serie": "ruediger",
+     "folge": 10,
+     "hook_formel": "pruefung",
+     "laenge": 64.4,
+     "test": "T14",
+     "format_test": "pruefung",
+     "format": "standard",
+     "datum": "2026-12-25",
+     "slot": "20:00",
+     "thema": "Rüdiger #10: Umweltzone ohne Plakette – Prüfungsfrage „Was kostet die Umweltzone ohne Plakette?“ (Bußgeldkatal",
+     "tiktok": {
+      "id": "7723178432254758166",
+      "aufrufe": 708,
+      "likes": 8,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DhYfF3Oz7zG",
+      "aufrufe": 1136,
+      "likes": 19,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "WGECSinA2vE",
+      "aufrufe": 830,
+      "likes": 8,
+      "kommentare": 2
+     },
+     "nachmessung": "48h"
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "kleingedruckt",
+     "folge": 31,
+     "saeule": "A",
+     "hook_formel": "zahl",
+     "laenge": 67.4,
+     "test": "T14",
+     "format_test": "liste",
+     "format": "standard",
+     "datum": "2026-12-26",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #31: Bahn zu spät – 8 Rechte: ab 20 Min. Zugbindung weg, ab 60 Min. 25 % und Essen/Getränke, ab ",
+     "tiktok": {
+      "id": "7723183536777301270",
+      "aufrufe": 707,
+      "likes": 26,
+      "kommentare": 2,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DhaJEwgxaHX",
+      "aufrufe": 141,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "SSJ8Knq_zlY",
+      "aufrufe": 1158,
+      "likes": 20,
+      "kommentare": 0
+     },
+     "instagram_fassung": "stumme Karte"
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "recht",
+     "folge": 4,
+     "saeule": "A",
+     "hook_formel": "aussage",
+     "laenge": 62.4,
+     "test": "T14",
+     "format_test": "recht",
+     "format": "standard",
+     "datum": "2026-12-26",
+     "slot": "17:30",
+     "thema": "Wer hat recht? #4: Vermieter will die Schwester nach drei Wochen rauswerfen – Besuchsverbot im Mietvertrag in ",
+     "tiktok": {
+      "id": "7723183756810538262",
+      "aufrufe": 720,
+      "likes": 5,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DhayVECqPRG",
+      "aufrufe": 1364,
+      "likes": 21,
+      "kommentare": 2
+     },
+     "youtube": {
+      "id": "JZvPfVh8SNk",
+      "aufrufe": 949,
+      "likes": 12,
+      "kommentare": 0
+     }
+    },
+    {
+     "stil": "v3",
+     "look": "ruediger_3d",
+     "serie": "ruediger",
+     "folge": 11,
+     "hook_formel": "pruefung",
+     "laenge": 65.9,
+     "test": "T14",
+     "format_test": "pruefung",
+     "format": "standard",
+     "datum": "2026-12-26",
+     "slot": "20:00",
+     "thema": "Rüdiger #11: Tempo mit Anhänger auf der Autobahn – Prüfungsfrage „Wie schnell darfst du mit Anhänger auf der A",
+     "tiktok": {
+      "id": "7723184016198765846",
+      "aufrufe": 721,
+      "likes": 16,
+      "kommentare": 0,
+      "shares": 2
+     },
+     "instagram": {
+      "shortcode": "DhbDw7_PNIV",
+      "aufrufe": 374,
+      "likes": 4,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "LWV57Yc1F2Y",
+      "aufrufe": 930,
+      "likes": 18,
+      "kommentare": 2
+     }
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "kleingedruckt",
+     "folge": 32,
+     "saeule": "C",
+     "hook_formel": "recht",
+     "laenge": 69.05,
+     "test": "T14",
+     "format_test": "liste",
+     "format": "standard",
+     "datum": "2026-12-27",
+     "slot": "11:30",
+     "thema": "Kleingedruckt #32: 8 Dinge, die dein Vermieter nicht darf – Kaution max. 3 Kaltmieten und in 3 Raten (§ 551 BG",
+     "tiktok": {
+      "id": "7723839991033400598",
+      "aufrufe": 736,
+      "likes": 11,
+      "kommentare": 0,
+      "shares": 1
+     },
+     "instagram": {
+      "shortcode": "Dhct7HICqDC",
+      "aufrufe": 169,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "QQGLYw73U-w",
+      "aufrufe": 977,
+      "likes": 10,
+      "kommentare": 5
+     },
+     "instagram_fassung": "stumme Karte"
+    },
+    {
+     "stil": "v3",
+     "look": "flach",
+     "serie": "recht",
+     "folge": 5,
+     "saeule": "A",
+     "hook_formel": "aussage",
+     "laenge": 68.1,
+     "test": "T14",
+     "format_test": "recht",
+     "format": "standard",
+     "datum": "2026-12-27",
+     "slot": "17:30",
+     "thema": "Wer hat recht? #5: Grüner Pfeil an der roten Ampel – das Schild erlaubt das Rechtsabbiegen nur, keine Pflicht;",
+     "tiktok": {
+      "id": "7723840361730149654",
+      "aufrufe": 304,
+      "likes": 4,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DhdXI0Py63X",
+      "aufrufe": 253,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "wNH_aGFppQ8",
+      "aufrufe": 699,
+      "likes": 15,
+      "kommentare": 2
+     }
+    },
+    {
+     "stil": "v3",
+     "look": "ruediger_3d",
+     "serie": "ruediger",
+     "folge": 12,
+     "hook_formel": "pruefung",
+     "laenge": 67.5,
+     "test": "T14",
+     "format_test": "pruefung",
+     "format": "standard",
+     "datum": "2026-12-27",
+     "slot": "20:00",
+     "thema": "Rüdiger #12: Parken auf dem Standstreifen – Prüfungsfrage „Was kostet Parken auf dem Standstreifen?“ (§ 18 Abs",
+     "tiktok": {
+      "id": "7723840627154242838",
+      "aufrufe": 146,
+      "likes": 4,
+      "kommentare": 0,
+      "shares": 0
+     },
+     "instagram": {
+      "shortcode": "DhdouY6v5J4",
+      "aufrufe": 141,
+      "likes": 1,
+      "kommentare": 0
+     },
+     "youtube": {
+      "id": "zDM3ePaOjZk",
+      "aufrufe": 2,
+      "likes": 0,
+      "kommentare": 0
+     },
+     "hinweis": "bei Abruf ca. 1 h alt, nicht gewertet"
+    }
+   ]
   }
  ]
 }
