@@ -1,0 +1,844 @@
+{
+ "words": [
+  {
+   "text": "Prüfungsfrage.",
+   "start": 0.08,
+   "end": 1.24
+  },
+  {
+   "text": "Montag,",
+   "start": 1.52,
+   "end": 2.24
+  },
+  {
+   "text": "sieben",
+   "start": 2.32,
+   "end": 2.48
+  },
+  {
+   "text": "Uhr",
+   "start": 2.56,
+   "end": 2.72
+  },
+  {
+   "text": "zwanzig.",
+   "start": 2.76,
+   "end": 3.68
+  },
+  {
+   "text": "Minus",
+   "start": 3.76,
+   "end": 4.08
+  },
+  {
+   "text": "fünf",
+   "start": 4.16,
+   "end": 4.32
+  },
+  {
+   "text": "Grad.",
+   "start": 4.4,
+   "end": 5.12
+  },
+  {
+   "text": "Du",
+   "start": 5.2,
+   "end": 5.28
+  },
+  {
+   "text": "fährst",
+   "start": 5.32,
+   "end": 5.52
+  },
+  {
+   "text": "zur",
+   "start": 5.56,
+   "end": 5.68
+  },
+  {
+   "text": "Arbeit.",
+   "start": 5.76,
+   "end": 6.32
+  },
+  {
+   "text": "Und",
+   "start": 6.56,
+   "end": 6.72
+  },
+  {
+   "text": "vor",
+   "start": 6.8,
+   "end": 6.96
+  },
+  {
+   "text": "dir:",
+   "start": 7.04,
+   "end": 7.36
+  },
+  {
+   "text": "Rüdiger.",
+   "start": 7.76,
+   "end": 8.32
+  },
+  {
+   "text": "Scheiß",
+   "start": 8.72,
+   "end": 9.04
+  },
+  {
+   "text": "Rüdiger.",
+   "start": 9.12,
+   "end": 9.6
+  },
+  {
+   "text": "Rüdiger",
+   "start": 10.08,
+   "end": 10.4
+  },
+  {
+   "text": "ist",
+   "start": 10.48,
+   "end": 10.56
+  },
+  {
+   "text": "spät",
+   "start": 10.64,
+   "end": 10.8
+  },
+  {
+   "text": "dran.",
+   "start": 10.88,
+   "end": 11.2
+  },
+  {
+   "text": "Auf",
+   "start": 11.44,
+   "end": 11.52
+  },
+  {
+   "text": "dem",
+   "start": 11.6,
+   "end": 11.68
+  },
+  {
+   "text": "Dach:",
+   "start": 11.76,
+   "end": 12.16
+  },
+  {
+   "text": "ein",
+   "start": 12.24,
+   "end": 12.32
+  },
+  {
+   "text": "halber",
+   "start": 12.4,
+   "end": 12.72
+  },
+  {
+   "text": "Meter",
+   "start": 12.88,
+   "end": 13.04
+  },
+  {
+   "text": "Schnee.",
+   "start": 13.12,
+   "end": 13.44
+  },
+  {
+   "text": "Also",
+   "start": 13.76,
+   "end": 14
+  },
+  {
+   "text": "fährt",
+   "start": 14.08,
+   "end": 14.32
+  },
+  {
+   "text": "Scheiß",
+   "start": 14.36,
+   "end": 14.64
+  },
+  {
+   "text": "Rüdiger",
+   "start": 14.72,
+   "end": 15.04
+  },
+  {
+   "text": "einfach",
+   "start": 15.12,
+   "end": 15.44
+  },
+  {
+   "text": "los.",
+   "start": 15.52,
+   "end": 15.96
+  },
+  {
+   "text": "„Merkt",
+   "start": 16.144,
+   "end": 16.4
+  },
+  {
+   "text": "doch",
+   "start": 16.52,
+   "end": 16.64
+  },
+  {
+   "text": "keiner.“",
+   "start": 16.72,
+   "end": 17.12
+  },
+  {
+   "text": "Aber",
+   "start": 17.504,
+   "end": 17.6
+  },
+  {
+   "text": "der",
+   "start": 17.68,
+   "end": 17.76
+  },
+  {
+   "text": "erste",
+   "start": 17.84,
+   "end": 18.08
+  },
+  {
+   "text": "Schneeball",
+   "start": 18.16,
+   "end": 18.56
+  },
+  {
+   "text": "klatscht",
+   "start": 18.64,
+   "end": 19.04
+  },
+  {
+   "text": "auf",
+   "start": 19.12,
+   "end": 19.2
+  },
+  {
+   "text": "deine",
+   "start": 19.24,
+   "end": 19.44
+  },
+  {
+   "text": "Scheibe.",
+   "start": 19.52,
+   "end": 20
+  },
+  {
+   "text": "Also",
+   "start": 20.16,
+   "end": 20.4
+  },
+  {
+   "text": "hupst",
+   "start": 20.48,
+   "end": 20.72
+  },
+  {
+   "text": "du.",
+   "start": 20.8,
+   "end": 20.96
+  },
+  {
+   "text": "Aber",
+   "start": 21.36,
+   "end": 21.52
+  },
+  {
+   "text": "vom",
+   "start": 21.6,
+   "end": 21.76
+  },
+  {
+   "text": "Hupen",
+   "start": 21.8,
+   "end": 22.16
+  },
+  {
+   "text": "löst",
+   "start": 22.32,
+   "end": 22.56
+  },
+  {
+   "text": "sich",
+   "start": 22.64,
+   "end": 22.72
+  },
+  {
+   "text": "die",
+   "start": 22.8,
+   "end": 22.88
+  },
+  {
+   "text": "Eisplatte.",
+   "start": 22.92,
+   "end": 23.52
+  },
+  {
+   "text": "Und",
+   "start": 23.76,
+   "end": 23.92
+  },
+  {
+   "text": "fliegt.",
+   "start": 24,
+   "end": 24.4
+  },
+  {
+   "text": "Wie",
+   "start": 24.64,
+   "end": 24.8
+  },
+  {
+   "text": "ein",
+   "start": 24.88,
+   "end": 25.04
+  },
+  {
+   "text": "Ufo!",
+   "start": 25.12,
+   "end": 25.6
+  },
+  {
+   "text": "Aber",
+   "start": 26,
+   "end": 26.16
+  },
+  {
+   "text": "drunter",
+   "start": 26.24,
+   "end": 26.64
+  },
+  {
+   "text": "liegt",
+   "start": 26.72,
+   "end": 26.96
+  },
+  {
+   "text": "noch",
+   "start": 27.04,
+   "end": 27.12
+  },
+  {
+   "text": "mehr",
+   "start": 27.2,
+   "end": 27.36
+  },
+  {
+   "text": "Schnee.",
+   "start": 27.44,
+   "end": 27.76
+  },
+  {
+   "text": "Also",
+   "start": 28.08,
+   "end": 28.4
+  },
+  {
+   "text": "rodeln",
+   "start": 28.48,
+   "end": 28.8
+  },
+  {
+   "text": "Kinder",
+   "start": 28.96,
+   "end": 29.2
+  },
+  {
+   "text": "vom",
+   "start": 29.28,
+   "end": 29.44
+  },
+  {
+   "text": "Dach.",
+   "start": 29.52,
+   "end": 29.84
+  },
+  {
+   "text": "Aber",
+   "start": 30.24,
+   "end": 30.4
+  },
+  {
+   "text": "Hochlaufen",
+   "start": 30.48,
+   "end": 31.04
+  },
+  {
+   "text": "ist",
+   "start": 31.12,
+   "end": 31.2
+  },
+  {
+   "text": "anstrengend.",
+   "start": 31.28,
+   "end": 31.96
+  },
+  {
+   "text": "Also",
+   "start": 32.08,
+   "end": 32.32
+  },
+  {
+   "text": "kommt",
+   "start": 32.48,
+   "end": 32.64
+  },
+  {
+   "text": "ein",
+   "start": 32.72,
+   "end": 32.8
+  },
+  {
+   "text": "Skilift.",
+   "start": 32.88,
+   "end": 33.56
+  },
+  {
+   "text": "Aber",
+   "start": 33.83,
+   "end": 34
+  },
+  {
+   "text": "Rodeln",
+   "start": 34.08,
+   "end": 34.48
+  },
+  {
+   "text": "macht",
+   "start": 34.56,
+   "end": 34.72
+  },
+  {
+   "text": "hungrig.",
+   "start": 34.8,
+   "end": 35.36
+  },
+  {
+   "text": "Also",
+   "start": 35.6,
+   "end": 35.92
+  },
+  {
+   "text": "baut",
+   "start": 35.96,
+   "end": 36.16
+  },
+  {
+   "text": "Oma",
+   "start": 36.24,
+   "end": 36.48
+  },
+  {
+   "text": "Erna",
+   "start": 36.56,
+   "end": 36.88
+  },
+  {
+   "text": "eine",
+   "start": 36.92,
+   "end": 37.12
+  },
+  {
+   "text": "Hütte",
+   "start": 37.2,
+   "end": 37.44
+  },
+  {
+   "text": "aufs",
+   "start": 37.56,
+   "end": 37.72
+  },
+  {
+   "text": "Dach.",
+   "start": 37.76,
+   "end": 38
+  },
+  {
+   "text": "Aber",
+   "start": 38.32,
+   "end": 38.56
+  },
+  {
+   "text": "jetzt",
+   "start": 38.64,
+   "end": 38.88
+  },
+  {
+   "text": "kommt",
+   "start": 38.96,
+   "end": 39.12
+  },
+  {
+   "text": "eine",
+   "start": 39.2,
+   "end": 39.36
+  },
+  {
+   "text": "Brücke.",
+   "start": 39.44,
+   "end": 39.84
+  },
+  {
+   "text": "Also",
+   "start": 40.16,
+   "end": 40.48
+  },
+  {
+   "text": "wird",
+   "start": 40.56,
+   "end": 40.72
+  },
+  {
+   "text": "sie",
+   "start": 40.8,
+   "end": 40.88
+  },
+  {
+   "text": "zur",
+   "start": 40.92,
+   "end": 41.04
+  },
+  {
+   "text": "Sprungschanze!",
+   "start": 41.12,
+   "end": 42.08
+  },
+  {
+   "text": "Das",
+   "start": 42.4,
+   "end": 42.56
+  },
+  {
+   "text": "ist",
+   "start": 42.64,
+   "end": 42.72
+  },
+  {
+   "text": "das",
+   "start": 42.8,
+   "end": 42.96
+  },
+  {
+   "text": "Skigebiet",
+   "start": 43.04,
+   "end": 43.52
+  },
+  {
+   "text": "von",
+   "start": 43.6,
+   "end": 43.76
+  },
+  {
+   "text": "Rüdiger!",
+   "start": 43.84,
+   "end": 44.48
+  },
+  {
+   "text": "Und",
+   "start": 44.8,
+   "end": 44.96
+  },
+  {
+   "text": "du?",
+   "start": 45.04,
+   "end": 45.28
+  },
+  {
+   "text": "Kommst",
+   "start": 45.52,
+   "end": 45.76
+  },
+  {
+   "text": "zu",
+   "start": 45.8,
+   "end": 45.84
+  },
+  {
+   "text": "spät",
+   "start": 45.92,
+   "end": 46.16
+  },
+  {
+   "text": "zur",
+   "start": 46.2,
+   "end": 46.32
+  },
+  {
+   "text": "Arbeit.",
+   "start": 46.4,
+   "end": 46.92
+  },
+  {
+   "text": "Aber",
+   "start": 47.04,
+   "end": 47.2
+  },
+  {
+   "text": "dein",
+   "start": 47.24,
+   "end": 47.36
+  },
+  {
+   "text": "Chef",
+   "start": 47.44,
+   "end": 47.68
+  },
+  {
+   "text": "steht",
+   "start": 47.76,
+   "end": 47.92
+  },
+  {
+   "text": "vor",
+   "start": 48,
+   "end": 48.16
+  },
+  {
+   "text": "dir",
+   "start": 48.24,
+   "end": 48.32
+  },
+  {
+   "text": "am",
+   "start": 48.4,
+   "end": 48.48
+  },
+  {
+   "text": "Lift.",
+   "start": 48.52,
+   "end": 48.96
+  },
+  {
+   "text": "Und",
+   "start": 49.253,
+   "end": 49.28
+  },
+  {
+   "text": "Scheiß",
+   "start": 49.36,
+   "end": 49.6
+  },
+  {
+   "text": "Rüdiger?",
+   "start": 49.64,
+   "end": 50.24
+  },
+  {
+   "text": "Räumt",
+   "start": 50.4,
+   "end": 50.64
+  },
+  {
+   "text": "jetzt",
+   "start": 50.68,
+   "end": 50.8
+  },
+  {
+   "text": "das",
+   "start": 50.88,
+   "end": 51.04
+  },
+  {
+   "text": "Dach",
+   "start": 51.08,
+   "end": 51.28
+  },
+  {
+   "text": "frei.",
+   "start": 51.44,
+   "end": 51.76
+  },
+  {
+   "text": "Mit",
+   "start": 51.92,
+   "end": 52.08
+  },
+  {
+   "text": "Teelöffel.",
+   "start": 52.16,
+   "end": 52.8
+  },
+  {
+   "text": "Und",
+   "start": 52.96,
+   "end": 53.12
+  },
+  {
+   "text": "Strafzettel.",
+   "start": 53.24,
+   "end": 53.92
+  },
+  {
+   "text": "Also:",
+   "start": 54.64,
+   "end": 54.92
+  },
+  {
+   "text": "Was",
+   "start": 55.12,
+   "end": 55.28
+  },
+  {
+   "text": "kostet",
+   "start": 55.36,
+   "end": 55.76
+  },
+  {
+   "text": "Schnee",
+   "start": 55.84,
+   "end": 56.08
+  },
+  {
+   "text": "auf",
+   "start": 56.16,
+   "end": 56.24
+  },
+  {
+   "text": "dem",
+   "start": 56.32,
+   "end": 56.4
+  },
+  {
+   "text": "Autodach?",
+   "start": 56.48,
+   "end": 57.28
+  },
+  {
+   "text": "A:",
+   "start": 57.52,
+   "end": 57.96
+  },
+  {
+   "text": "Zehn",
+   "start": 58.16,
+   "end": 58.4
+  },
+  {
+   "text": "Euro.",
+   "start": 58.48,
+   "end": 59.04
+  },
+  {
+   "text": "B:",
+   "start": 59.28,
+   "end": 59.84
+  },
+  {
+   "text": "Fünfundzwanzig",
+   "start": 59.88,
+   "end": 60.48
+  },
+  {
+   "text": "Euro.",
+   "start": 60.64,
+   "end": 61.04
+  },
+  {
+   "text": "C:",
+   "start": 61.52,
+   "end": 61.92
+  },
+  {
+   "text": "Einen",
+   "start": 62.08,
+   "end": 62.24
+  },
+  {
+   "text": "Skipass.",
+   "start": 62.32,
+   "end": 62.96
+  },
+  {
+   "text": "D:",
+   "start": 63.36,
+   "end": 63.92
+  },
+  {
+   "text": "Frag",
+   "start": 63.96,
+   "end": 64.24
+  },
+  {
+   "text": "Rüdiger.",
+   "start": 64.28,
+   "end": 65.04
+  },
+  {
+   "text": "Chaos-Level",
+   "start": 65.36,
+   "end": 66.16
+  },
+  {
+   "text": "drei.",
+   "start": 66.24,
+   "end": 66.64
+  },
+  {
+   "text": "Jeder",
+   "start": 67.12,
+   "end": 67.36
+  },
+  {
+   "text": "Like,",
+   "start": 67.44,
+   "end": 67.92
+  },
+  {
+   "text": "jeder",
+   "start": 67.96,
+   "end": 68.16
+  },
+  {
+   "text": "Kommentar",
+   "start": 68.24,
+   "end": 68.8
+  },
+  {
+   "text": "und",
+   "start": 68.92,
+   "end": 69.04
+  },
+  {
+   "text": "jedes",
+   "start": 69.12,
+   "end": 69.44
+  },
+  {
+   "text": "Abo",
+   "start": 69.52,
+   "end": 69.76
+  },
+  {
+   "text": "macht",
+   "start": 69.84,
+   "end": 70.08
+  },
+  {
+   "text": "Rüdiger",
+   "start": 70.12,
+   "end": 70.56
+  },
+  {
+   "text": "morgen",
+   "start": 70.6,
+   "end": 70.96
+  },
+  {
+   "text": "noch",
+   "start": 71.08,
+   "end": 71.2
+  },
+  {
+   "text": "crazier.",
+   "start": 71.28,
+   "end": 72.08
+  }
+ ]
+}

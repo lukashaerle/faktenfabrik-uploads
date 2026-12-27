@@ -1,0 +1,900 @@
+{
+ "dauer": 68.733,
+ "speed": 1.08,
+ "musik": [
+  {
+   "datei": "Sneaky_Snitch.mp3",
+   "ab": 2,
+   "von": 0.0,
+   "bis": 26.0,
+   "pegel": 0.055,
+   "fi": 0.02,
+   "fo": 0.1
+  },
+  {
+   "datei": "Volatile_Reaction.mp3",
+   "ab": 9,
+   "von": 25.954,
+   "bis": 45.558,
+   "pegel": 0.07,
+   "fi": 0.05,
+   "fo": 0.03
+  },
+  {
+   "datei": "Sneaky_Snitch.mp3",
+   "ab": 22,
+   "von": 45.79,
+   "bis": 50.593,
+   "pegel": 0.045,
+   "fi": 0.2,
+   "fo": 0.15
+  },
+  {
+   "datei": "Fluffing_a_Duck.mp3",
+   "ab": 1,
+   "von": 50.593,
+   "bis": 68.733,
+   "pegel": 0.052,
+   "fi": 0.05,
+   "fo": 1.5
+  }
+ ],
+ "sfx": [
+  {
+   "name": "reveal",
+   "t": 0,
+   "g": 0.36,
+   "rate": 1,
+   "wozu": "Prüfungsfrage"
+  },
+  {
+   "name": "rutsch",
+   "t": 0.139,
+   "g": 0.26,
+   "rate": 1.1,
+   "wozu": "Kinder rodeln",
+   "d": 1.1
+  },
+  {
+   "name": "schellen",
+   "t": 0.278,
+   "g": 0.14,
+   "rate": 1,
+   "wozu": "Schlitten",
+   "d": 1
+  },
+  {
+   "name": "whoosh1",
+   "t": 1.407,
+   "g": 0.26,
+   "rate": 1,
+   "wozu": "Schnitt"
+  },
+  {
+   "name": "rutsch",
+   "t": 1.778,
+   "g": 0.26,
+   "rate": 1.2,
+   "wozu": "Kinder rodeln auf dich zu",
+   "d": 1
+  },
+  {
+   "name": "gasp",
+   "t": 2.333,
+   "g": 0.16,
+   "rate": 1.4,
+   "wozu": "Jubel"
+  },
+  {
+   "name": "pop2",
+   "t": 4.074,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Gesicht"
+  },
+  {
+   "name": "whoosh2",
+   "t": 3.481,
+   "g": 0.2,
+   "rate": 1,
+   "wozu": "Schnitt"
+  },
+  {
+   "name": "click",
+   "t": 4.815,
+   "g": 0.35,
+   "rate": 1,
+   "wozu": "Du"
+  },
+  {
+   "name": "pop1",
+   "t": 4.907,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Schild DU"
+  },
+  {
+   "name": "wind",
+   "t": 4.907,
+   "g": 0.16,
+   "rate": 1.1,
+   "wozu": "Fahrt",
+   "d": 1.2
+  },
+  {
+   "name": "quietsch",
+   "t": 5.75,
+   "g": 0.2,
+   "rate": 1.1,
+   "wozu": "bremst",
+   "d": 0.5
+  },
+  {
+   "name": "pop3",
+   "t": 7.185,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "Rüdiger"
+  },
+  {
+   "name": "clownhorn",
+   "t": 8.074,
+   "g": 0.33,
+   "rate": 1,
+   "wozu": "Scheiß Rüdiger"
+  },
+  {
+   "name": "pop1",
+   "t": 9.472,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "zu spät"
+  },
+  {
+   "name": "click",
+   "t": 9.796,
+   "g": 0.22,
+   "rate": 1,
+   "wozu": "Uhr"
+  },
+  {
+   "name": "whoosh1",
+   "t": 10.593,
+   "g": 0.2,
+   "rate": 1,
+   "wozu": "zum Dach"
+  },
+  {
+   "name": "pop2",
+   "t": 11.157,
+   "g": 0.26,
+   "rate": 0.9,
+   "wozu": "Zollstock"
+  },
+  {
+   "name": "ding",
+   "t": 11.667,
+   "g": 0.22,
+   "rate": 1,
+   "wozu": "50 cm"
+  },
+  {
+   "name": "beben",
+   "t": 13.537,
+   "g": 0.3,
+   "rate": 1.5,
+   "wozu": "Motor",
+   "d": 1.1
+  },
+  {
+   "name": "quietsch",
+   "t": 13.63,
+   "g": 0.16,
+   "rate": 1.3,
+   "wozu": "Reifen",
+   "d": 0.4
+  },
+  {
+   "name": "whoosh3",
+   "t": 13.815,
+   "g": 0.26,
+   "rate": 1,
+   "wozu": "los"
+  },
+  {
+   "name": "pop3",
+   "t": 14.948,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "Merkt doch keiner"
+  },
+  {
+   "name": "rutsch",
+   "t": 16.207,
+   "g": 0.22,
+   "rate": 1.3,
+   "wozu": "Schneeball rutscht",
+   "d": 0.6
+  },
+  {
+   "name": "whoosh2",
+   "t": 16.717,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "Schneeball fliegt"
+  },
+  {
+   "name": "patsch",
+   "t": 17.241,
+   "g": 0.5,
+   "rate": 1,
+   "wozu": "Platsch"
+  },
+  {
+   "name": "patsch",
+   "t": 17.37,
+   "g": 0.28,
+   "rate": 0.7,
+   "wozu": "Platsch"
+  },
+  {
+   "name": "gasp",
+   "t": 17.583,
+   "g": 0.2,
+   "rate": 1,
+   "wozu": "Schreck"
+  },
+  {
+   "name": "hupe",
+   "t": 18.963,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Tüüt",
+   "d": 0.8
+  },
+  {
+   "name": "hupe2",
+   "t": 19.287,
+   "g": 0.18,
+   "rate": 1,
+   "wozu": "Tüüt",
+   "d": 0.5
+  },
+  {
+   "name": "beben",
+   "t": 19.824,
+   "g": 0.24,
+   "rate": 1.6,
+   "wozu": "Eis zittert",
+   "d": 0.8
+  },
+  {
+   "name": "zaehne",
+   "t": 20.667,
+   "g": 0.34,
+   "rate": 0.8,
+   "wozu": "Knack",
+   "d": 0.3
+  },
+  {
+   "name": "klonk",
+   "t": 20.898,
+   "g": 0.3,
+   "rate": 1.7,
+   "wozu": "Knack"
+  },
+  {
+   "name": "whoosh1",
+   "t": 22.0,
+   "g": 0.34,
+   "rate": 1,
+   "wozu": "Eisplatte hebt ab"
+  },
+  {
+   "name": "zap",
+   "t": 22.769,
+   "g": 0.2,
+   "rate": 0.9,
+   "wozu": "Ufo",
+   "d": 0.8
+  },
+  {
+   "name": "beeps",
+   "t": 22.861,
+   "g": 0.16,
+   "rate": 1.2,
+   "wozu": "Ufo-Lichter",
+   "d": 0.8
+  },
+  {
+   "name": "pop1",
+   "t": 23.602,
+   "g": 0.22,
+   "rate": 1,
+   "wozu": "Äh"
+  },
+  {
+   "name": "boom",
+   "t": 24.444,
+   "g": 0.26,
+   "rate": 1.5,
+   "wozu": "noch mehr Schnee",
+   "d": 0.7
+  },
+  {
+   "name": "pop3",
+   "t": 24.463,
+   "g": 0.3,
+   "rate": 0.7,
+   "wozu": "Plopp"
+  },
+  {
+   "name": "whoosh2",
+   "t": 26.0,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "rutsch",
+   "t": 26.093,
+   "g": 0.3,
+   "rate": 0.9,
+   "wozu": "Piste",
+   "d": 0.8
+  },
+  {
+   "name": "rutsch",
+   "t": 26.815,
+   "g": 0.28,
+   "rate": 1.2,
+   "wozu": "rodeln",
+   "d": 1.1
+  },
+  {
+   "name": "airhorn",
+   "t": 26.861,
+   "g": 0.1,
+   "rate": 1.3,
+   "wozu": "Juhu",
+   "d": 0.5
+  },
+  {
+   "name": "schellen",
+   "t": 27.0,
+   "g": 0.16,
+   "rate": 1,
+   "wozu": "Schlitten",
+   "d": 0.8
+  },
+  {
+   "name": "schritt",
+   "t": 28.093,
+   "g": 0.3,
+   "rate": 0.9,
+   "wozu": "stapfen"
+  },
+  {
+   "name": "schritt",
+   "t": 28.481,
+   "g": 0.3,
+   "rate": 0.9,
+   "wozu": "stapfen"
+  },
+  {
+   "name": "schritt",
+   "t": 28.87,
+   "g": 0.3,
+   "rate": 0.9,
+   "wozu": "stapfen"
+  },
+  {
+   "name": "schritt",
+   "t": 29.259,
+   "g": 0.3,
+   "rate": 0.9,
+   "wozu": "stapfen"
+  },
+  {
+   "name": "gasp",
+   "t": 28.694,
+   "g": 0.2,
+   "rate": 0.7,
+   "wozu": "Puuh"
+  },
+  {
+   "name": "whoosh3",
+   "t": 29.704,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "rumms",
+   "t": 29.796,
+   "g": 0.36,
+   "rate": 1,
+   "wozu": "Lift steht",
+   "d": 0.6
+  },
+  {
+   "name": "klonk",
+   "t": 29.981,
+   "g": 0.24,
+   "rate": 0.8,
+   "wozu": "Lift"
+  },
+  {
+   "name": "schellen",
+   "t": 30.444,
+   "g": 0.16,
+   "rate": 1,
+   "wozu": "Lift läuft",
+   "d": 0.9
+  },
+  {
+   "name": "beben",
+   "t": 31.417,
+   "g": 0.3,
+   "rate": 1.7,
+   "wozu": "Magen knurrt",
+   "d": 0.6
+  },
+  {
+   "name": "whoosh1",
+   "t": 31.926,
+   "g": 0.16,
+   "rate": 1,
+   "wozu": "Schnitt"
+  },
+  {
+   "name": "pop1",
+   "t": 32.046,
+   "g": 0.26,
+   "rate": 1,
+   "wozu": "Oma Erna"
+  },
+  {
+   "name": "klonk",
+   "t": 33.009,
+   "g": 0.24,
+   "rate": 1.3,
+   "wozu": "Hammer"
+  },
+  {
+   "name": "klonk",
+   "t": 33.231,
+   "g": 0.25,
+   "rate": 1.36,
+   "wozu": "Hammer"
+  },
+  {
+   "name": "klonk",
+   "t": 33.454,
+   "g": 0.26,
+   "rate": 1.42,
+   "wozu": "Hammer"
+  },
+  {
+   "name": "klonk",
+   "t": 33.676,
+   "g": 0.27,
+   "rate": 1.3,
+   "wozu": "Hammer"
+  },
+  {
+   "name": "klonk",
+   "t": 33.898,
+   "g": 0.27999999999999997,
+   "rate": 1.36,
+   "wozu": "Hammer"
+  },
+  {
+   "name": "klonk",
+   "t": 34.12,
+   "g": 0.29,
+   "rate": 1.42,
+   "wozu": "Hammer"
+  },
+  {
+   "name": "whoosh2",
+   "t": 34.074,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "boom",
+   "t": 34.444,
+   "g": 0.4,
+   "rate": 1,
+   "wozu": "Hütte landet",
+   "d": 1
+  },
+  {
+   "name": "rumms",
+   "t": 34.444,
+   "g": 0.32,
+   "rate": 0.8,
+   "wozu": "Hütte landet"
+  },
+  {
+   "name": "whoosh3",
+   "t": 35.481,
+   "g": 0.26,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "gasp",
+   "t": 35.759,
+   "g": 0.2,
+   "rate": 1,
+   "wozu": "Brücke"
+  },
+  {
+   "name": "quietsch",
+   "t": 36.611,
+   "g": 0.26,
+   "rate": 1,
+   "wozu": "Bremse",
+   "d": 0.9
+  },
+  {
+   "name": "whoosh1",
+   "t": 37.185,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "rumms",
+   "t": 37.556,
+   "g": 0.38,
+   "rate": 0.8,
+   "wozu": "Schanze"
+  },
+  {
+   "name": "boom",
+   "t": 37.574,
+   "g": 0.26,
+   "rate": 1.2,
+   "wozu": "Schanze",
+   "d": 0.8
+  },
+  {
+   "name": "rutsch",
+   "t": 38.167,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "Springer",
+   "d": 0.8
+  },
+  {
+   "name": "whoosh2",
+   "t": 38.861,
+   "g": 0.3,
+   "rate": 0.8,
+   "wozu": "Absprung"
+  },
+  {
+   "name": "whoosh3",
+   "t": 39.259,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "stinger",
+   "t": 39.306,
+   "g": 0.26,
+   "rate": 1,
+   "wozu": "Skigebiet"
+  },
+  {
+   "name": "boom",
+   "t": 39.759,
+   "g": 0.28,
+   "rate": 1.1,
+   "wozu": "Schild",
+   "d": 1
+  },
+  {
+   "name": "airhorn",
+   "t": 40.37,
+   "g": 0.18,
+   "rate": 1,
+   "wozu": "Jubel",
+   "d": 0.7
+  },
+  {
+   "name": "schellen",
+   "t": 40.648,
+   "g": 0.18,
+   "rate": 1,
+   "wozu": "Jubel",
+   "d": 0.8
+  },
+  {
+   "name": "whoosh1",
+   "t": 41.481,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "pop2",
+   "t": 41.667,
+   "g": 0.22,
+   "rate": 1,
+   "wozu": "Du"
+  },
+  {
+   "name": "ding",
+   "t": 42.148,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "09:48"
+  },
+  {
+   "name": "click",
+   "t": 42.519,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Uhr"
+  },
+  {
+   "name": "scratch",
+   "t": 44.176,
+   "g": 0.26,
+   "rate": 1,
+   "wozu": "Chef"
+  },
+  {
+   "name": "gasp",
+   "t": 44.269,
+   "g": 0.26,
+   "rate": 1,
+   "wozu": "Chef"
+  },
+  {
+   "name": "clownhorn",
+   "t": 44.824,
+   "g": 0.2,
+   "rate": 1.15,
+   "wozu": "Chef winkt"
+  },
+  {
+   "name": "scratch",
+   "t": 45.558,
+   "g": 0.5,
+   "rate": 1,
+   "wozu": "Musik bricht ab"
+  },
+  {
+   "name": "pop3",
+   "t": 45.929,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Merkt … doch keiner?"
+  },
+  {
+   "name": "whoosh2",
+   "t": 46.667,
+   "g": 0.18,
+   "rate": 1,
+   "wozu": "Schnitt"
+  },
+  {
+   "name": "schluerf",
+   "t": 46.991,
+   "g": 0.13,
+   "rate": 1.6,
+   "wozu": "schaufelt",
+   "d": 0.25
+  },
+  {
+   "name": "schluerf",
+   "t": 47.5,
+   "g": 0.13,
+   "rate": 1.6,
+   "wozu": "schaufelt",
+   "d": 0.25
+  },
+  {
+   "name": "schluerf",
+   "t": 48.009,
+   "g": 0.13,
+   "rate": 1.6,
+   "wozu": "schaufelt",
+   "d": 0.25
+  },
+  {
+   "name": "ding",
+   "t": 48.213,
+   "g": 0.24,
+   "rate": 1.5,
+   "wozu": "Teelöffel"
+  },
+  {
+   "name": "gavel",
+   "t": 49.037,
+   "g": 0.42,
+   "rate": 1,
+   "wozu": "Strafzettel"
+  },
+  {
+   "name": "whoosh1",
+   "t": 50.593,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "reveal",
+   "t": 50.87,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "Prüfungsfrage"
+  },
+  {
+   "name": "whoosh2",
+   "t": 51.704,
+   "g": 0.2,
+   "rate": 1,
+   "wozu": "Schnitt"
+  },
+  {
+   "name": "pop1",
+   "t": 53.259,
+   "g": 0.4,
+   "rate": 1,
+   "wozu": "A"
+  },
+  {
+   "name": "rutsch",
+   "t": 53.537,
+   "g": 0.16,
+   "rate": 1.4,
+   "wozu": "Schnee rutscht",
+   "d": 0.4
+  },
+  {
+   "name": "patsch",
+   "t": 53.972,
+   "g": 0.4,
+   "rate": 0.8,
+   "wozu": "Schnee auf dem Kopf"
+  },
+  {
+   "name": "pop2",
+   "t": 54.889,
+   "g": 0.4,
+   "rate": 1,
+   "wozu": "B"
+  },
+  {
+   "name": "whoosh3",
+   "t": 55.537,
+   "g": 0.22,
+   "rate": 0.8,
+   "wozu": "Springer"
+  },
+  {
+   "name": "pop3",
+   "t": 56.963,
+   "g": 0.4,
+   "rate": 1,
+   "wozu": "C"
+  },
+  {
+   "name": "chaching",
+   "t": 57.426,
+   "g": 0.2,
+   "rate": 1,
+   "wozu": "Skipass"
+  },
+  {
+   "name": "pop1",
+   "t": 58.667,
+   "g": 0.4,
+   "rate": 1,
+   "wozu": "D"
+  },
+  {
+   "name": "schluerf",
+   "t": 59.176,
+   "g": 0.22,
+   "rate": 1.1,
+   "wozu": "Kakao",
+   "d": 0.6
+  },
+  {
+   "name": "stinger",
+   "t": 60.519,
+   "g": 0.26,
+   "rate": 1,
+   "wozu": "Level 3"
+  },
+  {
+   "name": "schellen",
+   "t": 61.074,
+   "g": 0.18,
+   "rate": 1,
+   "wozu": "Skigebiet",
+   "d": 0.9
+  },
+  {
+   "name": "whoosh2",
+   "t": 62.148,
+   "g": 0.2,
+   "rate": 1,
+   "wozu": "Schnitt"
+  },
+  {
+   "name": "pop2",
+   "t": 62.444,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "Like"
+  },
+  {
+   "name": "pop3",
+   "t": 63.185,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "Kommentar"
+  },
+  {
+   "name": "pop1",
+   "t": 64.37,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "Abo"
+  },
+  {
+   "name": "zap",
+   "t": 65.861,
+   "g": 0.2,
+   "rate": 0.9,
+   "wozu": "Ufo kommt zurück",
+   "d": 0.6
+  },
+  {
+   "name": "whoosh1",
+   "t": 66.0,
+   "g": 0.32,
+   "rate": 0.7,
+   "wozu": "Ufo fällt"
+  },
+  {
+   "name": "rumms",
+   "t": 66.556,
+   "g": 0.5,
+   "rate": 0.9,
+   "wozu": "Ufo landet auf der Hütte"
+  },
+  {
+   "name": "boom",
+   "t": 66.556,
+   "g": 0.42,
+   "rate": 1,
+   "wozu": "Ufo landet",
+   "d": 1.2
+  },
+  {
+   "name": "klonk",
+   "t": 66.926,
+   "g": 0.26,
+   "rate": 0.8,
+   "wozu": "wackelt nach"
+  },
+  {
+   "name": "clownhorn",
+   "t": 67.343,
+   "g": 0.2,
+   "rate": 1,
+   "wozu": "Schluss"
+  }
+ ]
+}

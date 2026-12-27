@@ -28,8 +28,8 @@ await p.waitForFunction('window.ready', { timeout: 60000 });
 await p.evaluate('window.ready');
 
 
-const sh = await p.evaluate('window.SHOTS'); const ks = (process.argv[3] || '0.55').split(',').map(Number), nur = process.argv[4] ? process.argv[4].split(',').map(Number) : null;
+const sh = await p.evaluate('window.SHOTS'), SP = await p.evaluate('window.SPEED || 1.06'); const ks = (process.argv[3] || '0.55').split(',').map(Number), nur = process.argv[4] ? process.argv[4].split(',').map(Number) : null;
 console.log('DUR', await p.evaluate('window.DUR')); fs.mkdirSync(`${EP}/stills`, { recursive: true });
-for (let i = 0; i < sh.length; i++) { if (nur && !nur.includes(i)) continue; for (const k of ks) { const e = Math.min(sh[i][1], (await p.evaluate('window.DUR')) * 1.06), t = (sh[i][0] + k * (e - sh[i][0])) / 1.06; const d = await p.evaluate(t => window.renderFrame(t), t); fs.writeFileSync(`${EP}/stills/s${String(i).padStart(2, '0')}_${k}.jpg`, Buffer.from(d.split(',')[1], 'base64')); } console.log(i, (sh[i][0] / 1.06).toFixed(2), ((sh[i][1] - sh[i][0]) / 1.06).toFixed(2), 's'); }
+for (let i = 0; i < sh.length; i++) { if (nur && !nur.includes(i)) continue; for (const k of ks) { const e = Math.min(sh[i][1], (await p.evaluate('window.DUR')) * SP), t = (sh[i][0] + k * (e - sh[i][0])) / SP; const d = await p.evaluate(t => window.renderFrame(t), t); fs.writeFileSync(`${EP}/stills/s${String(i).padStart(2, '0')}_${k}.jpg`, Buffer.from(d.split(',')[1], 'base64')); } console.log(i, (sh[i][0] / SP).toFixed(2), ((sh[i][1] - sh[i][0]) / SP).toFixed(2), 's'); }
 await b.close();
 srv.close();

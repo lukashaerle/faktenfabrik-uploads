@@ -234,3 +234,12 @@ Weltraum-, Luft- und Stadtaufnahmen sind teuer (bis 4 s pro Bild). Mit den neuen
 - Traurige Kinder: `FIG.person({ kind: true, mund: { hoch: -.16, w: .26, h: .1 }, braue: .35 })`.
 - Fragt die Folge nach dem Betrag: Strafzettel zeigt „??? €“ und nur den Paragrafen, Caption ohne Betrag.
 - Bau von der Stimme bis zum fertigen Video rund 45 Minuten, davon Rendern rund 28 Minuten (54 Einstellungen, zwei Läufe).
+
+## Bausteine aus Folge 13 (`ep_2026-12-28/`, Schnee auf dem Autodach)
+
+- Chaos-Level bleibt 3 (670 Punkte: 553 Likes, 39 Kommentare, YouTube abgelesen 27.12.2026, 01:20 Uhr). Level 4 braucht 1.500 Punkte. Aufbau-Musik „Sneaky Snitch“, Quiz „Fluffing a Duck“.
+- 168 Wörter ergaben 72,0 s Aufnahme; mit `SPEED` 1,08 (statt 1,06) 68,7 s Video. `window.SPEED` am Ende von `scene.js` setzen, sonst rechnen `segmente.mjs` und `schnitte.mjs` mit 1,06.
+- Antwort „80 Euro“ aus dem Plan durch „10 Euro“ ersetzt: Bei Gefährdung wird es teurer als der Grundbetrag, 80 Euro wäre nicht sicher falsch gewesen.
+- Wiederverwendbar in `scene.js`: Winterstraße am Morgen (Häuser mit Schneedächern, Schneewälle, Tannen, Laternen, Alpen), Schneeklotz-Baukasten (`schneeklotz`), Eisplatte mit Ufo-Lichtern (`platte`), Schneeball auf der Scheibe (`batz`), Piste vom Dach (`setPiste`, `pP`), Kinder auf Schlitten (`kids`), Sessellift (`lift`, `sessel`), Blockhütte (`huette`), Brücke mit Höhenschild, Sprungschanze und Springer (`SX`, `SY`, `springer`), Skier (`ski`), Chef mit Krawatte und Aktentasche (`anz`), Teelöffel, Skipass, Schneefall um die Kamera.
+- Falle: `sichtbar = a && b || opt.auf` liefert `undefined`, und three.js zeigt das Objekt dann an. Immer `!!opt.auf` schreiben.
+- Rendern: 61 Einstellungen, rund 45 Minuten mit zwei Läufen.
