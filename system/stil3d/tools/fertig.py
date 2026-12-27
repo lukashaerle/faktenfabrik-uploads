@@ -40,7 +40,7 @@ def extra_toene(SR):
     ta = np.concatenate([ton([435], .3), ton([580], .3), ton([435], .3)])
     tu = np.concatenate([ton([87.3], .24, 9, 1.0, .03, .06), ton([87.3], .2, 9, 1.0, .03, .06), ton([65.4], .24, 9, 1.0, .03, .07, .0006)])
     kl = np.concatenate([ton([1500], .03, 3, a=.012, r=.012), np.zeros(int(.03 * SR), np.float32), ton([900], .05, 3, a=.012, r=.02)])
-    return {'hupe': ton([392, 494], .26), 'hupelang': ton([392, 494], .9), 'hupe2': ton([330, 415], .32), 'hupe3': ton([466, 587], .22), 'tuba': tu, 'tatue': ta, 'klick': kl}
+    return {'hupe': ton([392, 494], .26), 'hupelang': ton([392, 494], .9), 'hupe2': ton([330, 415], .32), 'hupe3': ton([466, 587], .22), 'tuba': tu, 'tatue': ta, 'klick': kl, 'piep': ton([1318], .17, 2, a=.02, r=.04), 'kasse': np.concatenate([ton([1568], .09, 2, a=.015, r=.03), ton([2093], .34, 2, a=.015, r=.25)])}
 
 
 def mix(ep, dur):
