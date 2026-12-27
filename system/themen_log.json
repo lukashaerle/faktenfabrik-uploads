@@ -2039,5 +2039,45 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7723840361730149654",
   "youtube_url": "https://youtube.com/shorts/wNH_aGFppQ8",
   "instagram_url": "https://www.instagram.com/reel/DhdXI0Py63X/"
+ },
+ {
+  "datum": "2026-12-27",
+  "slot": "20:00",
+  "thema": "Rüdiger #12: Parken auf dem Standstreifen – Prüfungsfrage „Was kostet Parken auf dem Standstreifen?“ (§ 18 Abs. 8 StVO; BKatV Nr. 85: 70 €, nur Halten Nr. 84: 30 €)",
+  "titel": "Parken auf dem Standstreifen: Was droht? | Rüdiger",
+  "format": "standard",
+  "look": "ruediger_3d",
+  "stil": "v3",
+  "serie": "ruediger",
+  "folge": 12,
+  "vorspann": false,
+  "hook_formel": "pruefung",
+  "rahmen": "strafe",
+  "kaltstart": false,
+  "laenge": 67.5,
+  "test": "T14",
+  "format_test": "pruefung",
+  "anfang": "v2",
+  "kette": true,
+  "figuren": "v5",
+  "stimme": "Christian Plasa nsFsExJHz4xV1sOX6Kdn",
+  "musik": [
+   "Investigations",
+   "Volatile Reaction",
+   "Monkeys Spinning Monkeys"
+  ],
+  "richtig": "A",
+  "chaos_level": 3,
+  "chaos_punkte": 592,
+  "chaos_zahlen": {
+   "likes": 508,
+   "kommentare": 28,
+   "neue_abos": null,
+   "stand": "2026-12-26 01:20"
+  },
+  "quellen_antwort": "Quelle: Straßenverkehrs-Ordnung, § 18 Abs. 8 (Abruf 26.12.2026): https://www.gesetze-im-internet.de/stvo_2013/__18.html · Bußgeldkatalog-Verordnung: https://www.gesetze-im-internet.de/bkatv_2013/anlage.html",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7723840627154242838",
+  "youtube_url": "https://youtube.com/shorts/zDM3ePaOjZk",
+  "instagram_url": "https://www.instagram.com/reel/DhdouY6v5J4/"
  }
 ]
