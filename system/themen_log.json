@@ -2014,5 +2014,30 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7723839991033400598",
   "youtube_url": "https://youtube.com/shorts/QQGLYw73U-w",
   "instagram_url": "https://www.instagram.com/reel/Dhct7HICqDC/"
+ },
+ {
+  "datum": "2026-12-27",
+  "slot": "17:30",
+  "thema": "Wer hat recht? #5: Grüner Pfeil an der roten Ampel – das Schild erlaubt das Rechtsabbiegen nur, keine Pflicht; vorher anhalten (§ 37 StVO), ohne Halt 70 € und 1 Punkt (BKat 133.1); leuchtender Pfeil = normales Grün; Hupen aus Ungeduld 5–10 €",
+  "titel": "Grüner Pfeil: Musst du fahren? | Wer hat recht?",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "A",
+  "serie": "recht",
+  "folge": 5,
+  "vorspann": false,
+  "hook_formel": "aussage",
+  "rahmen": "strafe",
+  "kaltstart": false,
+  "laenge": 68.1,
+  "test": "T14",
+  "format_test": "recht",
+  "anfang": "v2",
+  "kette": true,
+  "quellen_antwort": "Quelle: Straßenverkehrs-Ordnung, § 37 (Schild mit grünem Pfeil: Abbiegen bei Rot nach dem Anhalten erlaubt; Abruf 26.12.2026): https://www.gesetze-im-internet.de/stvo_2013/__37.html · Keine Pflicht zum Abbiegen, 70 € ohne Halt: https://www.bussgeldkatalog.org/gruener-pfeil/",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7723840361730149654",
+  "youtube_url": "https://youtube.com/shorts/wNH_aGFppQ8",
+  "instagram_url": "https://www.instagram.com/reel/DhdXI0Py63X/"
  }
 ]
