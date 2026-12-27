@@ -58,6 +58,12 @@
     "quellen_antwort": "Quelle: § 40 Sprengstoffgesetz: https://www.gesetze-im-internet.de/sprengg_1976/__40.html · Orte und Tage, § 23 der 1. Sprengstoffverordnung: https://www.gesetze-im-internet.de/sprengv_1/__23.html"
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "17:30",
+   "status": "in_arbeit",
+   "seit": "2026-12-28T00:51"
   }
  ]
 }
