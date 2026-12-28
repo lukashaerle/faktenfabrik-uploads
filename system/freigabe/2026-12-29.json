@@ -112,6 +112,12 @@
     "quellen_antwort": "Quelle: § 12 Abs. 5 StVO (Vorrang an der Parklücke), https://www.gesetze-im-internet.de/stvo_2013/__12.html · 10 € fürs Freihalten und was beim Wegdrängen droht: auto motor und sport, https://www.auto-motor-und-sport.de/verkehr/parkluecke-als-fussgaenger-freihalten-das-ist-doch-wohl-kein-problem-oder/"
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "20:00",
+   "status": "in_arbeit",
+   "seit": "2026-12-28T01:20"
   }
  ]
 }
