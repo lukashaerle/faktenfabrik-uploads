@@ -1,11 +1,17 @@
 {
- "datum": "2026-12-30",
- "videos": [
-  {
-   "kanal": "faktenfabrik",
-   "slot": "11:30",
-   "status": "in_arbeit",
-   "seit": "2026-12-29T00:21"
-  }
- ]
+  "datum": "2026-12-30",
+  "videos": [
+    {
+      "kanal": "faktenfabrik",
+      "slot": "11:30",
+      "status": "in_arbeit",
+      "seit": "2026-12-29T00:21"
+    },
+    {
+      "kanal": "faktenfabrik",
+      "slot": "17:30",
+      "status": "in_arbeit",
+      "seit": "2026-12-29T00:45"
+    }
+  ]
 }
