@@ -2105,5 +2105,30 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7724081788909374742",
   "youtube_url": "https://youtube.com/shorts/uyFBPwAHVA4",
   "instagram_url": "https://www.instagram.com/reel/DhfS1T4lXn8/"
+ },
+ {
+  "datum": "2026-12-28",
+  "slot": "17:30",
+  "thema": "Wer hat recht? #6: Regal 1,99 €, Kasse 2,99 € – es gilt der Preis an der Kasse, weil erst dort der Kaufvertrag entsteht; das Schild am Regal ist nur eine Einladung; kein Kaufzwang zum höheren Preis; zu Hause gemerkt = nur Kulanz (Verbraucherzentrale, Stand 22.07.2026); falsche Auszeichnung = Ordnungswidrigkeit bis 25.000 € (§ 20 PAngV, § 3 WiStrG)",
+  "titel": "Regal oder Kasse: Welcher Preis gilt? | Wer hat recht?",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "A",
+  "serie": "recht",
+  "folge": 6,
+  "vorspann": false,
+  "hook_formel": "aussage",
+  "rahmen": "preis",
+  "kaltstart": false,
+  "laenge": 68.1,
+  "test": "T14",
+  "format_test": "recht",
+  "anfang": "v2",
+  "kette": true,
+  "quellen_antwort": "Quelle: Verbraucherzentrale, „Ihre Rechte im Supermarkt“ (es gilt der Preis an der Kasse, kaufen musst du nicht; Stand 22.07.2026, Abruf 27.12.2026): https://www.verbraucherzentrale.de/kundenrechte/ihre-rechte-im-supermarkt-11-fakten-fuer-den-einkauf-39910 · Bußgeld: § 20 PAngV, https://www.gesetze-im-internet.de/pangv_2022/__20.html",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7724082136092904726",
+  "youtube_url": null,
+  "instagram_url": "https://www.instagram.com/reel/Dhf8Bspv7oz/"
  }
 ]
