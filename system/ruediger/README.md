@@ -243,3 +243,13 @@ Weltraum-, Luft- und Stadtaufnahmen sind teuer (bis 4 s pro Bild). Mit den neuen
 - Wiederverwendbar in `scene.js`: Winterstraße am Morgen (Häuser mit Schneedächern, Schneewälle, Tannen, Laternen, Alpen), Schneeklotz-Baukasten (`schneeklotz`), Eisplatte mit Ufo-Lichtern (`platte`), Schneeball auf der Scheibe (`batz`), Piste vom Dach (`setPiste`, `pP`), Kinder auf Schlitten (`kids`), Sessellift (`lift`, `sessel`), Blockhütte (`huette`), Brücke mit Höhenschild, Sprungschanze und Springer (`SX`, `SY`, `springer`), Skier (`ski`), Chef mit Krawatte und Aktentasche (`anz`), Teelöffel, Skipass, Schneefall um die Kamera.
 - Falle: `sichtbar = a && b || opt.auf` liefert `undefined`, und three.js zeigt das Objekt dann an. Immer `!!opt.auf` schreiben.
 - Rendern: 61 Einstellungen, rund 45 Minuten mit zwei Läufen.
+
+## Bausteine aus Folge 14 (`ep_2026-12-29/`, Maske am Steuer)
+
+- Chaos-Level bleibt 3 (706 Punkte: 589 Likes, 39 Kommentare, TikTok abgelesen 28.12.2026, 01:20 Uhr). Level 4 braucht 1.500 Punkte. Aufbau-Musik „Investigations“, Quiz „Monkeys Spinning Monkeys“.
+- 158 Wörter ergaben 68,9 s Aufnahme und 67,1 s Video (`SPEED` 1,06).
+- Antwort „10 Euro“ aus dem Plan durch „25 Euro“ ersetzt: ERGO nennt 10 Euro, wenn eine Maske die Sicht einschränkt, 10 Euro wäre also nicht sicher falsch gewesen.
+- Wiederverwendbar in `scene.js`: `loft()` (Querschnitte entlang einer Linie, für Körper aller Art), `pferd()` mit `lauf` (Galopp), `trab`, `steh` und beweglichem Hals, Kopf, Kiefer, Ohren, `reiten(p, figur)`, Gummimaske `maske()` mit Glubschaugen, Klappkiefer und Einhorn-Fassung (sitzt auf `userData.kopf`, Sonnenbrille darunter ausblenden: `brillen`), Reitstall, Traktor mit Kipper, 460 Karotten (`karo`), Hufschmied mit Hammer und Funken, Hufeisen an den Rädern, Rennbahn mit Startboxen, Tribüne (640 Zuschauer), Zielbogen und Flutlicht, Siegerpodest, Pokal, Blumenkranz, Straße am Winterabend.
+- Orte liegen weit auseinander in derselben Welt (`RX0` Rennbahn, `SX0` Reitstall), `xk(w)` springt beim Schnitt dorthin. Podest mit Kamera von -z: +x liegt im Bild LINKS.
+- Kamera `ges(…, quer)`: `quer` negativ rückt Rüdiger nach links und zeigt rechts, was neben ihm steht.
+- Eigene Geräusche aus `klang.py`: `wiehern`, `galopp`, `kauen`.

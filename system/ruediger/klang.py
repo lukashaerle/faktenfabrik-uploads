@@ -54,3 +54,15 @@ d=1.9; x=horn((87,130,174),d,14,.09,.5); n=lp(rs.randn(len(x)),5); save('schiffs
 t=np.arange(int(1.5*SR))/SR; n=lp(rs.randn(len(t)),90); x=n/np.std(n)*(0.6+.4*np.sin(2*np.pi*9*t)); cr=np.zeros(len(t))
 for p in rs.randint(0,len(t)-1500,26): cr[p:p+1500]+=lp(rs.randn(1500),4)*np.exp(-np.arange(1500)/260)*rs.rand()*3
 save('beben',(x+cr)*np.minimum(1,t*9)*np.minimum(1,(1.5-t)*5))
+# Folge 14: Wiehern, Hufgetrappel (Galopp), Kauen
+t=np.arange(int(1.35*SR))/SR; u=t/1.35; f=(1250-820*u**.8)*(1+.11*np.sin(2*np.pi*(13-3*u)*t))*(1+.02*rs.randn(1)); ph=2*np.pi*np.cumsum(f)/SR; x=sum(a*np.sin(k*ph) for k,a in ((1,1),(2,.7),(3,.45),(4,.3),(5,.18))); am=(.55+.45*np.sin(2*np.pi*(13-3*u)*t+1))*np.minimum(1,t*18)*np.minimum(1,(1.35-t)*5); n=rs.randn(len(t)); save('wiehern',(x+.35*(n-lp(n,12)))*am)
+x=np.zeros(int(1.6*SR))
+for k in range(4):
+    for j,(d,a) in enumerate(((0,.8),(.09,.7),(.18,1),(.3,0))):
+        i0=int((k*.4+d+.008*rs.rand())*SR); tt=np.arange(min(len(x)-i0,int(.12*SR)))/SR
+        if a: x[i0:i0+len(tt)]+=a*(np.sin(2*np.pi*(105+20*rs.rand())*tt)*np.exp(-tt*38)*1.2+lp(rs.randn(len(tt)),10)*np.exp(-tt*70)*1.4+.35*np.sin(2*np.pi*(720+90*rs.rand())*tt)*np.exp(-tt*85))
+save('galopp',x)
+x=np.zeros(int(.7*SR))
+for k in range(4):
+    i0=int(k*.165*SR); m=int(.09*SR); n=rs.randn(m); x[i0:i0+m]+=(n-lp(n,5))*np.sin(np.pi*np.arange(m)/m)**.5*(.5+.5*(rs.rand(m)>.6))
+save('kauen',x)

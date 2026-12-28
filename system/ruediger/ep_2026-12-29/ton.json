@@ -1,0 +1,987 @@
+{
+ "dauer": 67.067,
+ "speed": 1.06,
+ "musik": [
+  {
+   "datei": "Investigations.mp3",
+   "ab": 1,
+   "von": 0.0,
+   "bis": 23.774,
+   "pegel": 0.055,
+   "fi": 0.02,
+   "fo": 0.1
+  },
+  {
+   "datei": "Volatile_Reaction.mp3",
+   "ab": 9,
+   "von": 23.726,
+   "bis": 43.953,
+   "pegel": 0.068,
+   "fi": 0.05,
+   "fo": 0.03
+  },
+  {
+   "datei": "Investigations.mp3",
+   "ab": 20,
+   "von": 44.189,
+   "bis": 48.39,
+   "pegel": 0.045,
+   "fi": 0.2,
+   "fo": 0.15
+  },
+  {
+   "datei": "Monkeys_Spinning_Monkeys.mp3",
+   "ab": 1,
+   "von": 48.39,
+   "bis": 67.067,
+   "pegel": 0.052,
+   "fi": 0.05,
+   "fo": 1.5
+  }
+ ],
+ "sfx": [
+  {
+   "name": "reveal",
+   "t": 0,
+   "g": 0.34,
+   "rate": 1,
+   "wozu": "Prüfungsfrage"
+  },
+  {
+   "name": "galopp",
+   "t": 0.047,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "Rennen"
+  },
+  {
+   "name": "whoosh1",
+   "t": 1.358,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Schnitt"
+  },
+  {
+   "name": "galopp",
+   "t": 1.453,
+   "g": 0.26,
+   "rate": 1,
+   "wozu": "Rennen"
+  },
+  {
+   "name": "gasp",
+   "t": 2.642,
+   "g": 0.18,
+   "rate": 1.3,
+   "wozu": "Jubel"
+  },
+  {
+   "name": "galopp",
+   "t": 2.736,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Rennen",
+   "d": 1.0
+  },
+  {
+   "name": "wiehern",
+   "t": 3.292,
+   "g": 0.17,
+   "rate": 1.15,
+   "wozu": "Maske",
+   "d": 0.9
+  },
+  {
+   "name": "whoosh2",
+   "t": 4.377,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "zur Ampel"
+  },
+  {
+   "name": "pop1",
+   "t": 4.453,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Schild DU"
+  },
+  {
+   "name": "click",
+   "t": 4.981,
+   "g": 0.25,
+   "rate": 1,
+   "wozu": "dreht den Kopf"
+  },
+  {
+   "name": "whoosh3",
+   "t": 5.742,
+   "g": 0.16,
+   "rate": 0.8,
+   "wozu": "Schwenk"
+  },
+  {
+   "name": "wiehern",
+   "t": 7.472,
+   "g": 0.2,
+   "rate": 1.05,
+   "wozu": "ein Pferd",
+   "d": 1.1
+  },
+  {
+   "name": "kauen",
+   "t": 7.66,
+   "g": 0.18,
+   "rate": 1,
+   "wozu": "kaut"
+  },
+  {
+   "name": "scratch",
+   "t": 8.557,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "Moment"
+  },
+  {
+   "name": "click",
+   "t": 8.792,
+   "g": 0.25,
+   "rate": 1,
+   "wozu": "blinzelt"
+  },
+  {
+   "name": "click",
+   "t": 8.981,
+   "g": 0.2,
+   "rate": 1,
+   "wozu": "blinzelt"
+  },
+  {
+   "name": "pop3",
+   "t": 9.358,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "Maske ab"
+  },
+  {
+   "name": "clownhorn",
+   "t": 10.792,
+   "g": 0.33,
+   "rate": 1,
+   "wozu": "Scheiß Rüdiger"
+  },
+  {
+   "name": "ding",
+   "t": 12.17,
+   "g": 0.18,
+   "rate": 1,
+   "wozu": "Generalprobe"
+  },
+  {
+   "name": "schellen",
+   "t": 12.358,
+   "g": 0.1,
+   "rate": 1,
+   "wozu": "Party",
+   "d": 0.7
+  },
+  {
+   "name": "pop2",
+   "t": 13.217,
+   "g": 0.4,
+   "rate": 0.8,
+   "wozu": "Maske auf"
+  },
+  {
+   "name": "quietsch",
+   "t": 13.547,
+   "g": 0.1,
+   "rate": 1.6,
+   "wozu": "Gummi",
+   "d": 0.3
+  },
+  {
+   "name": "ding",
+   "t": 14.113,
+   "g": 0.22,
+   "rate": 1.3,
+   "wozu": "grün"
+  },
+  {
+   "name": "beben",
+   "t": 14.208,
+   "g": 0.26,
+   "rate": 1.5,
+   "wozu": "Motor",
+   "d": 1.1
+  },
+  {
+   "name": "quietsch",
+   "t": 14.226,
+   "g": 0.14,
+   "rate": 1.3,
+   "wozu": "Reifen",
+   "d": 0.4
+  },
+  {
+   "name": "whoosh1",
+   "t": 15.698,
+   "g": 0.18,
+   "rate": 1,
+   "wozu": "Schnitt"
+  },
+  {
+   "name": "pop3",
+   "t": 16.74,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "Merkt doch keiner"
+  },
+  {
+   "name": "whoosh2",
+   "t": 18.098,
+   "g": 0.26,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "schritt",
+   "t": 18.24,
+   "g": 0.3,
+   "rate": 1.5,
+   "wozu": "Hufe"
+  },
+  {
+   "name": "schritt",
+   "t": 18.57,
+   "g": 0.3,
+   "rate": 1.5,
+   "wozu": "Hufe"
+  },
+  {
+   "name": "schritt",
+   "t": 18.9,
+   "g": 0.3,
+   "rate": 1.5,
+   "wozu": "Hufe"
+  },
+  {
+   "name": "schritt",
+   "t": 19.23,
+   "g": 0.3,
+   "rate": 1.5,
+   "wozu": "Hufe"
+  },
+  {
+   "name": "schritt",
+   "t": 19.56,
+   "g": 0.3,
+   "rate": 1.5,
+   "wozu": "Hufe"
+  },
+  {
+   "name": "wiehern",
+   "t": 19.292,
+   "g": 0.14,
+   "rate": 0.8,
+   "wozu": "grüßt",
+   "d": 0.6
+  },
+  {
+   "name": "ding",
+   "t": 19.575,
+   "g": 0.2,
+   "rate": 1,
+   "wozu": "salutiert"
+  },
+  {
+   "name": "whoosh3",
+   "t": 20.0,
+   "g": 0.18,
+   "rate": 1,
+   "wozu": "Schnitt"
+  },
+  {
+   "name": "wiehern",
+   "t": 20.264,
+   "g": 0.36,
+   "rate": 1.0,
+   "wozu": "Rüdiger wiehert"
+  },
+  {
+   "name": "wiehern",
+   "t": 20.991,
+   "g": 0.2,
+   "rate": 0.92,
+   "wozu": "Echo"
+  },
+  {
+   "name": "whoosh1",
+   "t": 21.811,
+   "g": 0.26,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "pop1",
+   "t": 22.189,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Kopf hoch"
+  },
+  {
+   "name": "pop2",
+   "t": 22.311,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Kopf hoch"
+  },
+  {
+   "name": "pop3",
+   "t": 22.434,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Kopf hoch"
+  },
+  {
+   "name": "gasp",
+   "t": 23.066,
+   "g": 0.2,
+   "rate": 1,
+   "wozu": "Aufmerken"
+  },
+  {
+   "name": "whoosh2",
+   "t": 23.774,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "galopp",
+   "t": 23.868,
+   "g": 0.42,
+   "rate": 1,
+   "wozu": "Herde"
+  },
+  {
+   "name": "beben",
+   "t": 23.962,
+   "g": 0.22,
+   "rate": 1.1,
+   "wozu": "Herde",
+   "d": 1.3
+  },
+  {
+   "name": "wiehern",
+   "t": 24.481,
+   "g": 0.16,
+   "rate": 1.1,
+   "wozu": "Herde"
+  },
+  {
+   "name": "galopp",
+   "t": 24.906,
+   "g": 0.34,
+   "rate": 1.1,
+   "wozu": "Herde"
+  },
+  {
+   "name": "pop1",
+   "t": 25.0,
+   "g": 0.2,
+   "rate": 1,
+   "wozu": "Äh"
+  },
+  {
+   "name": "beben",
+   "t": 26.123,
+   "g": 0.28,
+   "rate": 1.7,
+   "wozu": "Magen knurrt",
+   "d": 0.7
+  },
+  {
+   "name": "kauen",
+   "t": 26.547,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "kaut"
+  },
+  {
+   "name": "hupe2",
+   "t": 27.028,
+   "g": 0.18,
+   "rate": 0.6,
+   "wozu": "Traktor"
+  },
+  {
+   "name": "whoosh3",
+   "t": 27.17,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "rumms",
+   "t": 27.5,
+   "g": 0.3,
+   "rate": 1.1,
+   "wozu": "Ladung rutscht"
+  },
+  {
+   "name": "beben",
+   "t": 27.547,
+   "g": 0.34,
+   "rate": 1.9,
+   "wozu": "Karotten prasseln",
+   "d": 1.4
+  },
+  {
+   "name": "klonk",
+   "t": 27.83,
+   "g": 0.12,
+   "rate": 1.7,
+   "wozu": "Karotte auf Blech"
+  },
+  {
+   "name": "klonk",
+   "t": 27.991,
+   "g": 0.12,
+   "rate": 1.8,
+   "wozu": "Karotte auf Blech"
+  },
+  {
+   "name": "klonk",
+   "t": 28.151,
+   "g": 0.12,
+   "rate": 1.9,
+   "wozu": "Karotte auf Blech"
+  },
+  {
+   "name": "klonk",
+   "t": 28.311,
+   "g": 0.12,
+   "rate": 1.7,
+   "wozu": "Karotte auf Blech"
+  },
+  {
+   "name": "klonk",
+   "t": 28.472,
+   "g": 0.12,
+   "rate": 1.8,
+   "wozu": "Karotte auf Blech"
+  },
+  {
+   "name": "klonk",
+   "t": 28.632,
+   "g": 0.12,
+   "rate": 1.9,
+   "wozu": "Karotte auf Blech"
+  },
+  {
+   "name": "klonk",
+   "t": 28.792,
+   "g": 0.12,
+   "rate": 1.7,
+   "wozu": "Karotte auf Blech"
+  },
+  {
+   "name": "quietsch",
+   "t": 29.34,
+   "g": 0.24,
+   "rate": 0.6,
+   "wozu": "Federn ächzen",
+   "d": 0.7
+  },
+  {
+   "name": "boom",
+   "t": 29.887,
+   "g": 0.5,
+   "rate": 1.5,
+   "wozu": "Reifen platzt",
+   "d": 0.8
+  },
+  {
+   "name": "patsch",
+   "t": 29.915,
+   "g": 0.3,
+   "rate": 1.2,
+   "wozu": "Peng"
+  },
+  {
+   "name": "quietsch",
+   "t": 30.075,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "bremst",
+   "d": 0.9
+  },
+  {
+   "name": "clownhorn",
+   "t": 30.689,
+   "g": 0.16,
+   "rate": 0.8,
+   "wozu": "platt"
+  },
+  {
+   "name": "whoosh1",
+   "t": 31.287,
+   "g": 0.26,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "schritt",
+   "t": 31.475,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "Schritte"
+  },
+  {
+   "name": "schritt",
+   "t": 31.806,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "Schritte"
+  },
+  {
+   "name": "klonk",
+   "t": 32.604,
+   "g": 0.42,
+   "rate": 1.35,
+   "wozu": "Hammer"
+  },
+  {
+   "name": "klonk",
+   "t": 33.142,
+   "g": 0.37,
+   "rate": 1.4300000000000002,
+   "wozu": "Hammer"
+  },
+  {
+   "name": "klonk",
+   "t": 33.681,
+   "g": 0.42,
+   "rate": 1.51,
+   "wozu": "Hammer"
+  },
+  {
+   "name": "ding",
+   "t": 33.698,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Passt"
+  },
+  {
+   "name": "klonk",
+   "t": 34.189,
+   "g": 0.2,
+   "rate": 1.75,
+   "wozu": "Klipp Klapp"
+  },
+  {
+   "name": "klonk",
+   "t": 34.434,
+   "g": 0.2,
+   "rate": 2.1,
+   "wozu": "Klipp Klapp"
+  },
+  {
+   "name": "klonk",
+   "t": 34.679,
+   "g": 0.2,
+   "rate": 1.75,
+   "wozu": "Klipp Klapp"
+  },
+  {
+   "name": "klonk",
+   "t": 34.925,
+   "g": 0.2,
+   "rate": 2.1,
+   "wozu": "Klipp Klapp"
+  },
+  {
+   "name": "klonk",
+   "t": 35.17,
+   "g": 0.2,
+   "rate": 1.75,
+   "wozu": "Klipp Klapp"
+  },
+  {
+   "name": "whoosh2",
+   "t": 35.472,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "glocke",
+   "t": 35.755,
+   "g": 0.16,
+   "rate": 1.4,
+   "wozu": "Rennbahn",
+   "d": 0.8
+  },
+  {
+   "name": "airhorn",
+   "t": 36.453,
+   "g": 0.24,
+   "rate": 1.1,
+   "wozu": "Los",
+   "d": 0.5
+  },
+  {
+   "name": "klonk",
+   "t": 36.481,
+   "g": 0.3,
+   "rate": 1.2,
+   "wozu": "Tore auf"
+  },
+  {
+   "name": "galopp",
+   "t": 36.594,
+   "g": 0.4,
+   "rate": 1,
+   "wozu": "Start"
+  },
+  {
+   "name": "whoosh3",
+   "t": 37.559,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "stinger",
+   "t": 37.578,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Großer Preis"
+  },
+  {
+   "name": "galopp",
+   "t": 37.654,
+   "g": 0.36,
+   "rate": 1.08,
+   "wozu": "Rennen"
+  },
+  {
+   "name": "gasp",
+   "t": 38.623,
+   "g": 0.24,
+   "rate": 1.3,
+   "wozu": "Jubel"
+  },
+  {
+   "name": "galopp",
+   "t": 38.717,
+   "g": 0.3,
+   "rate": 1.08,
+   "wozu": "Rennen",
+   "d": 0.8
+  },
+  {
+   "name": "boom",
+   "t": 39.047,
+   "g": 0.3,
+   "rate": 1.2,
+   "wozu": "Ziel",
+   "d": 0.9
+  },
+  {
+   "name": "airhorn",
+   "t": 39.094,
+   "g": 0.2,
+   "rate": 1,
+   "wozu": "Ziel",
+   "d": 0.7
+  },
+  {
+   "name": "whoosh1",
+   "t": 39.748,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "galopp",
+   "t": 39.842,
+   "g": 0.2,
+   "rate": 1,
+   "wozu": "Pferd"
+  },
+  {
+   "name": "wiehern",
+   "t": 40.456,
+   "g": 0.2,
+   "rate": 0.85,
+   "wozu": "unfair",
+   "d": 0.8
+  },
+  {
+   "name": "whoosh2",
+   "t": 41.245,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "chaching",
+   "t": 41.387,
+   "g": 0.2,
+   "rate": 1,
+   "wozu": "Pokal"
+  },
+  {
+   "name": "gasp",
+   "t": 41.623,
+   "g": 0.18,
+   "rate": 1.3,
+   "wozu": "Jubel"
+  },
+  {
+   "name": "klonk",
+   "t": 42.538,
+   "g": 0.24,
+   "rate": 1.4,
+   "wozu": "stampft"
+  },
+  {
+   "name": "klonk",
+   "t": 42.868,
+   "g": 0.24,
+   "rate": 1.4,
+   "wozu": "stampft"
+  },
+  {
+   "name": "pop2",
+   "t": 43.019,
+   "g": 0.26,
+   "rate": 1,
+   "wozu": "Becher"
+  },
+  {
+   "name": "scratch",
+   "t": 43.953,
+   "g": 0.5,
+   "rate": 1,
+   "wozu": "Musik bricht ab"
+  },
+  {
+   "name": "pop3",
+   "t": 44.33,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Merkt … doch keiner?"
+  },
+  {
+   "name": "quietsch",
+   "t": 45.349,
+   "g": 0.26,
+   "rate": 0.7,
+   "wozu": "Maske dehnt sich",
+   "d": 1.0
+  },
+  {
+   "name": "quietsch",
+   "t": 46.057,
+   "g": 0.2,
+   "rate": 0.85,
+   "wozu": "Maske dehnt sich",
+   "d": 0.5
+  },
+  {
+   "name": "patsch",
+   "t": 46.585,
+   "g": 0.24,
+   "rate": 1.4,
+   "wozu": "schnalzt zurück"
+  },
+  {
+   "name": "gavel",
+   "t": 46.792,
+   "g": 0.42,
+   "rate": 1,
+   "wozu": "Strafzettel"
+  },
+  {
+   "name": "whoosh1",
+   "t": 48.39,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "reveal",
+   "t": 48.673,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "Prüfungsfrage"
+  },
+  {
+   "name": "whoosh2",
+   "t": 49.333,
+   "g": 0.18,
+   "rate": 1,
+   "wozu": "Schnitt"
+  },
+  {
+   "name": "pop1",
+   "t": 50.868,
+   "g": 0.4,
+   "rate": 1,
+   "wozu": "A"
+  },
+  {
+   "name": "quietsch",
+   "t": 51.245,
+   "g": 0.18,
+   "rate": 0.75,
+   "wozu": "zieht an der Maske",
+   "d": 0.9
+  },
+  {
+   "name": "patsch",
+   "t": 52.698,
+   "g": 0.24,
+   "rate": 1.4,
+   "wozu": "schnalzt"
+  },
+  {
+   "name": "pop2",
+   "t": 52.981,
+   "g": 0.4,
+   "rate": 1,
+   "wozu": "B"
+  },
+  {
+   "name": "kauen",
+   "t": 53.547,
+   "g": 0.32,
+   "rate": 1,
+   "wozu": "frisst"
+  },
+  {
+   "name": "kauen",
+   "t": 54.208,
+   "g": 0.26,
+   "rate": 1,
+   "wozu": "frisst"
+  },
+  {
+   "name": "pop3",
+   "t": 55.094,
+   "g": 0.4,
+   "rate": 1,
+   "wozu": "C"
+  },
+  {
+   "name": "wiehern",
+   "t": 55.566,
+   "g": 0.13,
+   "rate": 0.85,
+   "wozu": "nickt",
+   "d": 0.6
+  },
+  {
+   "name": "pop1",
+   "t": 57.019,
+   "g": 0.4,
+   "rate": 1,
+   "wozu": "D"
+  },
+  {
+   "name": "clownhorn",
+   "t": 57.538,
+   "g": 0.18,
+   "rate": 1.2,
+   "wozu": "Erna mit Maske"
+  },
+  {
+   "name": "stinger",
+   "t": 58.868,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Level 3"
+  },
+  {
+   "name": "galopp",
+   "t": 59.151,
+   "g": 0.2,
+   "rate": 1,
+   "wozu": "hüpfen"
+  },
+  {
+   "name": "whoosh2",
+   "t": 60.377,
+   "g": 0.2,
+   "rate": 1,
+   "wozu": "Schnitt"
+  },
+  {
+   "name": "pop2",
+   "t": 60.679,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "Like"
+  },
+  {
+   "name": "pop3",
+   "t": 61.434,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "Kommentar"
+  },
+  {
+   "name": "pop1",
+   "t": 62.566,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "Abo"
+  },
+  {
+   "name": "quietsch",
+   "t": 62.962,
+   "g": 0.26,
+   "rate": 0.8,
+   "wozu": "zieht fester",
+   "d": 1.2
+  },
+  {
+   "name": "patsch",
+   "t": 64.462,
+   "g": 0.4,
+   "rate": 1.1,
+   "wozu": "Maske ab"
+  },
+  {
+   "name": "reveal",
+   "t": 64.509,
+   "g": 0.32,
+   "rate": 1.2,
+   "wozu": "Einhorn"
+  },
+  {
+   "name": "schellen",
+   "t": 64.604,
+   "g": 0.26,
+   "rate": 1,
+   "wozu": "Regenbogen"
+  },
+  {
+   "name": "wiehern",
+   "t": 65.123,
+   "g": 0.24,
+   "rate": 1.35,
+   "wozu": "Einhorn",
+   "d": 1.0
+  },
+  {
+   "name": "clownhorn",
+   "t": 65.83,
+   "g": 0.18,
+   "rate": 1,
+   "wozu": "Schluss"
+  }
+ ]
+}
