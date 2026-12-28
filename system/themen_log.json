@@ -2079,5 +2079,31 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7723840627154242838",
   "youtube_url": "https://youtube.com/shorts/zDM3ePaOjZk",
   "instagram_url": "https://www.instagram.com/reel/DhdouY6v5J4/"
+ },
+ {
+  "datum": "2026-12-28",
+  "slot": "11:30",
+  "thema": "Kleingedruckt #33: Das verfällt an Silvester – 8 Fristen zum 31.12.2026: Gutscheine und Forderungen aus 2023 verjähren (3 Jahre, Mahnung reicht nicht), freiwillige Steuererklärung 2022, Riester-Zulage 2024 (175 €, je Kind bis 300 €), Wohnungsbauprämie 2024 (bis 70/140 €), Arbeitnehmersparzulage 2022 (bis 80 €), Nebenkosten 2025 (§ 556 Abs. 3 BGB), Resturlaub verfällt meist nur nach Warnung",
+  "titel": "Was verfällt an Silvester? 8 Fristen bis 31.12.",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "A",
+  "serie": "kleingedruckt",
+  "folge": 33,
+  "vorspann": false,
+  "hook_formel": "frist",
+  "rahmen": "frist",
+  "kaltstart": false,
+  "laenge": 68.74,
+  "test": "T14",
+  "format_test": "liste",
+  "karte_youtube": true,
+  "anfang": "v2",
+  "kette": true,
+  "quellen_antwort": "Quelle: IHK Frankfurt, Verjährung am 31.12.2026: https://www.frankfurt-main.ihk.de/recht/frage-der-woche/warum-ist-der-31-dezember-2026-fuer-unternehmen-wichtig--7265622 · Riester-Zulage, Wohnungsbauprämie, Sparzulage: https://www.infranken.de/ratgeber/karriere-geld/sparzulagen-2026-fristen-wohnungsbaupraemie-riester-zulage-arbeitnehmersparzulage-art-6419518",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7724081788909374742",
+  "youtube_url": "https://youtube.com/shorts/uyFBPwAHVA4",
+  "instagram_url": "https://www.instagram.com/reel/DhfS1T4lXn8/"
  }
 ]
