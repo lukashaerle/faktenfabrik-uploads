@@ -20,17 +20,17 @@
    "hook_punkte": 100,
    "kaltstart": false,
    "originalitaet": "Thema fest nach T1 (dubletten_geprueft 22.12.), themen_check OK; WebSearch fand nur Ratgeber-Artikel, kein bekanntes Creator-Video – eigene Geschichte (ein Böller mit Gesicht will knallen und scheitert an jeder Regel, sein Kumpel vom Schwarzmarkt landet hinter Gittern, oben wird Rakete für Rakete abgesperrt, am Ende knallt nichts, es klicken nur die Handschellen).",
-   "hinweis": "EIN TAG VORLAUF: gebaut in der Nacht zum 28.12. für den 29.12. (der Slot vom 28.12. stand schon auf geplant). YouTube und TikTok bekommen die gesprochene Liste, auf Instagram läuft die stumme Karte (8,5 s). WAHL FÜR LUKAS: Der Wochenreview vom 27.12. rät, auf Instagram das gesprochene Video zu nehmen (stumme Karten bisher 141–171 Aufrufe). Die T14-Regel sieht die Karte vor, deshalb steht sie in ig_upload_id; das gesprochene Video ist schon hochgeladen (ig_upload_id_gesprochen, Datei 1130.mp4). Bild nach WORKFLOW T14 im flachen Stil. TikTok laut WORKFLOW über TikTok Studio mit video_tiktok (3,7 MB); im vidIQ-Entwurf nur die YouTube-publicationId (21f53111-aeca-45a5-829d-47eeba5374d9) veröffentlichen, NICHT die TikTok-publicationId (733610dd-f888-4ba7-b62f-63e19a216b2d). „Heute startet der Verkauf“ stimmt nur am 29.12.: Video nicht an einem anderen Tag senden. Fakten am 28.12. gegengeprüft: § 23 1. SprengV, §§ 40 und 41 SprengG, Verbraucherzentrale (Stand 16.12.2026), EVZ (Stand 08.12.2026), mandati.de; test.de war nicht abrufbar. Genau genommen: strafbar ist nicht geprüfte Ware; F3/F4 mit CE-Zeichen ohne Erlaubnis ist eine Ordnungswidrigkeit, deshalb steht in Zeile 7 „verboten“ und nicht „strafbar“. Böller aus Polen sind nicht automatisch illegal, steht so in der Caption. PRUEFUNG OK, ANFANG OK, Ton −15,0 LUFS, eine Aufnahme (Jesco, 514 Credits), Tempo 1,04. Rechte-Check: Musik Chill Wave CC BY 4.0 mit Namensnennung, Bilder eigen, Stimme ElevenLabs bezahlt (Creator), keine Logos oder echten Personen, KI gekennzeichnet.",
+   "hinweis": "EIN TAG VORLAUF: gebaut in der Nacht zum 28.12. für den 29.12. (der Slot vom 28.12. stand schon auf geplant). YouTube und TikTok bekommen die gesprochene Liste, auf Instagram läuft die stumme Karte (8,5 s). WAHL FÜR LUKAS: Der Wochenreview vom 27.12. rät, auf Instagram das gesprochene Video zu nehmen (stumme Karten bisher 141–171 Aufrufe). Die T14-Regel sieht die Karte vor, deshalb steht sie in ig_upload_id; das gesprochene Video ist schon hochgeladen (ig_upload_id_gesprochen, Datei 1130.mp4). Bild nach WORKFLOW T14 im flachen Stil. TikTok laut WORKFLOW über TikTok Studio mit video_tiktok (3,7 MB); im vidIQ-Entwurf nur die YouTube-publicationId (21f53111-aeca-45a5-829d-47eeba5374d9) veröffentlichen, NICHT die TikTok-publicationId (733610dd-f888-4ba7-b62f-63e19a216b2d). „Heute startet der Verkauf“ stimmt nur am 29.12.: Video nicht an einem anderen Tag senden. Fakten am 28.12. gegengeprüft: § 23 1. SprengV, §§ 40 und 41 SprengG, Verbraucherzentrale (Stand 16.12.2026), EVZ (Stand 08.12.2026), mandati.de; test.de war nicht abrufbar. Genau genommen: strafbar ist nicht geprüfte Ware; F3/F4 mit CE-Zeichen ohne Erlaubnis ist eine Ordnungswidrigkeit, deshalb steht in Zeile 7 „verboten“ und nicht „strafbar“. Böller aus Polen sind nicht automatisch illegal, steht so in der Caption. PRUEFUNG OK, ANFANG OK, Ton −15,0 LUFS, eine Aufnahme (Jesco, 514 Credits), Tempo 1,04. Rechte-Check: Musik Chill Wave CC BY 4.0 mit Namensnennung, Bilder eigen, Stimme ElevenLabs bezahlt (Creator), keine Logos oder echten Personen, KI gekennzeichnet. | 28.12.: Lukas „bitte keine stummen videos“ → Instagram gesprochen (ig_upload_id = ig_upload_id_gesprochen).",
    "draft_id": "e1e52280-ecfc-4b5f-b46d-ae51f4c4f49a",
    "draft_revision": "05adeb0a-5d556fe9",
    "youtube_publication_id": "21f53111-aeca-45a5-829d-47eeba5374d9",
    "tiktok_publication_id": "733610dd-f888-4ba7-b62f-63e19a216b2d",
    "youtube_upload_id": "5946cbec-3970-40f5-8304-60b9d81f13d7",
-   "ig_upload_id": "152d33be-afe7-42b0-a33d-934fb29bc959",
+   "ig_upload_id": "b8d1a708-efd9-4454-9d34-bde540d53273",
    "ig_upload_id_gesprochen": "b8d1a708-efd9-4454-9d34-bde540d53273",
    "thumb_image_id": "8efe3df6-872c-4f51-aa98-728277a5ffc7",
    "video": "2026-12-29/1130.mp4",
-   "video_ig": "2026-12-29/1130_IG.mp4",
+   "video_ig": "2026-12-29/1130.mp4",
    "video_tiktok": "2026-12-29/1130_TT.mp4",
    "vorschau": "2026-12-29/1130_vorschau.png",
    "vorschau_karte": "2026-12-29/1130_vorschau_karte.png",
@@ -57,7 +57,8 @@
     "kette": true,
     "quellen_antwort": "Quelle: § 40 Sprengstoffgesetz: https://www.gesetze-im-internet.de/sprengg_1976/__40.html · Orte und Tage, § 23 der 1. Sprengstoffverordnung: https://www.gesetze-im-internet.de/sprengv_1/__23.html"
    },
-   "status": "bereit"
+   "status": "bereit",
+   "ig_upload_id_karte": "152d33be-afe7-42b0-a33d-934fb29bc959"
   },
   {
    "kanal": "faktenfabrik",
