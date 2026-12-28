@@ -2103,7 +2103,7 @@
   "kette": true,
   "quellen_antwort": "Quelle: IHK Frankfurt, Verjährung am 31.12.2026: https://www.frankfurt-main.ihk.de/recht/frage-der-woche/warum-ist-der-31-dezember-2026-fuer-unternehmen-wichtig--7265622 · Riester-Zulage, Wohnungsbauprämie, Sparzulage: https://www.infranken.de/ratgeber/karriere-geld/sparzulagen-2026-fristen-wohnungsbaupraemie-riester-zulage-arbeitnehmersparzulage-art-6419518",
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7724081788909374742",
-  "youtube_url": "https://youtube.com/shorts/uyFBPwAHVA4",
+  "youtube_url": "https://youtube.com/shorts/yoU8nfnRA1U",
   "instagram_url": "https://www.instagram.com/reel/DhfS1T4lXn8/"
  },
  {
@@ -2128,7 +2128,47 @@
   "kette": true,
   "quellen_antwort": "Quelle: Verbraucherzentrale, „Ihre Rechte im Supermarkt“ (es gilt der Preis an der Kasse, kaufen musst du nicht; Stand 22.07.2026, Abruf 27.12.2026): https://www.verbraucherzentrale.de/kundenrechte/ihre-rechte-im-supermarkt-11-fakten-fuer-den-einkauf-39910 · Bußgeld: § 20 PAngV, https://www.gesetze-im-internet.de/pangv_2022/__20.html",
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7724082136092904726",
-  "youtube_url": null,
+  "youtube_url": "https://youtube.com/shorts/tUUd5JmTwbs",
   "instagram_url": "https://www.instagram.com/reel/Dhf8Bspv7oz/"
+ },
+ {
+  "datum": "2026-12-28",
+  "slot": "20:00",
+  "thema": "Rüdiger #13: Schnee auf dem Autodach – Prüfungsfrage „Was kostet Schnee auf dem Autodach?“ (§ 23 StVO; Dach nicht geräumt: 25 €)",
+  "titel": "Schnee auf dem Autodach: Was droht? | Rüdiger",
+  "format": "standard",
+  "look": "ruediger_3d",
+  "stil": "v3",
+  "serie": "ruediger",
+  "folge": 13,
+  "vorspann": false,
+  "hook_formel": "pruefung",
+  "rahmen": "strafe",
+  "kaltstart": false,
+  "laenge": 68.73,
+  "test": "T14",
+  "format_test": "pruefung",
+  "anfang": "v2",
+  "kette": true,
+  "figuren": "v5",
+  "stimme": "Christian Plasa nsFsExJHz4xV1sOX6Kdn",
+  "musik": [
+   "Sneaky Snitch",
+   "Volatile Reaction",
+   "Fluffing a Duck"
+  ],
+  "richtig": "B",
+  "chaos_level": 3,
+  "chaos_punkte": 670,
+  "chaos_zahlen": {
+   "likes": 553,
+   "kommentare": 39,
+   "neue_abos": null,
+   "stand": "2026-12-27 01:20"
+  },
+  "quellen_antwort": "Quelle: Straßenverkehrs-Ordnung, § 23 (Abruf 27.12.2026): https://www.gesetze-im-internet.de/stvo_2013/__23.html · ADAC Südbayern, Sanktionen im Winter: https://presse.adac.de/regionalclubs/suedbayern/diese-sanktionen-drohen-im-winter.html",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7724082433045417238",
+  "youtube_url": "https://youtube.com/shorts/ATSXYSePFg4",
+  "instagram_url": "https://www.instagram.com/reel/DhgNuvNBtJi/"
  }
 ]
