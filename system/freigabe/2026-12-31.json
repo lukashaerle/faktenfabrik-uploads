@@ -55,6 +55,12 @@
     "quellen_antwort": "Quelle: § 3b Einkommensteuergesetz: https://www.gesetze-im-internet.de/estg/__3b.html · Erklärung mit Beispielen, VLH: https://www.vlh.de/arbeiten-pendeln/beruf/feiertagszuschlag-co-lohnzuschlaege-steuerfrei-erhalten.html"
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "17:30",
+   "status": "in_arbeit",
+   "seit": "2026-12-30T00:50"
   }
  ]
 }
