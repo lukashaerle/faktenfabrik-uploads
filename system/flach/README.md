@@ -77,3 +77,7 @@ Neue Töne in `fertig.py`: `piep` (Scanner), `kasse` (Kassenklingeln).
 
 ## Tankstelle, Zug, Zahn, Tabletten, Sparschwein (tanken.js, seit 30.12.2026)
 `import { … } from '../flach/tanken.js'` – `gesicht` (Augen, Brauen, Mund für jeden Gegenstand), `zapf` (Zapfsäule mit Gesicht, Anzeige `zahl`, `kaputt`, Schlauch bis zur `duese: [x, y, Grad]`), `anhaenger` (Rabatt-Schild mit Ziffer, bekommt Flügel), `kanister` (Füllstand), `schnecke` (trägt einen Topfdeckel), `zug` (Türen gehen auf), `zahn` (läuft weg), `schachtel` (Tabletten, wächst mit `hoch`), `sparschwein` (`dick` bläst es auf). Kurzhelfer `TR`, `R`, `P`, `C`, `n1`. Vorbild: `system/ep_20261230_1130/kulisse.js` (sieben Orte, am Ende spult die Kamera zurück).
+
+## Obstabteilung, Traube, Waage, Grill, Gefängnis (traube.js, seit 30.12.2026)
+`import { … } from '../flach/traube.js'` – `frucht` (Traube oder `art: 'erdbeere'` mit Gesicht und Armen, Handziele `aL`/`aR`, `sauer` färbt grün), `rispe` (22 Trauben, `rest(n)`), `waage` (Personenwaage, `zeiger(Grad)`), `melone` (`biss(0..4)`), `joghurt`, `loeffel`, `grill` (`.glut` für `feuer` aus kueche.js, `.w` = Würste),
+`alarm` (rote Rundumleuchte), `gitter` (Gefängnis), `probierstand` (`.hinten` für Figuren), `kiste`, `obstladen` (Kulisse mit Markise, Farben frei). Vorbild: `system/ep_20261230_1730/episode.js` (auch Oma landet mit Umhang, Tauziehen um die Traube, Zelle mit wachsendem Bart, schlafender Polizist, Handgelenk-Griff im Auftakt).
