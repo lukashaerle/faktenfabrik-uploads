@@ -1,0 +1,894 @@
+{
+ "words": [
+  {
+   "text": "[curious]",
+   "start": 0,
+   "end": 0.064
+  },
+  {
+   "text": "Prüfungsfrage.",
+   "start": 0.08,
+   "end": 1.16
+  },
+  {
+   "text": "Mittwoch,",
+   "start": 1.36,
+   "end": 2
+  },
+  {
+   "text": "achtzehn",
+   "start": 2.12,
+   "end": 2.4
+  },
+  {
+   "text": "Uhr.",
+   "start": 2.48,
+   "end": 3
+  },
+  {
+   "text": "Dein",
+   "start": 3.28,
+   "end": 3.44
+  },
+  {
+   "text": "E-Auto",
+   "start": 3.52,
+   "end": 4.08
+  },
+  {
+   "text": "hat",
+   "start": 4.16,
+   "end": 4.24
+  },
+  {
+   "text": "noch",
+   "start": 4.32,
+   "end": 4.48
+  },
+  {
+   "text": "zwei",
+   "start": 4.56,
+   "end": 4.72
+  },
+  {
+   "text": "Prozent.",
+   "start": 4.8,
+   "end": 5.36
+  },
+  {
+   "text": "Eine",
+   "start": 5.76,
+   "end": 6
+  },
+  {
+   "text": "Ladesäule",
+   "start": 6.08,
+   "end": 6.56
+  },
+  {
+   "text": "ist",
+   "start": 6.64,
+   "end": 6.8
+  },
+  {
+   "text": "frei.",
+   "start": 6.96,
+   "end": 7.32
+  },
+  {
+   "text": "[annoyed]",
+   "start": 7.52,
+   "end": 7.587
+  },
+  {
+   "text": "War",
+   "start": 7.6,
+   "end": 7.84
+  },
+  {
+   "text": "frei.",
+   "start": 7.92,
+   "end": 8.48
+  },
+  {
+   "text": "Da",
+   "start": 8.64,
+   "end": 8.72
+  },
+  {
+   "text": "parkt",
+   "start": 8.8,
+   "end": 9.04
+  },
+  {
+   "text": "jetzt:",
+   "start": 9.12,
+   "end": 9.52
+  },
+  {
+   "text": "Rüdiger.",
+   "start": 9.68,
+   "end": 10.44
+  },
+  {
+   "text": "Scheiß",
+   "start": 10.64,
+   "end": 11.04
+  },
+  {
+   "text": "Rüdiger.",
+   "start": 11.08,
+   "end": 11.76
+  },
+  {
+   "text": "[fast]",
+   "start": 12,
+   "end": 12.048
+  },
+  {
+   "text": "Rüdiger",
+   "start": 12.064,
+   "end": 12.32
+  },
+  {
+   "text": "fährt",
+   "start": 12.4,
+   "end": 12.64
+  },
+  {
+   "text": "Diesel.",
+   "start": 12.76,
+   "end": 13.16
+  },
+  {
+   "text": "Er",
+   "start": 13.28,
+   "end": 13.36
+  },
+  {
+   "text": "braucht",
+   "start": 13.4,
+   "end": 13.6
+  },
+  {
+   "text": "nur",
+   "start": 13.64,
+   "end": 13.76
+  },
+  {
+   "text": "Raclettekäse.",
+   "start": 13.813,
+   "end": 14.64
+  },
+  {
+   "text": "[annoyed]",
+   "start": 14.8,
+   "end": 14.867
+  },
+  {
+   "text": "Also",
+   "start": 14.88,
+   "end": 15.12
+  },
+  {
+   "text": "blockiert",
+   "start": 15.2,
+   "end": 15.6
+  },
+  {
+   "text": "Scheiß",
+   "start": 15.64,
+   "end": 16
+  },
+  {
+   "text": "Rüdiger",
+   "start": 16.04,
+   "end": 16.4
+  },
+  {
+   "text": "den",
+   "start": 16.52,
+   "end": 16.64
+  },
+  {
+   "text": "E-Platz.",
+   "start": 16.68,
+   "end": 17.36
+  },
+  {
+   "text": "[mocking]",
+   "start": 17.52,
+   "end": 17.568
+  },
+  {
+   "text": "„Merkt",
+   "start": 17.584,
+   "end": 17.92
+  },
+  {
+   "text": "doch",
+   "start": 18,
+   "end": 18.08
+  },
+  {
+   "text": "keiner.“",
+   "start": 18.16,
+   "end": 18.88
+  },
+  {
+   "text": "[fast]",
+   "start": 18.893,
+   "end": 18.933
+  },
+  {
+   "text": "Aber",
+   "start": 18.947,
+   "end": 19.04
+  },
+  {
+   "text": "die",
+   "start": 19.12,
+   "end": 19.2
+  },
+  {
+   "text": "Säule",
+   "start": 19.28,
+   "end": 19.52
+  },
+  {
+   "text": "piept:",
+   "start": 19.6,
+   "end": 20.04
+  },
+  {
+   "text": "Kabel",
+   "start": 20.16,
+   "end": 20.48
+  },
+  {
+   "text": "fehlt!",
+   "start": 20.56,
+   "end": 21.04
+  },
+  {
+   "text": "Also",
+   "start": 21.2,
+   "end": 21.44
+  },
+  {
+   "text": "steckt",
+   "start": 21.52,
+   "end": 21.76
+  },
+  {
+   "text": "er",
+   "start": 21.8,
+   "end": 21.84
+  },
+  {
+   "text": "es",
+   "start": 21.92,
+   "end": 22
+  },
+  {
+   "text": "in",
+   "start": 22.04,
+   "end": 22.08
+  },
+  {
+   "text": "den",
+   "start": 22.16,
+   "end": 22.24
+  },
+  {
+   "text": "Auspuff.",
+   "start": 22.32,
+   "end": 22.96
+  },
+  {
+   "text": "Aber",
+   "start": 23.12,
+   "end": 23.28
+  },
+  {
+   "text": "der",
+   "start": 23.32,
+   "end": 23.36
+  },
+  {
+   "text": "Kombi",
+   "start": 23.44,
+   "end": 23.76
+  },
+  {
+   "text": "lädt",
+   "start": 23.84,
+   "end": 24
+  },
+  {
+   "text": "wirklich.",
+   "start": 24.08,
+   "end": 24.68
+  },
+  {
+   "text": "Also",
+   "start": 24.8,
+   "end": 25.04
+  },
+  {
+   "text": "leuchtet",
+   "start": 25.12,
+   "end": 25.52
+  },
+  {
+   "text": "er!",
+   "start": 25.64,
+   "end": 25.92
+  },
+  {
+   "text": "Aber",
+   "start": 26.08,
+   "end": 26.24
+  },
+  {
+   "text": "Strom",
+   "start": 26.32,
+   "end": 26.64
+  },
+  {
+   "text": "macht",
+   "start": 26.72,
+   "end": 26.88
+  },
+  {
+   "text": "magnetisch.",
+   "start": 26.92,
+   "end": 27.68
+  },
+  {
+   "text": "Also",
+   "start": 27.84,
+   "end": 28.08
+  },
+  {
+   "text": "kleben",
+   "start": 28.16,
+   "end": 28.48
+  },
+  {
+   "text": "alle",
+   "start": 28.56,
+   "end": 28.8
+  },
+  {
+   "text": "Einkaufswagen",
+   "start": 28.84,
+   "end": 29.52
+  },
+  {
+   "text": "dran.",
+   "start": 29.56,
+   "end": 29.92
+  },
+  {
+   "text": "Aber",
+   "start": 30.08,
+   "end": 30.32
+  },
+  {
+   "text": "er",
+   "start": 30.36,
+   "end": 30.4
+  },
+  {
+   "text": "lädt",
+   "start": 30.48,
+   "end": 30.64
+  },
+  {
+   "text": "weiter.",
+   "start": 30.72,
+   "end": 31.2
+  },
+  {
+   "text": "Also",
+   "start": 31.36,
+   "end": 31.6
+  },
+  {
+   "text": "hebt",
+   "start": 31.68,
+   "end": 31.84
+  },
+  {
+   "text": "er",
+   "start": 31.92,
+   "end": 32
+  },
+  {
+   "text": "ab!",
+   "start": 32.08,
+   "end": 32.36
+  },
+  {
+   "text": "[building",
+   "start": 32.48,
+   "end": 32.503
+  },
+  {
+   "text": "intensity]",
+   "start": 32.514,
+   "end": 32.549
+  },
+  {
+   "text": "Aber",
+   "start": 32.56,
+   "end": 32.72
+  },
+  {
+   "text": "der",
+   "start": 32.76,
+   "end": 32.8
+  },
+  {
+   "text": "Strom",
+   "start": 32.88,
+   "end": 33.2
+  },
+  {
+   "text": "muss",
+   "start": 33.28,
+   "end": 33.52
+  },
+  {
+   "text": "irgendwohin.",
+   "start": 33.6,
+   "end": 34.52
+  },
+  {
+   "text": "Also",
+   "start": 34.56,
+   "end": 34.8
+  },
+  {
+   "text": "kriegt",
+   "start": 34.88,
+   "end": 35.12
+  },
+  {
+   "text": "ihn",
+   "start": 35.16,
+   "end": 35.2
+  },
+  {
+   "text": "die",
+   "start": 35.32,
+   "end": 35.44
+  },
+  {
+   "text": "ganze",
+   "start": 35.56,
+   "end": 35.76
+  },
+  {
+   "text": "Stadt.",
+   "start": 35.84,
+   "end": 36.44
+  },
+  {
+   "text": "Also",
+   "start": 36.48,
+   "end": 36.72
+  },
+  {
+   "text": "wirft",
+   "start": 36.8,
+   "end": 37.12
+  },
+  {
+   "text": "jeder",
+   "start": 37.16,
+   "end": 37.44
+  },
+  {
+   "text": "sein",
+   "start": 37.52,
+   "end": 37.6
+  },
+  {
+   "text": "Raclette",
+   "start": 37.68,
+   "end": 38.08
+  },
+  {
+   "text": "an.",
+   "start": 38.16,
+   "end": 38.52
+  },
+  {
+   "text": "Aber",
+   "start": 38.56,
+   "end": 38.72
+  },
+  {
+   "text": "das",
+   "start": 38.8,
+   "end": 38.88
+  },
+  {
+   "text": "ist",
+   "start": 38.96,
+   "end": 39.04
+  },
+  {
+   "text": "zu",
+   "start": 39.16,
+   "end": 39.28
+  },
+  {
+   "text": "viel",
+   "start": 39.32,
+   "end": 39.52
+  },
+  {
+   "text": "Käse.",
+   "start": 39.6,
+   "end": 40.2
+  },
+  {
+   "text": "Also",
+   "start": 40.24,
+   "end": 40.56
+  },
+  {
+   "text": "rollt",
+   "start": 40.64,
+   "end": 40.8
+  },
+  {
+   "text": "eine",
+   "start": 40.88,
+   "end": 41.12
+  },
+  {
+   "text": "Käsewelle",
+   "start": 41.16,
+   "end": 41.76
+  },
+  {
+   "text": "los!",
+   "start": 41.92,
+   "end": 42.32
+  },
+  {
+   "text": "[shouting]",
+   "start": 42.333,
+   "end": 42.387
+  },
+  {
+   "text": "Das",
+   "start": 42.4,
+   "end": 42.56
+  },
+  {
+   "text": "ist",
+   "start": 42.64,
+   "end": 42.8
+  },
+  {
+   "text": "das",
+   "start": 42.92,
+   "end": 43.04
+  },
+  {
+   "text": "Käse-Kraftwerk",
+   "start": 43.08,
+   "end": 43.92
+  },
+  {
+   "text": "von",
+   "start": 44,
+   "end": 44.16
+  },
+  {
+   "text": "Rüdiger!",
+   "start": 44.24,
+   "end": 45.04
+  },
+  {
+   "text": "[excited]",
+   "start": 45.063,
+   "end": 45.154
+  },
+  {
+   "text": "Und",
+   "start": 45.177,
+   "end": 45.2
+  },
+  {
+   "text": "dein",
+   "start": 45.24,
+   "end": 45.36
+  },
+  {
+   "text": "E-Auto?",
+   "start": 45.44,
+   "end": 46.24
+  },
+  {
+   "text": "Surft",
+   "start": 46.36,
+   "end": 46.56
+  },
+  {
+   "text": "auf",
+   "start": 46.64,
+   "end": 46.72
+  },
+  {
+   "text": "dem",
+   "start": 46.8,
+   "end": 46.96
+  },
+  {
+   "text": "Käse",
+   "start": 47,
+   "end": 47.28
+  },
+  {
+   "text": "nach",
+   "start": 47.36,
+   "end": 47.44
+  },
+  {
+   "text": "Hause.",
+   "start": 47.52,
+   "end": 48.16
+  },
+  {
+   "text": "[deadpan]",
+   "start": 48.183,
+   "end": 48.274
+  },
+  {
+   "text": "Und",
+   "start": 48.297,
+   "end": 48.32
+  },
+  {
+   "text": "Scheiß",
+   "start": 48.36,
+   "end": 48.64
+  },
+  {
+   "text": "Rüdiger?",
+   "start": 48.667,
+   "end": 49.36
+  },
+  {
+   "text": "Schwebt",
+   "start": 49.44,
+   "end": 49.76
+  },
+  {
+   "text": "immer",
+   "start": 49.88,
+   "end": 50
+  },
+  {
+   "text": "noch.",
+   "start": 50.12,
+   "end": 50.56
+  },
+  {
+   "text": "Aber",
+   "start": 50.613,
+   "end": 50.72
+  },
+  {
+   "text": "der",
+   "start": 50.8,
+   "end": 50.88
+  },
+  {
+   "text": "Strafzettel",
+   "start": 51,
+   "end": 51.52
+  },
+  {
+   "text": "kommt",
+   "start": 51.68,
+   "end": 51.84
+  },
+  {
+   "text": "per",
+   "start": 51.92,
+   "end": 52
+  },
+  {
+   "text": "Drohne.",
+   "start": 52.08,
+   "end": 52.68
+  },
+  {
+   "text": "[curious]",
+   "start": 52.88,
+   "end": 53.12
+  },
+  {
+   "text": "Also:",
+   "start": 53.2,
+   "end": 53.44
+  },
+  {
+   "text": "Was",
+   "start": 53.6,
+   "end": 53.76
+  },
+  {
+   "text": "kostet",
+   "start": 53.84,
+   "end": 54.16
+  },
+  {
+   "text": "der",
+   "start": 54.24,
+   "end": 54.32
+  },
+  {
+   "text": "E-Platz",
+   "start": 54.4,
+   "end": 54.88
+  },
+  {
+   "text": "ohne",
+   "start": 54.96,
+   "end": 55.2
+  },
+  {
+   "text": "E-Auto?",
+   "start": 55.28,
+   "end": 56.24
+  },
+  {
+   "text": "A:",
+   "start": 56.32,
+   "end": 56.72
+  },
+  {
+   "text": "Fünfundfünfzig",
+   "start": 56.88,
+   "end": 57.6
+  },
+  {
+   "text": "Euro.",
+   "start": 57.76,
+   "end": 58.56
+  },
+  {
+   "text": "B:",
+   "start": 58.68,
+   "end": 59.2
+  },
+  {
+   "text": "Eine",
+   "start": 59.32,
+   "end": 59.44
+  },
+  {
+   "text": "Kugel",
+   "start": 59.52,
+   "end": 59.76
+  },
+  {
+   "text": "Strom.",
+   "start": 59.84,
+   "end": 60.8
+  },
+  {
+   "text": "C:",
+   "start": 60.92,
+   "end": 61.44
+  },
+  {
+   "text": "Fünfzehn",
+   "start": 61.52,
+   "end": 61.92
+  },
+  {
+   "text": "Euro.",
+   "start": 62,
+   "end": 62.8
+  },
+  {
+   "text": "D:",
+   "start": 62.92,
+   "end": 63.52
+  },
+  {
+   "text": "Frag",
+   "start": 63.56,
+   "end": 63.76
+  },
+  {
+   "text": "Rüdiger.",
+   "start": 63.84,
+   "end": 64.32
+  },
+  {
+   "text": "Chaos-Level",
+   "start": 64.96,
+   "end": 65.68
+  },
+  {
+   "text": "drei.",
+   "start": 65.76,
+   "end": 66.16
+  },
+  {
+   "text": "[excited]",
+   "start": 66.48,
+   "end": 66.544
+  },
+  {
+   "text": "Jeder",
+   "start": 66.56,
+   "end": 66.8
+  },
+  {
+   "text": "Like,",
+   "start": 66.88,
+   "end": 67.28
+  },
+  {
+   "text": "jeder",
+   "start": 67.36,
+   "end": 67.52
+  },
+  {
+   "text": "Kommentar",
+   "start": 67.68,
+   "end": 68.16
+  },
+  {
+   "text": "und",
+   "start": 68.28,
+   "end": 68.4
+  },
+  {
+   "text": "jedes",
+   "start": 68.48,
+   "end": 68.8
+  },
+  {
+   "text": "Abo",
+   "start": 68.88,
+   "end": 69.12
+  },
+  {
+   "text": "macht",
+   "start": 69.2,
+   "end": 69.36
+  },
+  {
+   "text": "Rüdiger",
+   "start": 69.44,
+   "end": 69.84
+  },
+  {
+   "text": "morgen",
+   "start": 69.92,
+   "end": 70.24
+  },
+  {
+   "text": "noch",
+   "start": 70.32,
+   "end": 70.48
+  },
+  {
+   "text": "crazier.",
+   "start": 70.56,
+   "end": 71.44
+  }
+ ]
+}

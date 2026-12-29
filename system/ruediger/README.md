@@ -253,3 +253,13 @@ Weltraum-, Luft- und Stadtaufnahmen sind teuer (bis 4 s pro Bild). Mit den neuen
 - Orte liegen weit auseinander in derselben Welt (`RX0` Rennbahn, `SX0` Reitstall), `xk(w)` springt beim Schnitt dorthin. Podest mit Kamera von -z: +x liegt im Bild LINKS.
 - Kamera `ges(…, quer)`: `quer` negativ rückt Rüdiger nach links und zeigt rechts, was neben ihm steht.
 - Eigene Geräusche aus `klang.py`: `wiehern`, `galopp`, `kauen`.
+
+## Bausteine aus Folge 15 (`ep_2026-12-30/`, Diesel an der Ladesäule)
+
+- Chaos-Level bleibt 3 (741 Punkte: 624 Likes, 39 Kommentare, Instagram abgelesen 29.12.2026, 01:20 Uhr). Level 4 braucht 1.500 Punkte. Aufbau-Musik „Sneaky Snitch“, Quiz „Fluffing a Duck“.
+- 165 Wörter ergaben 71,4 s Aufnahme; mit `SPEED` 1,08 sind es 68,1 s Video. Wortzeiten kamen diesmal nicht mit `creative_get_flow_run_status`, sondern kostenlos über `creative_transcribe_audio` (eleven_scribe_v1).
+- Richtige Antwort von C auf einen anderen Platz gelegt (Folge 14 hatte auch C): siehe `themen_log`.
+- Wiederverwendbar in `scene.js`: Supermarkt-Parkplatz bei Nacht, Ladesäule mit Gesicht im Bildschirm (`sTex`, `sFace`), Kabel, das in jedem Bild neu gelegt wird (`kab`, `FIG.schlauch`), Stecker, Blitze (`blitz`, `bolt(a, b, streuung, zufall)`), bunte Lichter am Kombi (`led`, `LEDS`), Einkaufswagen (`ekw()`), die auf den Kombi fliegen (`WAG`), schwebender Kombi (`pose(w).y`), Stadt mit Fenstern, die ringweise angehen (`ringe`), Raclette-Stube, Käsewelle (`kf`, `kh`, `welle`), Leute auf Balkonen mit Gabeln (`balk`), Drohne mit Strafzettel, Kugel Strom in der Waffel (`eis`), Feuerwerk (`feu`), Rüdiger bückt sich (Hüfte bleibt stehen, siehe `T.st` in `updateWelt`).
+- Lade-Zähler oben rechts (`ladung(w)`) läuft ab dem Einstecken durch die ganze Folge.
+- Orte liegen 2000 Einheiten auseinander (`STR`, `RAC`), nichts muss ein- oder ausgeblendet werden.
+- Fallen: `wx('Also', T.x)` findet auch das Wort, das genau bei `T.x` beginnt (deshalb `T.x + .1`). Was der Witz ist, gehört über die Untertitel (Bildhöhe unter 0,5): Der Auspuff lag zuerst genau dahinter. Schaut die Kamera nach +z, liegt +x im Bild LINKS.
