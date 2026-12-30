@@ -263,3 +263,13 @@ Weltraum-, Luft- und Stadtaufnahmen sind teuer (bis 4 s pro Bild). Mit den neuen
 - Lade-Zähler oben rechts (`ladung(w)`) läuft ab dem Einstecken durch die ganze Folge.
 - Orte liegen 2000 Einheiten auseinander (`STR`, `RAC`), nichts muss ein- oder ausgeblendet werden.
 - Fallen: `wx('Also', T.x)` findet auch das Wort, das genau bei `T.x` beginnt (deshalb `T.x + .1`). Was der Witz ist, gehört über die Untertitel (Bildhöhe unter 0,5): Der Auspuff lag zuerst genau dahinter. Schaut die Kamera nach +z, liegt +x im Bild LINKS.
+
+## Bausteine aus Folge 16 (`ep_2026-12-31/`, Böllern vor dem Altenheim)
+
+- Chaos-Level bleibt 3 (846 Punkte: 666 Likes, 60 Kommentare, YouTube abgelesen 30.12.2026, 01:20 Uhr). Level 4 braucht 1.500 Punkte. Aufbau-Musik „Investigations“, Quiz „Monkeys Spinning Monkeys“.
+- 168 Wörter ergaben 72,0 s Aufnahme; mit `SPEED` 1,08 sind es 68,7 s Video. Wortzeiten wieder kostenlos über `creative_transcribe_audio`.
+- Wunderkerze aus dem Plan durch eine Taschenlampe ersetzt: Auch eine Wunderkerze ist ein pyrotechnischer Gegenstand (Kategorie F1), Oma Erna hätte sonst selbst gegen § 23 Abs. 1 verstoßen. Das Schild am Haus heißt „Haus Abendrot“, damit die Antwort nicht schon in Bild 0 steht.
+- Wiederverwendbar in `scene.js`: Altenheim mit 15 aufklappbaren Fenstern und Bewohnern (`FEN`, `fluegel`), Vordach mit Uhr, Senioren mit Rollator, Lichtern und Tutu (`sen`, `senOrt`: Löschkette, Anrollen, Kreis, Tanzreihe), Feuerwehrhelm (`feuerhelm()`), Astronautenhelm (`astro`), Taschenlampe mit Lichtstrahl (`lampe`, `strahl`), Himmelsschrift aus Punkten (`PRO`, Buchstaben P R O S I T), Wasserbomben mit Spritzern (`wurf`), Regenschirm, der umklappt (`schirm`, `kuppel`), Gebisse im Glas (`GLAS`), Eimer, Planschbecken mit Enten (`pool`, `enten`), Wasserfontäne, Einkaufswagen voll Raketen (`rakG` trocken, `rakN` nass), Suchscheinwerfer (`schein`).
+- Untertitel in zwei Teile schneiden (auf den Einstellungswechsel), statt drei bis vier Zeilen auf einmal: Dann verdecken sie den Witz im Bild nicht.
+- Läuft eine Gruppe im Kreis um Rüdiger, ist die Nahaufnahme sonst zeitweise verdeckt: `{ frei: 1 }` in der Einstellung blendet die Senioren davor aus. Das fällt in drei Standbildern nicht auf, deshalb nach den ersten fertigen Stücken einen Kontaktbogen mit 6 Bildern pro Sekunde ansehen.
+- Rendern: 65 Einstellungen, rund 40 Minuten mit zwei Läufen.

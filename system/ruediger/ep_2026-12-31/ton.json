@@ -1,0 +1,1223 @@
+{
+ "dauer": 68.733,
+ "speed": 1.08,
+ "musik": [
+  {
+   "datei": "Investigations.mp3",
+   "ab": 1,
+   "von": 0.0,
+   "bis": 24.778,
+   "pegel": 0.055,
+   "fi": 0.02,
+   "fo": 0.1
+  },
+  {
+   "datei": "Volatile_Reaction.mp3",
+   "ab": 9,
+   "von": 24.731,
+   "bis": 45.266,
+   "pegel": 0.068,
+   "fi": 0.05,
+   "fo": 0.03
+  },
+  {
+   "datei": "Investigations.mp3",
+   "ab": 20,
+   "von": 45.497,
+   "bis": 49.716,
+   "pegel": 0.045,
+   "fi": 0.2,
+   "fo": 0.15
+  },
+  {
+   "datei": "Monkeys_Spinning_Monkeys.mp3",
+   "ab": 1,
+   "von": 49.716,
+   "bis": 68.733,
+   "pegel": 0.052,
+   "fi": 0.05,
+   "fo": 1.5
+  }
+ ],
+ "sfx": [
+  {
+   "name": "reveal",
+   "t": 0,
+   "g": 0.32,
+   "rate": 1,
+   "wozu": "Prüfungsfrage"
+  },
+  {
+   "name": "patsch",
+   "t": 0.093,
+   "g": 0.32,
+   "rate": 1,
+   "wozu": "Wasserbombe"
+  },
+  {
+   "name": "gasp",
+   "t": 0.231,
+   "g": 0.18,
+   "rate": 1.25,
+   "wozu": "Jubel"
+  },
+  {
+   "name": "patsch",
+   "t": 0.694,
+   "g": 0.26,
+   "rate": 1.2,
+   "wozu": "Wasserbombe"
+  },
+  {
+   "name": "whoosh1",
+   "t": 1.333,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Schnitt"
+  },
+  {
+   "name": "schellen",
+   "t": 1.426,
+   "g": 0.16,
+   "rate": 1,
+   "wozu": "Lichter",
+   "d": 0.9
+  },
+  {
+   "name": "patsch",
+   "t": 1.796,
+   "g": 0.26,
+   "rate": 0.9,
+   "wozu": "Wasserbombe"
+  },
+  {
+   "name": "patsch",
+   "t": 2.352,
+   "g": 0.26,
+   "rate": 1.3,
+   "wozu": "Wasserbombe"
+  },
+  {
+   "name": "quietsch",
+   "t": 2.713,
+   "g": 0.12,
+   "rate": 1.6,
+   "wozu": "Rollator",
+   "d": 0.4
+  },
+  {
+   "name": "patsch",
+   "t": 2.991,
+   "g": 0.22,
+   "rate": 1.1,
+   "wozu": "Wasserbombe"
+  },
+  {
+   "name": "whoosh2",
+   "t": 3.333,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "zur Straße"
+  },
+  {
+   "name": "beben",
+   "t": 3.38,
+   "g": 0.16,
+   "rate": 1.7,
+   "wozu": "Auto",
+   "d": 1.0
+  },
+  {
+   "name": "pop1",
+   "t": 3.407,
+   "g": 0.22,
+   "rate": 1,
+   "wozu": "Schild DU"
+  },
+  {
+   "name": "ding",
+   "t": 3.852,
+   "g": 0.18,
+   "rate": 1,
+   "wozu": "Oma Erna"
+  },
+  {
+   "name": "glocke",
+   "t": 4.648,
+   "g": 0.12,
+   "rate": 1.3,
+   "wozu": "Uhr",
+   "d": 1.0
+  },
+  {
+   "name": "pop2",
+   "t": 5.775,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Hä?"
+  },
+  {
+   "name": "hupe2",
+   "t": 6.074,
+   "g": 0.14,
+   "rate": 1.1,
+   "wozu": "Hupe",
+   "d": 0.35
+  },
+  {
+   "name": "pop3",
+   "t": 7.074,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Moin"
+  },
+  {
+   "name": "clownhorn",
+   "t": 7.852,
+   "g": 0.33,
+   "rate": 1,
+   "wozu": "Scheiß Rüdiger"
+  },
+  {
+   "name": "whoosh3",
+   "t": 9.185,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "klonk",
+   "t": 9.324,
+   "g": 0.13,
+   "rate": 1.6,
+   "wozu": "Wagen klappert"
+  },
+  {
+   "name": "klonk",
+   "t": 9.481,
+   "g": 0.13,
+   "rate": 1.7000000000000002,
+   "wozu": "Wagen klappert"
+  },
+  {
+   "name": "klonk",
+   "t": 9.639,
+   "g": 0.13,
+   "rate": 1.6,
+   "wozu": "Wagen klappert"
+  },
+  {
+   "name": "klonk",
+   "t": 9.796,
+   "g": 0.13,
+   "rate": 1.7000000000000002,
+   "wozu": "Wagen klappert"
+  },
+  {
+   "name": "pop1",
+   "t": 10.037,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Nur ein paar"
+  },
+  {
+   "name": "click",
+   "t": 11.611,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "Uhr tickt"
+  },
+  {
+   "name": "click",
+   "t": 11.87,
+   "g": 0.3,
+   "rate": 1.15,
+   "wozu": "Uhr tickt"
+  },
+  {
+   "name": "click",
+   "t": 12.13,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "Uhr tickt"
+  },
+  {
+   "name": "pop2",
+   "t": 12.333,
+   "g": 0.22,
+   "rate": 1,
+   "wozu": "Noch 6 Stunden"
+  },
+  {
+   "name": "whoosh1",
+   "t": 13.259,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "sizzle",
+   "t": 13.398,
+   "g": 0.28,
+   "rate": 1.1,
+   "wozu": "Zischen",
+   "d": 0.5
+  },
+  {
+   "name": "whoosh2",
+   "t": 13.722,
+   "g": 0.42,
+   "rate": 0.7,
+   "wozu": "Rakete steigt"
+  },
+  {
+   "name": "wind",
+   "t": 13.815,
+   "g": 0.22,
+   "rate": 1.5,
+   "wozu": "Rakete",
+   "d": 0.9
+  },
+  {
+   "name": "boom",
+   "t": 14.694,
+   "g": 0.5,
+   "rate": 1.0,
+   "wozu": "Knall",
+   "d": 1.6
+  },
+  {
+   "name": "sizzle",
+   "t": 14.926,
+   "g": 0.2,
+   "rate": 0.9,
+   "wozu": "Funken",
+   "d": 0.8
+  },
+  {
+   "name": "boom",
+   "t": 14.972,
+   "g": 0.26,
+   "rate": 1.5,
+   "wozu": "Knall",
+   "d": 0.9
+  },
+  {
+   "name": "pop1",
+   "t": 15.618,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "Merkt doch keiner"
+  },
+  {
+   "name": "whoosh3",
+   "t": 16.877,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "beben",
+   "t": 16.923,
+   "g": 0.26,
+   "rate": 1.6,
+   "wozu": "Nachttisch wackelt",
+   "d": 0.7
+  },
+  {
+   "name": "schellen",
+   "t": 16.969,
+   "g": 0.22,
+   "rate": 1.5,
+   "wozu": "Gläser",
+   "d": 0.7
+  },
+  {
+   "name": "zaehne",
+   "t": 17.481,
+   "g": 0.42,
+   "rate": 1.0,
+   "wozu": "Gebisse klappern",
+   "d": 0.9
+  },
+  {
+   "name": "patsch",
+   "t": 17.574,
+   "g": 0.2,
+   "rate": 1.5,
+   "wozu": "Wasser"
+  },
+  {
+   "name": "zaehne",
+   "t": 18.444,
+   "g": 0.42,
+   "rate": 1.15,
+   "wozu": "Gebisse klappern",
+   "d": 0.9
+  },
+  {
+   "name": "whoosh1",
+   "t": 19.407,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "klonk",
+   "t": 19.519,
+   "g": 0.2,
+   "rate": 0.7,
+   "wozu": "Fenster gehen auf"
+  },
+  {
+   "name": "klonk",
+   "t": 19.611,
+   "g": 0.2,
+   "rate": 0.76,
+   "wozu": "Fenster gehen auf"
+  },
+  {
+   "name": "klonk",
+   "t": 19.704,
+   "g": 0.2,
+   "rate": 0.82,
+   "wozu": "Fenster gehen auf"
+  },
+  {
+   "name": "klonk",
+   "t": 19.796,
+   "g": 0.2,
+   "rate": 0.8799999999999999,
+   "wozu": "Fenster gehen auf"
+  },
+  {
+   "name": "klonk",
+   "t": 19.889,
+   "g": 0.2,
+   "rate": 0.7,
+   "wozu": "Fenster gehen auf"
+  },
+  {
+   "name": "klonk",
+   "t": 19.981,
+   "g": 0.2,
+   "rate": 0.76,
+   "wozu": "Fenster gehen auf"
+  },
+  {
+   "name": "klonk",
+   "t": 20.074,
+   "g": 0.2,
+   "rate": 0.82,
+   "wozu": "Fenster gehen auf"
+  },
+  {
+   "name": "klonk",
+   "t": 20.167,
+   "g": 0.2,
+   "rate": 0.8799999999999999,
+   "wozu": "Fenster gehen auf"
+  },
+  {
+   "name": "gasp",
+   "t": 19.972,
+   "g": 0.28,
+   "rate": 0.9,
+   "wozu": "Rufe"
+  },
+  {
+   "name": "hupe",
+   "t": 20.204,
+   "g": 0.07,
+   "rate": 1.6,
+   "wozu": "Rufe",
+   "d": 0.3
+  },
+  {
+   "name": "whoosh2",
+   "t": 21.0,
+   "g": 0.22,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "pop3",
+   "t": 21.185,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Soso"
+  },
+  {
+   "name": "klonk",
+   "t": 22.167,
+   "g": 0.36,
+   "rate": 0.8,
+   "wozu": "Helm sitzt"
+  },
+  {
+   "name": "siren",
+   "t": 22.259,
+   "g": 0.17,
+   "rate": 1.0,
+   "wozu": "Feuerwehr",
+   "d": 0.95
+  },
+  {
+   "name": "whoosh3",
+   "t": 23.136,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "klonk",
+   "t": 23.275,
+   "g": 0.2,
+   "rate": 1.25,
+   "wozu": "Eimer"
+  },
+  {
+   "name": "klonk",
+   "t": 23.571,
+   "g": 0.2,
+   "rate": 1.37,
+   "wozu": "Eimer"
+  },
+  {
+   "name": "klonk",
+   "t": 23.868,
+   "g": 0.2,
+   "rate": 1.49,
+   "wozu": "Eimer"
+  },
+  {
+   "name": "klonk",
+   "t": 24.164,
+   "g": 0.2,
+   "rate": 1.25,
+   "wozu": "Eimer"
+  },
+  {
+   "name": "klonk",
+   "t": 24.46,
+   "g": 0.2,
+   "rate": 1.37,
+   "wozu": "Eimer"
+  },
+  {
+   "name": "patsch",
+   "t": 24.155,
+   "g": 0.18,
+   "rate": 1.4,
+   "wozu": "Wasser schwappt"
+  },
+  {
+   "name": "whoosh1",
+   "t": 24.778,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "Bomben fliegen"
+  },
+  {
+   "name": "whoosh2",
+   "t": 25.148,
+   "g": 0.2,
+   "rate": 1.4,
+   "wozu": "Bomben fliegen"
+  },
+  {
+   "name": "patsch",
+   "t": 25.167,
+   "g": 0.36,
+   "rate": 0.85,
+   "wozu": "Platsch"
+  },
+  {
+   "name": "patsch",
+   "t": 25.5,
+   "g": 0.32999999999999996,
+   "rate": 1.0,
+   "wozu": "Platsch"
+  },
+  {
+   "name": "patsch",
+   "t": 25.833,
+   "g": 0.36,
+   "rate": 1.15,
+   "wozu": "Platsch"
+  },
+  {
+   "name": "patsch",
+   "t": 26.167,
+   "g": 0.32999999999999996,
+   "rate": 1.2999999999999998,
+   "wozu": "Platsch"
+  },
+  {
+   "name": "patsch",
+   "t": 26.5,
+   "g": 0.36,
+   "rate": 0.85,
+   "wozu": "Platsch"
+  },
+  {
+   "name": "patsch",
+   "t": 26.833,
+   "g": 0.32999999999999996,
+   "rate": 1.0,
+   "wozu": "Platsch"
+  },
+  {
+   "name": "pop2",
+   "t": 26.648,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Ha!"
+  },
+  {
+   "name": "pop1",
+   "t": 27.63,
+   "g": 0.42,
+   "rate": 0.55,
+   "wozu": "Schirm springt auf"
+  },
+  {
+   "name": "flap",
+   "t": 27.657,
+   "g": 0.3,
+   "rate": 1.2,
+   "wozu": "Schirm",
+   "d": 0.4
+  },
+  {
+   "name": "patsch",
+   "t": 27.907,
+   "g": 0.2,
+   "rate": 1.7,
+   "wozu": "prallt ab"
+  },
+  {
+   "name": "patsch",
+   "t": 28.093,
+   "g": 0.2,
+   "rate": 1.8,
+   "wozu": "prallt ab"
+  },
+  {
+   "name": "patsch",
+   "t": 28.278,
+   "g": 0.2,
+   "rate": 1.9,
+   "wozu": "prallt ab"
+  },
+  {
+   "name": "whoosh3",
+   "t": 28.444,
+   "g": 0.26,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "schritt",
+   "t": 28.537,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Schritte"
+  },
+  {
+   "name": "schritt",
+   "t": 28.787,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Schritte"
+  },
+  {
+   "name": "schritt",
+   "t": 29.037,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Schritte"
+  },
+  {
+   "name": "schritt",
+   "t": 29.287,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Schritte"
+  },
+  {
+   "name": "schritt",
+   "t": 29.537,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Schritte"
+  },
+  {
+   "name": "schritt",
+   "t": 29.787,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Schritte"
+  },
+  {
+   "name": "quietsch",
+   "t": 29.194,
+   "g": 0.2,
+   "rate": 1.5,
+   "wozu": "Rollator",
+   "d": 0.5
+  },
+  {
+   "name": "klonk",
+   "t": 30.071,
+   "g": 0.26,
+   "rate": 1.5,
+   "wozu": "Räder"
+  },
+  {
+   "name": "ding",
+   "t": 30.488,
+   "g": 0.18,
+   "rate": 1.4,
+   "wozu": "Klingel"
+  },
+  {
+   "name": "stinger",
+   "t": 30.963,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Formation"
+  },
+  {
+   "name": "whoosh1",
+   "t": 31.102,
+   "g": 0.26,
+   "rate": 1,
+   "wozu": "Drehung"
+  },
+  {
+   "name": "patsch",
+   "t": 32.352,
+   "g": 0.2,
+   "rate": 1.2,
+   "wozu": "Platsch"
+  },
+  {
+   "name": "pop3",
+   "t": 32.824,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Hübsch"
+  },
+  {
+   "name": "whoosh2",
+   "t": 33.556,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "gasp",
+   "t": 33.602,
+   "g": 0.34,
+   "rate": 1.1,
+   "wozu": "Publikum jubelt"
+  },
+  {
+   "name": "boom",
+   "t": 34.259,
+   "g": 0.36,
+   "rate": 1.1,
+   "wozu": "Stadt geht an"
+  },
+  {
+   "name": "click",
+   "t": 34.352,
+   "g": 0.28,
+   "rate": 1.0,
+   "wozu": "Lichter an"
+  },
+  {
+   "name": "click",
+   "t": 34.444,
+   "g": 0.28,
+   "rate": 1.07,
+   "wozu": "Lichter an"
+  },
+  {
+   "name": "click",
+   "t": 34.537,
+   "g": 0.28,
+   "rate": 1.1400000000000001,
+   "wozu": "Lichter an"
+  },
+  {
+   "name": "click",
+   "t": 34.63,
+   "g": 0.28,
+   "rate": 1.21,
+   "wozu": "Lichter an"
+  },
+  {
+   "name": "click",
+   "t": 34.722,
+   "g": 0.28,
+   "rate": 1.28,
+   "wozu": "Lichter an"
+  },
+  {
+   "name": "click",
+   "t": 34.815,
+   "g": 0.28,
+   "rate": 1.35,
+   "wozu": "Lichter an"
+  },
+  {
+   "name": "whoosh3",
+   "t": 35.296,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "pop2",
+   "t": 35.389,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Moment"
+  },
+  {
+   "name": "coo",
+   "t": 36.213,
+   "g": 0.2,
+   "rate": 0.9,
+   "wozu": "Stille",
+   "d": 0.7
+  },
+  {
+   "name": "whoosh1",
+   "t": 37.259,
+   "g": 0.22,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "click",
+   "t": 37.333,
+   "g": 0.55,
+   "rate": 0.8,
+   "wozu": "Taschenlampe an"
+  },
+  {
+   "name": "reveal",
+   "t": 37.583,
+   "g": 0.24,
+   "rate": 1.2,
+   "wozu": "Licht"
+  },
+  {
+   "name": "ding",
+   "t": 37.861,
+   "g": 0.17,
+   "rate": 0.8,
+   "wozu": "Buchstabe"
+  },
+  {
+   "name": "ding",
+   "t": 38.148,
+   "g": 0.17,
+   "rate": 0.92,
+   "wozu": "Buchstabe"
+  },
+  {
+   "name": "ding",
+   "t": 38.435,
+   "g": 0.17,
+   "rate": 1.04,
+   "wozu": "Buchstabe"
+  },
+  {
+   "name": "ding",
+   "t": 38.722,
+   "g": 0.17,
+   "rate": 1.1600000000000001,
+   "wozu": "Buchstabe"
+  },
+  {
+   "name": "ding",
+   "t": 39.009,
+   "g": 0.17,
+   "rate": 1.28,
+   "wozu": "Buchstabe"
+  },
+  {
+   "name": "ding",
+   "t": 39.296,
+   "g": 0.17,
+   "rate": 1.4,
+   "wozu": "Buchstabe"
+  },
+  {
+   "name": "schellen",
+   "t": 38.556,
+   "g": 0.16,
+   "rate": 1,
+   "wozu": "glitzert",
+   "d": 1.0
+  },
+  {
+   "name": "pop1",
+   "t": 39.741,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Ganz leise"
+  },
+  {
+   "name": "whoosh2",
+   "t": 40.889,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "stinger",
+   "t": 40.917,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "Silvester-Gala"
+  },
+  {
+   "name": "gasp",
+   "t": 41.12,
+   "g": 0.28,
+   "rate": 1.2,
+   "wozu": "Jubel"
+  },
+  {
+   "name": "patsch",
+   "t": 41.537,
+   "g": 0.22,
+   "rate": 1,
+   "wozu": "Platsch"
+  },
+  {
+   "name": "airhorn",
+   "t": 42.222,
+   "g": 0.2,
+   "rate": 1,
+   "wozu": "Gala",
+   "d": 0.6
+  },
+  {
+   "name": "pop3",
+   "t": 42.269,
+   "g": 0.22,
+   "rate": 1,
+   "wozu": "Eintritt frei"
+  },
+  {
+   "name": "whoosh3",
+   "t": 43.308,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "patsch",
+   "t": 43.586,
+   "g": 0.3,
+   "rate": 0.8,
+   "wozu": "tropft"
+  },
+  {
+   "name": "sizzle",
+   "t": 44.343,
+   "g": 0.3,
+   "rate": 0.7,
+   "wozu": "Pffft",
+   "d": 0.7
+  },
+  {
+   "name": "klonk",
+   "t": 44.574,
+   "g": 0.2,
+   "rate": 0.7,
+   "wozu": "Rakete kippt"
+  },
+  {
+   "name": "scratch",
+   "t": 45.266,
+   "g": 0.5,
+   "rate": 1,
+   "wozu": "Musik bricht ab"
+  },
+  {
+   "name": "pop2",
+   "t": 45.682,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Merkt … doch keiner?"
+  },
+  {
+   "name": "patsch",
+   "t": 46.37,
+   "g": 0.36,
+   "rate": 0.7,
+   "wozu": "Planschbecken"
+  },
+  {
+   "name": "quietsch",
+   "t": 46.741,
+   "g": 0.2,
+   "rate": 2.0,
+   "wozu": "Ente",
+   "d": 0.25
+  },
+  {
+   "name": "schluerf",
+   "t": 47.065,
+   "g": 0.14,
+   "rate": 0.8,
+   "wozu": "Wasser"
+  },
+  {
+   "name": "whoosh1",
+   "t": 47.722,
+   "g": 0.22,
+   "rate": 1,
+   "wozu": "Brief kommt"
+  },
+  {
+   "name": "gavel",
+   "t": 48.157,
+   "g": 0.42,
+   "rate": 1,
+   "wozu": "Ordnungsamt"
+  },
+  {
+   "name": "whoosh2",
+   "t": 49.716,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "Wisch"
+  },
+  {
+   "name": "reveal",
+   "t": 49.994,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "Prüfungsfrage"
+  },
+  {
+   "name": "pop1",
+   "t": 52.148,
+   "g": 0.4,
+   "rate": 1,
+   "wozu": "A"
+  },
+  {
+   "name": "quietsch",
+   "t": 52.611,
+   "g": 0.18,
+   "rate": 2.0,
+   "wozu": "Ente hüpft",
+   "d": 0.25
+  },
+  {
+   "name": "patsch",
+   "t": 53.028,
+   "g": 0.14,
+   "rate": 1.6,
+   "wozu": "Ente landet"
+  },
+  {
+   "name": "pop2",
+   "t": 54.519,
+   "g": 0.4,
+   "rate": 1,
+   "wozu": "B"
+  },
+  {
+   "name": "patsch",
+   "t": 55.231,
+   "g": 0.42,
+   "rate": 0.9,
+   "wozu": "Volltreffer"
+  },
+  {
+   "name": "patsch",
+   "t": 56.111,
+   "g": 0.36,
+   "rate": 1.1,
+   "wozu": "Volltreffer"
+  },
+  {
+   "name": "pop3",
+   "t": 56.889,
+   "g": 0.4,
+   "rate": 1,
+   "wozu": "C"
+  },
+  {
+   "name": "klonk",
+   "t": 57.444,
+   "g": 0.26,
+   "rate": 1.5,
+   "wozu": "Astronautenhelm"
+  },
+  {
+   "name": "beeps",
+   "t": 57.676,
+   "g": 0.2,
+   "rate": 1.2,
+   "wozu": "Funk",
+   "d": 0.7
+  },
+  {
+   "name": "pop1",
+   "t": 58.667,
+   "g": 0.4,
+   "rate": 1,
+   "wozu": "D"
+  },
+  {
+   "name": "klonk",
+   "t": 59.194,
+   "g": 0.32,
+   "rate": 0.8,
+   "wozu": "Feuerwehrhelm"
+  },
+  {
+   "name": "clownhorn",
+   "t": 59.407,
+   "g": 0.16,
+   "rate": 1.2,
+   "wozu": "Oma Erna"
+  },
+  {
+   "name": "stinger",
+   "t": 60.593,
+   "g": 0.24,
+   "rate": 1,
+   "wozu": "Level 3"
+  },
+  {
+   "name": "gasp",
+   "t": 61.056,
+   "g": 0.2,
+   "rate": 1.2,
+   "wozu": "Jubel"
+  },
+  {
+   "name": "whoosh1",
+   "t": 62.062,
+   "g": 0.2,
+   "rate": 1,
+   "wozu": "Schnitt"
+  },
+  {
+   "name": "pop2",
+   "t": 62.444,
+   "g": 0.3,
+   "rate": 1,
+   "wozu": "Like"
+  },
+  {
+   "name": "pop3",
+   "t": 63.037,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "Kommentar"
+  },
+  {
+   "name": "quietsch",
+   "t": 63.176,
+   "g": 0.14,
+   "rate": 2.1,
+   "wozu": "Ente",
+   "d": 0.22
+  },
+  {
+   "name": "pop1",
+   "t": 64.222,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "Abo"
+  },
+  {
+   "name": "quietsch",
+   "t": 64.361,
+   "g": 0.14,
+   "rate": 1.9,
+   "wozu": "Ente",
+   "d": 0.22
+  },
+  {
+   "name": "beben",
+   "t": 64.611,
+   "g": 0.28,
+   "rate": 1.6,
+   "wozu": "brodelt",
+   "d": 1.4
+  },
+  {
+   "name": "patsch",
+   "t": 65.889,
+   "g": 0.42,
+   "rate": 0.6,
+   "wozu": "Fontäne"
+  },
+  {
+   "name": "boom",
+   "t": 65.935,
+   "g": 0.28,
+   "rate": 1.2,
+   "wozu": "Fontäne",
+   "d": 1.0
+  },
+  {
+   "name": "gasp",
+   "t": 66.259,
+   "g": 0.24,
+   "rate": 1.3,
+   "wozu": "Jubel"
+  },
+  {
+   "name": "whoosh2",
+   "t": 66.583,
+   "g": 0.28,
+   "rate": 1,
+   "wozu": "schießt hoch"
+  },
+  {
+   "name": "patsch",
+   "t": 67.093,
+   "g": 0.22,
+   "rate": 0.8,
+   "wozu": "Wasser"
+  },
+  {
+   "name": "schellen",
+   "t": 67.278,
+   "g": 0.16,
+   "rate": 1,
+   "wozu": "Konfetti",
+   "d": 0.9
+  },
+  {
+   "name": "quietsch",
+   "t": 67.648,
+   "g": 0.14,
+   "rate": 2.0,
+   "wozu": "Ente",
+   "d": 0.25
+  },
+  {
+   "name": "patsch",
+   "t": 68.019,
+   "g": 0.16,
+   "rate": 1.1,
+   "wozu": "Wasser"
+  }
+ ]
+}

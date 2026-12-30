@@ -1,0 +1,12 @@
+import json
+fest="Dieses Video wurde mit KI-Unterstützung erstellt (KI-Stimme, 3D-Grafik per Code)."
+h="#faktenfabrik #rüdiger #silvester #böller #feuerwerk"
+q="Quelle: Erste Verordnung zum Sprengstoffgesetz, § 23 Abs. 1 (Abruf 30.12.2026): https://www.gesetze-im-internet.de/sprengv_1/__23.html"
+cl="Chaos-Level 3: Jeder Like, jeder Kommentar und jedes Abo macht Rüdiger morgen noch crazier. 👀"
+d={
+"titel":"Wo ist Böllern an Silvester verboten? | Rüdiger",
+"yt_titel":"Wo ist Böllern an Silvester verboten? | Rüdiger #shorts",
+"caption":f"Rüdiger will nicht bis Mitternacht warten. Oma Erna war aber bei der Feuerwehr. Und die Senioren haben Wasserbomben. 🎆💦\n{cl}\nPrüfungsfrage: Wo ist Böllern immer verboten? A, B, C oder D? 👇\nRüdigers Post vom Ordnungsamt: Es gibt Orte, an denen Feuerwerk auch an Silvester nie gezündet werden darf (§ 23 Abs. 1 der 1. Sprengstoffverordnung, Abruf 30.12.2026).\n{fest}\nJe mehr Likes, Kommentare und Abos, desto crazier wird Rüdiger in der nächsten Folge.\nMusik: Investigations, Volatile Reaction, Monkeys Spinning Monkeys – Kevin MacLeod (incompetech.com), CC BY 4.0\n{h}",
+"yt_text":f"Wo ist Böllern an Silvester verboten? Silvester, 18 Uhr: Du bringst Oma Erna nach Hause. Und vor der Tür steht Rüdiger mit einem Einkaufswagen voll Raketen.\n{cl}\nPrüfungsfrage: Wo ist Böllern immer verboten? A, B, C oder D? Schreib deinen Buchstaben in die Kommentare.\n\nRüdigers Post vom Ordnungsamt: Es gibt Orte, an denen Feuerwerk auch am 31. Dezember und 1. Januar nie gezündet werden darf (§ 23 Abs. 1 der Ersten Verordnung zum Sprengstoffgesetz). Städte können zusätzlich eigene Verbotszonen festlegen.\n\nQuellen (Abruf 30.12.2026):\n– Erste Verordnung zum Sprengstoffgesetz, § 23: https://www.gesetze-im-internet.de/sprengv_1/__23.html\n– t-online, Silvesterregeln (Stand 25.12.2026): https://www.t-online.de/finanzen/aktuelles/id_101592112/boeller-raketen-und-co-kennen-sie-diese-silvesterregeln-.html\n\nRüdiger ist eine erfundene Figur, Rollator-Ballett und Himmelsschrift auch. Nicht nachmachen.\n{fest}\nMusik: „Investigations“, „Volatile Reaction“ und „Monkeys Spinning Monkeys“ von Kevin MacLeod (incompetech.com), lizenziert unter Creative Commons: Namensnennung 4.0, https://creativecommons.org/licenses/by/4.0/\n{h} #shorts",
+"quellen_antwort":q,"hook":"Prüfungsfrage. Silvester, achtzehn Uhr.","laenge":68.73,"look":"ruediger_3d","serie":"ruediger","folge":16}
+json.dump(d,open('texte.json','w'),ensure_ascii=False,indent=1); print(len(d['yt_titel']),len(d['caption']),len(d['yt_text']))

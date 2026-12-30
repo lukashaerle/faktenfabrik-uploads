@@ -1,0 +1,909 @@
+{
+ "words": [
+  {
+   "text": "[curious]",
+   "start": 0,
+   "end": 0.064
+  },
+  {
+   "text": "Prüfungsfrage.",
+   "start": 0.08,
+   "end": 1.2
+  },
+  {
+   "text": "Silvester,",
+   "start": 1.44,
+   "end": 2.32
+  },
+  {
+   "text": "achtzehn",
+   "start": 2.44,
+   "end": 2.72
+  },
+  {
+   "text": "Uhr.",
+   "start": 2.88,
+   "end": 3.36
+  },
+  {
+   "text": "Du",
+   "start": 3.6,
+   "end": 3.76
+  },
+  {
+   "text": "bringst",
+   "start": 3.84,
+   "end": 4.08
+  },
+  {
+   "text": "Oma",
+   "start": 4.16,
+   "end": 4.4
+  },
+  {
+   "text": "Erna",
+   "start": 4.48,
+   "end": 4.8
+  },
+  {
+   "text": "ins",
+   "start": 4.92,
+   "end": 5.04
+  },
+  {
+   "text": "Altenheim.",
+   "start": 5.08,
+   "end": 5.68
+  },
+  {
+   "text": "[annoyed]",
+   "start": 6,
+   "end": 6.114
+  },
+  {
+   "text": "Und",
+   "start": 6.137,
+   "end": 6.16
+  },
+  {
+   "text": "vor",
+   "start": 6.24,
+   "end": 6.32
+  },
+  {
+   "text": "der",
+   "start": 6.4,
+   "end": 6.48
+  },
+  {
+   "text": "Tür",
+   "start": 6.56,
+   "end": 6.8
+  },
+  {
+   "text": "steht:",
+   "start": 6.88,
+   "end": 7.32
+  },
+  {
+   "text": "Rüdiger.",
+   "start": 7.52,
+   "end": 8.28
+  },
+  {
+   "text": "Scheiß",
+   "start": 8.48,
+   "end": 8.88
+  },
+  {
+   "text": "Rüdiger.",
+   "start": 8.96,
+   "end": 9.64
+  },
+  {
+   "text": "[fast]",
+   "start": 9.84,
+   "end": 9.9
+  },
+  {
+   "text": "Rüdiger",
+   "start": 9.92,
+   "end": 10.24
+  },
+  {
+   "text": "hat",
+   "start": 10.32,
+   "end": 10.4
+  },
+  {
+   "text": "einen",
+   "start": 10.48,
+   "end": 10.64
+  },
+  {
+   "text": "Einkaufswagen",
+   "start": 10.72,
+   "end": 11.36
+  },
+  {
+   "text": "voll",
+   "start": 11.4,
+   "end": 11.6
+  },
+  {
+   "text": "Raketen.",
+   "start": 11.68,
+   "end": 12.4
+  },
+  {
+   "text": "Aber",
+   "start": 12.44,
+   "end": 12.64
+  },
+  {
+   "text": "Mitternacht",
+   "start": 12.72,
+   "end": 13.12
+  },
+  {
+   "text": "ist",
+   "start": 13.2,
+   "end": 13.28
+  },
+  {
+   "text": "ihm",
+   "start": 13.32,
+   "end": 13.44
+  },
+  {
+   "text": "zu",
+   "start": 13.52,
+   "end": 13.6
+  },
+  {
+   "text": "spät.",
+   "start": 13.64,
+   "end": 14.24
+  },
+  {
+   "text": "[annoyed]",
+   "start": 14.251,
+   "end": 14.309
+  },
+  {
+   "text": "Also",
+   "start": 14.32,
+   "end": 14.56
+  },
+  {
+   "text": "böllert",
+   "start": 14.72,
+   "end": 15.04
+  },
+  {
+   "text": "Scheiß",
+   "start": 15.12,
+   "end": 15.44
+  },
+  {
+   "text": "Rüdiger",
+   "start": 15.48,
+   "end": 15.84
+  },
+  {
+   "text": "jetzt",
+   "start": 15.96,
+   "end": 16.16
+  },
+  {
+   "text": "schon.",
+   "start": 16.24,
+   "end": 16.8
+  },
+  {
+   "text": "[mocking]",
+   "start": 16.813,
+   "end": 16.853
+  },
+  {
+   "text": "„Merkt",
+   "start": 16.867,
+   "end": 17.12
+  },
+  {
+   "text": "doch",
+   "start": 17.2,
+   "end": 17.36
+  },
+  {
+   "text": "keiner.“",
+   "start": 17.44,
+   "end": 18.16
+  },
+  {
+   "text": "[fast]",
+   "start": 18.173,
+   "end": 18.213
+  },
+  {
+   "text": "Aber",
+   "start": 18.227,
+   "end": 18.4
+  },
+  {
+   "text": "drinnen",
+   "start": 18.48,
+   "end": 18.8
+  },
+  {
+   "text": "hüpfen",
+   "start": 18.88,
+   "end": 19.2
+  },
+  {
+   "text": "die",
+   "start": 19.28,
+   "end": 19.36
+  },
+  {
+   "text": "Gebisse",
+   "start": 19.44,
+   "end": 19.84
+  },
+  {
+   "text": "aus",
+   "start": 19.92,
+   "end": 20
+  },
+  {
+   "text": "dem",
+   "start": 20.08,
+   "end": 20.16
+  },
+  {
+   "text": "Glas.",
+   "start": 20.24,
+   "end": 20.8
+  },
+  {
+   "text": "Also",
+   "start": 20.96,
+   "end": 21.12
+  },
+  {
+   "text": "gehen",
+   "start": 21.16,
+   "end": 21.44
+  },
+  {
+   "text": "alle",
+   "start": 21.52,
+   "end": 21.6
+  },
+  {
+   "text": "Fenster",
+   "start": 21.76,
+   "end": 22.08
+  },
+  {
+   "text": "auf.",
+   "start": 22.16,
+   "end": 22.64
+  },
+  {
+   "text": "Aber",
+   "start": 22.68,
+   "end": 22.88
+  },
+  {
+   "text": "Oma",
+   "start": 22.96,
+   "end": 23.12
+  },
+  {
+   "text": "Erna",
+   "start": 23.2,
+   "end": 23.52
+  },
+  {
+   "text": "war",
+   "start": 23.6,
+   "end": 23.68
+  },
+  {
+   "text": "bei",
+   "start": 23.76,
+   "end": 23.84
+  },
+  {
+   "text": "der",
+   "start": 23.92,
+   "end": 24
+  },
+  {
+   "text": "Feuerwehr.",
+   "start": 24.04,
+   "end": 24.853
+  },
+  {
+   "text": "Also",
+   "start": 24.987,
+   "end": 25.12
+  },
+  {
+   "text": "bildet",
+   "start": 25.2,
+   "end": 25.36
+  },
+  {
+   "text": "sie",
+   "start": 25.44,
+   "end": 25.52
+  },
+  {
+   "text": "eine",
+   "start": 25.56,
+   "end": 25.76
+  },
+  {
+   "text": "Löschkette.",
+   "start": 25.787,
+   "end": 26.56
+  },
+  {
+   "text": "Also",
+   "start": 26.76,
+   "end": 26.96
+  },
+  {
+   "text": "regnet",
+   "start": 27.04,
+   "end": 27.36
+  },
+  {
+   "text": "es",
+   "start": 27.44,
+   "end": 27.52
+  },
+  {
+   "text": "Wasserbomben!",
+   "start": 27.6,
+   "end": 28.64
+  },
+  {
+   "text": "Aber",
+   "start": 28.68,
+   "end": 28.88
+  },
+  {
+   "text": "Rüdiger",
+   "start": 28.96,
+   "end": 29.36
+  },
+  {
+   "text": "hat",
+   "start": 29.44,
+   "end": 29.52
+  },
+  {
+   "text": "einen",
+   "start": 29.6,
+   "end": 29.76
+  },
+  {
+   "text": "Regenschirm.",
+   "start": 29.84,
+   "end": 30.56
+  },
+  {
+   "text": "Also",
+   "start": 30.72,
+   "end": 30.88
+  },
+  {
+   "text": "rollen",
+   "start": 30.96,
+   "end": 31.2
+  },
+  {
+   "text": "die",
+   "start": 31.28,
+   "end": 31.36
+  },
+  {
+   "text": "Senioren",
+   "start": 31.48,
+   "end": 31.92
+  },
+  {
+   "text": "an.",
+   "start": 32.12,
+   "end": 32.373
+  },
+  {
+   "text": "Mit",
+   "start": 32.427,
+   "end": 32.48
+  },
+  {
+   "text": "Rollatoren.",
+   "start": 32.56,
+   "end": 33.36
+  },
+  {
+   "text": "In",
+   "start": 33.44,
+   "end": 33.52
+  },
+  {
+   "text": "Formation!",
+   "start": 33.6,
+   "end": 34.44
+  },
+  {
+   "text": "[building",
+   "start": 34.56,
+   "end": 34.583
+  },
+  {
+   "text": "intensity]",
+   "start": 34.594,
+   "end": 34.629
+  },
+  {
+   "text": "Aber",
+   "start": 34.64,
+   "end": 34.88
+  },
+  {
+   "text": "das",
+   "start": 35,
+   "end": 35.12
+  },
+  {
+   "text": "sieht",
+   "start": 35.16,
+   "end": 35.36
+  },
+  {
+   "text": "gut",
+   "start": 35.4,
+   "end": 35.52
+  },
+  {
+   "text": "aus.",
+   "start": 35.6,
+   "end": 36.08
+  },
+  {
+   "text": "Also",
+   "start": 36.24,
+   "end": 36.4
+  },
+  {
+   "text": "schaut",
+   "start": 36.48,
+   "end": 36.72
+  },
+  {
+   "text": "die",
+   "start": 36.8,
+   "end": 36.88
+  },
+  {
+   "text": "ganze",
+   "start": 37,
+   "end": 37.2
+  },
+  {
+   "text": "Stadt",
+   "start": 37.36,
+   "end": 37.6
+  },
+  {
+   "text": "zu.",
+   "start": 37.68,
+   "end": 38.08
+  },
+  {
+   "text": "Aber",
+   "start": 38.12,
+   "end": 38.32
+  },
+  {
+   "text": "zur",
+   "start": 38.36,
+   "end": 38.48
+  },
+  {
+   "text": "Gala",
+   "start": 38.56,
+   "end": 38.88
+  },
+  {
+   "text": "fehlt",
+   "start": 38.96,
+   "end": 39.2
+  },
+  {
+   "text": "Feuerwerk.",
+   "start": 39.28,
+   "end": 40.08
+  },
+  {
+   "text": "Also",
+   "start": 40.24,
+   "end": 40.4
+  },
+  {
+   "text": "schreibt",
+   "start": 40.44,
+   "end": 40.72
+  },
+  {
+   "text": "Oma",
+   "start": 40.76,
+   "end": 40.96
+  },
+  {
+   "text": "Erna",
+   "start": 41.04,
+   "end": 41.28
+  },
+  {
+   "text": "Prosit",
+   "start": 41.44,
+   "end": 41.92
+  },
+  {
+   "text": "an",
+   "start": 41.96,
+   "end": 42
+  },
+  {
+   "text": "den",
+   "start": 42.08,
+   "end": 42.16
+  },
+  {
+   "text": "Himmel.",
+   "start": 42.24,
+   "end": 42.72
+  },
+  {
+   "text": "Mit",
+   "start": 42.8,
+   "end": 42.96
+  },
+  {
+   "text": "der",
+   "start": 43,
+   "end": 43.04
+  },
+  {
+   "text": "Taschenlampe!",
+   "start": 43.2,
+   "end": 43.92
+  },
+  {
+   "text": "[shouting]",
+   "start": 44.08,
+   "end": 44.144
+  },
+  {
+   "text": "Das",
+   "start": 44.16,
+   "end": 44.32
+  },
+  {
+   "text": "ist",
+   "start": 44.4,
+   "end": 44.48
+  },
+  {
+   "text": "die",
+   "start": 44.56,
+   "end": 44.64
+  },
+  {
+   "text": "Silvester-Gala",
+   "start": 44.72,
+   "end": 45.52
+  },
+  {
+   "text": "von",
+   "start": 45.6,
+   "end": 45.76
+  },
+  {
+   "text": "Rüdiger!",
+   "start": 45.84,
+   "end": 46.52
+  },
+  {
+   "text": "[excited]",
+   "start": 46.64,
+   "end": 46.747
+  },
+  {
+   "text": "Und",
+   "start": 46.773,
+   "end": 46.8
+  },
+  {
+   "text": "seine",
+   "start": 46.84,
+   "end": 47.04
+  },
+  {
+   "text": "Raketen?",
+   "start": 47.08,
+   "end": 47.72
+  },
+  {
+   "text": "Alle",
+   "start": 47.84,
+   "end": 48.16
+  },
+  {
+   "text": "nass.",
+   "start": 48.24,
+   "end": 48.8
+  },
+  {
+   "text": "[deadpan]",
+   "start": 48.823,
+   "end": 48.914
+  },
+  {
+   "text": "Und",
+   "start": 48.937,
+   "end": 48.96
+  },
+  {
+   "text": "Scheiß",
+   "start": 49.04,
+   "end": 49.28
+  },
+  {
+   "text": "Rüdiger?",
+   "start": 49.32,
+   "end": 49.92
+  },
+  {
+   "text": "Sitzt",
+   "start": 50.08,
+   "end": 50.32
+  },
+  {
+   "text": "im",
+   "start": 50.36,
+   "end": 50.4
+  },
+  {
+   "text": "Planschbecken.",
+   "start": 50.48,
+   "end": 51.36
+  },
+  {
+   "text": "Und",
+   "start": 51.44,
+   "end": 51.52
+  },
+  {
+   "text": "kriegt",
+   "start": 51.6,
+   "end": 51.84
+  },
+  {
+   "text": "Post",
+   "start": 51.96,
+   "end": 52.08
+  },
+  {
+   "text": "vom",
+   "start": 52.12,
+   "end": 52.24
+  },
+  {
+   "text": "Ordnungsamt.",
+   "start": 52.32,
+   "end": 53.36
+  },
+  {
+   "text": "[curious]",
+   "start": 53.427,
+   "end": 53.627
+  },
+  {
+   "text": "Also:",
+   "start": 53.693,
+   "end": 53.96
+  },
+  {
+   "text": "Wo",
+   "start": 54.16,
+   "end": 54.32
+  },
+  {
+   "text": "ist",
+   "start": 54.4,
+   "end": 54.56
+  },
+  {
+   "text": "Böllern",
+   "start": 54.64,
+   "end": 54.96
+  },
+  {
+   "text": "immer",
+   "start": 55.04,
+   "end": 55.28
+  },
+  {
+   "text": "verboten?",
+   "start": 55.36,
+   "end": 55.92
+  },
+  {
+   "text": "A:",
+   "start": 56.32,
+   "end": 56.76
+  },
+  {
+   "text": "Nirgends,",
+   "start": 56.96,
+   "end": 57.52
+  },
+  {
+   "text": "ist",
+   "start": 57.6,
+   "end": 57.68
+  },
+  {
+   "text": "ja",
+   "start": 57.76,
+   "end": 57.84
+  },
+  {
+   "text": "Silvester.",
+   "start": 57.92,
+   "end": 58.64
+  },
+  {
+   "text": "B:",
+   "start": 58.88,
+   "end": 59.32
+  },
+  {
+   "text": "Direkt",
+   "start": 59.52,
+   "end": 59.84
+  },
+  {
+   "text": "neben",
+   "start": 59.92,
+   "end": 60.16
+  },
+  {
+   "text": "dem",
+   "start": 60.24,
+   "end": 60.32
+  },
+  {
+   "text": "Altenheim.",
+   "start": 60.4,
+   "end": 61.2
+  },
+  {
+   "text": "C:",
+   "start": 61.44,
+   "end": 61.96
+  },
+  {
+   "text": "Auf",
+   "start": 62.16,
+   "end": 62.32
+  },
+  {
+   "text": "dem",
+   "start": 62.4,
+   "end": 62.48
+  },
+  {
+   "text": "Mond.",
+   "start": 62.52,
+   "end": 63.12
+  },
+  {
+   "text": "D:",
+   "start": 63.36,
+   "end": 64
+  },
+  {
+   "text": "Frag",
+   "start": 64.04,
+   "end": 64.32
+  },
+  {
+   "text": "Rüdiger.",
+   "start": 64.36,
+   "end": 65.12
+  },
+  {
+   "text": "Chaos-Level",
+   "start": 65.44,
+   "end": 66.16
+  },
+  {
+   "text": "drei.",
+   "start": 66.24,
+   "end": 66.64
+  },
+  {
+   "text": "[excited]",
+   "start": 66.96,
+   "end": 67.013
+  },
+  {
+   "text": "Jeder",
+   "start": 67.027,
+   "end": 67.28
+  },
+  {
+   "text": "Like,",
+   "start": 67.44,
+   "end": 67.76
+  },
+  {
+   "text": "jeder",
+   "start": 67.8,
+   "end": 68
+  },
+  {
+   "text": "Kommentar",
+   "start": 68.08,
+   "end": 68.64
+  },
+  {
+   "text": "und",
+   "start": 68.76,
+   "end": 68.88
+  },
+  {
+   "text": "jedes",
+   "start": 68.96,
+   "end": 69.28
+  },
+  {
+   "text": "Abo",
+   "start": 69.36,
+   "end": 69.6
+  },
+  {
+   "text": "macht",
+   "start": 69.68,
+   "end": 69.92
+  },
+  {
+   "text": "Rüdiger",
+   "start": 70,
+   "end": 70.4
+  },
+  {
+   "text": "morgen",
+   "start": 70.48,
+   "end": 70.8
+  },
+  {
+   "text": "noch",
+   "start": 70.88,
+   "end": 71.12
+  },
+  {
+   "text": "crazier.",
+   "start": 71.16,
+   "end": 72.08
+  }
+ ]
+}
