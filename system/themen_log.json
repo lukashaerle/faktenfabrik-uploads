@@ -2287,5 +2287,30 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7725008661742980374",
   "youtube_url": "https://youtube.com/shorts/6FgPFZPdMCQ",
   "instagram_url": "https://www.instagram.com/reel/DhkcO5rTFah/"
+ },
+ {
+  "datum": "2026-12-30",
+  "slot": "17:30",
+  "thema": "Wer hat recht? #8: Eine Traube im Supermarkt probieren – ohne Erlaubnis nicht erlaubt; Ware gehört bis zur Kasse dem Laden, rechtlich Diebstahl (§ 242 StGB, Geldstrafe oder bis 5 Jahre), aber selten verfolgt (§ 248a StGB); erlaubt mit Zustimmung oder am Probierstand",
+  "titel": "Trauben probieren im Supermarkt | Wer hat recht?",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "A",
+  "serie": "recht",
+  "folge": 8,
+  "vorspann": false,
+  "hook_formel": "aussage",
+  "rahmen": "strafe",
+  "kaltstart": false,
+  "laenge": 67.2,
+  "test": "T14",
+  "format_test": "recht",
+  "anfang": "v2",
+  "kette": true,
+  "quellen_antwort": "Quelle: Verbraucherzentrale Niedersachsen (Stand 08.12.2026), https://www.verbraucherzentrale-niedersachsen.de/themen/ernaehrung-lebensmittel/einkaufen-im-supermarkt-was-darf-ich-was-darf-ich-nicht · Ausnahmen Zustimmung und Probierstand: Verbraucherzentrale Bayern bei Öko-Test, https://www.oekotest.de/geld-versicherungen/Darf-ich-im-Supermarkt-Trauben-naschen-Einkaufsmythen-im-Faktencheck_15761_1.html",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7725013602691861782",
+  "youtube_url": "https://youtube.com/shorts/mB9n7XB-jhM",
+  "instagram_url": "https://www.instagram.com/reel/DhlFb2uB2xC/"
  }
 ]
