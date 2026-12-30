@@ -2261,5 +2261,31 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7724377723199687958",
   "youtube_url": "https://youtube.com/shorts/dM8a4FlTpik",
   "instagram_url": "https://www.instagram.com/reel/DhiyPXdquGI/"
+ },
+ {
+  "datum": "2026-12-30",
+  "slot": "11:30",
+  "thema": "Kleingedruckt #35: Das ändert sich am 1. Januar 2027, 8 Beträge: Tankrabatt endet 31.12.2026 (rund 17 Cent/l, Preisdeckel erst ab 6.1.), Deutschlandticket 66,80 € (63), Krankenhaus 15 €/Tag (10), Medikamente 7,50–15 € (5–10), Zahnersatz 50 % (60) der Regelversorgung, Minijob 633 € (603), Mindestlohn 14,60 € (13,90), Kindergeld bleibt vorerst 259 €",
+  "titel": "Was ändert sich 2027? 8 Beträge ab 1. Januar",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "A",
+  "serie": "kleingedruckt",
+  "folge": 35,
+  "vorspann": false,
+  "hook_formel": "frist",
+  "rahmen": "preis",
+  "kaltstart": false,
+  "laenge": 66.8,
+  "test": "T14",
+  "format_test": "liste",
+  "karte_youtube": false,
+  "anfang": "v2",
+  "kette": true,
+  "quellen_antwort": "Quelle: Bundesregierung, Neuregelungen Januar 2027: https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/newsletter-verbraucherschutz/gesetzliche-neuregelungen-2027-2467604 · Zuzahlungen und Zahnersatz, AOK: https://www.aok.de/pk/news/gkv-aenderungen-fuer-versicherte-ab-2027/",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7725008661742980374",
+  "youtube_url": "https://youtube.com/shorts/6FgPFZPdMCQ",
+  "instagram_url": "https://www.instagram.com/reel/DhkcO5rTFah/"
  }
 ]
