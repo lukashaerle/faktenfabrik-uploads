@@ -2312,5 +2312,45 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7725013602691861782",
   "youtube_url": "https://youtube.com/shorts/mB9n7XB-jhM",
   "instagram_url": "https://www.instagram.com/reel/DhlFb2uB2xC/"
+ },
+ {
+  "datum": "2026-12-30",
+  "slot": "20:00",
+  "thema": "Rüdiger #15: Diesel an der Ladesäule – Prüfungsfrage „Was kostet der E-Platz ohne E-Auto?“ (§ 42 Abs. 2 StVO mit Anlage 3, BKatV Nr. 55a: 55 €)",
+  "titel": "Verbrenner an der Ladesäule: Was droht? | Rüdiger",
+  "format": "standard",
+  "look": "ruediger_3d",
+  "stil": "v3",
+  "serie": "ruediger",
+  "folge": 15,
+  "vorspann": false,
+  "hook_formel": "pruefung",
+  "rahmen": "strafe",
+  "kaltstart": false,
+  "laenge": 68.13,
+  "test": "T14",
+  "format_test": "pruefung",
+  "anfang": "v2",
+  "kette": true,
+  "figuren": "v5",
+  "stimme": "Christian Plasa nsFsExJHz4xV1sOX6Kdn",
+  "musik": [
+   "Sneaky Snitch",
+   "Volatile Reaction",
+   "Fluffing a Duck"
+  ],
+  "richtig": "A",
+  "chaos_level": 3,
+  "chaos_punkte": 741,
+  "chaos_zahlen": {
+   "likes": 624,
+   "kommentare": 39,
+   "neue_abos": null,
+   "stand": "2026-12-29 01:20"
+  },
+  "quellen_antwort": "Quelle: Bußgeldkatalog-Verordnung, Nr. 55a (Abruf 29.12.2026): https://www.gesetze-im-internet.de/bkatv_2013/BJNR049800013.html · ADAC, Parken an E-Ladesäulen: https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/parken-e-ladesaeulen/",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7725013899271212290",
+  "youtube_url": "https://youtube.com/shorts/Wn58uDavNwM",
+  "instagram_url": "https://www.instagram.com/reel/DhlWuD6AMMU/"
  }
 ]
