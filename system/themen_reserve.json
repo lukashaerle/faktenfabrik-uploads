@@ -798,5 +798,236 @@
    "eskalation_idee": "Die Schnur reißt, das Sofa fährt allein weiter, überholt Rüdiger, wird geblitzt, bekommt einen Führerschein, parkt besser ein als er",
    "figuren": "v5"
   }
+ ],
+ "ruediger_pause_hinweis": "Am 30.12.2026 aus themen.json (01. bis 07.01.2027, 20:00) hierher gelegt: Faktenfabrik macht ab 01.01.2027 nur noch zwei Videos pro Tag, 20:00 pausiert (Lukas, 30.12.2026). Nicht einplanen, solange der Kasten „ZWEI VIDEOS PRO TAG“ oben in WORKFLOW.md steht.",
+ "ruediger_pause": [
+  {
+   "datum_alt": "2027-01-01",
+   "slot": "20:00",
+   "serie": "ruediger",
+   "folge": 17,
+   "test": "T14",
+   "format_test": "pruefung",
+   "thema": "Rüdiger mit dem Laubbläser am Neujahrsmorgen",
+   "suchfrage": "Darf man an Neujahr den Laubbläser benutzen?",
+   "titelidee": "Laubbläser am Feiertag: erlaubt? | Rüdiger",
+   "quellen": [
+    "https://www.umweltbundesamt.de/themen/wohin-dem-laub",
+    "https://www.gelsenkirchen.de/de/infrastruktur/umwelt/laerm/_doc/Informationen_zur_Nutzung_von_Laubsaugern_und_Laubbläsern.pdf"
+   ],
+   "stand": "geprüft 22.12.2026",
+   "hoc": true,
+   "lage": "Neujahr, 7 Uhr. Du schläfst seit zwei Stunden.",
+   "pruefungsfrage": "Ab wann darf der Laubbläser heute laufen?",
+   "antworten": {
+    "A": "Ab sieben Uhr",
+    "B": "Nach dem ersten Kaffee",
+    "C": "Den ganzen Tag nicht",
+    "D": "Frag Rüdiger"
+   },
+   "richtig": "C",
+   "regel": "In Wohngebieten an Sonn- und Feiertagen ganz verboten, werktags nur 9 bis 13 und 15 bis 17 Uhr (32. BImSchV)",
+   "betrag": "bis zu 50.000 €",
+   "eskalation_idee": "Er bläst den Böllermüll zum Nachbarn, der bläst zurück, die ganze Straße, Konfetti-Tornado, der Dackel fliegt, am Ende ist nur Rüdigers Garten voll",
+   "figuren": "v5",
+   "kaltstart": false,
+   "dubletten_geprueft": "2026-12-22",
+   "auftakt": "Ein Tornado aus Konfetti fegt durch die Straße, der Dackel fliegt vorbei, Rüdiger klammert sich an seinen Laubbläser."
+  },
+  {
+   "datum_alt": "2027-01-02",
+   "slot": "20:00",
+   "serie": "ruediger",
+   "folge": 18,
+   "test": "T14",
+   "format_test": "pruefung",
+   "thema": "Rüdiger fährt rückwärts durch die Einbahnstraße",
+   "suchfrage": "Darf man in der Einbahnstraße rückwärts fahren?",
+   "titelidee": "Rückwärts in der Einbahnstraße? | Rüdiger",
+   "quellen": [
+    "https://www.adac.de/news/einbahnstrassen-rueckwaertsfahren/",
+    "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html"
+   ],
+   "stand": "geprüft 22.12.2026",
+   "hoc": true,
+   "lage": "Samstag, 15 Uhr. Einbahnstraße, dir kommt ein Auto entgegen. Rückwärts.",
+   "pruefungsfrage": "Darfst du rückwärts zur Parklücke fahren?",
+   "antworten": {
+    "A": "Ja, wenn die Lücke frei ist",
+    "B": "Ja, mit Piepton",
+    "C": "Nein",
+    "D": "Frag Rüdiger"
+   },
+   "richtig": "C",
+   "regel": "Nur direktes Einparken und Ausfahren sind erlaubt (BGH, VI ZR 287/22)",
+   "betrag": "25 €",
+   "eskalation_idee": "Der Bus fährt rückwärts, der Postbote nimmt die Briefe zurück, die Turmuhr läuft rückwärts, plötzlich ist wieder Silvester",
+   "figuren": "v5",
+   "kaltstart": false,
+   "dubletten_geprueft": "2026-12-22",
+   "auftakt": "Alles läuft rückwärts, Bus, Postbote und Turmuhr, nur Rüdiger grinst in die Kamera."
+  },
+  {
+   "datum_alt": "2027-01-03",
+   "slot": "20:00",
+   "serie": "ruediger",
+   "folge": 19,
+   "test": "T14",
+   "format_test": "pruefung",
+   "thema": "Rüdiger fährt Slalom um die Halbschranke",
+   "suchfrage": "Was kostet es, um die Schranke zu fahren?",
+   "titelidee": "Um die Halbschranke gefahren: Was droht? | Rüdiger",
+   "quellen": [
+    "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html"
+   ],
+   "stand": "geprüft 22.12.2026",
+   "hoc": true,
+   "hinweis": "Der Zug steht, bevor etwas passiert. Kein Unfall im Bild.",
+   "lage": "Sonntag, 17 Uhr. Rotes Blinklicht, die Schranke ist unten.",
+   "pruefungsfrage": "Was kostet der Slalom um die Schranke?",
+   "antworten": {
+    "A": "100 Euro",
+    "B": "700 Euro und drei Monate Fahrverbot",
+    "C": "Eine Bahncard",
+    "D": "Frag Rüdiger"
+   },
+   "richtig": "B",
+   "regel": "Bahnübergang trotz geschlossener Halbschranke (§ 19 StVO)",
+   "betrag": "700 € und 3 Monate Fahrverbot",
+   "eskalation_idee": "Er steckt zwischen den Schranken fest, der Zug hält, Fahrgäste picknicken, der Schaffner kontrolliert ihn, er wird Haltestelle mit Fahrplan",
+   "figuren": "v5",
+   "kaltstart": false,
+   "dubletten_geprueft": "2026-12-22",
+   "auftakt": "Rüdigers Kombi klemmt quer zwischen den Schranken, der Zug steht Nase an Nase davor."
+  },
+  {
+   "datum_alt": "2027-01-04",
+   "slot": "20:00",
+   "serie": "ruediger",
+   "folge": 20,
+   "test": "T14",
+   "format_test": "pruefung",
+   "thema": "Rüdiger und die fünf Blitzer-Warner",
+   "suchfrage": "Ist eine Blitzer-App beim Fahren erlaubt?",
+   "titelidee": "Blitzer-App beim Fahren: erlaubt? | Rüdiger",
+   "quellen": [
+    "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html"
+   ],
+   "stand": "geprüft 22.12.2026",
+   "hoc": true,
+   "lage": "Montag, 7:40 Uhr, rote Ampel. Neben dir piept es.",
+   "pruefungsfrage": "Darf die Blitzer-App beim Fahren laufen?",
+   "antworten": {
+    "A": "Nein",
+    "B": "Ja, wenn sie leise piept",
+    "C": "Nur der Papagei",
+    "D": "Frag Rüdiger"
+   },
+   "richtig": "A",
+   "regel": "Geräte, die vor Blitzern warnen, sind am Steuer verboten (§ 23 Abs. 1c StVO)",
+   "betrag": "75 €",
+   "eskalation_idee": "Fünf Handys, drei Warner, ein Papagei, der „Blitzer!“ ruft, dann ein ganzer Schwarm, am Ende macht der Blitzer ein Familienfoto",
+   "figuren": "v5",
+   "kaltstart": false,
+   "dubletten_geprueft": "2026-12-22",
+   "auftakt": "Ein ganzer Schwarm Papageien schreit „Blitzer!“, an Rüdigers Scheibe kleben fünf Handys."
+  },
+  {
+   "datum_alt": "2027-01-05",
+   "slot": "20:00",
+   "serie": "ruediger",
+   "folge": 21,
+   "test": "T14",
+   "format_test": "pruefung",
+   "thema": "Rüdiger nimmt die Busspur",
+   "suchfrage": "Was kostet es, auf der Busspur zu fahren?",
+   "titelidee": "Auf der Busspur gefahren: Was droht? | Rüdiger",
+   "quellen": [
+    "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html"
+   ],
+   "stand": "geprüft 22.12.2026",
+   "hoc": true,
+   "lage": "Dienstag, 17 Uhr, Feierabendstau. Rechts von dir rauscht einer vorbei.",
+   "pruefungsfrage": "Was kostet die Busspur für Rüdiger?",
+   "antworten": {
+    "A": "100 Euro",
+    "B": "15 Euro",
+    "C": "Ein Kurzstrecken-Ticket",
+    "D": "Frag Rüdiger"
+   },
+   "richtig": "B",
+   "regel": "Busspur ohne Erlaubnis benutzt (Zeichen 245)",
+   "betrag": "15 €, mit Behinderung 35 €",
+   "eskalation_idee": "An der Haltestelle steigen Leute ein, Oma Erna will ein Seniorenticket, eine Schulklasse, der Kombi wird Gelenkbus, ein Kontrolleur, am Ende hat er einen eigenen Fahrplan",
+   "figuren": "v5",
+   "kaltstart": false,
+   "dubletten_geprueft": "2026-12-22",
+   "auftakt": "Rüdigers Kombi ist so lang wie ein Gelenkbus, aus jedem Fenster winken Fahrgäste."
+  },
+  {
+   "datum_alt": "2027-01-06",
+   "slot": "20:00",
+   "serie": "ruediger",
+   "folge": 22,
+   "test": "T14",
+   "format_test": "pruefung",
+   "thema": "Rüdiger wirft den Weihnachtsbaum vom Balkon",
+   "suchfrage": "Darf man den Weihnachtsbaum auf die Straße werfen?",
+   "titelidee": "Weihnachtsbaum auf der Straße: Was droht? | Rüdiger",
+   "quellen": [
+    "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html"
+   ],
+   "stand": "geprüft 22.12.2026",
+   "hoc": true,
+   "lage": "Mittwoch, 9 Uhr. Du gehst zum Bäcker, über dir im vierten Stock: Rüdiger.",
+   "pruefungsfrage": "Was kostet ein Weihnachtsbaum auf der Straße?",
+   "antworten": {
+    "A": "60 Euro",
+    "B": "Nichts, den holt die Müllabfuhr",
+    "C": "Drei Tannenzapfen",
+    "D": "Frag Rüdiger"
+   },
+   "richtig": "A",
+   "regel": "Gegenstände auf der Straße, die andere gefährden können (§ 32 Abs. 1 StVO)",
+   "betrag": "60 €",
+   "eskalation_idee": "Der Baum landet auf seinem eigenen Kombi, die Nachbarn machen mit, es regnet Bäume, die Straße wird zum Wald, ein Hirsch zieht ein, der Förster kommt",
+   "figuren": "v5",
+   "kaltstart": false,
+   "dubletten_geprueft": "2026-12-22",
+   "auftakt": "Es regnet Weihnachtsbäume, einer landet auf Rüdigers Kombi."
+  },
+  {
+   "datum_alt": "2027-01-07",
+   "slot": "20:00",
+   "serie": "ruediger",
+   "folge": 23,
+   "test": "T14",
+   "format_test": "pruefung",
+   "thema": "Rüdiger parkt in der Feuerwehrzufahrt",
+   "suchfrage": "Was kostet Parken in der Feuerwehrzufahrt?",
+   "titelidee": "Feuerwehrzufahrt zugeparkt: Was droht? | Rüdiger",
+   "quellen": [
+    "https://www.gesetze-im-internet.de/bkatv_2013/anlage.html"
+   ],
+   "stand": "geprüft 22.12.2026",
+   "hoc": true,
+   "hinweis": "Es brennt nur ein Toaster, niemand ist in Gefahr.",
+   "lage": "Donnerstag, 18 Uhr. Du hörst die Sirene.",
+   "pruefungsfrage": "Was kostet es, die Feuerwehr zu blockieren?",
+   "antworten": {
+    "A": "35 Euro",
+    "B": "Eine Autowäsche",
+    "C": "100 Euro",
+    "D": "Frag Rüdiger"
+   },
+   "richtig": "C",
+   "regel": "Parken in der Feuerwehrzufahrt (§ 12 StVO)",
+   "betrag": "55 €, bei blockiertem Einsatz 100 €",
+   "eskalation_idee": "Nur kurz Brötchen holen: Der Schlauch geht durch seine Fenster, der Kombi läuft voll, Aquarium, Oma Erna schwimmt Bahnen, Bademeister pfeift",
+   "figuren": "v5",
+   "kaltstart": false,
+   "dubletten_geprueft": "2026-12-22",
+   "auftakt": "Rüdigers Kombi steht bis zum Dach voll Wasser, Oma Erna schwimmt darin ihre Bahnen."
+  }
  ]
 }
