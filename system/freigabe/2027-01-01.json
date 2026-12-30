@@ -55,6 +55,12 @@
     "quellen_antwort": "Quelle: Feiertage und Brückentage 2027, ADAC: https://www.adac.de/news/reise-feiertage-brueckentage-2027/ · Urlaubswunsch und Ablehnung, § 7 Bundesurlaubsgesetz: https://www.gesetze-im-internet.de/burlg/__7.html"
    },
    "status": "bereit"
+  },
+  {
+   "kanal": "faktenfabrik",
+   "slot": "17:30",
+   "status": "in_arbeit",
+   "seit": "2026-12-31T00:51"
   }
  ]
 }
