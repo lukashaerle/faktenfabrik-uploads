@@ -2378,5 +2378,30 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7725019373651397910",
   "youtube_url": "https://youtube.com/shorts/58Jz_yVxQqU",
   "instagram_url": "https://www.instagram.com/reel/DhnBB2FBhqs/"
+ },
+ {
+  "datum": "2026-12-31",
+  "slot": "17:30",
+  "thema": "Wer hat recht? #9: Silvesterparty, der Nachbar hämmert um ein Uhr – Nachtruhe gilt auch an Silvester, in der Regel ab 22 Uhr; Mieterbund: an Silvester größere Toleranz, aber kein Freibrief; unzulässiger Lärm bis 5.000 € Bußgeld (§ 117 OWiG)",
+  "titel": "Gilt an Silvester Nachtruhe? | Wer hat recht?",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "A",
+  "serie": "recht",
+  "folge": 9,
+  "vorspann": false,
+  "hook_formel": "aussage",
+  "rahmen": "strafe",
+  "kaltstart": false,
+  "laenge": 69.2,
+  "test": "T14",
+  "format_test": "recht",
+  "anfang": "v2",
+  "kette": true,
+  "quellen_antwort": "Quelle: Deutscher Mieterbund, 29.12.2026: https://mieterbund.de/aktuelles/meldungen/silvesterparty/ · Bußgeld bis 5.000 €: § 117 OWiG, https://www.gesetze-im-internet.de/owig_1968/__117.html",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7725019690426256662",
+  "youtube_url": "https://youtube.com/shorts/Tl6xLwUxGKU",
+  "instagram_url": "https://www.instagram.com/reel/DhnqO0zu2FQ/"
  }
 ]
