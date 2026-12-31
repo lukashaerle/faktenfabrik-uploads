@@ -2403,5 +2403,45 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7725019690426256662",
   "youtube_url": "https://youtube.com/shorts/Tl6xLwUxGKU",
   "instagram_url": "https://www.instagram.com/reel/DhnqO0zu2FQ/"
+ },
+ {
+  "datum": "2026-12-31",
+  "slot": "20:00",
+  "thema": "Rüdiger #16: Böllern vor dem Altenheim – Prüfungsfrage „Wo ist Böllern immer verboten?“ (§ 23 Abs. 1 der 1. SprengV: verboten in unmittelbarer Nähe von Kirchen, Krankenhäusern, Kinder- und Altersheimen sowie besonders brandempfindlichen Gebäuden)",
+  "titel": "Wo ist Böllern an Silvester verboten? | Rüdiger",
+  "format": "standard",
+  "look": "ruediger_3d",
+  "stil": "v3",
+  "serie": "ruediger",
+  "folge": 16,
+  "vorspann": false,
+  "hook_formel": "pruefung",
+  "rahmen": "strafe",
+  "kaltstart": false,
+  "laenge": 68.73,
+  "test": "T14",
+  "format_test": "pruefung",
+  "anfang": "v2",
+  "kette": true,
+  "figuren": "v5",
+  "stimme": "Christian Plasa nsFsExJHz4xV1sOX6Kdn",
+  "musik": [
+   "Investigations",
+   "Volatile Reaction",
+   "Monkeys Spinning Monkeys"
+  ],
+  "richtig": "B",
+  "chaos_level": 3,
+  "chaos_punkte": 846,
+  "chaos_zahlen": {
+   "likes": 666,
+   "kommentare": 60,
+   "neue_abos": null,
+   "stand": "2026-12-30 01:20"
+  },
+  "quellen_antwort": "Quelle: Erste Verordnung zum Sprengstoffgesetz, § 23 Abs. 1 (Abruf 30.12.2026): https://www.gesetze-im-internet.de/sprengv_1/__23.html",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7725020064675843350",
+  "youtube_url": "https://youtube.com/shorts/spNZGdRw9NE",
+  "instagram_url": "https://www.instagram.com/reel/Dhn7tNrMJVR/"
  }
 ]
