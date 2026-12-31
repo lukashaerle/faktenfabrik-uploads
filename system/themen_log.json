@@ -2352,5 +2352,31 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7725013899271212290",
   "youtube_url": "https://youtube.com/shorts/Wn58uDavNwM",
   "instagram_url": "https://www.instagram.com/reel/DhlWuD6AMMU/"
+ },
+ {
+  "datum": "2026-12-31",
+  "slot": "11:30",
+  "thema": "Kleingedruckt #36: 7 Zuschläge, die steuerfrei sind (§ 3b EStG): Silvester ab 14 Uhr bis 125 %, nachts 20–6 Uhr bis 25 %, sonntags bis 50 %, Weihnachten/1. Mai/Heiligabend ab 14 Uhr bis 150 %, 0–4 Uhr bei Beginn vor Mitternacht bis 40 %, Neujahr bis 125 %, Neujahr + Nacht bis 165 %",
+  "titel": "Zuschlag an Silvester: So viel ist steuerfrei",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "A",
+  "serie": "kleingedruckt",
+  "folge": 36,
+  "vorspann": false,
+  "hook_formel": "zahl",
+  "rahmen": "preis",
+  "kaltstart": false,
+  "laenge": 68.7,
+  "test": "T14",
+  "format_test": "liste",
+  "karte_youtube": false,
+  "anfang": "v2",
+  "kette": true,
+  "quellen_antwort": "Quelle: § 3b Einkommensteuergesetz: https://www.gesetze-im-internet.de/estg/__3b.html · Erklärung mit Beispielen, VLH: https://www.vlh.de/arbeiten-pendeln/beruf/feiertagszuschlag-co-lohnzuschlaege-steuerfrei-erhalten.html",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7725019373651397910",
+  "youtube_url": "https://youtube.com/shorts/58Jz_yVxQqU",
+  "instagram_url": "https://www.instagram.com/reel/DhnBB2FBhqs/"
  }
 ]
