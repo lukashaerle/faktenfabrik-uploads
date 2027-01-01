@@ -2469,5 +2469,30 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7725399271465291030",
   "youtube_url": "https://youtube.com/shorts/R_huoB5feHs",
   "instagram_url": "https://www.instagram.com/reel/Dhpl0wOO2tX/"
+ },
+ {
+  "datum": "2027-01-01",
+  "slot": "17:30",
+  "thema": "Wer hat recht? #10: Die Rakete vom Nachbarn verbrennt deinen Autolack – wer beim Zünden fahrlässig oder vorsätzlich handelt, haftet (§ 823 BGB); Privathaftpflicht kann einspringen, nie bei Absicht; Täter unbekannt: Teilkasko bei Flammen und Explosion, reine Sengspuren nicht automatisch, Vandalismus nur Vollkasko",
+  "titel": "Rakete trifft Auto: Wer zahlt? | Wer hat recht?",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "C",
+  "serie": "recht",
+  "folge": 10,
+  "vorspann": false,
+  "hook_formel": "aussage",
+  "rahmen": "strafe",
+  "kaltstart": false,
+  "laenge": 65.9,
+  "test": "T14",
+  "format_test": "recht",
+  "anfang": "v2",
+  "kette": true,
+  "quellen_antwort": "Quelle: ADAC, 22.12.2026: https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/silvester-boeller-haftung/ · Haftung: § 823 BGB, https://www.gesetze-im-internet.de/bgb/__823.html",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7725399762660314390",
+  "youtube_url": "https://youtube.com/shorts/hCxfAeXzRN8",
+  "instagram_url": "https://www.instagram.com/reel/DhqPB7lOBIJ/"
  }
 ]
