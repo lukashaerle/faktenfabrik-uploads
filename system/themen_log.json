@@ -2443,5 +2443,31 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7725020064675843350",
   "youtube_url": "https://youtube.com/shorts/spNZGdRw9NE",
   "instagram_url": "https://www.instagram.com/reel/Dhn7tNrMJVR/"
+ },
+ {
+  "datum": "2027-01-01",
+  "slot": "11:30",
+  "thema": "Kleingedruckt #37: 8 Brücken 2027 (1.5., 3.10., 25. und 26.12. am Wochenende): Neujahr 0 Urlaubstage/3 frei, Ostern 4/10, Ostern lang 8/16, Himmelfahrt 1/4, 1. Mai + Himmelfahrt 4/9, Himmelfahrt bis Pfingsten 6/12, Fronleichnam 1/4 (nicht überall), 1.–30. Mai 17/30; Ablehnung nach § 7 BUrlG",
+  "titel": "Brückentage 2027: So holst du 4 Feiertage zurück",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "A",
+  "serie": "kleingedruckt",
+  "folge": 37,
+  "vorspann": false,
+  "hook_formel": "aussage",
+  "rahmen": "frist",
+  "kaltstart": false,
+  "laenge": 70.0,
+  "test": "T14",
+  "format_test": "liste",
+  "karte_youtube": false,
+  "anfang": "v2",
+  "kette": true,
+  "quellen_antwort": "Quelle: Feiertage und Brückentage 2027, ADAC: https://www.adac.de/news/reise-feiertage-brueckentage-2027/ · Urlaubswunsch und Ablehnung, § 7 Bundesurlaubsgesetz: https://www.gesetze-im-internet.de/burlg/__7.html",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7725399271465291030",
+  "youtube_url": "https://youtube.com/shorts/R_huoB5feHs",
+  "instagram_url": "https://www.instagram.com/reel/Dhpl0wOO2tX/"
  }
 ]
