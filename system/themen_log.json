@@ -2520,5 +2520,30 @@
   "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7725805626642697494",
   "youtube_url": "https://youtube.com/shorts/pzPkrbBisZQ",
   "instagram_url": "https://www.instagram.com/reel/DhsKskihV9J/"
+ },
+ {
+  "datum": "2027-01-02",
+  "slot": "17:30",
+  "thema": "Wer hat recht? #11: Taschenkontrolle an der Kasse – ohne konkreten Verdacht darf der Laden nicht hineinsehen, auch nicht mit Hinweisschild; auf frischer Tat ertappt: festhalten bis zur Polizei, durchsuchen darf nur die Polizei; Hausverbot auch ohne Angabe von Gründen möglich",
+  "titel": "Taschenkontrolle im Supermarkt | Wer hat recht?",
+  "format": "standard",
+  "look": "flach",
+  "stil": "v3",
+  "saeule": "C",
+  "serie": "recht",
+  "folge": 11,
+  "vorspann": false,
+  "hook_formel": "aussage",
+  "rahmen": "mythos",
+  "kaltstart": false,
+  "laenge": 68.6,
+  "test": "T14",
+  "format_test": "recht",
+  "anfang": "v2",
+  "kette": true,
+  "quellen_antwort": "Quelle: Verbraucherzentrale, Stand 19.01.2026: https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/taschenkontrollen-im-supermarkt-das-muessen-sie-akzeptieren-das-nicht-10406",
+  "tiktok_url": "https://www.tiktok.com/@faktenfabrik.tv/video/7725805944784882966",
+  "youtube_url": "https://youtube.com/shorts/SPhBrKzVkhw",
+  "instagram_url": "https://www.instagram.com/reel/Dhsz0WrJ4Bz/"
  }
 ]
